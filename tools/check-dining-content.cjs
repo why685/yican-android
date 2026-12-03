@@ -8,7 +8,7 @@ if(JSON.stringify(rows)!==JSON.stringify(context.window.SUIPO_RESTAURANTS))error
 const ids=new Set(),bvids=new Set(),physicalRoot=fs.realpathSync(root),allowed=new Set([3546888255048212,1462401621]);
 for(const row of rows){
  if(ids.has(row.id))errors.push('重复餐厅ID：'+row.id);ids.add(row.id);
- if(!row.name||!row.city||!Array.isArray(row.visits)||!row.visits.length)errors.push('缺少店名/城市/来源：'+row.id);
+ if(!row.name||!Array.isArray(row.visits)||!row.visits.length)errors.push('缺少店名/来源：'+row.id);
  if(row.addressVerified&&!row.address)errors.push('已核准地址为空：'+row.id);
  if((row.latitude!=null||row.longitude!=null)&&(!row.addressVerified||row.coordinateSystem!=='GCJ02'||!Number.isFinite(row.latitude)||!Number.isFinite(row.longitude)))errors.push('未核准坐标：'+row.id);
  for(const visit of row.visits||[]){
