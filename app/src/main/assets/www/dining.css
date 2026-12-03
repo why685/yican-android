@@ -12,3 +12,21 @@ body.dining-page-open { height:100dvh; padding-bottom:0; overflow:hidden; displa
 .dining-page-open .quick-collect-fab { display:none; }
 .collect-actions { flex-wrap:wrap; }
 @media(max-width:620px){.dining-card,.dining-card .dining-card-main { min-height:120px; }}
+
+.dining-reviewed-dishes { padding-left:20px; }
+.dining-reviewed-dishes li { padding:10px 0; border-bottom:1px solid var(--line,#e8ded2); overflow-wrap:anywhere; }
+.dining-reviewed-dishes .dining-rating { margin-left:8px; }
+.dining-reviewed-dishes a { display:block; margin-top:6px; }
+.dining-dish-editor fieldset { min-width:0; border:1px solid var(--line,#e8ded2); border-radius:10px; padding:10px; margin:10px 0; }
+.dining-dish-row { padding:10px 0; border-bottom:1px solid var(--line,#e8ded2); }
+.dining-dish-row input,.dining-dish-row select,.dining-dish-row textarea { min-width:0; max-width:100%; }
+
+.dining-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+@media(min-width:1000px){ .dining-list { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:620px){
+ .dining-list .dining-card .dining-card-main { padding:10px 8px; }
+ .dining-list .dining-card-main>div:first-child { padding-right:30px; }
+ .dining-list .dining-card h2 { font-size:15px; }
+ .dining-list .dining-card p { font-size:12px; }
+ .dining-list .dining-card .dining-rating,.dining-list .dining-pending { font-size:10px; }
+}

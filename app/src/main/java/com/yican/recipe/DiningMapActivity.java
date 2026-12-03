@@ -48,6 +48,7 @@ public class DiningMapActivity extends Activity {
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        if (!DiningMapController.MAPS_ENABLED) { finish(); return; }
         getWindow().setStatusBarColor(Color.rgb(251, 247, 240));
         getWindow().setNavigationBarColor(Color.rgb(251, 247, 240));
         LinearLayout page = new LinearLayout(this); page.setOrientation(LinearLayout.VERTICAL); page.setBackgroundColor(Color.rgb(251,247,240));

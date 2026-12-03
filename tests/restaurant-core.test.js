@@ -7,9 +7,10 @@ test('unknown price and unconfirmed coordinates remain unknown',()=>{
  assert.equal(make('wrong',{coordinateSystem:'BD09'}).latitude,null);
  assert.equal(D.normalizeRestaurant({id:'invalid',name:'x'}),null);
 });
-test('default recommendation requires explicit positive opinion and confirmed branch',()=>{
+test('default list includes every opinion without requiring a confirmed branch',()=>{
  const records=[make('yes'),make('pending',{addressVerified:false}),make('mixed',{sentiment:'mixed'}),make('no',{sentiment:'not_recommended'})];
- assert.deepEqual(D.filterRestaurants(records).map(r=>r.id),['custom:yes']);
+ assert.equal(D.filterRestaurants(records).length,4);
+ assert.deepEqual(D.filterRestaurants(records,{sentiment:'recommended'}).map(r=>r.id).sort(),['custom:pending','custom:yes']);
  assert.equal(D.filterRestaurants(records,{sentiment:'all'}).length,4);
 });
 test('keyword, region and budget constraints are intersected; unknown prices are not cheap',()=>{
@@ -24,7 +25,7 @@ test('nearby needs compatible coordinates and does not silently expand radius',(
  assert.deepEqual(D.filterRestaurants(records,{nearby:true},here).map(r=>r.id),['custom:near']);
  assert.equal(D.distanceKm(here,records[0]),0);
 });
-test('help me choose returns at most three distinct verified matches and no invented fallback',()=>{
+test('help me choose returns at most three distinct recommended matches and no invented fallback',()=>{
  const records=[make('one'),make('two'),make('three'),make('four'),make('bad',{sentiment:'not_recommended'})];
  const picked=D.chooseRestaurants(records,{city:'广州市'},null,{},()=>0);
  assert.equal(picked.length,3);assert.equal(new Set(picked.map(r=>r.id)).size,3);
@@ -105,4 +106,33 @@ test('review evidence hashes, quoted text and total bills survive backup normali
  assert.equal(result.price,null);assert.equal(result.visits[0].totalCost,227);
  assert.equal(result.visits[0].evidence[0].sha256,'a'.repeat(64));assert.equal(result.visits[0].evidence[1],'原文中的一句评价');
  assert.deepEqual(result.visits[0].evidenceTimestampSeconds,[3,60]);
+});
+
+
+test('per-video dishes survive editing drafts and format1 backup without conflating opinions',()=>{
+ const url='https://www.bilibili.com/video/BV1Uthv6fEKw/';
+ const reviewedDishes=[{name:'烧鹅',sentiment:'recommended',comment:'皮脆',price:68,priceUnit:'例',sourceTimestampSeconds:42,evidence:[{path:'evidence/example.json',sha256:'a'.repeat(64)}]},{name:'豆腐',sentiment:'not_recommended',comment:'咸',price:null}];
+ const r=make('dish',{addressVerified:false,visits:[{url,reviewedDishes}]});
+ const backup=Core.createBackup([],[],[],undefined,'1.10.0',[],[],{restaurants:[r],drafts:{new:{reviewedDishes}}});
+ const restored=Core.mergeBackup({},backup,new Set()).dining;
+ assert.deepEqual(restored.restaurants[0].visits[0].reviewedDishes,r.visits[0].reviewedDishes);
+ assert.equal(restored.drafts.new.reviewedDishes[1].sentiment,'not_recommended');
+ assert.equal(restored.restaurants[0].visits[0].reviewedDishes[1].price,undefined);
+ assert.deepEqual(D.filterRestaurants([r],{query:'皮脆 烧鹅'}).map(x=>x.id),[r.id]);
+ assert.deepEqual(D.chooseRestaurants([r],{sentiment:'not_recommended'}),[]);
+ assert.equal(D.chooseRestaurants([r]).length,1);
+});
+
+test('large valid restaurant collections and complete menus are not silently truncated',()=>{
+ const visits=Array.from({length:45},(_,i)=>({url:'https://www.bilibili.com/video/BV1Uthv6fEKw/?p='+i,summary:'评'.repeat(6000),reviewedDishes:Array.from({length:35},(_,j)=>({name:'菜'+j,comment:'点'.repeat(800)}))}));
+ const r=make('long',{dishes:Array.from({length:55},(_,i)=>'菜'+i),visits});
+ assert.equal(r.dishes.length,55);assert.equal(r.visits.length,45);assert.equal(r.visits[0].summary.length,6000);assert.equal(r.visits[0].reviewedDishes.length,35);assert.equal(r.visits[0].reviewedDishes[0].comment.length,800);
+ const small=make('small');const store=D.normalizeStore({restaurants:Array.from({length:1001},(_,i)=>({...small,id:'custom:'+i}))});assert.equal(store.restaurants.length,1001);
+});
+
+test('unfinished per-video dish rows survive automatic draft saving before the name is entered',()=>{
+ const draft=D.normalizeDraft({reviewedDishVisits:[{visitIndex:2,reviewedDishes:[{name:'',comment:'先写下口感，稍后补菜名',sentiment:'mixed'}]}]});
+ assert.equal(draft.reviewedDishVisits[0].visitIndex,2);
+ assert.equal(draft.reviewedDishVisits[0].reviewedDishes[0].comment,'先写下口感，稍后补菜名');
+ assert.equal(D.normalizeRestaurant({id:'custom:invaliddish',name:'店',visits:[{url:'https://www.bilibili.com/video/BV1Uthv6fEKw/',reviewedDishes:draft.reviewedDishVisits[0].reviewedDishes}]}).visits[0].reviewedDishes.length,0);
 });

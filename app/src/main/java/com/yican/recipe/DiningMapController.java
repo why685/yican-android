@@ -19,6 +19,7 @@ import org.json.JSONObject;
 /** Entry point for the packaged offline page. No arbitrary URLs are executed. */
 final class DiningMapController {
     static final int MAP_REQUEST = 1031;
+    static final boolean MAPS_ENABLED = false; // Paused for the full dining-content release.
     private static final String PRIVACY_PREFS = "yican_map_privacy_v1";
     private final MainActivity activity;
     private final WebView webView;
@@ -36,6 +37,7 @@ final class DiningMapController {
         location = new DiningLocationController(activity, data -> send("onDiningLocation", data));
     }
     void openMap(String payloadJson) {
+        if (!MAPS_ENABLED) { paused(); return; }
         activity.runOnUiThread(() -> {
             if (destroyed) return;
             try {
@@ -53,13 +55,15 @@ final class DiningMapController {
         });
     }
     void openNavigation(String restaurantJson, String provider) {
+        if (!MAPS_ENABLED) { paused(); return; }
         activity.runOnUiThread(() -> {
             if (destroyed) return;
             try { new DiningNavigation(activity).open(DiningMapPolicy.restaurant(restaurantJson), provider == null ? "choose" : provider); }
             catch (Exception error) { message("餐厅资料不完整，无法打开地图"); }
         });
     }
-    void locateOnce() { activity.runOnUiThread(() -> { if (!destroyed) location.locateOnce(); }); }
+    void locateOnce() { if (!MAPS_ENABLED) { try { send("onDiningLocation", new JSONObject().put("status", "paused").put("message", "地图与定位功能已暂停")); } catch (Exception ignored) {} return; } activity.runOnUiThread(() -> { if (!destroyed) location.locateOnce(); }); }
+    private void paused() { try { send("onDiningMapState", new JSONObject().put("status", "paused").put("message", "地图功能已暂停")); } catch (Exception ignored) {} }
     void cancelLocation() { activity.runOnUiThread(() -> location.cancel(true)); }
     boolean onRequestPermissionsResult(int requestCode) { return location.onPermissionsResult(requestCode); }
     void onHostStop() { location.onHostStop(); }
@@ -74,6 +78,7 @@ final class DiningMapController {
         return true;
     }
     void searchPlaces(String requestId, String query, String city) {
+        if (!MAPS_ENABLED) { placeResult(requestId, "paused", "地图地点搜索已暂停", new JSONArray()); return; }
         activity.runOnUiThread(() -> {
             if (destroyed) return;
             final int generation = ++searchGeneration;
@@ -141,6 +146,7 @@ final class DiningMapController {
                 }).setOnCancelListener(dialog -> declined.run()).show();
     }
     static void initializePrivacy(Context context) {
+        if (!MAPS_ENABLED) return;
         MapsInitializer.updatePrivacyShow(context, true, true); MapsInitializer.updatePrivacyAgree(context, true);
         MapsInitializer.setApiKey(BuildConfig.AMAP_ANDROID_KEY);
         ServiceSettings.updatePrivacyShow(context, true, true); ServiceSettings.updatePrivacyAgree(context, true);
