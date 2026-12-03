@@ -1,0 +1,14 @@
+/* Viewport containment must follow the legacy recipe responsive rules. */
+body.dining-page-open { height:100dvh; padding-bottom:0; overflow:hidden; display:flex; flex-direction:column; }
+.dining-page-open>.topbar { width:100%; flex:0 0 auto; }
+.dining-page-open>main { flex:1; min-height:0; }
+.dining-page-open .dining-view.active { height:100%; min-height:0; }
+.dining-page-open .dining-view .section-shell { min-height:0; overflow:hidden; }
+.dining-list { grid-auto-rows:max-content; }
+.dining-card { min-height:125px; }
+.dining-card .dining-card-main { min-height:125px; }
+.dining-editor-footer { flex-direction:row; width:100%; max-width:none; margin:0; }
+.dining-editor-footer button { flex:1; }
+.dining-page-open .quick-collect-fab { display:none; }
+.collect-actions { flex-wrap:wrap; }
+@media(max-width:620px){.dining-card,.dining-card .dining-card-main { min-height:120px; }}

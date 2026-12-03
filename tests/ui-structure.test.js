@@ -17,10 +17,12 @@ test("import and cooking are independent pages instead of dialogs", () => {
   assert.match(script, /"import","collect","help","about","update","recipe","editor","cooking"/);
 });
 
-test("root navigation uses discover, recipe library and mine", () => {
-  assert.match(script, /const ROOT_VIEWS = \["discover","library","mine"\]/);
+test("four roots retain recipe references and use compact consistent labels", () => {
+  assert.match(script, /const ROOT_VIEWS = \["discover","taste","library","mine"\]/);
   assert.match(html, /id="view-library"[^>]+data-view="library"/);
-  assert.match(html, /data-view-target="library"[\s\S]{0,300}菜谱库/);
+  assert.match(html, /data-view-target="library"[\s\S]{0,300}食集/);
+  for(const label of ['下厨','寻味','食集','我的'])assert.ok(html.includes(`<b>${label}</b>`));
+  assert.match(html,/data-view-target="taste"/);
   assert.doesNotMatch(html, /data-view-target="favorites"/);
   for (const tab of ["favorites", "recent", "personal", "inbox"]) {
     assert.match(html, new RegExp(`data-library-tab="${tab}"`));

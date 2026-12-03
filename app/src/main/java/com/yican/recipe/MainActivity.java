@@ -138,6 +138,7 @@ public class MainActivity extends Activity {
     @Override
     public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if(appBridge!=null && appBridge.handleDiningPermissions(requestCode))return;
         if (requestCode == TIMER_NOTIFICATION_REQUEST && appBridge != null) {
             appBridge.onNotificationPermissionResult(grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED);
         }
@@ -158,6 +159,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        if(appBridge!=null && appBridge.handleDiningActivityResult(requestCode,resultCode,data))return;
         if (appBridge != null && appBridge.handleActivityResult(requestCode, resultCode, data)) return;
         if (requestCode == FILE_CHOOSER_REQUEST && filePathCallback != null) {
             Uri[] results = WebChromeClient.FileChooserParams.parseResult(resultCode, data);
@@ -184,6 +186,12 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         if (appBridge != null) appBridge.onHostResume();
+    }
+
+    @Override
+    protected void onStop() {
+        if(appBridge!=null)appBridge.onDiningHostStop();
+        super.onStop();
     }
 
     @Override

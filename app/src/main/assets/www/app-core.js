@@ -4,6 +4,7 @@
   else root.YiCanCore = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   "use strict";
+  const Dining = typeof module==='object'&&module.exports ? require('./restaurant-core.js') : globalThis.YiCanDining;
 
   const CUSTOM_STORAGE_KEY = "yican_custom_recipes_v1";
   const FAVORITES_STORAGE_KEY = "yican_favorites_v1";
@@ -432,7 +433,7 @@
     return [ref, ...uniqueValidRefs(recent, validRefs).filter(item => item !== ref)].slice(0, RECENT_LIMIT);
   }
 
-  function createBackup(customRecipes, favorites, recent, exportedAt, appVersion, recipeOverrides, inbox) {
+  function createBackup(customRecipes, favorites, recent, exportedAt, appVersion, recipeOverrides, inbox, dining) {
     const normalized = (Array.isArray(customRecipes) ? customRecipes : []).map((recipe, index) => normalizeImportedRecipe(recipe, index, true));
     const normalizedOverrides = (Array.isArray(recipeOverrides) ? recipeOverrides : []).map(normalizeRecipeOverride);
     const validRefs = new Set(normalized.map(recipeRef));
@@ -447,7 +448,8 @@
       recipeOverrides: normalizedOverrides,
       favorites: uniqueValidRefs(favorites, validRefs),
       recent: uniqueValidRefs(recent, validRefs, RECENT_LIMIT),
-      inbox:(Array.isArray(inbox)?inbox:[]).map(normalizeInboxItem).filter(Boolean).slice(0,200)
+      inbox:(Array.isArray(inbox)?inbox:[]).map(normalizeInboxItem).filter(Boolean).slice(0,200),
+      ...(dining&&Dining?{dining:Dining.normalizeStore(dining)}:{})
     };
   }
 
@@ -511,7 +513,7 @@
       if(normalized.sourceUrl)inboxByUrl.set(normalized.sourceUrl,normalized);
       if(inboxById.size>=200)break;
     }
-    return {customRecipes: resultRecipes, recipeOverrides:[...overridesById.values()], favorites, recent, inbox:[...inboxById.values()], added, skipped, overridesAdded};
+    return {customRecipes: resultRecipes, recipeOverrides:[...overridesById.values()], favorites, recent, inbox:[...inboxById.values()], added, skipped, overridesAdded,...(Dining&&(current.dining||backup.dining)?{dining:Dining.mergeStores(current.dining,backup.dining)}:{})};
   }
 
   function importLegacy(current, value, builtinRefs) {

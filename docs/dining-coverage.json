@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "scopeCutoff": "2026-12-03T23:59:59+08:00",
+  "targetVideos": 40,
+  "reviewedVideos": 40,
+  "reviewedRestaurants": 40,
+  "verifiedAddresses": 2,
+  "verifiedCoordinates": 2,
+  "complete": true,
+  "videoReviewComplete": true,
+  "locationVerificationComplete": false,
+  "cities": [
+    "上海市",
+    "北京市",
+    "太原市",
+    "常德市",
+    "佛山市",
+    "成都市",
+    "重庆市",
+    "齐齐哈尔市",
+    "南宁市",
+    "广州市",
+    "杭州市",
+    "郑州市",
+    "开封市",
+    "洛阳市",
+    "哈尔滨市",
+    "天津市",
+    "西安市",
+    "深圳市",
+    "兰州市",
+    "青岛市",
+    "宜宾市",
+    "汕头市",
+    "徐州市",
+    "潮州市",
+    "自贡市"
+  ],
+  "sentimentCounts": {
+    "recommended": 31,
+    "mixed": 8,
+    "not_recommended": 1
+  },
+  "duplicateAudit": {
+    "uniqueVideoCount": 40,
+    "duplicateVideoCount": 0,
+    "sameNameSameCityGroups": [],
+    "result": "本批40条均为不同店名的原视频，未发现重复已确认分店，不合并异城店。"
+  },
+  "sourceAccounts": [
+    {
+      "mid": 3546888255048212,
+      "name": "特厨隋坡",
+      "catalogueDeclared": 152,
+      "catalogueFetchedUnique": 151
+    },
+    {
+      "mid": 1462401621,
+      "name": "特厨隋卞",
+      "catalogueDeclared": 403,
+      "catalogueFetchedUnique": 402,
+      "note": "只选隋坡本人出镜的历史作品；不是整号全量导入"
+    }
+  ],
+  "items": [
+    {
+      "bvid": "BV1BRQNBrEcB",
+      "title": "特厨探店|全好评！全好吃！上海街边小馆到底多好吃—姐妹餐厅",
+      "url": "https://www.bilibili.com/video/BV1BRQNBrEcB/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1qoDgBQE8E",
+      "title": "特厨探店|上海的...小店？—茂盛饮食店",
+      "url": "https://www.bilibili.com/video/BV1qoDgBQE8E/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "verified"
+    },
+    {
+      "bvid": "BV1uHANzsEEk",
+      "title": "特厨探店|四张桌子干了三碗饭（来个下联）—江西小炒",
+      "url": "https://www.bilibili.com/video/BV1uHANzsEEk/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV147wBzGEek",
+      "title": "特厨探店|太原便宜又好吃的饭店是什么样的？—同泽和",
+      "url": "https://www.bilibili.com/video/BV147wBzGEek/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1AhPuzZEFH",
+      "title": "特厨探店|吃着舒服的店真的不多见—纪家小馆",
+      "url": "https://www.bilibili.com/video/BV1AhPuzZEFH/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1j2cizDEYM",
+      "title": "特厨探店|一人20吃一桌的—湖南擂茶",
+      "url": "https://www.bilibili.com/video/BV1j2cizDEYM/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1BUc4ztEsz",
+      "title": "特厨探店|美食之都最爱的老字号？！—香江饭店",
+      "url": "https://www.bilibili.com/video/BV1BUc4ztEsz/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1sg6zBnE3d",
+      "title": "特厨探店|2026年度饭店？好吃到说脏话—老常德土锅土灶",
+      "url": "https://www.bilibili.com/video/BV1sg6zBnE3d/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1rpr4B2ENn",
+      "title": "特厨探店|小区里，没招牌！成都本地人吃啥面？！—红光面馆",
+      "url": "https://www.bilibili.com/video/BV1rpr4B2ENn/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1bXBgB3E77",
+      "title": "特厨探店|重庆本地人认证还难找？！巷子里的平平898",
+      "url": "https://www.bilibili.com/video/BV1bXBgB3E77/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1Jtm3BSE3s",
+      "title": "特厨探店|只有六张桌子的小店，却吃的热泪盈眶？—爆点麻辣串",
+      "url": "https://www.bilibili.com/video/BV1Jtm3BSE3s/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV15NmPBpEwr",
+      "title": "特厨探店|在牛肉这么好的齐齐哈尔吃牛肉包子是什么体验？—汇宾包子",
+      "url": "https://www.bilibili.com/video/BV15NmPBpEwr/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1C4yKBNEjF",
+      "title": "特厨探店|在南宁被各种酸料香晕—老三篇",
+      "url": "https://www.bilibili.com/video/BV1C4yKBNEjF/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV17WCUBVEDJ",
+      "title": "特厨探店|求了好久，才套出来的特级厨师珍藏小馆—厨忆小湖南",
+      "url": "https://www.bilibili.com/video/BV17WCUBVEDJ/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV13LykBEE58",
+      "title": "特厨探店|广州最出名的早茶？！—广州酒家",
+      "url": "https://www.bilibili.com/video/BV13LykBEE58/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1TtsrzkEJU",
+      "title": "特厨探店|拖着行李箱来吃，还吃开心了！—粤·向群饭店",
+      "url": "https://www.bilibili.com/video/BV1TtsrzkEJU/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "verified"
+    },
+    {
+      "bvid": "BV1ATnpzzEa7",
+      "title": "特厨探店 |六张桌子但是全好评！—我家小馆",
+      "url": "https://www.bilibili.com/video/BV1ATnpzzEa7/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1GrWPzLEfs",
+      "title": "特厨探店 |什么菜叫三狠汤？—杨记小炒",
+      "url": "https://www.bilibili.com/video/BV1GrWPzLEfs/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1LxH9zDEfG",
+      "title": "特厨探店 |河南第一大菜是什么？—又一新",
+      "url": "https://www.bilibili.com/video/BV1LxH9zDEfG/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV19ZY7zGE6V",
+      "title": "特厨探店 |萝卜仿燕窝还有这技术？—真不同",
+      "url": "https://www.bilibili.com/video/BV19ZY7zGE6V/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1Nc8GzKEEM",
+      "title": "特厨探店 |家常菜馆藏着哈尔滨最好的锅包肉？—丁香小镇",
+      "url": "https://www.bilibili.com/video/BV1Nc8GzKEEM/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV18hbSzjEGG",
+      "title": "特厨探店 |评论里提到最多的天津饭店？—益发顺",
+      "url": "https://www.bilibili.com/video/BV18hbSzjEGG/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1viumziEoF",
+      "title": "特厨探店 |西安最有名的饭店？—西安饭庄",
+      "url": "https://www.bilibili.com/video/BV1viumziEoF/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV17zGPzxELW",
+      "title": "特厨探店 |只在深夜开门的海鲜粥—卖鱼佬",
+      "url": "https://www.bilibili.com/video/BV17zGPzxELW/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1zF3ez6Erw",
+      "title": "特厨探店 |在天津炸鸡怎么吃—宏顺炒菜",
+      "url": "https://www.bilibili.com/video/BV1zF3ez6Erw/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1FyMbzsEmA",
+      "title": "特厨探店 |在成都吃趴锅边吃的小馆是什么体验—四华家常菜",
+      "url": "https://www.bilibili.com/video/BV1FyMbzsEmA/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV11SMUzQEav",
+      "title": "特厨探店 |出现了!建号以来以来第一个全好评餐厅！—芙蓉凰",
+      "url": "https://www.bilibili.com/video/BV11SMUzQEav/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1dvTdzHE3n",
+      "title": "特厨探店 |让特级厨师想挖人的饭店是什么样？—永乐饭店",
+      "url": "https://www.bilibili.com/video/BV1dvTdzHE3n/",
+      "authorMid": 3546888255048212,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1Xx4y1t7hS",
+      "title": "特厨探店 |来兰州随随便便吃个羊肉！—兰州吃羊来手抓羊肉",
+      "url": "https://www.bilibili.com/video/BV1Xx4y1t7hS/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1ZS411A7FT",
+      "title": "特厨探店 |居民楼下站着“抢”串吃！得亏来得早—兰州马志雄辣子烤肉",
+      "url": "https://www.bilibili.com/video/BV1ZS411A7FT/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1Yy41187bz",
+      "title": "特厨探店 |本地人推荐！什么焖饼卖了一百年？—郑州葛记焖饼",
+      "url": "https://www.bilibili.com/video/BV1Yy41187bz/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1Bm421T7X6",
+      "title": "特厨探店 |只有八九张桌子的小店竟然能做这么传统的菜？！—天津津鲁菜馆",
+      "url": "https://www.bilibili.com/video/BV1Bm421T7X6/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1xx4y1z7Ji",
+      "title": "特厨探店 |这大概是探店以来最实在的小馆了吧...—青岛白玉餐厅",
+      "url": "https://www.bilibili.com/video/BV1xx4y1z7Ji/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV19z421S7Ud",
+      "title": "特厨探店 |特厨吃过以后惊呼—无法复刻！—青岛山香农家宴",
+      "url": "https://www.bilibili.com/video/BV19z421S7Ud/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1oK421e7A1",
+      "title": "特厨探店 |宜宾本地人推荐！四十年老店，水井街曾肥肠！",
+      "url": "https://www.bilibili.com/video/BV1oK421e7A1/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1A1421f7JT",
+      "title": "特厨探店 |推荐推荐推荐！什么是潮汕老牌酒楼的隐藏实力—龙香酒家",
+      "url": "https://www.bilibili.com/video/BV1A1421f7JT/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV18U421o7kJ",
+      "title": "特厨探店|香迷糊了！原来徐州的把子肉也这样好吃！-王老大把子肉",
+      "url": "https://www.bilibili.com/video/BV18U421o7kJ/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1fx4y1Z79n",
+      "title": "特厨探店 |有没有徐州人出来说一下，为什么叫喝米线？-建国刘记米线",
+      "url": "https://www.bilibili.com/video/BV1fx4y1Z79n/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV1tg4y127HN",
+      "title": "特厨探店 |本地人强推！潮州老字号——荣德坊",
+      "url": "https://www.bilibili.com/video/BV1tg4y127HN/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    },
+    {
+      "bvid": "BV12T4y1W7zA",
+      "title": "特厨探店 |吃生气了！自贡路边随便找家店都有这水平？！——自贡宏发饭店",
+      "url": "https://www.bilibili.com/video/BV12T4y1W7zA/",
+      "authorMid": 1462401621,
+      "status": "video-reviewed",
+      "locationStatus": "pending-branch-confirmation"
+    }
+  ],
+  "locationCandidates": [
+    {
+      "bvid": "BV1Bm421T7X6",
+      "status": "candidate",
+      "branch": "旧津保道店",
+      "district": "南开区",
+      "address": "天津市南开区旧津保路雅云里底商25号增2号",
+      "poiId": "B0HD7SO5M3",
+      "latitude": 39.143565,
+      "longitude": 117.14102,
+      "url": "https://www.amap.com/place/B0HD7SO5M3",
+      "reason": "同城同名传统菜小馆且八九桌背景相符，但原片未显示门牌，不仅按同名完成精确匹配。"
+    },
+    {
+      "bvid": "BV1A1421f7JT",
+      "status": "candidate",
+      "branch": "华能大厦店",
+      "district": "龙湖区",
+      "address": "汕头市龙湖区榕江路29号华能大厦2层",
+      "poiId": "B02F2007MC",
+      "latitude": 23.369091,
+      "longitude": 116.725645,
+      "url": "https://www.amap.com/place/B02F2007MC",
+      "reason": "原片同名且上楼，但未直接显示华能大厦分店或榕江路门牌，需要继续确认。"
+    },
+    {
+      "bvid": "BV1AhPuzZEFH",
+      "status": "candidate",
+      "district": "大兴区",
+      "address": "北京市大兴区郁花园二里东门底商16号楼1层16",
+      "poiId": "B0J1LGTM4V",
+      "latitude": 39.77531,
+      "longitude": 116.334782,
+      "url": "https://www.amap.com/place/B0J1LGTM4V",
+      "reason": "同城同名门店，原片未显示具体门牌/郁花园，暂不只按名字转为已核准。"
+    },
+    {
+      "bvid": "BV1bXBgB3E77",
+      "status": "candidate",
+      "district": "渝中区",
+      "address": "重庆市渝中区大坪正街2号",
+      "poiId": "B0FFJ090C0",
+      "latitude": 29.540936,
+      "longitude": 106.519843,
+      "url": "https://ditu.amap.com/place/B0FFJ090C0",
+      "reason": "同城同名餐馆，原片无街道门牌，待将现场周边与此地点核对。"
+    },
+    {
+      "bvid": "BV147wBzGEek",
+      "status": "candidate",
+      "branch": "义井店",
+      "district": "万柏林区",
+      "address": "太原市万柏林区义井东街47号",
+      "poiId": "B015F0I6EF",
+      "latitude": 37.816577,
+      "longitude": 112.511053,
+      "url": "https://www.amap.com/place/B015F0I6EF",
+      "reason": "同泽和有分店标识，原片未明确义井店，不以同名替代分店。"
+    },
+    {
+      "bvid": "BV11SMUzQEav",
+      "status": "candidate",
+      "district": "青羊区",
+      "address": "成都市青羊区光华村街66号附7号3-4层",
+      "poiId": "B001C7UCNH",
+      "latitude": 30.66457,
+      "longitude": 104.009996,
+      "url": "https://www.amap.com/place/B001C7UCNH",
+      "reason": "地图名称芙蓉凰花园酒楼，原片芙蓉凰餐厅；未确认是否同一具体门店。"
+    }
+  ],
+  "limitations": [
+    "complete和videoReviewComplete仅表示本批40条原视频摘要及关键画面复核完成；不表示全部分店地址已核准。",
+    "除高德公开地点与原片可明确匹配的分店外，未知地址与坐标保留为空，不把城市中心或同名店冒充真实分店。",
+    "尚未取得高德Key；其余地点需要后续地点搜索与确认，不影响离线阅读视频摘要。",
+    "原片仅明确整桌金额时保留totalCost，不除以猜测人数充当price人均；明确人数写入摘要。",
+    "原视频历史价格与到店信息不代表当前营业、现价或实时评价。",
+    "两个账号目录统计各比可抓取唯一BV多1；这是平台目录返回差异，本批40条已逐条用view API确认可访问、owner和CID，未将差额冒充已检查视频。",
+    "建国刘记米线视频的羊盘肠烧饼来自门口另摊，缺少店名，未伪造另一餐厅记录。"
+  ]
+}

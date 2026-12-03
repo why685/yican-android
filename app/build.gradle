@@ -8,6 +8,19 @@ if (signingPropertiesFile.exists()) {
     signingPropertiesFile.withInputStream { signingProperties.load(it) }
 }
 
+// Bound Android SDK Key only; AI/server credentials do not belong in an APK.
+def localMapProperties = new Properties()
+def localMapPropertiesFile = rootProject.file('local.properties')
+if (localMapPropertiesFile.exists()) {
+    localMapPropertiesFile.withInputStream { localMapProperties.load(it) }
+}
+def amapAndroidKey = (System.getenv('AMAP_ANDROID_KEY') ?: localMapProperties.getProperty('amap.android.key', '')).trim()
+def tencentUriKey = (System.getenv('TENCENT_URI_KEY') ?: localMapProperties.getProperty('tencent.uri.key', '')).trim()
+if (amapAndroidKey && !(amapAndroidKey ==~ /[A-Za-z0-9_-]{16,128}/)) {
+    throw new GradleException('Invalid AMAP_ANDROID_KEY format')
+}
+if (tencentUriKey && !(tencentUriKey ==~ /[A-Za-z0-9_-]{16,128}/)) throw new GradleException('Invalid TENCENT_URI_KEY format')
+
 android {
     namespace 'com.yican.recipe'
     compileSdk 35
@@ -22,6 +35,9 @@ android {
         targetSdk 35
         versionCode 17
         versionName '1.10.0'
+        buildConfigField 'String', 'AMAP_ANDROID_KEY', '"' + amapAndroidKey + '"'
+        buildConfigField 'String', 'TENCENT_URI_KEY', '"' + tencentUriKey + '"'
+        manifestPlaceholders = [amapAndroidKey: amapAndroidKey]
     }
 
     signingConfigs {
@@ -62,6 +78,8 @@ dependencies {
     implementation 'androidx.core:core:1.15.0'
     implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
     implementation 'com.google.mlkit:text-recognition-chinese:16.0.1'
+    // Official integrated package: standalone map/search duplicate their shared core.
+    implementation 'com.amap.api:3dmap-location-search:11.3.100_loc11.3.101_sea9.8.1'
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20240303'
 }
@@ -71,6 +89,11 @@ def verifyCunlvRelease = tasks.register('verifyCunlvRelease', Exec) {
     workingDir rootProject.projectDir
     commandLine 'node', 'tools/cunlv/check-release.cjs'
 }
+def verifyDiningRelease = tasks.register('verifyDiningRelease', Exec) {
+    workingDir rootProject.projectDir
+    commandLine 'node', 'tools/check-dining-content.cjs'
+}
 tasks.matching { it.name in ['assembleRelease', 'bundleRelease'] }.configureEach {
     dependsOn verifyCunlvRelease
+    dependsOn verifyDiningRelease
 }

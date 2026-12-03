@@ -71,6 +71,8 @@ final class AppBridge {
     private final SharedPreferences preferences;
     private final BroadcastReceiver downloadReceiver;
     private final SharedRecipeImporter sharedRecipeImporter;
+    private final DiningAiController diningAi;
+    private final DiningMapController diningMap;
     private UpdateManifest pendingUpdate;
     private long pendingDownloadId = -1L;
     private int pendingDownloadSource;
@@ -91,6 +93,8 @@ final class AppBridge {
         this.alarmManager = (AlarmManager) activity.getSystemService(Context.ALARM_SERVICE);
         this.preferences = activity.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
         this.sharedRecipeImporter = new SharedRecipeImporter(activity);
+        this.diningAi = new DiningAiController(activity, webView);
+        this.diningMap = new DiningMapController(activity, webView);
         restorePendingState();
         this.downloadReceiver = new BroadcastReceiver() {
             @Override
@@ -118,6 +122,43 @@ final class AppBridge {
         return result.toString();
     }
 
+    @JavascriptInterface
+    public void openAiSettings() { diningAi.openSettings(); }
+
+    @JavascriptInterface
+    public void summarizeDining(String requestId, String text, String sourceUrl) { diningAi.summarize(requestId, text, sourceUrl); }
+
+    @JavascriptInterface
+    public void cancelDiningAi(String requestId) { diningAi.cancel(requestId); }
+
+    @JavascriptInterface
+    public void openDiningMap(String payload) { diningMap.openMap(payload); }
+
+    @JavascriptInterface
+    public void openRestaurantNavigation(String restaurant, String provider) { diningMap.openNavigation(restaurant, provider); }
+
+    @JavascriptInterface
+    public void locateDiningOnce() { diningMap.locateOnce(); }
+
+    @JavascriptInterface
+    public void searchDiningPlaces(String requestId, String query, String city) { diningMap.searchPlaces(requestId, query, city); }
+
+    @JavascriptInterface
+    public void cancelDiningPlaces() { diningMap.cancelPlaces(); }
+
+    @JavascriptInterface
+    public void copyDiningAddress(String text) {
+        if(text==null || text.length()>1000)return;
+        activity.runOnUiThread(() -> {
+            android.content.ClipboardManager clipboard=(android.content.ClipboardManager)activity.getSystemService(Context.CLIPBOARD_SERVICE);
+            clipboard.setPrimaryClip(android.content.ClipData.newPlainText("餐厅地址",text));
+        });
+    }
+
+    boolean handleDiningPermissions(int requestCode) { return diningMap.onRequestPermissionsResult(requestCode); }
+    boolean handleDiningActivityResult(int requestCode,int resultCode,Intent data) { return diningMap.handleActivityResult(requestCode,resultCode,data); }
+    void onDiningHostStop() { diningMap.onHostStop(); }
+
     void acceptSharedIntent(Intent intent) {
         if (!sharedRecipeImporter.accepts(intent)) return;
         sharedRecipeImporter.process(intent, result -> {
@@ -139,7 +180,7 @@ final class AppBridge {
 
     @JavascriptInterface
     public void exportBackup(String json) {
-        if (json == null || json.isEmpty() || json.length() > BACKUP_LIMIT_CHARS) {
+        if (json == null || json.isEmpty() || json.length() > BACKUP_LIMIT_CHARS || json.getBytes(StandardCharsets.UTF_8).length > BACKUP_LIMIT_CHARS) {
             sendExportResult(false, "备份内容为空或超过 5 MB");
             return;
         }
@@ -384,6 +425,8 @@ final class AppBridge {
     }
 
     void destroy() {
+        diningAi.destroy();
+        diningMap.destroy();
         if (receiverRegistered) {
             try {
                 activity.unregisterReceiver(downloadReceiver);

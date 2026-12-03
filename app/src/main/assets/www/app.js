@@ -29,8 +29,8 @@ const builtInRefs = new Set(builtInRecipes.map(Core.recipeRef));
 let favorites = Core.parseStoredArray(localStorage, Core.FAVORITES_STORAGE_KEY);
 let recent = Core.parseStoredArray(localStorage, Core.RECENT_STORAGE_KEY);
 let inbox = Core.parseStoredArray(localStorage, Core.INBOX_STORAGE_KEY).map(Core.normalizeInboxItem).filter(Boolean).slice(0,200);
-const ROOT_VIEWS = ["discover","library","mine"];
-const VALID_VIEWS = [...ROOT_VIEWS,"data","import","collect","help","about","update","recipe","editor","cooking"];
+const ROOT_VIEWS = ["discover","taste","library","mine"];
+const VALID_VIEWS = [...ROOT_VIEWS,"data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor"];
 const state = {view:"discover", returnView:"discover", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["discover"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"overview", targetServings:1, pages:{discover:1,favorites:1,recent:1,personal:1,inbox:1}, cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
 
 const els = {
@@ -197,7 +197,7 @@ function renderLibrary() {
   document.querySelectorAll("[data-library-panel]").forEach(panel=>{const active=panel.dataset.libraryPanel===state.libraryTab;panel.hidden=!active;panel.classList.toggle("active",active);});
 }
 
-function renderAll() { renderDiscover(); renderLibrary(); }
+function renderAll() { renderDiscover(); renderLibrary(); window.DiningApp?.render(); }
 
 function renderQuickPicks() {
   const picks = ["番茄","鸡蛋","下饭","快手","汤"];
@@ -292,10 +292,12 @@ function applyView(view) {
   document.body.classList.toggle("editing", view === "editor");
   document.body.classList.toggle("secondary-page", !ROOT_VIEWS.includes(view));
   document.body.classList.toggle("cooking-page-open", view === "cooking");
+  document.body.classList.toggle("dining-page-open", ['taste','restaurant','dining-editor'].includes(view));
   els.views.forEach(element => { const active = element.dataset.view === view; element.hidden = !active; element.classList.toggle("active", active); });
   const rootView=state.navStack.find(item=>ROOT_VIEWS.includes(item)) || "discover";
   els.nav.forEach(button => { const active = button.dataset.viewTarget === rootView; button.classList.toggle("active", active); if (active) button.setAttribute("aria-current", "page"); else button.removeAttribute("aria-current"); });
   renderLibrary();
+  window.DiningApp?.onView(view);
   restoreViewScroll(view);
 }
 
@@ -735,20 +737,22 @@ function changeCookingStep(delta){const recipe=findRecipe(state.cooking.ref);if(
 function handleCookingAction(action){const recipe=findRecipe(state.cooking.ref);if(!recipe)return;if(action==="close"){pauseCooking();goBackPage();return;}if(action==="prev")changeCookingStep(-1);if(action==="next")changeCookingStep(1);if(action==="complete"){state.cooking.completed.has(state.cooking.index)?state.cooking.completed.delete(state.cooking.index):state.cooking.completed.add(state.cooking.index);persistCookingTimer();renderCooking();}if(action==="reset"){pauseCooking();state.cooking.remaining=recipe.steps[state.cooking.index][2]||0;state.cooking.deadline=0;persistCookingTimer();renderCooking();}if(action==="add"){const current=state.cooking.running?Math.max(0,Math.ceil((state.cooking.deadline-Date.now())/1000)):Number(document.querySelector("#cooking-seconds")?.value||state.cooking.remaining||0);state.cooking.remaining=Math.min(14400,current+60);if(state.cooking.running){state.cooking.deadline=Date.now()+state.cooking.remaining*1000;window.YiCanAndroid?.startStepTimer?.(state.cooking.ref,state.cooking.index,state.cooking.remaining);}persistCookingTimer();renderCooking();}if(action==="toggle"){if(state.cooking.running){pauseCooking();renderCooking();}else{const seconds=Math.max(1,Math.min(14400,Number(document.querySelector("#cooking-seconds")?.value||state.cooking.remaining||recipe.steps[state.cooking.index][2]||300)));state.cooking.remaining=seconds;state.cooking.deadline=Date.now()+seconds*1000;state.cooking.running=true;persistCookingTimer();window.YiCanAndroid?.startStepTimer?.(state.cooking.ref,state.cooking.index,seconds);startCookingTick();renderCooking();}}}
 
 function importFromText(text) {
-  const result = Core.importFromText({customRecipes, recipeOverrides, favorites, recent, inbox}, text, builtInRefs);
+  const result = Core.importFromText({customRecipes, recipeOverrides, favorites, recent, inbox, dining:window.DiningApp?.exportData()}, text, builtInRefs);
   customRecipes.splice(0, customRecipes.length, ...result.customRecipes);
   recipeOverrides.splice(0, recipeOverrides.length, ...(result.recipeOverrides || []));
   favorites = result.favorites;
   recent = result.recent;
   inbox = result.inbox || inbox;
+  if(result.dining)window.DiningApp?.restoreData(result.dining);
   sanitizeAndPersist();
   renderAll();
   return result;
 }
 
 function exportBackup() {
-  const backup = Core.createBackup(customRecipes, favorites, recent, undefined, state.appVersion, recipeOverrides, inbox);
+  const backup = Core.createBackup(customRecipes, favorites, recent, undefined, state.appVersion, recipeOverrides, inbox, window.DiningApp?.exportData());
   const json = JSON.stringify(backup, null, 2);
+  if(new Blob([json]).size>5*1024*1024){setGlobalStatus('完整备份超过5MB，请清理不需要的草稿后重试','error');return;}
   if (window.YiCanAndroid?.exportBackup) {
     window.YiCanAndroid.exportBackup(json);
   } else {
@@ -851,7 +855,7 @@ document.addEventListener("click", event => {
   if(servingAction)updateServingControl(state.targetServings+(servingAction.dataset.servingAction==="plus"?.5:-.5));
   const mineButton=event.target.closest("[data-mine-target]");if(mineButton)switchView(mineButton.dataset.mineTarget);
   const libraryTab=event.target.closest("[data-library-tab]");if(libraryTab){state.libraryTab=libraryTab.dataset.libraryTab;renderLibrary();viewScrollContainer("library")?.scrollTo({top:0,behavior:"smooth"});}
-  if(event.target.closest("[data-open-collect]"))openCollect();
+  if(event.target.closest("[data-open-collect]")){if(state.view==='taste')window.DiningApp?.openEditor();else openCollect();}
   if(event.target.closest("[data-page-back]"))goBackPage();
   const pageButton=event.target.closest("[data-page-scope]");if(pageButton&&!pageButton.disabled){state.pages[pageButton.dataset.pageScope]=Number(pageButton.dataset.page);renderAll();const grid=document.querySelector(`#${pageButton.dataset.pageScope==='discover'?'recipe':pageButton.dataset.pageScope}-grid`);grid?.scrollIntoView({block:"start",behavior:"smooth"});}
   const cookButton=event.target.closest("[data-cook-action]");if(cookButton)handleCookingAction(cookButton.dataset.cookAction);
@@ -906,7 +910,7 @@ window.recipeApp = {
   searchByIngredients(ingredients){return this.search(Array.isArray(ingredients)?ingredients.join(" "):ingredients||"");},
   openRecipe,
   importRecipes(data){return importFromText(typeof data==="string"?data:JSON.stringify(data));},
-  collect(data){openCollect(data||null);return "handled";},
+  collect(data){if(['taste','restaurant','dining-editor'].includes(state.view)&&window.DiningApp)window.DiningApp.openEditor(null,data||{});else openCollect(data||null);return "handled";},
   handleBack(){if(state.navStack.length>1){goBackPage();return "handled";}if(state.view!=="discover"){navigateRoot("discover");return "handled";}return "none";}
 };
 

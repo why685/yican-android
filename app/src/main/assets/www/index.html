@@ -7,6 +7,7 @@
     <meta name="description" content="用关键词快速查找菜名、食材、口味和做法，管理属于自己的离线菜谱库。" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./dining.css" />
     <title>一餐｜离线菜谱库</title>
   </head>
   <body>
@@ -63,7 +64,7 @@
 
       <section class="page-view library-view" id="view-library" data-view="library" hidden>
         <div class="section-shell">
-          <div class="page-heading library-heading"><div><p class="eyebrow">都在这里</p><h1>菜谱库</h1><p>收藏、最近、自建和临时收集集中管理。</p></div><button class="primary-action" data-open-collect type="button">＋ 快速收集</button></div>
+          <div class="page-heading library-heading"><div><p class="eyebrow">都在这里</p><h1>食集</h1><p>收藏、最近、自建和临时收集集中管理。</p></div><button class="primary-action" data-open-collect type="button">＋ 快速收集</button></div>
           <div class="library-tabs" role="tablist" aria-label="菜谱库分类">
             <button class="active" type="button" data-library-tab="favorites">收藏</button>
             <button type="button" data-library-tab="recent">最近</button>
@@ -89,13 +90,23 @@
         </div>
       </section>
 
+      <section class="page-view library-view dining-view" id="view-taste" data-view="taste" hidden>
+        <div class="section-shell"><div id="dining-home"></div></div>
+      </section>
+      <section class="page-view library-view secondary-view dining-view" id="view-restaurant" data-view="restaurant" hidden>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>餐厅详情</h1><span></span></div><div id="dining-detail"></div></div>
+      </section>
+      <section class="page-view library-view secondary-view dining-view" id="view-dining-editor" data-view="dining-editor" hidden>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>收集探店</h1><span></span></div><div id="dining-editor"></div></div>
+      </section>
+
       <section class="page-view library-view" id="view-mine" data-view="mine" hidden>
         <div class="section-shell">
-          <div class="page-heading mine-heading"><div><p class="eyebrow">本机菜谱本</p><h1>我的</h1><p>选择一项进入，首页不再堆叠长列表。</p></div></div>
+          <div class="page-heading mine-heading"><div><p class="eyebrow">本机食谱与寻味记录</p><h1>我的</h1><p>备份数据、管理接口和查看应用信息。</p></div></div>
           <div id="mine-dashboard" class="mine-dashboard">
             <button type="button" data-mine-target="data"><span>⇅</span><strong>数据管理</strong><small>备份与恢复</small></button>
             <button type="button" data-mine-target="update"><span>↻</span><strong>应用更新</strong><small id="update-badge">当前 <b id="current-version">1.10.0</b></small></button>
-            <button type="button" data-mine-target="help"><span>?</span><strong>使用说明</strong><small>搜索、收集与烹饪</small></button>
+            <button type="button" data-open-ai-settings><span>✧</span><strong>AI设置</strong><small>自己的Key · 默认关闭</small></button>
             <button type="button" data-mine-target="about"><span>一</span><strong>关于一餐</strong><small>离线与隐私说明</small></button>
           </div>
 
@@ -103,7 +114,7 @@
       </section>
 
       <section class="page-view library-view secondary-view" id="view-data" data-view="data" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>数据管理</h1><span></span></div><div class="data-actions"><button id="open-import" type="button"><strong>导入与恢复</strong><span>传统 JSON 或完整备份</span></button><button id="export-backup" type="button"><strong>导出完整备份</strong><span>菜谱、收藏、最近浏览和收集箱</span></button></div><p id="data-status" class="global-status" role="status" aria-live="polite"></p></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>数据管理</h1><span></span></div><div class="data-actions"><button id="open-import" type="button"><strong>导入与恢复</strong><span>传统 JSON 或完整备份</span></button><button id="export-backup" type="button"><strong>导出完整备份</strong><span>菜谱、餐厅、个人记录和草稿</span></button></div><p id="data-status" class="global-status" role="status" aria-live="polite"></p></div>
       </section>
 
       <section class="page-view library-view secondary-view import-view" id="view-import" data-view="import" hidden>
@@ -123,26 +134,26 @@
       </section>
 
       <section class="page-view library-view secondary-view collect-view" id="view-collect" data-view="collect" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>快速收集菜谱</h1><span></span></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>快速收集</h1><span></span></div>
           <form id="collect-form" class="page-form collect-form">
-            <p class="import-intro">从视频应用或相册使用“分享至一餐”最方便；也可以在这里粘贴链接和配方文案。</p>
+            <p class="import-intro">从视频应用或相册分享至一餐，也可以粘贴资料；探店内容可选择“整理为探店”。</p>
             <div id="collect-share-state" class="collect-share-state" hidden><strong>已收到分享内容</strong><span id="collect-share-summary"></span></div>
-            <label>菜名或视频标题<input id="collect-title" maxlength="120" placeholder="例如：红烧肘子" /></label>
+            <label>资料标题<input id="collect-title" maxlength="120" placeholder="例如：红烧肘子" /></label>
             <label>视频链接<input id="collect-url" type="url" maxlength="1000" placeholder="https://www.bilibili.com/video/..." /></label>
             <label>配方文案或识别文字<textarea id="collect-text" rows="10" maxlength="30000" placeholder="可以粘贴食材、用量、步骤和 Tips"></textarea></label>
             <div id="collect-images" class="collect-images" hidden></div>
             <p id="collect-status" class="import-status" role="status" aria-live="polite"></p>
-            <div class="collect-actions"><button type="button" id="collect-save">先存入收集箱</button><button class="primary-action" type="submit">识别并完善</button></div>
+            <div class="collect-actions"><button type="button" id="collect-as-dining">整理为探店</button><button type="button" id="collect-save">先存入收集箱</button><button class="primary-action" type="submit">识别并完善</button></div>
           </form>
         </div>
       </section>
 
       <section class="page-view library-view secondary-view" id="view-help" data-view="help" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>使用说明</h1><span></span></div><div class="info-page"><h2>快速收集</h2><p>在视频或相册中点“分享”，选择“一餐”，即可接收链接、文案或最多 6 张配方截图。截图文字只在本机识别。</p><h2>菜谱库</h2><p>收藏、最近、自建菜谱和待整理内容分别保存在菜谱库的四个标签中。</p><h2>编辑与烹饪</h2><p>识别结果会先进入现有三步编辑器，确认食材和步骤后再保存为正式菜谱。</p></div></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>使用说明</h1><span></span></div><div class="info-page"><h2>快速收集</h2><p>在视频或相册中点“分享”，选择“一餐”，即可接收链接、文案或最多 6 张配方截图。截图文字只在本机识别。</p><h2>食集与寻味</h2><p>食集管理收藏、最近、自建和收集箱；寻味按地区找餐厅。分享资料可选择“整理为探店”，先核对分店再保存。</p><h2>编辑与烹饪</h2><p>识别结果会先进入现有三步编辑器，确认食材和步骤后再保存为正式菜谱。</p></div></div>
       </section>
 
       <section class="page-view library-view secondary-view" id="view-about" data-view="about" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>关于一餐</h1><span></span></div><div class="info-page"><h2>离线优先</h2><p>菜谱、收藏、历史和收集箱默认只保存在本机，不需要账号、云同步或统计服务。</p><h2>隐私</h2><p>分享的截图使用内置中文识别模型在设备上处理；一餐不会下载整段视频，也不会自动读取剪贴板。</p><h2>开源仓库</h2><p><a href="https://github.com/why685/yican-android" target="_blank" rel="noopener">why685/yican-android</a></p></div></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>关于一餐</h1><span></span></div><div class="info-page"><h2>离线优先</h2><p>菜谱、收藏、历史和收集箱默认只保存在本机，不需要账号、云同步或统计服务。</p><h2>隐私</h2><p>分享的截图使用内置中文识别模型在设备上处理；一餐不会下载整段视频，也不会自动读取剪贴板。</p><h2>地图与个人AI</h2><p>地图或地点搜索由高德SDK提供，启用前可查看其隐私说明；当前位置只在主动使用附近时单次取得，不发送给AI。AI默认关闭，只有你确认后才向自己配置的服务发送本次来源文字和链接，不发送收藏、位置或个人备注。Key加密本机保存且不进入备份。</p><p><a href="https://developer.amap.com/pages/privacy/" target="_blank" rel="noopener">高德开放平台隐私政策</a></p><button type="button" data-go="help">使用说明</button><h2>开源仓库</h2><p><a href="https://github.com/why685/yican-android" target="_blank" rel="noopener">why685/yican-android</a></p></div></div>
       </section>
 
       <section class="page-view library-view secondary-view" id="view-update" data-view="update" hidden>
@@ -208,16 +219,20 @@
     </main>
 
     <nav class="bottom-nav" aria-label="主要页面">
-      <button class="active" type="button" data-view-target="discover" aria-current="page"><span aria-hidden="true">⌕</span><b>发现</b></button>
-      <button type="button" data-view-target="library"><span aria-hidden="true">▤</span><b>菜谱库</b></button>
-      <button type="button" data-view-target="mine"><span aria-hidden="true">人</span><b>我的</b></button>
+      <button class="active" type="button" data-view-target="discover" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v4a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zm0 2H2m18 0h2M8 6V3m4 3V2m4 4V3"/></svg><b>下厨</b></button>
+      <button type="button" data-view-target="taste"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><b>寻味</b></button>
+      <button type="button" data-view-target="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 3v8l3-2 3 2V3M8 16h8"/></svg><b>食集</b></button>
+      <button type="button" data-view-target="mine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><b>我的</b></button>
     </nav>
     <button class="quick-collect-fab" data-open-collect type="button">＋ 快速收集</button>
 
+    <script src="./restaurant-core.js"></script>
     <script src="./app-core.js"></script>
+    <script src="./restaurants-suipo.js"></script>
     <script src="./recipes-suipo.js"></script>
     <script src="./recipes-laocp.js"></script>
     <script src="./recipes-cunlv.js"></script>
     <script src="./app.js"></script>
+    <script src="./restaurant-ui.js"></script>
   </body>
 </html>

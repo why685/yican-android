@@ -1,0 +1,108 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const D=require('../app/src/main/assets/www/restaurant-core.js'),Core=require('../app/src/main/assets/www/app-core.js');
+const make=(id,patch={})=>D.normalizeRestaurant({id:'custom:'+id,name:'同名餐厅',city:'广州市',province:'广东省',address:'测试街1号',addressVerified:true,cuisine:'粤菜',price:80,sentiment:'recommended',latitude:23.12,longitude:113.26,coordinateSystem:'GCJ02',...patch});
+test('unknown price and unconfirmed coordinates remain unknown',()=>{
+ const r=make('unknown',{price:'',latitude:'',longitude:'',sentiment:'invented',apiKey:'never-export'});
+ assert.equal(r.price,null);assert.equal(r.latitude,null);assert.equal(r.sentiment,'unknown');assert.equal(r.apiKey,undefined);
+ assert.equal(make('wrong',{coordinateSystem:'BD09'}).latitude,null);
+ assert.equal(D.normalizeRestaurant({id:'invalid',name:'x'}),null);
+});
+test('default recommendation requires explicit positive opinion and confirmed branch',()=>{
+ const records=[make('yes'),make('pending',{addressVerified:false}),make('mixed',{sentiment:'mixed'}),make('no',{sentiment:'not_recommended'})];
+ assert.deepEqual(D.filterRestaurants(records).map(r=>r.id),['custom:yes']);
+ assert.equal(D.filterRestaurants(records,{sentiment:'all'}).length,4);
+});
+test('keyword, region and budget constraints are intersected; unknown prices are not cheap',()=>{
+ const records=[make('yes',{dishes:['烧鹅']}),make('unknown',{price:null,dishes:['烧鹅']}),make('city',{city:'北京市',dishes:['烧鹅']})];
+ assert.deepEqual(D.filterRestaurants(records,{query:'餐厅 烧鹅',city:'广州市',budget:'100'}).map(r=>r.id),['custom:yes']);
+ assert.equal(D.filterRestaurants(records,{query:'不存在'}).length,0);
+});
+test('nearby needs compatible coordinates and does not silently expand radius',()=>{
+ const here={latitude:23.12,longitude:113.26,coordinateSystem:'GCJ02'};
+ const records=[make('near'),make('far',{latitude:39.9,longitude:116.4}),make('missing',{latitude:null})];
+ assert.equal(D.filterRestaurants(records,{nearby:true},null).length,0);
+ assert.deepEqual(D.filterRestaurants(records,{nearby:true},here).map(r=>r.id),['custom:near']);
+ assert.equal(D.distanceKm(here,records[0]),0);
+});
+test('help me choose returns at most three distinct verified matches and no invented fallback',()=>{
+ const records=[make('one'),make('two'),make('three'),make('four'),make('bad',{sentiment:'not_recommended'})];
+ const picked=D.chooseRestaurants(records,{city:'广州市'},null,{},()=>0);
+ assert.equal(picked.length,3);assert.equal(new Set(picked.map(r=>r.id)).size,3);
+ assert.deepEqual(D.chooseRestaurants(records,{city:'不存在'}),[]);
+});
+test('backup merges same branch and maps personal refs without merging different branches',()=>{
+ const current={restaurants:[make('old')],personal:{'custom:old':{favorite:false,status:'visited',note:'我的备注'}}};
+ const incoming={restaurants:[make('same'),make('other',{branch:'二店',address:'测试街2号'})],personal:{'custom:same':{favorite:true,status:'want',note:'另一台备注'}}};
+ const merged=D.mergeStores(current,incoming);
+ assert.equal(merged.restaurants.length,2);assert.deepEqual(merged.personal['custom:old'],{favorite:true,status:'visited',note:'我的备注'});
+ assert.equal(merged.personal['custom:same'],undefined);
+ const unknown=D.mergeStores({restaurants:[make('a',{address:'',branch:''})]},{restaurants:[make('b',{address:'',branch:''})]});
+ assert.equal(unknown.restaurants.length,2);
+});
+test('format1 backup roundtrip preserves dining but never AI config or credential fields',()=>{
+ const dining={restaurants:[make('one')],personal:{'custom:one':{favorite:true,note:'保留'}},apiKey:'do-not-copy',aiConfig:{key:'secret'}};
+ const backup=Core.createBackup([],[],[],undefined,'1.10.0',[],[],dining);
+ assert.equal(backup.formatVersion,1);assert.doesNotMatch(JSON.stringify(backup),/do-not-copy|secret|aiConfig/);
+ const restored=Core.mergeBackup({},JSON.parse(JSON.stringify(backup)),new Set());
+ assert.equal(restored.dining.restaurants[0].id,'custom:one');assert.equal(restored.dining.personal['custom:one'].note,'保留');
+ const legacy=Core.createBackup([],[],[]);
+ assert.equal(Core.mergeBackup({dining:restored.dining},legacy,new Set()).dining.restaurants.length,1);
+});
+test('built-in overrides preserve references and personal fields without modifying original',()=>{
+ const original=make('x',{id:'suipo:BV1234567890:main'}),changed={...original,name:'本机店名'};
+ const store={overrides:[changed],personal:{[original.id]:{favorite:true}}};
+ assert.equal(D.records([original],store)[0].name,'本机店名');assert.equal(original.name,'同名餐厅');
+ assert.equal(D.records([original],{...store,overrides:[]})[0].id,original.id);
+});
+test('damaged data, untrusted URLs and out of range coordinates cannot become valid map entries',()=>{
+ assert.deepEqual(D.normalizeStore(null),{restaurants:[],overrides:[],personal:{}});
+ assert.equal(D.sourceUrl('javascript:alert(1)'), '');
+ assert.equal(D.sourceUrl('https://bilibili.com.evil.example/video/test'),'');
+ assert.equal(make('out',{latitude:1000}).latitude,null);
+ assert.equal(D.normalizeDraft({sourceText:'x'.repeat(40000)}).sourceText.length,30000);
+});
+
+test('one damaged source cannot erase otherwise valid restaurants and personal data',()=>{
+ const store=D.normalizeStore({restaurants:[make('one',{visits:[null,false,{url:'https://www.bilibili.com/video/BV1Uthv6fEKw/',summary:'真实资料'}]}),make('two')],personal:{'custom:one':{favorite:true,note:'保留'}}});
+ assert.equal(store.restaurants.length,2);assert.equal(store.restaurants[0].visits.length,1);assert.equal(store.personal['custom:one'].note,'保留');
+ assert.equal(make('bool',{price:true,latitude:true,longitude:true}).price,null);assert.equal(make('bool',{latitude:true}).latitude,null);
+});
+test('merging separate videos retains independent reviews even through remapped overrides',()=>{
+ const one={url:'https://www.bilibili.com/video/BV1Uthv6fEKw/',summary:'第一条'},two={url:'https://www.bilibili.com/video/BV1dehw61EwH/',summary:'第二条'};
+ const a=make('a',{poiId:'same-poi',visits:[one]}),b=make('b',{poiId:'same-poi',visits:[two]});
+ const merged=D.mergeStores({restaurants:[a]},{restaurants:[b],overrides:[{...b,name:'本机更正'}]});
+ const displayed=D.records([],merged)[0];assert.equal(displayed.id,a.id);assert.equal(displayed.name,'本机更正');assert.equal(displayed.visits.length,2);
+ const removedSource=D.mergeStores({restaurants:[a],overrides:[{...a,visits:[]}]},{restaurants:[b]});
+ assert.deepEqual(D.records([],removedSource)[0].visits.map(v=>v.url),[two.url]);
+});
+test('draft roundtrip is scoped by restaurant and strips credentials',()=>{
+ const store=D.normalizeStore({drafts:{'custom:one':{name:'第一家',editingId:'custom:one',sourceText:'原始资料',apiKey:'private'},new:{name:'第二家'}}});
+ const backup=Core.createBackup([],[],[],undefined,'1.10.0',[],[],store);
+ const restored=Core.mergeBackup({},backup,new Set()).dining;
+ assert.equal(restored.drafts['custom:one'].name,'第一家');assert.equal(restored.drafts.new.name,'第二家');assert.doesNotMatch(JSON.stringify(backup),/private/);
+});
+test('text limits never create a half emoji',()=>{
+ const name='菜'.repeat(119)+'🍜';const normalized=make('unicode',{name});
+ assert.equal(normalized.name,name);assert.equal(normalized.name.codePointAt(119),0x1f35c);
+});
+
+test('evidence provider never treats a video link as the full video content',async()=>{
+ const payload={sourceUrl:'https://www.bilibili.com/video/BV1Uthv6fEKw/',sharedText:'https://www.bilibili.com/video/BV1Uthv6fEKw/'};
+ assert.equal((await D.collectEvidence(payload)).status,'needs_material');
+ const text='这里是可核对的探店字幕，包括店名菜品以及明确的评价依据。';
+ const supplied=await D.collectEvidence({...payload,ocrText:text},{fetchTranscript(){throw Error('Should not call when materials exist');}});
+ assert.equal(supplied.status,'ready');assert.equal(supplied.origin,'provided');
+ const transcript=await D.collectEvidence(payload,{async fetchTranscript(){return {text,language:'zh'};}});
+ assert.equal(transcript.origin,'transcript');
+ const failed=await D.collectEvidence(payload,{async fetchTranscript(){throw Error('unavailable');}});
+ assert.equal(failed.status,'unavailable');assert.ok(failed.text.includes('bilibili.com'));
+});
+
+test('review evidence hashes, quoted text and total bills survive backup normalization',()=>{
+ const url='https://www.bilibili.com/video/BV1Uthv6fEKw/';
+ const r=make('proof',{price:null,visits:[{url,totalCost:227,evidence:[{path:'evidence/BV1Uthv6fEKw/source.json',sha256:'a'.repeat(64)},'原文中的一句评价'],evidenceTimestampSeconds:[3,60,-1]}]});
+ const result=Core.mergeBackup({},Core.createBackup([],[],[],undefined,'1.10.0',[],[],{restaurants:[r]}),new Set()).dining.restaurants[0];
+ assert.equal(result.price,null);assert.equal(result.visits[0].totalCost,227);
+ assert.equal(result.visits[0].evidence[0].sha256,'a'.repeat(64));assert.equal(result.visits[0].evidence[1],'原文中的一句评价');
+ assert.deepEqual(result.visits[0].evidenceTimestampSeconds,[3,60]);
+});
