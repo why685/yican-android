@@ -12,7 +12,7 @@ test('complete coverage accepts multiple restaurants for one video without count
   assert.deepEqual(validateCoverage(coverage, rows), []);
 });
 test('selected forty, unresolved catalogue gaps and inaccessible videos cannot pass full publication', () => {
-  for (const mutate of [c => { c.scopeMode = 'selected'; }, c => { c.unresolvedGaps.push('unknown missing item'); }, c => { c.catalogueItems[0].status = 'inaccessible'; }, c => { c.accounts[0].declaredCount++; }]) {
+  for (const mutate of [c => { c.scopeMode = 'selected'; }, c => { c.unresolvedGaps.push('unknown missing item'); }, c => { c.catalogueItems[0].status = 'inaccessible'; }, c => { c.accounts[0].declaredCount++; }, c => { c.publicationBlocked = true; }, c => { c.videoReviewComplete = false; }, c => { c.perDishReviewComplete = false; }]) {
     const { coverage, rows } = fixture(); mutate(coverage); assert.ok(validateCoverage(coverage, rows).length);
   }
 });

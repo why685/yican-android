@@ -13,6 +13,8 @@ function validateCoverage(coverage, rows) {
     && gaps.every(g => approvedGaps.has(gapKey(g)) && g.identityKnown === false && g.status === 'unresolved' && g.publicationBlocking === false);
   if ((!snapshotApproved && (coverage.scopeMode !== 'all-public-uploads' || coverage.catalogueComplete !== true)) || coverage.complete !== true)
     errors.push('全量公开投稿目录尚未完成，不得以首批40条代替全量发布');
+  if (coverage.publicationBlocked === true || coverage.videoReviewComplete === false || coverage.perDishReviewComplete === false)
+    errors.push('内容复核仍有明确阻塞状态，不得发布');
   if (!Number.isFinite(Date.parse(coverage.scopeCutoff))) errors.push('缺少有效截止时间');
   if (!Array.isArray(coverage.unresolvedGaps) || coverage.unresolvedGaps.length && !snapshotApproved) errors.push('目录统计差额尚未解释或未获明确范围授权');
   const byVideo = new Map(), ids = new Set();

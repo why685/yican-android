@@ -36,7 +36,7 @@
   }
   function records(builtins,store){const s=normalizeStore(store),map=new Map((builtins||[]).map(normalizeRestaurant).filter(Boolean).map(r=>[r.id,r]));for(const r of s.restaurants)if(!map.has(r.id))map.set(r.id,r);for(const r of s.overrides)if(map.has(r.id))map.set(r.id,r);return [...map.values()];}
   const identity=r=>r.poiId?'poi:'+r.poiId:[r.name,r.branch,r.city,r.address].map(v=>text(v).replace(/\s/g,'').toLowerCase()).join('|');
-  const confirmedIdentity=r=>r.addressVerified&&(r.poiId||r.nameStatus!=='unknown'&&!/^未(?:具名|明确)/.test(r.name)&&r.city&&(r.branch||r.address));
+  const confirmedIdentity=r=>r.nameStatus!=='unknown'&&!/^未(?:具名|明确)/.test(r.name)&&r.addressVerified&&(r.poiId||r.city&&(r.branch||r.address));
   function mergeStores(current,incoming){
     const a=normalizeStore(current),b=normalizeStore(incoming),byId=new Map(a.restaurants.map(r=>[r.id,r])),byIdentity=new Map(a.restaurants.filter(confirmedIdentity).map(r=>[identity(r),r.id])),refs=new Map();
     const keyOf=v=>v.url.match(/BV[A-Za-z0-9]{10}/)?.[0]||v.url,union=(left,right)=>{const result=new Map(left.map(v=>[keyOf(v),v]));for(const v of right)if(!result.has(keyOf(v)))result.set(keyOf(v),v);return [...result.values()];};

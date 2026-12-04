@@ -138,7 +138,7 @@ test('unfinished per-video dish rows survive automatic draft saving before the n
 });
 
 test('backup restoration never merges unconfirmed branches or unnamed stalls by shared descriptions',()=>{
- for(const patch of [{name:'未具名摊位',nameStatus:'unknown',branch:'市场第二摊',address:'市场内',addressVerified:true},{name:'同名饭店',branch:'视频第二家',address:'街道未明确',addressVerified:false}]){
+ for(const patch of [{name:'未具名摊位',nameStatus:'unknown',branch:'市场第二摊',address:'市场内',addressVerified:true,poiId:'shared-market-point'},{name:'同名饭店',branch:'视频第二家',address:'街道未明确',addressVerified:false}]){
   const one=make('one',patch),two=make('two',patch);
   const merged=D.mergeStores({restaurants:[one],personal:{[one.id]:{favorite:true,note:'第一家'}}},{restaurants:[two],personal:{[two.id]:{status:'visited',note:'另一家'}}});
   assert.equal(merged.restaurants.length,2);assert.equal(merged.personal[one.id].note,'第一家');assert.equal(merged.personal[two.id].note,'另一家');
