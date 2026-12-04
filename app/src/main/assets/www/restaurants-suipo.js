@@ -10085,7 +10085,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "拌牛肉",
             "sentiment": "mixed",
-            "comment": "牛肉配料不多、肉给得实在且带筋，明确说特别不好嚼，但越嚼越香；保留难嚼这一点，不转写成单纯软嫩好吃。",
+            "comment": "牛肉配料不多、肉给得实在且带筋，明确说特别不好嚼，但越嚼越香。",
             "sourceTimestampSeconds": 18,
             "evidence": [
               {
@@ -18733,7 +18733,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "特厨探店|一口说脏话，村子里的徽菜天花板？—九斤饭店",
         "authorMid": 3546888255048212,
         "publishedAt": "2026-05-08T03:00:00.000Z",
-        "summary": "黄山村里的九斤饭店，视频这桌365元。环境简陋与菜味形成明显反差，卤猪舌、香菇烧肉、咸肉烧笋、烧鳝鱼及现包煎饺均获肯定。中段按摩器推广整段剔除，不纳入餐厅推荐或菜品资料。",
+        "summary": "黄山村里的九斤饭店，视频这桌365元。环境简陋与菜味形成明显反差，卤猪舌、香菇烧肉、咸肉烧笋、烧鳝鱼及现包煎饺均获肯定。",
         "sentiment": "recommended",
         "sourceTimestampSeconds": 30,
         "evidenceTimestampSeconds": [
@@ -19202,7 +19202,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "特厨探店|在内蒙吃肉还能吃到爽？！—四子王焖把炖",
         "authorMid": 3546888255048212,
         "publishedAt": "2026-05-03T03:30:00.000Z",
-        "summary": "内蒙古四子王焖把炖，未明确城市。焖羊肉、焖牛肉、手把肚原字幕均为88元/斤，本次各点两斤；焖土豆25元。视频整桌544元，不能把估计六人够吃当成实际人数或倒算人均。结尾说肉的品质和做法都不错，吃好吃爽；膝盖按摩器推广删除。",
+        "summary": "内蒙古四子王焖把炖，未明确城市。焖羊肉、焖牛肉、手把肚均为88元/斤，本次各点两斤；焖土豆25元。视频整桌544元，不能把估计六人够吃当成实际人数或倒算人均。结尾说肉的品质和做法都不错，吃好吃爽。",
         "sentiment": "recommended",
         "sourceTimestampSeconds": 20,
         "evidenceTimestampSeconds": [
@@ -24813,7 +24813,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "大肉串",
             "sentiment": "recommended",
-            "comment": "牛肉新鲜，肥油部分略脆，带少量筋，炭火烧烤后里面仍有汁水；肉与牛油香很足，越嚼越香。原字幕62元/10串/斤，即按斤标价并标十串，不误写60元或每串62元。",
+            "comment": "牛肉新鲜，肥油部分略脆，带少量筋，炭火烧烤后里面仍有汁水；肉与牛油香很足，越嚼越香。价格62元/斤，标注每斤十串。",
             "sourceTimestampSeconds": 33,
             "evidence": [
               {
@@ -25985,7 +25985,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "羊肚菌焖水鬼重",
             "sentiment": "recommended",
-            "comment": "豆腐非常水嫩，外面高油温炸成壳，汤汁混合菌香，蚝油味平和；整体是带菌菇香的烧豆腐口味。保留原片菜单用名，不将水鬼重误当水产。",
+            "comment": "豆腐非常水嫩，外面高油温炸成壳，汤汁混合菌香，蚝油味平和；整体是带菌菇香的烧豆腐口味。",
             "sourceTimestampSeconds": 64,
             "evidence": [
               {
@@ -29901,7 +29901,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "鱼蛋",
             "sentiment": "mixed",
-            "comment": "实际尝后用字幕明确解释为品质一般的机制鱼丸，不把像蛋糕形状的描述误作特殊手工品质。",
+            "comment": "实际尝后认为是品质一般的机制鱼丸。",
             "sourceTimestampSeconds": 227,
             "evidence": [
               {
@@ -30146,7 +30146,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "酱爆八爪鱼",
             "sentiment": "mixed",
-            "comment": "刚上桌有一股海鲜腥气让人迟疑，但入口还好，酱香足、甜咸适中，八爪鱼过油后较易入味；保留初闻与实际吃到的不同。",
+            "comment": "刚上桌有一股海鲜腥气让人迟疑，但入口还好，酱香足、甜咸适中，八爪鱼过油后较易入味。",
             "sourceTimestampSeconds": 141,
             "evidence": [
               {
@@ -38555,7 +38555,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "牛哔无敌小骨头",
             "sentiment": "recommended",
-            "comment": "小块肉里有脆骨，能吃出类似十三香的香料味；不同肉类用不同调味而不是一律孜然辣椒，觉得有意思。菜名沿用原字幕，不推断具体畜种部位。",
+            "comment": "小块肉里有脆骨，能吃出类似十三香的香料味；不同肉类用不同调味而不是一律孜然辣椒，觉得有意思。具体畜种部位未明确。",
             "sourceTimestampSeconds": 200,
             "evidence": [
               {
@@ -42571,7 +42571,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "大救驾",
             "sentiment": "recommended",
-            "comment": "年糕或饵块类口感有弹性，配韭菜等炒，做法没特别惊喜，但吃着舒服；保留原菜名不把它写成酒驾。",
+            "comment": "年糕或饵块类口感有弹性，配韭菜等炒，做法没特别惊喜，但吃着舒服",
             "sourceTimestampSeconds": 66,
             "evidence": [
               {
@@ -42981,7 +42981,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "馕坑烤肉",
             "sentiment": "recommended",
-            "comment": "10元一串，羊肉表面脆壳、里面软嫩，汁水倍足，肉品质好加简单盐也可好吃，实际非常满意；原字幕是汁水倍足，不采用ASR汁水不足。",
+            "comment": "10元一串，羊肉表面脆壳、里面软嫩，汁水倍足，肉品质好加简单盐也可好吃，实际非常满意。",
             "sourceTimestampSeconds": 82,
             "evidence": [
               {
@@ -43189,7 +43189,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "爆炒双肺",
             "sentiment": "recommended",
-            "comment": "面肺不像普通肺口感，近年糕又脆弹；配洋葱、辣椒、花椒炒得干香，认为挺好吃。制作中灌粉水是原片解释，不据ASR误写成双废。",
+            "comment": "面肺不像普通肺口感，近年糕又脆弹；配洋葱、辣椒、花椒炒得干香，认为挺好吃。制作中灌粉水是原片解释。",
             "sourceTimestampSeconds": 126,
             "evidence": [
               {
@@ -43760,7 +43760,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "广灵小米焗酱肉",
             "sentiment": "not_recommended",
-            "comment": "实际觉得就是粉条、芹菜炒肉丁，炒香与油香都不足，颜色和炒功普通；认为配不上菜名，不据ASR写成鱼或驴肉。",
+            "comment": "实际觉得就是粉条、芹菜炒肉丁，炒香与油香都不足，颜色和炒功普通；认为配不上菜名。",
             "sourceTimestampSeconds": 151,
             "evidence": [
               {
@@ -43944,7 +43944,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "烂肉豌豆",
             "sentiment": "recommended",
-            "comment": "豌豆沙糯，细肉粒和汤带鲜香，豌豆像吸了肉汤，认为老烧菜做得不错；按原字幕是烂肉，不误写腊肉。",
+            "comment": "豌豆沙糯，细肉粒和汤带鲜香，豌豆像吸了肉汤，认为老烧菜做得不错。",
             "sourceTimestampSeconds": 24,
             "evidence": [
               {
@@ -44271,7 +44271,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "什锦火锅",
             "sentiment": "recommended",
-            "comment": "58元，木耳、海参、烧肉、豆腐、虾和丸子等料多；肉丸肉粒感强、淀粉少，豆腐新鲜，胡椒咸香汤与食材搭配，越煮越香。海参被说有腥味、可不加，原字幕确为有，不用ASR后句误翻成全无腥味。",
+            "comment": "58元，木耳、海参、烧肉、豆腐、虾和丸子等料多；肉丸肉粒感强、淀粉少，豆腐新鲜，胡椒咸香汤与食材搭配，越煮越香。海参被说有腥味、可不加。",
             "sourceTimestampSeconds": 41,
             "evidence": [
               {
@@ -44288,7 +44288,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "三鲜扒莜面",
             "sentiment": "recommended",
-            "comment": "26元，酸菜汤酸咸协调，不易做到的平衡；莜面筋道，又有谷物沙沙口感，评价不错。按原字幕为扒莜面，不误作排骨面。",
+            "comment": "26元，酸菜汤酸咸协调，不易做到的平衡；莜面筋道，又有谷物沙沙口感，评价不错。",
             "sourceTimestampSeconds": 161,
             "evidence": [
               {
@@ -44323,7 +44323,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "肉枣汤",
             "sentiment": "recommended",
-            "comment": "39元，肉很新鲜，特别淡的盐味就能托出猪肉香，认为原料非常好。按原字幕肉枣汤，不误记红枣肉汤或肉饼汤。",
+            "comment": "39元，肉很新鲜，特别淡的盐味就能托出猪肉香，认为原料非常好。",
             "sourceTimestampSeconds": 209,
             "evidence": [
               {
@@ -49351,7 +49351,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "土家肉末合渣",
             "sentiment": "recommended",
-            "comment": "68元，豆渣豆香浓，肉末、辣椒与青菜带鲜和清香，出锅蛋又提鲜，明确觉得很香。按原字幕合渣，不误记炸豆腐。",
+            "comment": "68元，豆渣豆香浓，肉末、辣椒与青菜带鲜和清香，出锅蛋又提鲜，明确觉得很香。",
             "sourceTimestampSeconds": 61,
             "evidence": [
               {
@@ -55432,7 +55432,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "泰国青虾麻婆豆腐",
             "sentiment": "not_recommended",
-            "comment": "298元未含服务费，认为不是麻婆豆腐味，除了都有豆腐几乎没共同点，明显不喜欢；不据ASR错写青蟹或290。",
+            "comment": "298元未含服务费，认为不是麻婆豆腐味，除了都有豆腐几乎没共同点，明显不喜欢。",
             "sourceTimestampSeconds": 202,
             "evidence": [
               {
@@ -55786,7 +55786,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "蘸水",
             "sentiment": "recommended",
-            "comment": "4元，含小块腐乳，与酸汤很搭，令料汁更浓郁醇厚；不是ASR所称14元。",
+            "comment": "4元，含小块腐乳，与酸汤很搭，令料汁更浓郁醇厚。",
             "sourceTimestampSeconds": 15,
             "evidence": [
               {
@@ -56306,7 +56306,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "烤蝶鱼",
             "sentiment": "recommended",
-            "comment": "鱼肉软嫩，黑胡椒煎香足；原字幕为鱼的腥味是没有的、纯鱼肉香，防止ASR把腥识成香造成反意。",
+            "comment": "鱼肉软嫩，黑胡椒煎香足，没有鱼腥味，纯鱼肉香。",
             "sourceTimestampSeconds": 125,
             "evidence": [
               {
@@ -56542,7 +56542,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "柴火嫩豆腐",
             "sentiment": "recommended",
-            "comment": "38元，豆腐有卤水豆香、香而不苦；煎后再煮吸肉汤味足，觉得豆腐与汤都好吃，不采用ASR更腥味的误词。",
+            "comment": "38元，豆腐有卤水豆香、香而不苦；煎后再煮吸肉汤味足，觉得豆腐与汤都好吃。",
             "sourceTimestampSeconds": 69,
             "evidence": [
               {
@@ -57327,7 +57327,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "粉葛猪骨汤",
             "sentiment": "recommended",
-            "comment": "汤中见粉葛、胡萝卜等，久炖将食材香味融入汤里，是广东老火靓汤的风格。菜名字价以原字幕68为准，不采用转写“60万”。",
+            "comment": "汤中见粉葛、胡萝卜等，久炖将食材香味融入汤里，是广东老火靓汤的风格。视频当时单价68元。",
             "price": 68,
             "sourceTimestampSeconds": 132,
             "evidence": [
@@ -57788,7 +57788,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "香辣猪手",
             "sentiment": "mixed",
-            "comment": "五香酱猪蹄去骨做卷、撒蘸水风味调料，作者认为88元不贵，但自己不太爱吃辣、觉得蘸水有些辣。原字幕及194秒88元一致，纠正转写288，不擅定调料品牌。",
+            "comment": "五香酱猪蹄去骨做卷、撒蘸水风味调料，作者认为88元不贵，但自己不太爱吃辣、觉得蘸水有些辣。视频当时单价88元，调料品牌未明确。",
             "price": 88,
             "sourceTimestampSeconds": 170,
             "evidence": [
@@ -59576,7 +59576,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "香椿砂煲焗松叶蟹",
             "sentiment": "not_recommended",
-            "comment": "888元（原片字幕），姜蒜葱香重，几乎吃不到名为主角的香椿味，认为被姜盖掉，不满足菜名应有特征。",
+            "comment": "888元，姜蒜葱香重，几乎吃不到名为主角的香椿味，认为被姜盖掉，不满足菜名应有特征。",
             "sourceTimestampSeconds": 93,
             "evidence": [
               {
@@ -59812,7 +59812,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "正河豆腐",
             "sentiment": "recommended",
-            "comment": "16元，清凉软豆腐配花生碎葱花小椒，酸香咸、回甜、辣油，近凉面调味，有意思挺好吃；正河是原字幕名称，不擅改镇江。",
+            "comment": "16元，清凉软豆腐配花生碎葱花小椒，酸香咸、回甜、辣油，近凉面调味，有意思挺好吃。",
             "sourceTimestampSeconds": 116,
             "evidence": [
               {
@@ -59829,7 +59829,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "酱牛蹄筋",
             "sentiment": "recommended",
-            "comment": "39元（原字幕，非ASR36），热乎、酱透，里外一致，软糯黏牙，明确好吃。",
+            "comment": "39元，热乎、酱透，里外一致，软糯黏牙，明确好吃。",
             "sourceTimestampSeconds": 152,
             "evidence": [
               {
@@ -63481,7 +63481,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "老火靓汤",
             "sentiment": "recommended",
-            "comment": "28元，肉香豆香粉葛香、汤略浑厚，觉得价格还行，家中也能做；",
+            "comment": "28元，肉香豆香粉葛香、汤略浑厚，觉得价格还行，家中也能做",
             "sourceTimestampSeconds": 24,
             "evidence": [
               {
@@ -64492,7 +64492,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "新人博主来B站的第一天，来看看全聚德！",
         "authorMid": 3546888255048212,
         "publishedAt": "2025-05-01T03:30:00.000Z",
-        "summary": "重新开始账号后回访北京全聚德，片中回顾首次探店经历；本片未明确具体分店，不据同品牌或“第一次”自行合并。原字幕开头与结尾均672，纠正ASR670/673；三人量不当成结构化人均。五道实际测评分别保留优缺点，作者结尾明确“今天先不总结店”，故整体态度未知，不以标题作推荐。片完鸭架留肉的建议写入烤鸭说明，不另造菜单菜。",
+        "summary": "重新开始账号后回访北京全聚德，片中回顾首次探店经历；本片未明确具体分店，不据同品牌或“第一次”自行合并。本次三人总账672元，未给人均单价。五道实际测评分别保留优缺点，作者结尾明确“今天先不总结店”，故整体态度未知，不以标题作推荐。片完鸭架留肉的建议写入烤鸭说明，不另造菜单菜。",
         "sentiment": "unknown",
         "reviewedAt": "2026-12-04",
         "dishReviewComplete": true,
@@ -64598,7 +64598,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "火燎鸭心",
             "sentiment": "recommended",
-            "comment": "本次卖相比首次好，外表干爽、内部软嫩，带淡淡酱香酒气，上桌点火温度也够，作者明确肯定好吃。菜名为原字幕鸭心，纠正转写鸭架。",
+            "comment": "本次卖相比首次好，外表干爽、内部软嫩，带淡淡酱香酒气，上桌点火温度也够，作者明确肯定好吃。",
             "price": 88,
             "sourceTimestampSeconds": 77,
             "evidence": [
@@ -65321,7 +65321,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "火爆脆口条",
             "sentiment": "recommended",
-            "comment": "先卤透再火爆，口感脆，表里都入味，带豆瓣酱香。原片菜名和32元明确，不采用转写中的“退口谣”等错词。",
+            "comment": "先卤透再火爆，口感脆，表里都入味，带豆瓣酱香。视频当时单价32元。",
             "price": 32,
             "sourceTimestampSeconds": 81,
             "evidence": [
@@ -65608,7 +65608,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "家常三角峰",
             "sentiment": "recommended",
-            "comment": "选择酸豇豆风味，酸味经烹调后柔和、有回味，鱼小而细嫩、非常容易入味，酸豇豆味煮进鱼肉且无土腥，作者明确说很好吃。菜名按原字幕三角峰，不改成转写三角风。",
+            "comment": "选择酸豇豆风味，酸味经烹调后柔和、有回味，鱼小而细嫩、非常容易入味，酸豇豆味煮进鱼肉且无土腥，作者明确说很好吃。",
             "price": 68,
             "priceUnit": "斤",
             "sourceTimestampSeconds": 75,
@@ -67416,7 +67416,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "炝锅小米粥",
             "sentiment": "recommended",
-            "comment": "26元，炝锅葱花香很足，像炒剩粥的舒服味，觉得真好喝；",
+            "comment": "26元，炝锅葱花香很足，像炒剩粥的舒服味，觉得真好喝",
             "sourceTimestampSeconds": 81,
             "evidence": [
               {
@@ -67450,7 +67450,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "酸汤羊肉",
             "sentiment": "recommended",
-            "comment": "79元，酸汤复合酸辣、酸柔不冲、辣不燥，羊肉汤搭配好，是出乎预期的好评；保留",
+            "comment": "79元，酸汤复合酸辣、酸柔不冲、辣不燥，羊肉汤搭配好，是出乎预期的好评。",
             "sourceTimestampSeconds": 153,
             "evidence": [
               {
@@ -71394,7 +71394,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "特厨探店 |听说半夜九点最想吃面？",
         "authorMid": 1462401621,
         "publishedAt": "2023-08-14T13:00:00.000Z",
-        "summary": "杭州英英面馆，原门头及字幕核名，总账119。三种拌川和另加的大排均有实际试吃点评；茄汁20、大排13分开，不把整碗写成20含大排，也不据总账推断未明饮品。作者因为住在附近，原本没有计划拍，实际觉得味好才记录；ASR把附近误成福建，不能写成福建客人或福建菜。",
+        "summary": "杭州英英面馆，原门头及字幕核名，总账119。三种拌川和另加的大排均有实际试吃点评；茄汁20、大排13分开，不把整碗写成20含大排，也不据总账推断未明饮品。作者因为住在附近，原本没有计划拍，实际觉得味好才记录。",
         "sentiment": "recommended",
         "reviewedAt": "2026-12-04",
         "dishReviewComplete": true,
@@ -72570,7 +72570,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "火爆双脆",
             "sentiment": "mixed",
-            "comment": "68元，双脆有脆嫩口感，初觉味不很透，但爆料香、整体调味被肯定；相比四川本地风格辣度与猛劲有所收敛，不用机器识别猜具体脆料品种。",
+            "comment": "68元，双脆有脆嫩口感，初觉味不很透，但爆料香、整体调味被肯定；相比四川本地风格辣度与猛劲有所收敛，具体脆料品种未明确。",
             "sourceTimestampSeconds": 64,
             "evidence": [
               {
@@ -85643,7 +85643,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "特厨探店 |久违的全好评餐厅？！米其林三星真的不一样？",
         "authorMid": 1462401621,
         "publishedAt": "2023-10-23T04:00:00.000Z",
-        "summary": "潮上潮，本次账单遮为2??3，含10%服务费，确切金额未知。觉得贵但有价值、食材与技术不错；乳鸽胸肉回味轻微血腥这一处仍保留，不按标题抹去。星级为原视频当时介绍。",
+        "summary": "潮上潮，本次账单遮为2??3，含10%服务费，确切金额未知。觉得贵但有价值、食材与技术不错；乳鸽胸肉回味有轻微血腥味。星级为原视频当时介绍。",
         "sentiment": "recommended",
         "sourceTimestampSeconds": 15,
         "evidenceTimestampSeconds": [
@@ -94760,7 +94760,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "特厨探店| 赵本S开的东北菜——老根山庄！原来旅游团餐做多了，做菜水平真的会直线下降！",
         "authorMid": 1462401621,
         "publishedAt": "2023-07-12T04:00:00.000Z",
-        "summary": "北京老根山庄，本次两人499元。隋坡觉得多数菜是景区团餐式价格与味道，反而非典型东北菜的脆皮鸡最好吃，整体不满意；不将标题对经营者关系写成当前核实事实。",
+        "summary": "北京老根山庄，本次两人499元。隋坡觉得多数菜是景区团餐式价格与味道，反而非典型东北菜的脆皮鸡最好吃，整体不满意。",
         "sentiment": "not_recommended",
         "sourceTimestampSeconds": 19,
         "evidenceTimestampSeconds": [
@@ -95628,7 +95628,7 @@ window.SUIPO_RESTAURANTS = [
     "price": null,
     "sentiment": "recommended",
     "dishes": [
-      "干酪酥皮虾",
+      "干料酥皮虾",
       "宅门酱爆猪肝",
       "文火枣香焖肉",
       "文火稻香牛肋",
@@ -95640,7 +95640,7 @@ window.SUIPO_RESTAURANTS = [
       "九斤黄：鸡皮脆、肉的品质好；鸡肉里几乎没有盐味，却能尝到纯粹鸡香，作者觉得并不寡淡。"
     ],
     "cons": [
-      "干酪酥皮虾：虾本身品质好，皮酥肉弹，干酪的搭配有新意；作者觉得干炸口味比蜜汁单一，底下的干酪碎还可以多撒一些。",
+      "干料酥皮虾：虾本身品质好，皮酥肉弹，干酪的搭配有新意；作者觉得干炸口味比蜜汁单一，底下的干酪碎还可以多撒一些。",
       "宅门酱爆猪肝：咸鲜中带微甜，但猪肝偏韧偏老，作者猜测可能提前漂过水，自己吃着一般。"
     ],
     "sourceText": "",
@@ -95658,19 +95658,23 @@ window.SUIPO_RESTAURANTS = [
         "dishReviewComplete": true,
         "reviewedDishes": [
           {
-            "name": "干酪酥皮虾",
+            "name": "干料酥皮虾",
             "price": 98,
             "sentiment": "mixed",
             "comment": "虾本身品质好，皮酥肉弹，干酪的搭配有新意；作者觉得干炸口味比蜜汁单一，底下的干酪碎还可以多撒一些。",
-            "sourceTimestampSeconds": 15,
+            "sourceTimestampSeconds": 17,
             "evidence": [
               {
                 "path": "evidence/BV1514y1m7p7/transcript-small.json",
                 "sha256": "a6fcf8ffad816f6ae59707495a42fdfa892b73f6b70a383b965a75f6d4208543"
               },
               {
-                "path": "evidence/BV1514y1m7p7/dish-new47-15.jpg",
-                "sha256": "8a4c7d1b4e9deca99f06ba05416c5e5c7dc60cde149fda1fe2731ab6871ada3a"
+                "path": "evidence/BV1514y1m7p7/dish-new47-17.jpg",
+                "sha256": "6b3cb7c30b075d9ff82d7c44adfb11aff6bab7be901520fd6c204e051cc27811"
+              },
+              {
+                "path": "evidence/BV1514y1m7p7/dish-new47-18.jpg",
+                "sha256": "b6c63a6631faa1b7a6cd754a6aa6134ab71bee61bfa3de5da6f7b7f432cd6df9"
               },
               {
                 "path": "evidence/BV1514y1m7p7/dish-new47-19.jpg",
@@ -96215,8 +96219,12 @@ window.SUIPO_RESTAURANTS = [
             "sha256": "76e65f750bc9977b2788b81ab626e80d7fb9cfdec3c8fe6f702f42f07bc1169a"
           },
           {
-            "path": "evidence/BV1ok4y1T73p/dish-new47-163.jpg",
-            "sha256": "0b9e1784d63f63b922e92b7bf419a43587c32828fa291c9d6e2429e0cda4fe79"
+            "path": "evidence/BV1ok4y1T73p/dish-new47-160.jpg",
+            "sha256": "6e757145ed78ff4a008ea9f1ac38b6d9961432d17676a0b4ef08cdad72eca983"
+          },
+          {
+            "path": "evidence/BV1ok4y1T73p/dish-new47-161.jpg",
+            "sha256": "9810d8725509aa7680c2542da2f596b861679828299f47add55c8ef8accae4ec"
           }
         ],
         "totalCost": 103
@@ -96521,6 +96529,10 @@ window.SUIPO_RESTAURANTS = [
           {
             "path": "evidence/BV1Qk4y1K7gH/dish-new47-8.jpg",
             "sha256": "b2336d311e49982f565ce71bfba2e234337ac8b6f2f7e5eb9212ad1c2eaed702"
+          },
+          {
+            "path": "evidence/BV1Qk4y1K7gH/dish-new47-10.jpg",
+            "sha256": "f10acc6dc4fe7988c0bf40740d25b96c7a44c0776f49a1e01e4c11b5d9ff8bc5"
           },
           {
             "path": "evidence/BV1Qk4y1K7gH/dish-new47-17.jpg",
@@ -97327,7 +97339,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "隋卞一探 | 太好吃了！为了这家店，愿意再来一次贵阳！",
         "authorMid": 1462401621,
         "publishedAt": "2023-06-15T03:50:00.000Z",
-        "summary": "贵阳当次三人共195元。作者非常认可酸汤和涮菜，愿意为它再来贵阳；视频中穿插的商品推广未纳入餐厅点评。",
+        "summary": "贵阳当次三人共195元。作者非常认可酸汤和涮菜，愿意为它再来贵阳。",
         "sentiment": "recommended",
         "reviewedAt": "2026-12-04",
         "dishReviewComplete": true,
@@ -97780,11 +97792,27 @@ window.SUIPO_RESTAURANTS = [
             "price": 52,
             "sentiment": "not_recommended",
             "comment": "普通广东菜心茎，加水煮、靠盐味鲜味调味，作者认为做法普通而价格高。",
-            "sourceTimestampSeconds": 79,
+            "sourceTimestampSeconds": 60,
             "evidence": [
               {
                 "path": "evidence/BV1ys4y1v7Qu/transcript-small.json",
                 "sha256": "2504410528557b9e6bd7dbeca6cc7ec3283b2d54f5d9754e514dd0528a776131"
+              },
+              {
+                "path": "evidence/BV1ys4y1v7Qu/dish-new47-60.jpg",
+                "sha256": "8e97294fa78f48de8794bc0830434b5a0ac10b13074ef322d77ffb75842a4823"
+              },
+              {
+                "path": "evidence/BV1ys4y1v7Qu/dish-new47-61.jpg",
+                "sha256": "4a53f1bbc02fd2bda6378e6acc5434a7b043a5df7a0a6a52b37d0441147b8d8e"
+              },
+              {
+                "path": "evidence/BV1ys4y1v7Qu/dish-new47-63.jpg",
+                "sha256": "a179edce06eb5fb4f38f8b1851047ac193bf6f4513b7faa5131c3c476ee78b4d"
+              },
+              {
+                "path": "evidence/BV1ys4y1v7Qu/dish-new47-67.jpg",
+                "sha256": "952a019bb4dec3ad7317ccfe32b3fe1d0641a529cc98d918bcb88c51dfc9633b"
               },
               {
                 "path": "evidence/BV1ys4y1v7Qu/dish-new47-73.jpg",
@@ -98265,8 +98293,12 @@ window.SUIPO_RESTAURANTS = [
             "sha256": "3bc2846e55162db50f9e92bbf29ce62f88382c8b04e30205690d052a56d91401"
           },
           {
-            "path": "evidence/BV1Uo4y1E7mX/dish-new47-6.jpg",
-            "sha256": "775058a894ddc65b12aa8fda2c3a6553bae6e753cd2d015b4cda1125926b88e5"
+            "path": "evidence/BV1Uo4y1E7mX/dish-new47-8.jpg",
+            "sha256": "1d15c4d1481b6152dad9b3e1e7df7a3055cf29ad73d83bfdd410ab8f6d079a6d"
+          },
+          {
+            "path": "evidence/BV1Uo4y1E7mX/dish-new47-9.jpg",
+            "sha256": "4e0b22530c1071fca48ee7620cc137e79feabc9660ea027cd9c488a2c65a55ac"
           },
           {
             "path": "evidence/BV1Uo4y1E7mX/dish-new47-49.jpg",
@@ -98331,7 +98363,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "隋卞一探 |青草煮牛肉？牛瘪火锅到底啥味？",
         "authorMid": 1462401621,
         "publishedAt": "2023-06-07T04:00:00.000Z",
-        "summary": "贵阳当次三人共110元。作者品尝的是煮熟的牛瘪汤与牛肉，肯定汤味和鲜肉，味型较特殊；后厨展示和闻生汤的片段不作为生汤试饮记录。",
+        "summary": "贵阳当次三人共110元。作者品尝的是煮熟的牛瘪汤与牛肉，肯定汤味和鲜肉，味型较特殊。",
         "sentiment": "recommended",
         "reviewedAt": "2026-12-04",
         "dishReviewComplete": true,
@@ -98689,19 +98721,19 @@ window.SUIPO_RESTAURANTS = [
             "price": 48,
             "sentiment": "mixed",
             "comment": "萝卜干脆、炒入味，腊肉咸香但瘦肉稍柴，炒的时间火候可以，仍觉得缺一点锅气。",
-            "sourceTimestampSeconds": 95,
+            "sourceTimestampSeconds": 97,
             "evidence": [
               {
                 "path": "evidence/BV1Lh4y1d7U5/transcript-small.json",
                 "sha256": "13db00479dc3652e3044a7b46f9ab196d9b30ecd1f71e84d349c9c29e908e865"
               },
               {
-                "path": "evidence/BV1Lh4y1d7U5/dish-new47-95.jpg",
-                "sha256": "b7ecd8a5aca6fd5b014859ee545c6b3f75b177e7b81b20e1e6adaa171240d017"
+                "path": "evidence/BV1Lh4y1d7U5/dish-new47-97.jpg",
+                "sha256": "8da864da786954bb9c33b82d355ef2151aefeea9fadb030f7d67f9004dc91886"
               },
               {
-                "path": "evidence/BV1Lh4y1d7U5/dish-new47-96.jpg",
-                "sha256": "834e806f8a0445b3bddf32cac320b834cd4c3114770ae34374bb64e852b94c66"
+                "path": "evidence/BV1Lh4y1d7U5/dish-new47-98.jpg",
+                "sha256": "781103037e67157fbb0d8b4dfa036165d088e4b6f59187a39c29ec59c2d626ba"
               },
               {
                 "path": "evidence/BV1Lh4y1d7U5/dish-new47-99.jpg",
@@ -102268,7 +102300,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "隋卞一探 |沈阳——鹿鸣春！真是吃的高兴不起来！",
         "authorMid": 1462401621,
         "publishedAt": "2023-05-12T04:00:00.000Z",
-        "summary": "沈阳鹿鸣春，三人1445元，另有10%服务费。香鸡与豆沙包不错，其他传统菜有多处调味或口感问题，整体让博主不太高兴。",
+        "summary": "沈阳鹿鸣春，三人1445元，含10%服务费。香鸡与豆沙包不错，其他传统菜有多处调味或口感问题，整体让博主不太高兴。",
         "sentiment": "mixed",
         "reviewedAt": "2026-12-04",
         "dishReviewComplete": true,
@@ -102428,6 +102460,10 @@ window.SUIPO_RESTAURANTS = [
             "sha256": "a2b07f3ea062191ca73dcbe0111f251a4d9c079f8e39c430b6cbaf0e3d77b801"
           },
           {
+            "path": "evidence/BV1Bh411c7UA/frame-10.0.jpg",
+            "sha256": "d6d8a1b9a7f0df26cc8ea94ea745de691989d4dfa8d75a37e2d423ed0e06f9f4"
+          },
+          {
             "path": "evidence/BV1Bh411c7UA/frame-16.0.jpg",
             "sha256": "fe540630e3bd6b43fd8c29adfda6ba7e4384fa8020658287917980fa3c40e6d8"
           },
@@ -102454,6 +102490,10 @@ window.SUIPO_RESTAURANTS = [
           {
             "path": "evidence/BV1Bh411c7UA/frame-273.0.jpg",
             "sha256": "125f20b3cca1653f44683f9fe0a2a97bb7c6439a1907a0d2591c38bd7bb00a72"
+          },
+          {
+            "path": "evidence/BV1Bh411c7UA/frame-275.0.jpg",
+            "sha256": "bc9e1c2d9a19003821c29273b6f2b48e57eb76c87e0e8d8eecf60e572a7f925e"
           }
         ],
         "totalCost": 1445
@@ -102717,7 +102757,7 @@ window.SUIPO_RESTAURANTS = [
         "title": "隋卞一探 |十个菜四瓶饮料三十多？？？东北这物价给我惊着了！",
         "authorMid": 1462401621,
         "publishedAt": "2023-05-07T04:00:00.000Z",
-        "summary": "沈阳高明红星食堂，三人按套餐加点、配四瓶饮料共35.8元。视频称点了十个菜，但有具体品尝点评的列于此；多数味道做得不错，超出对低价盒饭的预期。",
+        "summary": "沈阳高明红星食堂，三人按套餐加点、配四瓶饮料共35.8元。多数味道做得不错，超出对低价盒饭的预期。",
         "sentiment": "recommended",
         "reviewedAt": "2026-12-04",
         "dishReviewComplete": true,
@@ -103524,7 +103564,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "乡村节节根",
             "sentiment": "recommended",
-            "comment": "15元，原本不爱这类食材，尝后觉得脆嫩、不像以前老根那样腥，味不错，不是标题香椿而是节节根。",
+            "comment": "15元，原本不爱这类食材，尝后觉得脆嫩、不像以前老根那样腥，味不错。",
             "sourceTimestampSeconds": 25,
             "evidence": [
               {
@@ -103779,7 +103819,7 @@ window.SUIPO_RESTAURANTS = [
           {
             "name": "糍粑鱼",
             "sentiment": "recommended",
-            "comment": "25元，鱼炸后用麻椒辣椒汁焖，甜咸麻辣，麻辣重、好吃；他推测是制丸片余下鱼骨料，作为推测不作厨房事实。",
+            "comment": "25元，鱼炸后用麻椒辣椒汁焖，甜咸麻辣，麻辣重、好吃；他推测是制丸片余下鱼骨料。",
             "sourceTimestampSeconds": 67,
             "evidence": [
               {
@@ -103849,5 +103889,15091 @@ window.SUIPO_RESTAURANTS = [
       }
     ],
     "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1zM411G7jA:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "丸子肉香足",
+      "黄瓜油条搭麻酱好",
+      "春卷馅实在",
+      "地方特色价格实在"
+    ],
+    "cons": [
+      "春卷蘸汁较普通"
+    ],
+    "sourceText": "",
+    "name": "又一村",
+    "province": "山东省",
+    "city": "淄博市",
+    "cuisine": "博山家常菜",
+    "dishes": [
+      "毛头丸子",
+      "黄瓜拌油条",
+      "炸春卷",
+      "博山糗糕",
+      "博山酥锅",
+      "南瓜汁（赠送）"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1zM411G7jA",
+        "url": "https://www.bilibili.com/video/BV1zM411G7jA/",
+        "title": "隋卞一探 |这个价格这个味道，淄博真让人惊喜！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-05-03T04:00:00.000Z",
+        "summary": "淄博又一村，菜品实在、整体明确推荐。视频开头标三人132元，结尾口播130元，两处金额不同，未据菜价反推。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "毛头丸子",
+            "sentiment": "recommended",
+            "comment": "红烧丸子配粉条，咸香、肉新鲜，淀粉不多、肉香足，简单做法很好吃。",
+            "price": 38,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 30,
+            "evidence": [
+              {
+                "path": "evidence/BV1zM411G7jA/transcript-small.json",
+                "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-30.0.jpg",
+                "sha256": "549e00fd41635b3c09644269174bd9afc78250e8fd4bc388fd6b2858d5f42b67"
+              }
+            ]
+          },
+          {
+            "name": "黄瓜拌油条",
+            "sentiment": "recommended",
+            "comment": "拍黄瓜配纯芝麻酱与油条，芝麻香浓，油条油腻感被化解，没想到这种搭配很好。",
+            "price": 18,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 50,
+            "evidence": [
+              {
+                "path": "evidence/BV1zM411G7jA/transcript-small.json",
+                "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-50.0.jpg",
+                "sha256": "5102e8c29994d9560541c1fa485bf2c9229073916af7ef06b33bb4ca20e27667"
+              }
+            ]
+          },
+          {
+            "name": "炸春卷",
+            "sentiment": "recommended",
+            "comment": "蛋皮里粉丝、木耳、虾皮、鸡蛋、炸豆腐与韭菜，馅足、调味简单，能吃到每种原料味；蘸汁只是较普通的酱油水。",
+            "price": 28,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 74,
+            "evidence": [
+              {
+                "path": "evidence/BV1zM411G7jA/transcript-small.json",
+                "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-74.0.jpg",
+                "sha256": "ac4d10e879e0f464b3cf0b07781465cf5a92bff932b5c8d406c106e620d885b4"
+              }
+            ]
+          },
+          {
+            "name": "博山糗糕",
+            "sentiment": "recommended",
+            "comment": "像红糖小米粥，红糖与小米香，加花生和枣，天气冷时喝着舒服。",
+            "price": 9.9,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 113,
+            "evidence": [
+              {
+                "path": "evidence/BV1zM411G7jA/transcript-small.json",
+                "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-113.0.jpg",
+                "sha256": "595aaf7b7e79dc5784ed30aa104099a68e95e09c2c123d6a4940ab04c372975d"
+              }
+            ]
+          },
+          {
+            "name": "博山酥锅",
+            "sentiment": "recommended",
+            "comment": "豆腐、猪蹄皮、海带等炖软入味后冷却凝结，入口化，推荐作为淄博当地特色尝试。",
+            "price": 38,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 136,
+            "evidence": [
+              {
+                "path": "evidence/BV1zM411G7jA/transcript-small.json",
+                "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-136.0.jpg",
+                "sha256": "6ca21547d5d00ce370cbbc33a737abc4f8339be0d24de4dca28ab75e98e94b3f"
+              }
+            ]
+          },
+          {
+            "name": "南瓜汁（赠送）",
+            "sentiment": "recommended",
+            "comment": "每桌赠送，虽为赠品，味道也特别不错。",
+            "sourceTimestampSeconds": 185,
+            "evidence": [
+              {
+                "path": "evidence/BV1zM411G7jA/transcript-small.json",
+                "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-181.0.jpg",
+                "sha256": "df936e4552bb9094f62b34fc261015c095613f63c05383e56251d52a58c4b454"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-183.0.jpg",
+                "sha256": "87a41116a7b378ca30537f6a476134c87ec7436c5aa87cb698b1c1540ff8e2ce"
+              },
+              {
+                "path": "evidence/BV1zM411G7jA/frame-185.0.jpg",
+                "sha256": "6aaca24dbcb8599a2935a6dd4303dbb261e4a5444d2072b1708da595e2626777"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1zM411G7jA/source.json",
+            "sha256": "c8a328f3dcb5d674aa4ba7fdc3dd2d13999d2d727cf8c87c549844de9db4cc39"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/original-view-api.json",
+            "sha256": "461115460aff80e7e08b2823ae738770d58381099f064eaf61fe9a5f79e85a2f"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/transcript-small.json",
+            "sha256": "5e1b884d5f1a7188f4d013c71d9f9de3270c4acfd5687997e24f6c7021417b7e"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-5.5.jpg",
+            "sha256": "5ebf71634b4a35ee3bed7839cbd29bd2ede5523e249ef69077123b590195f5fa"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-6.0.jpg",
+            "sha256": "1ee0b23b3c7fe61de7b5a88d2fd75a8ca2e0386319549b137c15504b8f5dcfdb"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-8.0.jpg",
+            "sha256": "2ed689e5039fdf85627b9465f3963b30274b7471973723b40e7eabd6327cb293"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-30.0.jpg",
+            "sha256": "549e00fd41635b3c09644269174bd9afc78250e8fd4bc388fd6b2858d5f42b67"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-50.0.jpg",
+            "sha256": "5102e8c29994d9560541c1fa485bf2c9229073916af7ef06b33bb4ca20e27667"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-74.0.jpg",
+            "sha256": "ac4d10e879e0f464b3cf0b07781465cf5a92bff932b5c8d406c106e620d885b4"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-113.0.jpg",
+            "sha256": "595aaf7b7e79dc5784ed30aa104099a68e95e09c2c123d6a4940ab04c372975d"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-136.0.jpg",
+            "sha256": "6ca21547d5d00ce370cbbc33a737abc4f8339be0d24de4dca28ab75e98e94b3f"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-179.0.jpg",
+            "sha256": "fe0cc46d450319ab2bb71e0422f7ba4fd4d6b84fd5e4dece847ade122b21d839"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-185.0.jpg",
+            "sha256": "6aaca24dbcb8599a2935a6dd4303dbb261e4a5444d2072b1708da595e2626777"
+          },
+          {
+            "path": "evidence/BV1zM411G7jA/frame-192.0.jpg",
+            "sha256": "2f5e6ab598b5ea7de82eec705c893c29eda86fc4ffbb649dbfe92195bafde497"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV17s4y1w7n5:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "蒸虾品质好、鲜弹香嫩",
+      "盘鳝麻辣下酒"
+    ],
+    "cons": [
+      "油焖虾肉干、品质逊于蒸虾"
+    ],
+    "sourceText": "",
+    "name": "华祥虾殿",
+    "province": "湖北省",
+    "city": "宜昌市",
+    "cuisine": "小龙虾与湖北夜宵",
+    "dishes": [
+      "盘鳝",
+      "蒸虾",
+      "油焖大虾"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV17s4y1w7n5",
+        "url": "https://www.bilibili.com/video/BV17s4y1w7n5/",
+        "title": "隋卞一探 |几千个人同时抢的龙虾有多好吃！？",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-05-01T04:00:00.000Z",
+        "summary": "宜昌华祥虾殿，三人670元。重点推荐清蒸小龙虾；油焖款表现一般。视频记录当晚人气很旺，不据此推断当前营业和排队情况。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "盘鳝",
+            "sentiment": "recommended",
+            "comment": "小鳝鱼外肉软，吸足麻辣咸香，带极轻苦味，认为不错、下酒。",
+            "price": 48,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 24,
+            "evidence": [
+              {
+                "path": "evidence/BV17s4y1w7n5/transcript-small.json",
+                "sha256": "61529e2a40654202787b1f15ae08ae2f288cb06b6b1b45fe50e155fc8bab367b"
+              },
+              {
+                "path": "evidence/BV17s4y1w7n5/frame-24.0.jpg",
+                "sha256": "0fed9c20d023f26df868ec864b7cdd6827e25e5d28a3c1cb8ba789a1359d3848"
+              }
+            ]
+          },
+          {
+            "name": "蒸虾",
+            "sentiment": "recommended",
+            "comment": "肉雪白、鲜弹香嫩，没有杂味，回口香甜，品质很好，吃后又加一份，重点推荐。",
+            "price": 168,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 56,
+            "evidence": [
+              {
+                "path": "evidence/BV17s4y1w7n5/transcript-small.json",
+                "sha256": "61529e2a40654202787b1f15ae08ae2f288cb06b6b1b45fe50e155fc8bab367b"
+              },
+              {
+                "path": "evidence/BV17s4y1w7n5/frame-56.0.jpg",
+                "sha256": "8be029fe898a360cdac1829f5fc08fc8826c12a04ce7cc6df712d42db85df55f"
+              },
+              {
+                "path": "evidence/BV17s4y1w7n5/frame-80.0.jpg",
+                "sha256": "94c27a64060b5698de602c8445a7083b7a9e83464a77d8e514d44c63d9cc2536"
+              }
+            ]
+          },
+          {
+            "name": "油焖大虾",
+            "sentiment": "mixed",
+            "comment": "开背入味，麻辣甜咸，但个头与品质不及蒸虾，肉干、缺水分，怀疑加工后冻过，未确认；口味一般，远不如蒸虾。",
+            "price": 138,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 90,
+            "evidence": [
+              {
+                "path": "evidence/BV17s4y1w7n5/transcript-small.json",
+                "sha256": "61529e2a40654202787b1f15ae08ae2f288cb06b6b1b45fe50e155fc8bab367b"
+              },
+              {
+                "path": "evidence/BV17s4y1w7n5/frame-90.0.jpg",
+                "sha256": "341458cdcf80e4f9d8a9c4eb6a96d4b4379efbc405a7e129357824c379a43b0c"
+              },
+              {
+                "path": "evidence/BV17s4y1w7n5/frame-111.0.jpg",
+                "sha256": "69be09083d3ae6a43bfd23007630ee8973fc4481a920856ba865e871886c732e"
+              },
+              {
+                "path": "evidence/BV17s4y1w7n5/frame-120.0.jpg",
+                "sha256": "473daa39ac302563d095402681ffe59b1e61009997a8e36c24c4e8723aadaea2"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV17s4y1w7n5/source.json",
+            "sha256": "c59f6a68ae2ec698719ec46ea530dc983e6447f3fdbbb0f80bac2a75517f66ea"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/original-view-api.json",
+            "sha256": "18161a0b13fd61dafd5e4dfd6c36a157d496f6c8d216670454870c974f36b68f"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/transcript-small.json",
+            "sha256": "61529e2a40654202787b1f15ae08ae2f288cb06b6b1b45fe50e155fc8bab367b"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-6.0.jpg",
+            "sha256": "a1d5c74cc6b2ce50f28200d390ff491e18b945dcd27e093a9c0f11256d9a9e1c"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-7.0.jpg",
+            "sha256": "32dc76fb5eef5eb90c40048aac7e8fa4dc0553a5a5566f3345c79bca7ee5ea55"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-8.0.jpg",
+            "sha256": "22e6d16ba3fdd4903c9a55164a0b64afff8a26b580c0c06480bf7791a8c08ea6"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-24.0.jpg",
+            "sha256": "0fed9c20d023f26df868ec864b7cdd6827e25e5d28a3c1cb8ba789a1359d3848"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-56.0.jpg",
+            "sha256": "8be029fe898a360cdac1829f5fc08fc8826c12a04ce7cc6df712d42db85df55f"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-90.0.jpg",
+            "sha256": "341458cdcf80e4f9d8a9c4eb6a96d4b4379efbc405a7e129357824c379a43b0c"
+          },
+          {
+            "path": "evidence/BV17s4y1w7n5/frame-120.0.jpg",
+            "sha256": "473daa39ac302563d095402681ffe59b1e61009997a8e36c24c4e8723aadaea2"
+          }
+        ],
+        "totalCost": 670
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1Tm4y1C7Hb:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "抬格子肉与排骨软烂、调味准",
+      "香肠实在",
+      "油菜花新鲜",
+      "炕土豆粉面酥壳"
+    ],
+    "cons": [],
+    "sourceText": "",
+    "name": "映江红",
+    "province": "湖北省",
+    "city": "宜昌市",
+    "cuisine": "湖北乡村菜",
+    "dishes": [
+      "抬格子",
+      "蒜苔炒香肠",
+      "油菜花",
+      "炕土豆"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1Tm4y1C7Hb",
+        "url": "https://www.bilibili.com/video/BV1Tm4y1C7Hb/",
+        "title": "隋卞一探|蒸肉按照尺寸卖？！！来之前真没想过这么好吃！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-30T04:00:00.000Z",
+        "summary": "宜昌乡村小馆映江红，三人389元，量大到觉得四五人更合适。蒸肉、排骨和小菜都好，认为跑几十公里值得。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "抬格子",
+            "sentiment": "recommended",
+            "comment": "30寸蒸盘，玉米面配花椒辣椒，咸鲜微辣，五花肉和排骨都软烂入味，麻辣不盖粉香肉香，明确认为值得跑远来吃。",
+            "price": 228,
+            "priceUnit": "30寸",
+            "sourceTimestampSeconds": 29,
+            "evidence": [
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/transcript-small.json",
+                "sha256": "724f54f32af673ecbe98f31b5dbfbc84f660ef96b7c625929dfe8b2f4cb20f40"
+              },
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/frame-29.0.jpg",
+                "sha256": "94a9d74074c3972a16c7e6795263065dbbbce982625056154bf1e43e1e842001"
+              },
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/frame-61.0.jpg",
+                "sha256": "2ce22e27944cc1657b2ac91d9daee588abe89677b19fd77af34177b7e0bb1a99"
+              },
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/frame-202.0.jpg",
+                "sha256": "70bcb8ab8f9e80abbb3cf4a87077a7eaa15068353a0992ed3078a0fa13c403d1"
+              }
+            ]
+          },
+          {
+            "name": "蒜苔炒香肠",
+            "sentiment": "recommended",
+            "comment": "纯肉香肠有韧性、肉感足，咸香微辣，蒜苔嫩，做法简单下饭。",
+            "price": 40,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 111,
+            "evidence": [
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/transcript-small.json",
+                "sha256": "724f54f32af673ecbe98f31b5dbfbc84f660ef96b7c625929dfe8b2f4cb20f40"
+              },
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/frame-111.0.jpg",
+                "sha256": "8d988a94eebfc6b42581cae28f3bb9075d37b580f717cfdcd06ba14b4d2aa1dd"
+              }
+            ]
+          },
+          {
+            "name": "油菜花",
+            "sentiment": "recommended",
+            "comment": "亲眼见旁边菜地摘入厨房，新鲜，蒜炝锅清炒、调味准确，15元实在。",
+            "price": 15,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 131,
+            "evidence": [
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/transcript-small.json",
+                "sha256": "724f54f32af673ecbe98f31b5dbfbc84f660ef96b7c625929dfe8b2f4cb20f40"
+              },
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/frame-131.0.jpg",
+                "sha256": "f9d9a842f3d2b11bed8a5e8e0202209e4f9f425266987781ac4a086094a81713"
+              }
+            ]
+          },
+          {
+            "name": "炕土豆",
+            "sentiment": "recommended",
+            "comment": "小土豆粉面、没有涩味，小炉边煎边炸，撒盐、炕久形成薄脆外壳，好吃。",
+            "price": 58,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 148,
+            "evidence": [
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/transcript-small.json",
+                "sha256": "724f54f32af673ecbe98f31b5dbfbc84f660ef96b7c625929dfe8b2f4cb20f40"
+              },
+              {
+                "path": "evidence/BV1Tm4y1C7Hb/frame-148.0.jpg",
+                "sha256": "155bd06c515a9069c4f5302fc3acc4050619c53598f470a86d0efe5228f8330d"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/source.json",
+            "sha256": "78f678c12b325e97ec2450933134a80ceadfeb5976e072ffefbe86b8e8b91e20"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/original-view-api.json",
+            "sha256": "300118c8fa6ec876be378c8dca7314d7ebf996240411c79e9aab040577b88263"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/transcript-small.json",
+            "sha256": "724f54f32af673ecbe98f31b5dbfbc84f660ef96b7c625929dfe8b2f4cb20f40"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-8.0.jpg",
+            "sha256": "56047eb6724ba366b1b8c0702a43413018a94d8732546c5481293c2201201af6"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-18.0.jpg",
+            "sha256": "47e5eea05022de41570ca22c619ca4ceca65df4f1c3c821915ca4abfd07ae188"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-29.0.jpg",
+            "sha256": "94a9d74074c3972a16c7e6795263065dbbbce982625056154bf1e43e1e842001"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-111.0.jpg",
+            "sha256": "8d988a94eebfc6b42581cae28f3bb9075d37b580f717cfdcd06ba14b4d2aa1dd"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-131.0.jpg",
+            "sha256": "f9d9a842f3d2b11bed8a5e8e0202209e4f9f425266987781ac4a086094a81713"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-148.0.jpg",
+            "sha256": "155bd06c515a9069c4f5302fc3acc4050619c53598f470a86d0efe5228f8330d"
+          },
+          {
+            "path": "evidence/BV1Tm4y1C7Hb/frame-181.0.jpg",
+            "sha256": "8d31dbc3c5fa1c76cefb6c84d5d1d00a03029ed2929df4c6070e318a07bcddc0"
+          }
+        ],
+        "totalCost": 389
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1kM4y187Va:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "复合腌味足",
+      "卷饼有层次",
+      "价格实惠"
+    ],
+    "cons": [],
+    "sourceText": "",
+    "name": "赵一家烧烤",
+    "province": "山东省",
+    "city": "淄博市",
+    "cuisine": "淄博烧烤",
+    "dishes": [
+      "羊肉串",
+      "辣椒肉（猪肉）"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1kM4y187Va",
+        "url": "https://www.bilibili.com/video/BV1kM4y187Va/",
+        "title": "隋卞一探｜淄博烧烤大横评，特厨一条视频告诉你人气最高的三家店，到底哪家最好吃！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-29T03:50:00.000Z",
+        "summary": "淄博烧烤三店横评第一家赵一家，三人127元。复合腌味偏重，整体吃着不错、实惠；",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "羊肉串",
+            "sentiment": "recommended",
+            "comment": "香菜洋葱、酱油等复合腌味，口感软绵，配小饼、葱与酱吃层次丰富，油脂浸饼很香。",
+            "price": 2,
+            "priceUnit": "串",
+            "sourceTimestampSeconds": 52,
+            "evidence": [
+              {
+                "path": "evidence/BV1kM4y187Va/transcript-small.json",
+                "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-50.0.jpg",
+                "sha256": "93661d9ad11031e86b17f883455dfb3b77997052d17da43e6414d246f25f15ef"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-52.0.jpg",
+                "sha256": "07d15f2570c96011da92ad5a6c079887f8d99b96bec72d5c8a5dc16fb821e283"
+              }
+            ]
+          },
+          {
+            "name": "辣椒肉（猪肉）",
+            "sentiment": "recommended",
+            "comment": "腌味与羊肉同风格，辣椒增加一层味，不蘸孜然辣椒粉也好吃。",
+            "sourceTimestampSeconds": 78,
+            "evidence": [
+              {
+                "path": "evidence/BV1kM4y187Va/transcript-small.json",
+                "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-78.0.jpg",
+                "sha256": "4d1e8e502c3f21c91f0f95e4da38cdab5955aca59b669a6fd6aa3adce547f43c"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1kM4y187Va/source.json",
+            "sha256": "bccedecb8a0fba642a84eea3a6edfc42ef3e3c351b75ae2a05ba122a84fda2d7"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/original-view-api.json",
+            "sha256": "e74dcd57995745fe3725a2485c32b2004274192cd7256cb47799bbdca0fd0e8e"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/transcript-small.json",
+            "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-26.0.jpg",
+            "sha256": "395e86ffc89645589af07804dec0a3e1808851c2f8a2431eb9036d9a2c299252"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-50.0.jpg",
+            "sha256": "93661d9ad11031e86b17f883455dfb3b77997052d17da43e6414d246f25f15ef"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-52.0.jpg",
+            "sha256": "07d15f2570c96011da92ad5a6c079887f8d99b96bec72d5c8a5dc16fb821e283"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-78.0.jpg",
+            "sha256": "4d1e8e502c3f21c91f0f95e4da38cdab5955aca59b669a6fd6aa3adce547f43c"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-96.0.jpg",
+            "sha256": "286455f149b018b560dc50166bb8de83ae2f4cbd75b5c8a240b7ade30aaed0af"
+          }
+        ],
+        "totalCost": 127
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1kM4y187Va:yumidi",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "盐调味突出肉香",
+      "羊肉品质好",
+      "五花肉不腻"
+    ],
+    "cons": [],
+    "sourceText": "",
+    "name": "玉米地烧烤",
+    "province": "山东省",
+    "city": "淄博市",
+    "cuisine": "淄博烧烤",
+    "dishes": [
+      "羊肉串",
+      "带皮五花肉"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1kM4y187Va",
+        "url": "https://www.bilibili.com/video/BV1kM4y187Va/",
+        "title": "隋卞一探｜淄博烧烤大横评，特厨一条视频告诉你人气最高的三家店，到底哪家最好吃！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-29T03:50:00.000Z",
+        "summary": "三店横评第二家玉米地烧烤，三人98元。以肉本味为主、肉香更浓，与第一家复合腌味不同，认可。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "羊肉串",
+            "sentiment": "recommended",
+            "comment": "只放盐、原肉香与口感突出，认为羊肉品质确实不错；店方称呼伦贝尔小羔羊，产地未另核准。",
+            "price": 2,
+            "priceUnit": "串",
+            "sourceTimestampSeconds": 132,
+            "evidence": [
+              {
+                "path": "evidence/BV1kM4y187Va/transcript-small.json",
+                "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-132.0.jpg",
+                "sha256": "2ed7b04e4c2e5f5a14e0a9c51833e4070f4df423df32e06fce43334edab46948"
+              }
+            ]
+          },
+          {
+            "name": "带皮五花肉",
+            "sentiment": "recommended",
+            "comment": "烤前煮过以去油解腻，突出肉本味，看着肥而不腻，卷饼加辣酱与葱好吃。",
+            "sourceTimestampSeconds": 134,
+            "evidence": [
+              {
+                "path": "evidence/BV1kM4y187Va/transcript-small.json",
+                "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-134.0.jpg",
+                "sha256": "615fab8fe51641c45bbc5ea2c6e9553cfb6b4d3f01b489bcfaafcd9c341877e9"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1kM4y187Va/source.json",
+            "sha256": "bccedecb8a0fba642a84eea3a6edfc42ef3e3c351b75ae2a05ba122a84fda2d7"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/original-view-api.json",
+            "sha256": "e74dcd57995745fe3725a2485c32b2004274192cd7256cb47799bbdca0fd0e8e"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/transcript-small.json",
+            "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-102.0.jpg",
+            "sha256": "005374b7dcbf98d78dd70e9503b0eef716810ab2d840a98b44ed01e6c078531e"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-103.0.jpg",
+            "sha256": "f12fd3afc064271ac4bfc3f1804b1b765dd92a0130b47b9f3e7d5c96c5093013"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-132.0.jpg",
+            "sha256": "2ed7b04e4c2e5f5a14e0a9c51833e4070f4df423df32e06fce43334edab46948"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-134.0.jpg",
+            "sha256": "615fab8fe51641c45bbc5ea2c6e9553cfb6b4d3f01b489bcfaafcd9c341877e9"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-163.0.jpg",
+            "sha256": "85d3dea2f0fe23961a83ff963171b82fea1e6a05ca44d4ab156f0bfac9965e3e"
+          }
+        ],
+        "totalCost": 98
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1kM4y187Va:muyangcun",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "调味介于两种风格之间",
+      "肉软嫩",
+      "聚餐氛围好"
+    ],
+    "cons": [],
+    "sourceText": "",
+    "name": "牧羊村",
+    "province": "山东省",
+    "city": "淄博市",
+    "cuisine": "淄博烧烤",
+    "dishes": [
+      "羊肉串",
+      "辣椒肉（猪肉）"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1kM4y187Va",
+        "url": "https://www.bilibili.com/video/BV1kM4y187Va/",
+        "title": "隋卞一探｜淄博烧烤大横评，特厨一条视频告诉你人气最高的三家店，到底哪家最好吃！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-29T03:50:00.000Z",
+        "summary": "三店横评第三家牧羊村。博主原先担心网络差评，实际品尝认可，认为三家只是风格不同，店内聚餐唱歌的氛围也很好。未明确本店账单。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "羊肉串",
+            "sentiment": "recommended",
+            "comment": "腌味接近赵一家但没有其嫩肉粉口感，又不只是盐调味，风格介于两家之间；实际挺不错，并不比另两家差。",
+            "sourceTimestampSeconds": 175,
+            "evidence": [
+              {
+                "path": "evidence/BV1kM4y187Va/transcript-small.json",
+                "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-175.0.jpg",
+                "sha256": "943b93c347a28c9020db678c4dcbb1f9c2acb307241a44a5632e520689d2f5c4"
+              }
+            ]
+          },
+          {
+            "name": "辣椒肉（猪肉）",
+            "sentiment": "recommended",
+            "comment": "猪肉风格也介于另两家之间，直接吃非常软嫩，配相似的饼和酱也好吃。",
+            "sourceTimestampSeconds": 207,
+            "evidence": [
+              {
+                "path": "evidence/BV1kM4y187Va/transcript-small.json",
+                "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-207.0.jpg",
+                "sha256": "1f02c0861aecd8d61632d81302aa8efcc43267c65f94fe0bd492d91d788c2dfe"
+              },
+              {
+                "path": "evidence/BV1kM4y187Va/frame-208.0.jpg",
+                "sha256": "70425c2300323647e23539fcdc2eafe60f53aadc82356ab7d76bdcd52536bfbd"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1kM4y187Va/source.json",
+            "sha256": "bccedecb8a0fba642a84eea3a6edfc42ef3e3c351b75ae2a05ba122a84fda2d7"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/original-view-api.json",
+            "sha256": "e74dcd57995745fe3725a2485c32b2004274192cd7256cb47799bbdca0fd0e8e"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/transcript-small.json",
+            "sha256": "ed9079605779e8ec710edd9780a7f3b590bf7d6a163b085e35cedef23d4d427a"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-165.0.jpg",
+            "sha256": "a5e4f2692bd62ec6b79c4e1d0804a641d11c9adc20c86b72827a7a319c7ee91f"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-175.0.jpg",
+            "sha256": "943b93c347a28c9020db678c4dcbb1f9c2acb307241a44a5632e520689d2f5c4"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-207.0.jpg",
+            "sha256": "1f02c0861aecd8d61632d81302aa8efcc43267c65f94fe0bd492d91d788c2dfe"
+          },
+          {
+            "path": "evidence/BV1kM4y187Va/frame-208.0.jpg",
+            "sha256": "70425c2300323647e23539fcdc2eafe60f53aadc82356ab7d76bdcd52536bfbd"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1Xg4y1M7xJ:original",
+    "name": "自己人湖北菜",
+    "branch": "",
+    "province": "湖北省",
+    "city": "宜昌市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "湖北家常菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "香辣藕条",
+      "宜昌肥鱼火锅",
+      "宜昌扣肉",
+      "香辣刁子鱼",
+      "清汤圆子火锅"
+    ],
+    "pros": [
+      "肥鱼滑嫩无土腥，鱼汤鲜香",
+      "藕条软糯粉香，圆子弹软肉香"
+    ],
+    "cons": [
+      "扣肉蒸不够、皮难嚼、味单调"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1Xg4y1M7xJ",
+        "url": "https://www.bilibili.com/video/BV1Xg4y1M7xJ/",
+        "title": "隋卞一探 |特厨出差！千湖之省湖北省！宜昌市——自己人饭店！原来湖北的鱼和别的地方真不一样！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-12T04:00:00.000Z",
+        "summary": "宜昌自己人湖北菜，本次三人369元。肥鱼、藕条和圆子火锅尤其满意，觉得第一家就很好；扣肉蒸制不足、汤多，只剩酱油味，单独保留差评。",
+        "sentiment": "recommended",
+        "sourceTimestampSeconds": 32,
+        "evidenceTimestampSeconds": [
+          32,
+          75,
+          125,
+          147,
+          163
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/audio.m4a",
+            "sha256": "e97a1fa2a185d0be32089533471cf61817e67af9fc1792aa89203719dd419a38"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-124.0.jpg",
+            "sha256": "c63bd8b596cc64063d0f57a79718f28402b889b2b0d92b31596ed478202208a7"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-125.0.jpg",
+            "sha256": "f5388e11b8c31d5450fac8316c6072b21abba0f465e9b5113e20085ab0142b90"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-126.0.jpg",
+            "sha256": "a5781272d6606a52483791db01f2f4f1a168caacc5126c4d28842a3a39aa4569"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-147.0.jpg",
+            "sha256": "f98a1bf0cde37d6aa325bc370a3b79f83a15aae733552b6e6081a0c7aa909ac5"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-163.0.jpg",
+            "sha256": "7e62f9b8cfd5560a861def971cdb1e65fd8880743368fc56e068918972795eff"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-203.0.jpg",
+            "sha256": "ebdeda47ad6cf334facf0582053c52d7264bd11494c67e75c60d2da277db6c1d"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-28.0.jpg",
+            "sha256": "976845158de6386ec8c39fab7916dd1d19db68c57a96ab7dbc61ef613154415f"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-30.0.jpg",
+            "sha256": "4a1852be45157e5c5ad728ddf42267edf31dd7c5616f592e247d7d66cded5430"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-31.0.jpg",
+            "sha256": "684636a4c87478e530da9bff6ed17d24468269dc56c6852ab70607171c911c89"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-32.0.jpg",
+            "sha256": "d6e182b2758debf724142130d30da888aa499cb1b1a0f86f10dbe56e05634120"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-33.0.jpg",
+            "sha256": "ea44fd2e8ef435ea11ac5ac41e5bcef58196b9f1bb1f1b3b11179724dc92bb55"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-34.0.jpg",
+            "sha256": "7e2795d027eafc4b551849073468654a7620a71226a1c13a6353ef3b82f76a0c"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-35.0.jpg",
+            "sha256": "f9cded63b5fa417ccbe1eff148255bdc252da36bc520926e0384b3d81d281ef7"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-58.0.jpg",
+            "sha256": "9a2acab2be540a30e5a461bc00425dcb7ab78f6a23fb9cec73d7d51ce12aad94"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-7.0.jpg",
+            "sha256": "08ffcd30ac4fe20c48ea6c5fc71f2bef4c07336c3599640cc83ef18d7c5d7ca1"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-75.0.jpg",
+            "sha256": "ffff0878b169d77e7ffd95cec3bc35a9ce800887b1802a2ff29f55de74e56203"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-8.0.jpg",
+            "sha256": "247aa14c67bd77d50ceac20a75a824ab07c06e4c93a065239bd72f7d0cd4f65f"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/frame-9.0.jpg",
+            "sha256": "48f348f0cda065b221fcccae6d1e4318cfd33825acc2632698c84899987d157a"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/original-view-api.json",
+            "sha256": "553ba794fefcc39a83028f328189cba01b6618460033e28369d5bafb4e7e3602"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/review-notes-batch50-original.md",
+            "sha256": "e73c556919b6f92e9124ff3f13f78b891a26cdd72ee478c9062a900dee1a3d34"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/review-video.mp4",
+            "sha256": "30bac7027852987c0c72bd67bd70ae15fe6634717cf6caa6749bf7b398cb6c76"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/source.json",
+            "sha256": "ac0854d3fd2e571cd6235c12e761ee26fdacc08ddc78c8840162df00b4c7cffd"
+          },
+          {
+            "path": "evidence/BV1Xg4y1M7xJ/transcript-small.json",
+            "sha256": "31c10f6da51e8c4fbe66f80de89309b0b9b2bddc8b95c30098aca18a46bb8e95"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "香辣藕条",
+            "sentiment": "recommended",
+            "comment": "25元，湖北藕炸后又软又糯、带粉感，类似炸薯条的做法但原料有区别，一直吃不停，明确好吃。",
+            "sourceTimestampSeconds": 32,
+            "evidence": [
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/transcript-small.json",
+                "sha256": "31c10f6da51e8c4fbe66f80de89309b0b9b2bddc8b95c30098aca18a46bb8e95"
+              },
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/frame-32.0.jpg",
+                "sha256": "d6e182b2758debf724142130d30da888aa499cb1b1a0f86f10dbe56e05634120"
+              }
+            ],
+            "price": 25
+          },
+          {
+            "name": "宜昌肥鱼火锅",
+            "sentiment": "recommended",
+            "comment": "188元，鱼肉非常滑嫩、入口易化、没有土腥，汤鲜香滑、鲜上加鲜；他推测加高汤，不将推测写成厨房事实。",
+            "sourceTimestampSeconds": 75,
+            "evidence": [
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/transcript-small.json",
+                "sha256": "31c10f6da51e8c4fbe66f80de89309b0b9b2bddc8b95c30098aca18a46bb8e95"
+              },
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/frame-75.0.jpg",
+                "sha256": "ffff0878b169d77e7ffd95cec3bc35a9ce800887b1802a2ff29f55de74e56203"
+              }
+            ],
+            "price": 188
+          },
+          {
+            "name": "宜昌扣肉",
+            "sentiment": "not_recommended",
+            "comment": "42元，酱油味单一，盘中水汤多，肉蒸得不够、皮不好嚼，明显不满意。",
+            "sourceTimestampSeconds": 125,
+            "evidence": [
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/transcript-small.json",
+                "sha256": "31c10f6da51e8c4fbe66f80de89309b0b9b2bddc8b95c30098aca18a46bb8e95"
+              },
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/frame-125.0.jpg",
+                "sha256": "f5388e11b8c31d5450fac8316c6072b21abba0f465e9b5113e20085ab0142b90"
+              }
+            ],
+            "price": 42
+          },
+          {
+            "name": "香辣刁子鱼",
+            "sentiment": "recommended",
+            "comment": "32元，像炸小黄鱼，外酥里嫩，干辣椒花椒炒后表面麻辣，觉得还行。",
+            "sourceTimestampSeconds": 147,
+            "evidence": [
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/transcript-small.json",
+                "sha256": "31c10f6da51e8c4fbe66f80de89309b0b9b2bddc8b95c30098aca18a46bb8e95"
+              },
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/frame-147.0.jpg",
+                "sha256": "f98a1bf0cde37d6aa325bc370a3b79f83a15aae733552b6e6081a0c7aa909ac5"
+              }
+            ],
+            "price": 32
+          },
+          {
+            "name": "清汤圆子火锅",
+            "sentiment": "recommended",
+            "comment": "69元，大锅加西红柿，肉丸打上劲、弹软嫩咸香，猪肉香突出；原汤与番茄混合清鲜，很好喝。",
+            "sourceTimestampSeconds": 163,
+            "evidence": [
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/transcript-small.json",
+                "sha256": "31c10f6da51e8c4fbe66f80de89309b0b9b2bddc8b95c30098aca18a46bb8e95"
+              },
+              {
+                "path": "evidence/BV1Xg4y1M7xJ/frame-163.0.jpg",
+                "sha256": "7e62f9b8cfd5560a861def971cdb1e65fd8880743368fc56e068918972795eff"
+              }
+            ],
+            "price": 69
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 369
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1ts4y1N7mF:original",
+    "name": "唐瑞隆鱼头泡饭",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "家常菜",
+    "price": null,
+    "sentiment": "mixed",
+    "dishes": [
+      "私厨京味烤肉",
+      "砂锅草原肚",
+      "鱼头泡饭",
+      "海鲜焖柴鸡蛋"
+    ],
+    "pros": [
+      "鱼新鲜无土腥，汤咸鲜香辣",
+      "烤肉调味炒透、分量足"
+    ],
+    "cons": [
+      "鱼厚肉中心没入味",
+      "其余菜特色有限"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1ts4y1N7mF",
+        "url": "https://www.bilibili.com/video/BV1ts4y1N7mF/",
+        "title": "隋卞一探 |看到这条视频的时候，我们又出差了。猜猜下一站是哪里！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-10T04:00:00.000Z",
+        "summary": "北京唐瑞隆鱼头泡饭，两人餐费609.5元，开场617元明确含打包费，分别记录。鱼头与烤肉不错，其余为普通家常水平，菜量非常大。",
+        "sentiment": "mixed",
+        "sourceTimestampSeconds": 11,
+        "evidenceTimestampSeconds": [
+          11,
+          31,
+          50,
+          110
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1ts4y1N7mF/audio.m4a",
+            "sha256": "48c05c632ae50ceb3cd746e57ae42bb2c67474ff3f6535189f87f009b9835915"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-11.0.jpg",
+            "sha256": "ca6862b2fb7e5d45b87996666e29d2dfd5e9797efda7e15b34ede133995b33dd"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-110.0.jpg",
+            "sha256": "d5f710507bb68f60b54be2790b8073840decc29ce4ff6da8d48615b47152cc1c"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-126.0.jpg",
+            "sha256": "dc21377a61873bcacb5dc193fe706e1b2e70b6191dae2b2857cf1f8591d406ca"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-144.0.jpg",
+            "sha256": "802e14578520127b7e8b7dae667a8779a292dac8da3595dc44acb6e223748f16"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-145.0.jpg",
+            "sha256": "b1d40a1143497086011e7e62a62e23255ac575bb9b4f0d2c3999bfcfcf93e985"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-147.0.jpg",
+            "sha256": "9ecd50058fea8f40fc4eeff639d7331218ec04e9b98806d5ead7cf12593d0130"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-3.0.jpg",
+            "sha256": "2ae22ca018a7ea88fb554468e37cfe42998b61dafb8250f01c46d22c5d59ba2c"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-31.0.jpg",
+            "sha256": "47905fb91a06112088f0968f3d6986575547fb93b7bac30cc2ae1ad92ebed685"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-4.0.jpg",
+            "sha256": "df5499d08721cc3897a7bbe8c66543182bbcccd19a080a291d6106b5f78756c2"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-5.0.jpg",
+            "sha256": "827ad201e1b09a24cb45cf03092b3870ede4750db1b80f50a5f900ca553fa2e0"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/frame-50.0.jpg",
+            "sha256": "281f4a34636648909291ffa7c3af05add2d241ccca4413a7d32fe8c74b2479f0"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/original-view-api.json",
+            "sha256": "c62a0261386ea1f4b2a900268ceb5407a3c4db1035286098e08e6e0a2cf8408b"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/review-notes-batch50-original.md",
+            "sha256": "f974b088d249e535c872dcd947b6536ae079967c833a9decc097ae7d37dc0d8b"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/review-video.mp4",
+            "sha256": "aa45c47fc1f70070ee6573d39b486d0410d410911b1a9339daa8c6c61ec38c85"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/source.json",
+            "sha256": "fe87cd6624b453d890b80efef4ee38089bb4882b6750782029c4ed8cc4352811"
+          },
+          {
+            "path": "evidence/BV1ts4y1N7mF/transcript-small.json",
+            "sha256": "d14d47fed124256aab053337dadc2fdd0da416fdc24af3b5e9d645ab0b8f8ba8"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "私厨京味烤肉",
+            "sentiment": "recommended",
+            "comment": "83元，源于炙子烤肉，肉味炒透、香菜味出来，整体还可以；按习惯以为该有蒜片，这盘没有。",
+            "sourceTimestampSeconds": 11,
+            "evidence": [
+              {
+                "path": "evidence/BV1ts4y1N7mF/transcript-small.json",
+                "sha256": "d14d47fed124256aab053337dadc2fdd0da416fdc24af3b5e9d645ab0b8f8ba8"
+              },
+              {
+                "path": "evidence/BV1ts4y1N7mF/frame-11.0.jpg",
+                "sha256": "ca6862b2fb7e5d45b87996666e29d2dfd5e9797efda7e15b34ede133995b33dd"
+              }
+            ],
+            "price": 83
+          },
+          {
+            "name": "砂锅草原肚",
+            "sentiment": "mixed",
+            "comment": "96元，羊肚煮后酱炒，酱香、回口微辣、表面有黏糊感，像老粉丝爆肚，认为一般、就那样。",
+            "sourceTimestampSeconds": 31,
+            "evidence": [
+              {
+                "path": "evidence/BV1ts4y1N7mF/transcript-small.json",
+                "sha256": "d14d47fed124256aab053337dadc2fdd0da416fdc24af3b5e9d645ab0b8f8ba8"
+              },
+              {
+                "path": "evidence/BV1ts4y1N7mF/frame-31.0.jpg",
+                "sha256": "47905fb91a06112088f0968f3d6986575547fb93b7bac30cc2ae1ad92ebed685"
+              }
+            ],
+            "price": 96
+          },
+          {
+            "name": "鱼头泡饭",
+            "sentiment": "recommended",
+            "comment": "69元一斤，所点三斤半。汤骨汤与鱼同炖，咸鲜香辣、黏口，鱼肉软烂鲜香无土腥，厚肉中心未入味，建议划刀。",
+            "sourceTimestampSeconds": 50,
+            "evidence": [
+              {
+                "path": "evidence/BV1ts4y1N7mF/transcript-small.json",
+                "sha256": "d14d47fed124256aab053337dadc2fdd0da416fdc24af3b5e9d645ab0b8f8ba8"
+              },
+              {
+                "path": "evidence/BV1ts4y1N7mF/frame-50.0.jpg",
+                "sha256": "281f4a34636648909291ffa7c3af05add2d241ccca4413a7d32fe8c74b2479f0"
+              }
+            ],
+            "price": 69,
+            "priceUnit": "斤"
+          },
+          {
+            "name": "海鲜焖柴鸡蛋",
+            "sentiment": "mixed",
+            "comment": "62元，海鲜粒与柴鸡蛋在热砂锅焖，表面虾油香，味道是简单家常水平，没有特别突出。",
+            "sourceTimestampSeconds": 110,
+            "evidence": [
+              {
+                "path": "evidence/BV1ts4y1N7mF/transcript-small.json",
+                "sha256": "d14d47fed124256aab053337dadc2fdd0da416fdc24af3b5e9d645ab0b8f8ba8"
+              },
+              {
+                "path": "evidence/BV1ts4y1N7mF/frame-110.0.jpg",
+                "sha256": "d5f710507bb68f60b54be2790b8073840decc29ce4ff6da8d48615b47152cc1c"
+              }
+            ],
+            "price": 62
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 609.5
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV14c411W7DK:original",
+    "name": "新疆巴州办事处餐厅",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "新疆菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "椒麻鸡",
+      "烤包子",
+      "手把肉",
+      "红柳木烤串",
+      "回民袈裟",
+      "回民传统米肠面肺"
+    ],
+    "pros": [
+      "羊肉香足膻轻，烤包子汁水足",
+      "椒麻鸡肉味足、皮脆，米肠面肺弹香"
+    ],
+    "cons": [
+      "红柳烤串肉不易从签上取下",
+      "回民袈裟为正常水平"
+    ],
+    "visits": [
+      {
+        "bvid": "BV14c411W7DK",
+        "url": "https://www.bilibili.com/video/BV14c411W7DK/",
+        "title": "隋卞一探 |《关于面太好吃了，小李狂炫三盘，结果没按开机键，导致面没拍上被罚200的事》",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-06T04:10:35.000Z",
+        "summary": "北京新疆巴州办事处餐厅，三人640元、约四人菜量。推荐人介绍来的新疆餐厅，羊肉选料与米肠面肺很满意，整体明确推荐。",
+        "sentiment": "recommended",
+        "sourceTimestampSeconds": 19,
+        "evidenceTimestampSeconds": [
+          19,
+          62,
+          92,
+          143,
+          181,
+          209
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV14c411W7DK/audio.m4a",
+            "sha256": "5c69432a87b026b233c7b96f1feb7c9220781cd87576b753fa5406162951b5ab"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-10.0.jpg",
+            "sha256": "6dd4476922eb771372ea0cee658141b9f7246fb07f277031416f683831dd61b8"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-11.0.jpg",
+            "sha256": "c5390fea514030ae394704301bc38a8fe5e2822e54fed91f18bbfd0fe315a7b3"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-14.0.jpg",
+            "sha256": "43b0f0820a8ea2b4a52273bcf20e54ed8e3fffb52dda944e039cbc2488303658"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-143.0.jpg",
+            "sha256": "4721ecd9c2f08d17b896060e1b09eb4dba9ac93ab14e80031df685cd6f1e194f"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-15.0.jpg",
+            "sha256": "068305670dd5c95900f7d2a87da0c37f5d70c6f8b3638c909022442ed9bb03ec"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-16.0.jpg",
+            "sha256": "8ab6d87f8827ee1339debbbc2016981501f94cb64aa8cb1d2a5459a5d59bcc6c"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-17.0.jpg",
+            "sha256": "1c65e52f42bcb4103149d03dcb8d1b4070d9efa521a211eec79632f26322d79c"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-18.0.jpg",
+            "sha256": "f1678bae18f793854596578288fefd1b8f942888488d98dd5b3f84ee9e6d6454"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-181.0.jpg",
+            "sha256": "27947b0f507cd881dd52de5c41b3a556ffb9d0cec4739d758b6a6f08e7e30e66"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-19.0.jpg",
+            "sha256": "627c9a5a69584bcd56ee93183f7c895c7b95bd56971da3f505c25a5692b6c8e2"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-20.0.jpg",
+            "sha256": "139c5745accce63470807ff28573f50228b39bb454cd934a7ec99d8cab19b373"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-209.0.jpg",
+            "sha256": "fb157066ff6cbb189212b4ef0deff42039d1a3c928e3da544e76350d323254b5"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-21.0.jpg",
+            "sha256": "b0aad23dab4ba9b6231f6c5c582bc85d307d055704ab8aba2097163473232656"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-211.0.jpg",
+            "sha256": "4f12d129743256fd93cd021a006730808535c83be01ac68c3127776a28e625a9"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-383.0.jpg",
+            "sha256": "2a5ee82e7ec4c4e170275e8c897a6b2cf4b5b0d82f64f09f3f500e4fe25e5383"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-62.0.jpg",
+            "sha256": "364b4b1d4c9d0a9515644088913910b94ab86a9dedda296f550915b03775bcc0"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-9.0.jpg",
+            "sha256": "b4a0d1059675cc786c612b0372e8413ef60edb64ae661465e502bb00a9f8da1f"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-91.0.jpg",
+            "sha256": "9ba545535850496f0878a2f745f954dd159ff196c52369097d7f47b541646539"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-92.0.jpg",
+            "sha256": "92a35defc5d2968c001df89b746bed2685d65f86d5fbdb052875271a4c81ffdd"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/frame-93.0.jpg",
+            "sha256": "bd21216a9ecc08e15467fdc7f150b594963a19d1c78dc0345e7f4b30e7eff42f"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/original-view-api.json",
+            "sha256": "be087587733953d0ff3670cc6ff373e705236755b146d4d0c720ed70bbd0651e"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/review-notes-batch50-original.md",
+            "sha256": "542fad79c3be86ba2c1e4701ffbf4c6e16886893330378c6fa5aac2390e467f2"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/review-video.mp4",
+            "sha256": "ad13581e887e8724bcc3ef4856ec4c37131469cf91d7f8ddd78225a1346c9e77"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/source.json",
+            "sha256": "3cd5d8d7ed62a180166e69a417ed4fa84ec77753855e0f5ca4cc4e492fe2c1aa"
+          },
+          {
+            "path": "evidence/BV14c411W7DK/transcript-small.json",
+            "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "椒麻鸡",
+            "sentiment": "recommended",
+            "comment": "62元，老鸡肉味浓、鸡皮脆，椒麻汁入口鸡肉鲜香，回味舌头麻酥，觉得好吃。",
+            "sourceTimestampSeconds": 19,
+            "evidence": [
+              {
+                "path": "evidence/BV14c411W7DK/transcript-small.json",
+                "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+              },
+              {
+                "path": "evidence/BV14c411W7DK/frame-19.0.jpg",
+                "sha256": "627c9a5a69584bcd56ee93183f7c895c7b95bd56971da3f505c25a5692b6c8e2"
+              }
+            ],
+            "price": 62
+          },
+          {
+            "name": "烤包子",
+            "sentiment": "recommended",
+            "comment": "12元一个，羊肉有韧性、肥瘦合适，没有异味，汁水锁在包中，羊肉选得不错。",
+            "sourceTimestampSeconds": 62,
+            "evidence": [
+              {
+                "path": "evidence/BV14c411W7DK/transcript-small.json",
+                "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+              },
+              {
+                "path": "evidence/BV14c411W7DK/frame-62.0.jpg",
+                "sha256": "364b4b1d4c9d0a9515644088913910b94ab86a9dedda296f550915b03775bcc0"
+              }
+            ],
+            "price": 12,
+            "priceUnit": "个"
+          },
+          {
+            "name": "手把肉",
+            "sentiment": "recommended",
+            "comment": "168元，羊肉嚼劲与肉香足，膻味特别小，简单黄胡萝卜和香菜衬味，很满意。",
+            "sourceTimestampSeconds": 92,
+            "evidence": [
+              {
+                "path": "evidence/BV14c411W7DK/transcript-small.json",
+                "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+              },
+              {
+                "path": "evidence/BV14c411W7DK/frame-92.0.jpg",
+                "sha256": "92a35defc5d2968c001df89b746bed2685d65f86d5fbdb052875271a4c81ffdd"
+              }
+            ],
+            "price": 168
+          },
+          {
+            "name": "红柳木烤串",
+            "sentiment": "recommended",
+            "comment": "23元一串，肉软嫩无不新鲜味，盐孜然辣椒突出羊肉香；没吃出所谓红柳特殊香味，肉不太好从签上取下。",
+            "sourceTimestampSeconds": 143,
+            "evidence": [
+              {
+                "path": "evidence/BV14c411W7DK/transcript-small.json",
+                "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+              },
+              {
+                "path": "evidence/BV14c411W7DK/frame-143.0.jpg",
+                "sha256": "4721ecd9c2f08d17b896060e1b09eb4dba9ac93ab14e80031df685cd6f1e194f"
+              }
+            ],
+            "price": 23,
+            "priceUnit": "串"
+          },
+          {
+            "name": "回民袈裟",
+            "sentiment": "mixed",
+            "comment": "68元，类似炸松肉，油皮夹牛肉馅煎，两面酥、内馅牛肉香，味没问题但属正常水平。",
+            "sourceTimestampSeconds": 181,
+            "evidence": [
+              {
+                "path": "evidence/BV14c411W7DK/transcript-small.json",
+                "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+              },
+              {
+                "path": "evidence/BV14c411W7DK/frame-181.0.jpg",
+                "sha256": "27947b0f507cd881dd52de5c41b3a556ffb9d0cec4739d758b6a6f08e7e30e66"
+              }
+            ],
+            "price": 68
+          },
+          {
+            "name": "回民传统米肠面肺",
+            "sentiment": "recommended",
+            "comment": "49元，面肺弹、无脏器异味，米肠米粒有韧性和孜然颗粒香，红油也香，真好吃。提及新疆街头价格不等于本店价格。",
+            "sourceTimestampSeconds": 209,
+            "evidence": [
+              {
+                "path": "evidence/BV14c411W7DK/transcript-small.json",
+                "sha256": "f2056effbe8deffa48c3c3417301a5ac0ccc5bc1ecf759cf6c99ae03f160d01c"
+              },
+              {
+                "path": "evidence/BV14c411W7DK/frame-209.0.jpg",
+                "sha256": "fb157066ff6cbb189212b4ef0deff42039d1a3c928e3da544e76350d323254b5"
+              }
+            ],
+            "price": 49
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 640
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1Ys4y1E7XJ:original",
+    "name": "未来味觉食验室",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "创意中餐",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "前菜海参冻",
+      "话梅贝贝南瓜",
+      "前菜牛肉干",
+      "三文鱼塔塔",
+      "港式滋补养生汤",
+      "潮汐一品鲜鱼",
+      "鲍汁鲜鲍鱼",
+      "金汤杂粮烩海参",
+      "澳洲雪花牛肉",
+      "黑椒和牛炒饭",
+      "和牛蛋挞"
+    ],
+    "pros": [
+      "汤清鲜、鱼火候好，和牛蛋挞酥香",
+      "雪花牛肉脂香突出"
+    ],
+    "cons": [
+      "海参内部未入味、回味不足",
+      "鲜鲍汁黏口度稍弱",
+      "提前预订的醉虾临时换成三文鱼塔塔"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1Ys4y1E7XJ",
+        "url": "https://www.bilibili.com/video/BV1Ys4y1E7XJ/",
+        "title": "隋卞一探 |1k一位但是拒绝拍摄？？水平到底行不行？！味觉实验室！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-05T04:00:00.000Z",
+        "summary": "北京未来味觉食验室，本次两种套餐、人均约千元，总额字幕遮挡且口述有更正，精确账单留未知。虽有不让拍摄的沟通插曲，最终认为选料调味不错，重要场合可带重要的人来。",
+        "sentiment": "recommended",
+        "sourceTimestampSeconds": 52,
+        "evidenceTimestampSeconds": [
+          52,
+          61,
+          70,
+          79,
+          98,
+          124,
+          144,
+          174,
+          212,
+          236,
+          251
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/audio.m4a",
+            "sha256": "c6ac04eaca83b15cd2493800168953dcb9afb0a0d1686acd3a0f08be4fedd52e"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-121.0.jpg",
+            "sha256": "386776d21c87ebf5939df435428b587c6807beac859534dc1669f81436aebddb"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-123.0.jpg",
+            "sha256": "542219a303e02ebc8b0a8c01f96ccd055cb86988300d22688e891fed840a8e72"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-124.0.jpg",
+            "sha256": "b0dbc0faffc90ca8aa9b6e8d2292ad822d7086e81363a4974802eadc727fb1df"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-144.0.jpg",
+            "sha256": "82cc0391005293bd57f2b8313195117bc2d80669c808cd05d62c94ec27aa26a2"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-146.0.jpg",
+            "sha256": "06ef2c05982bcc976f59637462f4029d191666784c963565d7126d3b9e12a8bc"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-174.0.jpg",
+            "sha256": "012a13323b264d085695d13e10dda2ef8f0ea1c95299d08893a1b86e22d49b6f"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-212.0.jpg",
+            "sha256": "b3836eb3e306e372d609d7f9bab849fabc94f433e0e7832e35b97b36e7cf5597"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-236.0.jpg",
+            "sha256": "3c118d599357ca4dac19708c04048348ed15417d1380740fdbd09a06f26e7f42"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-250.0.jpg",
+            "sha256": "455bae51e08a146fbcd6efb1ae67c39a80786f9c362a4e28234255992dd9b0ef"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-251.0.jpg",
+            "sha256": "62c552817ac5740c062c8f86451b94b9dda5c255037d01e53aa6a6140c22888e"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-252.0.jpg",
+            "sha256": "d83bed29429e888e0f8da6379b7ce3a33e4908099efacbc09e0e63e9e9df5420"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-253.0.jpg",
+            "sha256": "2538a18fe7ca9d6447079153101d1510e1f7511f66bfc26684abb27e3a999b27"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-254.0.jpg",
+            "sha256": "77fcaf685d2b95c28c357429d862a559587f8fe611aea9d712b51fc8db5cb104"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-255.0.jpg",
+            "sha256": "946f3cd62a92af7a834437caf56ac8754c146fa9fd961f9d65523a1940c01527"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-256.0.jpg",
+            "sha256": "c97ee61ec510740dfdeb72630ca6973cafca31092a6f7bb2918950be9c985a36"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-258.0.jpg",
+            "sha256": "5a236d0001a1ced154c32e4b8eadc7dadde4e06679c06a9fd3fc3f58b40801d3"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-260.0.jpg",
+            "sha256": "0e076780b9a5640f3be3a681c13d40bf4b442edf349f13d83c03fb052594e9cb"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-264.0.jpg",
+            "sha256": "44b1fc140a6a158745a6d515c44618624083e8c80af27489bf0145566fb8091d"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-272.0.jpg",
+            "sha256": "2a01a708fdd58a92818111ea79ba987be3241fea3ed880c36498fdae821a7e0e"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-273.0.jpg",
+            "sha256": "162d38e53e4c30f140ea2dd1d89f2f16520034357fc3f8def06ff0014b8d50f1"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-278.0.jpg",
+            "sha256": "61b83c3bca260b208ce81e26ee3d7107f66c1f4808a1a96bdcc2dbec7521e549"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-46.0.jpg",
+            "sha256": "5daed53f565656b85732cd1883aeb3234e1bb614a5abbce19fb2829247f1c1ae"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-47.0.jpg",
+            "sha256": "858b9e7b63f82ead5bc93f701f3c2f38bea89cb46d81503ffb5c689d8a4b8756"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-48.0.jpg",
+            "sha256": "79eb5eb1ec9177887543d825266f967b910a072399510413d83cdf8c17f0f615"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-50.0.jpg",
+            "sha256": "591be97d1891f9a3f3aa3fab4f1953b5b004c271b0e3675c0eae7ea882f31473"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-51.0.jpg",
+            "sha256": "a7f388a7c8adb46f7b921318d2cd2e8f4dba019cb9679dc4b7c90ba0612dc3ed"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-52.0.jpg",
+            "sha256": "607dc0bbd39211a0e43e8a7e6ee9dae6d717f41dde252eeedf8d9f0d9fcd20e4"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-54.0.jpg",
+            "sha256": "85571e1f2a39773ecab13b1805d3108d32ef1c0a6465e0fb69f54816bcf14c5c"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-58.0.jpg",
+            "sha256": "5cec6b6831f3d3c3aa4bfb6e03323fd0a10d77b1721c40e4e25c14a1800a02dd"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-59.0.jpg",
+            "sha256": "50408db0da62ae76ec977988622881a66cec7398316f3b38c8e65b445d6d138e"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-6.0.jpg",
+            "sha256": "55ffb9a920fd593fbfc9656e087a6f9cd560ed9b7fb96b3bbf4bf9acb81f733e"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-60.0.jpg",
+            "sha256": "51b5fa0971160242231b8f490b590fd329bc6cf8955829cca92b49a00e50c151"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-61.0.jpg",
+            "sha256": "cb6af4630ad57b16949142105de7cdd4eeed3cdc336ef3f5dc9005fcab757e92"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-65.0.jpg",
+            "sha256": "46cc1f77af8ea1b36572173191c5bbe435bce262dbb0d1fc9fc7d0f0a21e4aa4"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-68.0.jpg",
+            "sha256": "a3a3761fe1c0ab6cf8a077eeb5e3dbec2188c8eca9585ac2f25e626b479cdc90"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-69.0.jpg",
+            "sha256": "afcfa548206e7417cf4e3604baabfcf72021a515ad6ca042c2689ef725139d49"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-7.0.jpg",
+            "sha256": "72946bc6ec860131254273501fb6d6c1489f354ff19f236c30aeebc2f85bd16d"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-70.0.jpg",
+            "sha256": "a47cfd7d71ab7306e2431f3df1f56b531ae29da8f0c89cd4c9d151f38f1f0048"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-75.0.jpg",
+            "sha256": "3240a58a1f7780082ce06343427f6d6ccb25f8e56793d7a80561c46d79a74bad"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-76.0.jpg",
+            "sha256": "1633e007cc4169cc1fcc520eeb23ee61248ccd7c822b6d9a64c8747bd3b7b322"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-78.0.jpg",
+            "sha256": "ff7c7c22bbfbfbd3f17719f4078354311caf83ed11bd7ba299b758297b797d7d"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-79.0.jpg",
+            "sha256": "a13fe7414d1951ba0d5a1827cbebfa08959ec5d687adaf20dd51b34a8b215bfb"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-8.0.jpg",
+            "sha256": "4e3d733549ae0183078fe5ff47b5095c99c423875744bcde1395da5e4f435522"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-9.0.jpg",
+            "sha256": "b8fc4789fb7933bf22ee61568348d17bb6d4f426f6520378ecd484a708e80708"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/frame-98.0.jpg",
+            "sha256": "30b1e6948f5d380239e4d63773bfa955f57eb591f4efad5101cc5d257b7c1cdd"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/original-view-api.json",
+            "sha256": "3ecbbf68a517b3580610f69411385cea1d4f89dcde131293f0c22c76b615b965"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/review-notes-batch50-original.md",
+            "sha256": "400b9c749a9ff5bf960c6981adcd3f463dfa62c3545dd540fa261172926d66a2"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/review-video.mp4",
+            "sha256": "d2e0b7ede1d679e214c28678cd56f424da8baa579dd3450cbdef696be0458a0c"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/source.json",
+            "sha256": "5c011646d925ede8c28e28038e50c7121238df8ec388536904364cd9c759fb90"
+          },
+          {
+            "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+            "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "前菜海参冻",
+            "sentiment": "unknown",
+            "comment": "小海参发好后做冻，博主描述用凝胶片与盐味调制；未明确表达独立褒贬。",
+            "sourceTimestampSeconds": 52,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-52.0.jpg",
+                "sha256": "607dc0bbd39211a0e43e8a7e6ee9dae6d717f41dde252eeedf8d9f0d9fcd20e4"
+              }
+            ]
+          },
+          {
+            "name": "话梅贝贝南瓜",
+            "sentiment": "recommended",
+            "comment": "话梅煮后香气浓，正式菜名未明确。",
+            "sourceTimestampSeconds": 61,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-61.0.jpg",
+                "sha256": "cb6af4630ad57b16949142105de7cdd4eeed3cdc336ef3f5dc9005fcab757e92"
+              }
+            ]
+          },
+          {
+            "name": "前菜牛肉干",
+            "sentiment": "recommended",
+            "comment": "口感像肉脯，不很干，微麻辣带一点甜，嚼起来不太费劲。",
+            "sourceTimestampSeconds": 70,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-70.0.jpg",
+                "sha256": "a47cfd7d71ab7306e2431f3df1f56b531ae29da8f0c89cd4c9d151f38f1f0048"
+              }
+            ]
+          },
+          {
+            "name": "三文鱼塔塔",
+            "sentiment": "mixed",
+            "comment": "临时替代提前一天订的陈年花雕熟醉虾；三文鱼少量咸辣，配鱼子酱味可，但个人对它兴趣不高、更爱熟醉虾。原醉虾未吃不列实测。",
+            "sourceTimestampSeconds": 79,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-79.0.jpg",
+                "sha256": "a13fe7414d1951ba0d5a1827cbebfa08959ec5d687adaf20dd51b34a8b215bfb"
+              }
+            ]
+          },
+          {
+            "name": "港式滋补养生汤",
+            "sentiment": "recommended",
+            "comment": "服务员称炖六小时，他尝后认为时间够、又扫汤，鸡肉猪骨味足，汤清无油、色如淡茶，明确肯定。",
+            "sourceTimestampSeconds": 98,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-98.0.jpg",
+                "sha256": "30b1e6948f5d380239e4d63773bfa955f57eb591f4efad5101cc5d257b7c1cdd"
+              }
+            ]
+          },
+          {
+            "name": "潮汐一品鲜鱼",
+            "sentiment": "recommended",
+            "comment": "黄鱼新鲜，咸香微辣，蒸制时间掌握好，最大程度留鱼肉软嫩，做得不错。",
+            "sourceTimestampSeconds": 124,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-124.0.jpg",
+                "sha256": "b0dbc0faffc90ca8aa9b6e8d2292ad822d7086e81363a4974802eadc727fb1df"
+              }
+            ]
+          },
+          {
+            "name": "鲍汁鲜鲍鱼",
+            "sentiment": "recommended",
+            "comment": "同行套餐里的活鲍，软烂火候合适、鲍汁复合咸鲜香度够，胶质黏口稍弱，活鲍口感不如干鲍；整体还可以。正式菜单名未明确。",
+            "sourceTimestampSeconds": 144,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-144.0.jpg",
+                "sha256": "82cc0391005293bd57f2b8313195117bc2d80669c808cd05d62c94ec27aa26a2"
+              }
+            ]
+          },
+          {
+            "name": "金汤杂粮烩海参",
+            "sentiment": "mixed",
+            "comment": "海参软糯香滑、原料无腥异味，但内部不入味，影响最后回味，吃着一般。",
+            "sourceTimestampSeconds": 174,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-174.0.jpg",
+                "sha256": "012a13323b264d085695d13e10dda2ef8f0ea1c95299d08893a1b86e22d49b6f"
+              }
+            ]
+          },
+          {
+            "name": "澳洲雪花牛肉",
+            "sentiment": "recommended",
+            "comment": "软滑嫩、无筋、脂肪香明显，酸辣汤味调得轻以免压牛肉香，认为有心意、不错。",
+            "sourceTimestampSeconds": 212,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-212.0.jpg",
+                "sha256": "b3836eb3e306e372d609d7f9bab849fabc94f433e0e7832e35b97b36e7cf5597"
+              }
+            ]
+          },
+          {
+            "name": "黑椒和牛炒饭",
+            "sentiment": "recommended",
+            "comment": "米饭炒得利落，牛肉粒虽小仍有脂肪香，整体还行。",
+            "sourceTimestampSeconds": 236,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-236.0.jpg",
+                "sha256": "3c118d599357ca4dac19708c04048348ed15417d1380740fdbd09a06f26e7f42"
+              }
+            ]
+          },
+          {
+            "name": "和牛蛋挞",
+            "sentiment": "recommended",
+            "comment": "外皮特别酥，和牛没少放、味浓越嚼越香，明确做得不错，比之前别店吃的好。",
+            "sourceTimestampSeconds": 251,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/transcript-small.json",
+                "sha256": "69d9a8073620fce69221a421fc34cb7948a1aa8f53a399cd7dbbd4d3180218c2"
+              },
+              {
+                "path": "evidence/BV1Ys4y1E7XJ/frame-251.0.jpg",
+                "sha256": "62c552817ac5740c062c8f86451b94b9dda5c255037d01e53aa6a6140c22888e"
+              }
+            ]
+          }
+        ],
+        "dishReviewComplete": true
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1n84y1M7o6:original",
+    "name": "天宝兄弟",
+    "branch": "",
+    "province": "湖南省",
+    "city": "长沙市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "湘味夜宵",
+    "price": null,
+    "sentiment": "mixed",
+    "dishes": [
+      "热炒三嫩",
+      "绝味罗小宝",
+      "姜辣油焖蓝龙",
+      "风生水起芥辣虾"
+    ],
+    "pros": [
+      "热炒三嫩到桌仍嫩，虾新鲜",
+      "罗小宝复合咸香辣有特色"
+    ],
+    "cons": [
+      "姜辣油焖蓝龙肉内未入味",
+      "熟虾蘸芥末个人觉得稍怪",
+      "排队时间很长"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1n84y1M7o6",
+        "url": "https://www.bilibili.com/video/BV1n84y1M7o6/",
+        "title": "隋卞一探 |排队400多号？湖南的小龙虾这么好吃？！长沙天宝兄弟！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-04-02T04:00:00.000Z",
+        "summary": "长沙天宝兄弟，三人836元。认为食物确实不错、是吃过很好吃的网红店，但排队两三小时到凌晨让他纠结，结尾明确不作推荐与否的判断。",
+        "sentiment": "mixed",
+        "sourceTimestampSeconds": 31,
+        "evidenceTimestampSeconds": [
+          31,
+          65,
+          100,
+          139
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1n84y1M7o6/audio.m4a",
+            "sha256": "5dcc281dbd5888fe28d7e1c717b9dfefdc14f021e30aca61cf4cd8eb6372d336"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-100.0.jpg",
+            "sha256": "f832931a7a9df65df31f2d524e31ebcad62d4c52dcad3a138ce6ac0170eff385"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-139.0.jpg",
+            "sha256": "a286140c5213855635b8fbe56f8733f44855fbe0a3bec6bdd502313febbb6bff"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-170.0.jpg",
+            "sha256": "d609749afde9224329a328c4d22996e06f898a621ff22ba8cc57a705c06acd64"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-185.0.jpg",
+            "sha256": "d845c3b865ab19733db6e49eb5071c9aefe7f9ff3f363c9015b54615e52d4c5c"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-27.0.jpg",
+            "sha256": "942096354b1d714eff899a37740b94266995c2e09107a4b8e2882f4b78181c4a"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-28.0.jpg",
+            "sha256": "56fabf684fa91284a23ebbfe6e23eaa8d473f215ae35986ad403c3e9d6f7da51"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-29.0.jpg",
+            "sha256": "6eb6b08e6238fef10012d12122f591813ed02f55fe362b823da5bacf7a23b3c7"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-30.0.jpg",
+            "sha256": "fac82c51f67ab6aa1e35d4db91d55d504705704d286a3bd86eb696c007472998"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-31.0.jpg",
+            "sha256": "284ed0f5945a15c29b952d4d30e6c8b96e14622c9658011e6aa4d45a69daacbb"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-63.0.jpg",
+            "sha256": "41c85f6005384cf09521317797a9df0dc1a424f037dbe9a15ff1105d7c7ad293"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-64.0.jpg",
+            "sha256": "b8f32f629effece124b3bada37b069fa330395540a80e057142abc6551cba534"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-65.0.jpg",
+            "sha256": "42218e9e52ba24f9bb0be3c79bdbb1b753bf100d3a7d9fa9cb3a68a6d3136016"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-66.0.jpg",
+            "sha256": "65512b80a5af3d96619664ea976cea1e69c1fc010c987765f3bd793ccb225ddf"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/frame-7.0.jpg",
+            "sha256": "691c1d89bb61b5fcfc8a8771eba9915211b13d0d0d9fa6c19660775ae459e574"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/original-view-api.json",
+            "sha256": "44082b209db8dd532b1eefc9a37e6c0917a957b3e2b8c291d7b9be98387a565a"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/review-notes-batch50-original.md",
+            "sha256": "90151a47f14b0e32520b75723e83f1a4fce0e8c4ec306ee22d35db274f040a93"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/review-video.mp4",
+            "sha256": "2e621f2f022d7695b09fc5ae93b677dd6db39b7f84fff89902b7367d10715629"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/source.json",
+            "sha256": "e02f6871fbfb59b27ba3dd862b613edf6abf1cd5305a663d24a9f29ac4f85add"
+          },
+          {
+            "path": "evidence/BV1n84y1M7o6/transcript-small.json",
+            "sha256": "3a3997c4b69165d3546e238290a2732f1786eac8a4a22144ded536eee4428104"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "热炒三嫩",
+            "sentiment": "recommended",
+            "comment": "68元，猪肝、腰花、黄喉快速热炒，嫩、脆，远处厨房送到桌上仍保持嫩度，认为做成这样不错。",
+            "sourceTimestampSeconds": 31,
+            "evidence": [
+              {
+                "path": "evidence/BV1n84y1M7o6/transcript-small.json",
+                "sha256": "3a3997c4b69165d3546e238290a2732f1786eac8a4a22144ded536eee4428104"
+              },
+              {
+                "path": "evidence/BV1n84y1M7o6/frame-31.0.jpg",
+                "sha256": "284ed0f5945a15c29b952d4d30e6c8b96e14622c9658011e6aa4d45a69daacbb"
+              }
+            ],
+            "price": 68
+          },
+          {
+            "name": "绝味罗小宝",
+            "sentiment": "recommended",
+            "comment": "228元，罗氏虾Q弹鲜嫩、非常新鲜，汁里大量葱姜蒜辣椒、复合咸香辣，疑有咖喱是个人推测；偶尔换这个口味不错。",
+            "sourceTimestampSeconds": 65,
+            "evidence": [
+              {
+                "path": "evidence/BV1n84y1M7o6/transcript-small.json",
+                "sha256": "3a3997c4b69165d3546e238290a2732f1786eac8a4a22144ded536eee4428104"
+              },
+              {
+                "path": "evidence/BV1n84y1M7o6/frame-65.0.jpg",
+                "sha256": "42218e9e52ba24f9bb0be3c79bdbb1b753bf100d3a7d9fa9cb3a68a6d3136016"
+              }
+            ],
+            "price": 228
+          },
+          {
+            "name": "姜辣油焖蓝龙",
+            "sentiment": "mixed",
+            "comment": "228元，新鲜度很好，酱味姜味不错，但背开不深、焖得短，虾肉里几乎没入味；靠新鲜原料支撑。",
+            "sourceTimestampSeconds": 100,
+            "evidence": [
+              {
+                "path": "evidence/BV1n84y1M7o6/transcript-small.json",
+                "sha256": "3a3997c4b69165d3546e238290a2732f1786eac8a4a22144ded536eee4428104"
+              },
+              {
+                "path": "evidence/BV1n84y1M7o6/frame-100.0.jpg",
+                "sha256": "f832931a7a9df65df31f2d524e31ebcad62d4c52dcad3a138ce6ac0170eff385"
+              }
+            ],
+            "price": 228
+          },
+          {
+            "name": "风生水起芥辣虾",
+            "sentiment": "mixed",
+            "comment": "228元，摆盘漂亮，熟虾配日式酱油与青芥辣汁，调味简单；个人觉得熟虾这样蘸略怪，但强调不难吃。",
+            "sourceTimestampSeconds": 139,
+            "evidence": [
+              {
+                "path": "evidence/BV1n84y1M7o6/transcript-small.json",
+                "sha256": "3a3997c4b69165d3546e238290a2732f1786eac8a4a22144ded536eee4428104"
+              },
+              {
+                "path": "evidence/BV1n84y1M7o6/frame-139.0.jpg",
+                "sha256": "a286140c5213855635b8fbe56f8733f44855fbe0a3bec6bdd502313febbb6bff"
+              }
+            ],
+            "price": 228
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 836
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV14V4y1Q7Cy:original",
+    "name": "西塔老太太烤肉",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "东北烤肉",
+    "price": null,
+    "sentiment": "mixed",
+    "dishes": [
+      "老太太特色肥牛",
+      "辣炒牛小肠",
+      "抹茶冷面",
+      "经典原味排骨肉",
+      "厚切牛舌",
+      "秘制猪排"
+    ],
+    "pros": [
+      "原味排骨肉、牛舌软嫩香",
+      "秘制猪排甜咸蒜香比例好，花刀处理细"
+    ],
+    "cons": [
+      "肥牛边筋难嚼，小肠没底味",
+      "冷面过甜、复合味不足"
+    ],
+    "visits": [
+      {
+        "bvid": "BV14V4y1Q7Cy",
+        "url": "https://www.bilibili.com/video/BV14V4y1Q7Cy/",
+        "title": "隋卞一探 |北京十几家店每家都排队？？西塔老太太烤肉,特厨来看看到底水平怎么样？",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-31T03:50:00.000Z",
+        "summary": "北京西塔老太太烤肉，四人772元。麻酱蘸料有东北特色、部分肉好吃，但没发现值得排一小时队的特别之处；小肠和冷面有明确不足。",
+        "sentiment": "mixed",
+        "sourceTimestampSeconds": 38,
+        "evidenceTimestampSeconds": [
+          38,
+          91,
+          121,
+          220,
+          236,
+          267
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV14V4y1Q7Cy/audio.m4a",
+            "sha256": "b79f7435da4d73d137bd04c2ea1a1627e44fae6381747780fdb6fc94ad5745f6"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-121.0.jpg",
+            "sha256": "21be97e494348598ba10a4e5d7451d01dd9b52d4b869a218e16fdf05f5c5dcfe"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-220.0.jpg",
+            "sha256": "00098d7e5868406182be2b60abad3c8df67c2c48491e5f3f5d7369c2e8df7e11"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-236.0.jpg",
+            "sha256": "ef38784eac46bd4655d9613e2974d9fa462d53224c8f8450c3641e4ee4d61714"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-267.0.jpg",
+            "sha256": "d0bc97dd7855200945deb099f890cc0625fe731fc963ebef30940ed9454a2519"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-298.0.jpg",
+            "sha256": "d466b6bd0fafb27868258bf2eca4968ada222de2e4a27ae7b332ed257c148308"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-38.0.jpg",
+            "sha256": "ad73e8b61118ed22ebee92aa66be8909baa177a637d78ee07d8a4dfe52d7bfd6"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-9.0.jpg",
+            "sha256": "483d890af6f6175c7a1778bb1f9c7d4c25ac1e51e48b1274674d51ef75f211a0"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/frame-91.0.jpg",
+            "sha256": "d839fd984d9816950413c092662da33c51c045f7d6e490d73029de3e3c8ae2d6"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/original-view-api.json",
+            "sha256": "09cde5bdfb83ce8b3e89344581fba5ea464175aec3b4fb952dd3da85edcc43d0"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/review-notes-batch50-original.md",
+            "sha256": "8e22015d39d13c765e9d49863f4d9a9b9a08d6773f8caa3ae3d9d049a258c365"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/review-video.mp4",
+            "sha256": "5ff4b2a91b2f5c53d11e619d2170a0f8a2588a5a077ed325237330761247ad99"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/source.json",
+            "sha256": "696b12d5d4a58f8cde470db1a5cdeeff53882f053a0ffeaa5b2eaf1bd2626cba"
+          },
+          {
+            "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+            "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "老太太特色肥牛",
+            "sentiment": "mixed",
+            "comment": "59元，腌过的牛腹肉，甜咸、边缘带筋不太好嚼，属普通进口牛腹肉；喜欢麻酱甜咸可配，本人更爱不蘸或蘸辣椒面。",
+            "sourceTimestampSeconds": 38,
+            "evidence": [
+              {
+                "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+                "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+              },
+              {
+                "path": "evidence/BV14V4y1Q7Cy/frame-38.0.jpg",
+                "sha256": "ad73e8b61118ed22ebee92aa66be8909baa177a637d78ee07d8a4dfe52d7bfd6"
+              }
+            ],
+            "price": 59
+          },
+          {
+            "name": "辣炒牛小肠",
+            "sentiment": "not_recommended",
+            "comment": "58元，实物和菜单图差别大，煮炸后辣子鸡式炒，味只在表面、小肠内没底味，越吃越香的条件没做到。",
+            "sourceTimestampSeconds": 91,
+            "evidence": [
+              {
+                "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+                "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+              },
+              {
+                "path": "evidence/BV14V4y1Q7Cy/frame-91.0.jpg",
+                "sha256": "d839fd984d9816950413c092662da33c51c045f7d6e490d73029de3e3c8ae2d6"
+              }
+            ],
+            "price": 58
+          },
+          {
+            "name": "抹茶冷面",
+            "sentiment": "not_recommended",
+            "comment": "35元，汤太甜，酸咸甜不协调、复合味不足，抹茶也没明显味，个人觉得不好吃。",
+            "sourceTimestampSeconds": 121,
+            "evidence": [
+              {
+                "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+                "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+              },
+              {
+                "path": "evidence/BV14V4y1Q7Cy/frame-121.0.jpg",
+                "sha256": "21be97e494348598ba10a4e5d7451d01dd9b52d4b869a218e16fdf05f5c5dcfe"
+              }
+            ],
+            "price": 35
+          },
+          {
+            "name": "经典原味排骨肉",
+            "sentiment": "recommended",
+            "comment": "79元，肌间脂肪丰富，烤后软嫩，未腌的原味干吃就好吃。",
+            "sourceTimestampSeconds": 220,
+            "evidence": [
+              {
+                "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+                "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+              },
+              {
+                "path": "evidence/BV14V4y1Q7Cy/frame-220.0.jpg",
+                "sha256": "00098d7e5868406182be2b60abad3c8df67c2c48491e5f3f5d7369c2e8df7e11"
+              }
+            ],
+            "price": 79
+          },
+          {
+            "name": "厚切牛舌",
+            "sentiment": "recommended",
+            "comment": "98元四块，香油简单去腥，软嫩鲜无杂味，表面烤香足，觉得不错。",
+            "sourceTimestampSeconds": 236,
+            "evidence": [
+              {
+                "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+                "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+              },
+              {
+                "path": "evidence/BV14V4y1Q7Cy/frame-236.0.jpg",
+                "sha256": "ef38784eac46bd4655d9613e2974d9fa462d53224c8f8450c3641e4ee4d61714"
+              }
+            ],
+            "price": 98
+          },
+          {
+            "name": "秘制猪排",
+            "sentiment": "recommended",
+            "comment": "48元，蒜糖盐腌，甜口不重、甜咸比例合适，吃得舒服好吃；与牛舌都打花刀，入味与成熟处理细。",
+            "sourceTimestampSeconds": 267,
+            "evidence": [
+              {
+                "path": "evidence/BV14V4y1Q7Cy/transcript-small.json",
+                "sha256": "c7670b6bbe891fd69f004259de40ce91c264d9d127704107497195bb3e04f66a"
+              },
+              {
+                "path": "evidence/BV14V4y1Q7Cy/frame-267.0.jpg",
+                "sha256": "d0bc97dd7855200945deb099f890cc0625fe731fc963ebef30940ed9454a2519"
+              }
+            ],
+            "price": 48
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 772
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1k3411P7Xn:original",
+    "name": "肆月河豚",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "河豚特色菜",
+    "sentiment": "mixed",
+    "dishes": [
+      "红烧河豚",
+      "紫苏红烧肉",
+      "文火牛肉",
+      "河豚鱼赛螃蟹",
+      "破土而出",
+      "河豚肉拌饭"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1k3411P7Xn",
+        "url": "https://www.bilibili.com/video/BV1k3411P7Xn/",
+        "title": "河豚在坊间一直被传的神乎其神，今天特厨带你看看到底有没有传说中的那种“鲜味”",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-05-06T03:50:00.000Z",
+        "summary": "店面招牌为肆月河豚。作者认为主打河豚表现一般，其他菜有做得好的，但整体偏商务、价格不低；开头总价数字遮挡，不据六道单价推算结账或当前人均。具体城市与分店未明确。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "红烧河豚",
+            "sentiment": "not_recommended",
+            "comment": "鱼皮未烧够、带腥，鱼肉略柴、汤味不够厚；作者不确定是原料还是提前烧制再加热造成，认为作为招牌应改进，不把其疑问写成已核实流程。",
+            "price": 339,
+            "sourceTimestampSeconds": 15,
+            "evidence": [
+              {
+                "path": "evidence/BV1k3411P7Xn/source.json",
+                "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+                "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+                "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-14.jpg",
+                "sha256": "01fadf8c25cd987e745f54e01aa95e224da6c11ee7b7f30cf646371cdffc6c3f"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-15.jpg",
+                "sha256": "047d290a31c807713a1de87be90bfc2a1d324c86b19982fa0105e419ea05672e"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-16.jpg",
+                "sha256": "dd66ed1fabcd1062e9b46e5bfb0ba58e4b8a14f15865a6567e380efb3337a488"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-19.jpg",
+                "sha256": "2ef972a32bd2c47cdca14e3bbf2cf8518c4bbe58064b86d2e043cd99cf6c4121"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-24.jpg",
+                "sha256": "2c2af4a8b7805291655ab3cdf30f08220e28ae3568d65b457824497c09aa5f5f"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-30.jpg",
+                "sha256": "912bd27960a762aee5b285bdc6302a77860c1a4941a3b1a9c965692a79e798af"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-34.jpg",
+                "sha256": "6a6ed7e9890c069748806730bc225294f50fe1a83594f30270eec7c7728da199"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-37.jpg",
+                "sha256": "a40a8a21f1f2112cd01362f1ff344e4ede2a9cffaa094db1c7aa002141c36e06"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-43.jpg",
+                "sha256": "d30fccf4df966664e65904a7e9fd30473d5b42a1b4dac9e31e49485ed6b4354b"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-50.jpg",
+                "sha256": "0efb3ecb1bcbf10df5c00c2c960ab3a0214eda49c41b7d341780b07536739375"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-53.jpg",
+                "sha256": "b3e5ae8d5bdb56f9e46fd40faaa2fc2f9bb92bccaae691a5b6694fba19f9422d"
+              }
+            ]
+          },
+          {
+            "name": "紫苏红烧肉",
+            "sentiment": "mixed",
+            "comment": "肉烧得绵软、近似东坡肉而颜色更浅，但没吃出紫苏味，内部还可再入味；作者觉得99元还行。",
+            "price": 99,
+            "sourceTimestampSeconds": 54,
+            "evidence": [
+              {
+                "path": "evidence/BV1k3411P7Xn/source.json",
+                "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+                "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+                "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-53.jpg",
+                "sha256": "b3e5ae8d5bdb56f9e46fd40faaa2fc2f9bb92bccaae691a5b6694fba19f9422d"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-54.jpg",
+                "sha256": "f647b952cfa8f3236ac0e1298351276df60e2090ba2796fbd066cee8a376d61b"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-55.jpg",
+                "sha256": "e643272241f38ff74bc00766c661712fc10e3d571a4d0b93f3aabb2bc711ab17"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-58.jpg",
+                "sha256": "16031c42d155afe1ce558fae0b400cb8092fcc60a515e3d2137d1aa5bba143b9"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-65.jpg",
+                "sha256": "d2daa8ea741e8eea504e337642d9a4c568cc3725dbcf233a7e8bbf62530888db"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-70.jpg",
+                "sha256": "3539db69823bc5b1f7ad4451fd0845cd07486b5be1189ddc47e1c2fb786aa5ac"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-76.jpg",
+                "sha256": "7a5b923f3521816c35a8dadf2530f606334294b709092f1dcd2dba3244220dad"
+              }
+            ]
+          },
+          {
+            "name": "文火牛肉",
+            "sentiment": "mixed",
+            "comment": "牛肉品质好、不塞牙不柴、肉量足，咸香微甜，菜本身做得可以；同时明确399元不便宜，不能省略价格方面的保留。",
+            "price": 399,
+            "sourceTimestampSeconds": 78,
+            "evidence": [
+              {
+                "path": "evidence/BV1k3411P7Xn/source.json",
+                "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+                "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+                "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-78.jpg",
+                "sha256": "04a809d2a7f3c0d2f222a675db11cbb8cdf6e4c6e6f16f366ccd8abfb86e2d91"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-79.jpg",
+                "sha256": "b6b6cced6875065b727def1a4a1d02d9141d96819c5e6b931a80c19a8c6c4235"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-85.jpg",
+                "sha256": "792c04bcd7cb15a397aabe4acf5ae5689cab83d33a0cb3b91778e18259b33966"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-89.jpg",
+                "sha256": "40162a5a47f7a72284d3d03599caebe813341fae04a82090c842fa29102578a8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-95.jpg",
+                "sha256": "b34ca85ed3d94ab279d14e9d40a50025819ea8d664a091db6f67dba44fcb62b4"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-101.jpg",
+                "sha256": "79eabb5fbac2c244da75a2f4c884b6f5977d32fb48e601e0772d19dcb01c9b0b"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-105.jpg",
+                "sha256": "564cf03d24c7bf884171ea2eb217f0d3d05becdebe58c59fd7866e385a849ccd"
+              }
+            ]
+          },
+          {
+            "name": "河豚鱼赛螃蟹",
+            "sentiment": "mixed",
+            "comment": "姜醋味有，但作者一口没吃到鱼肉、感觉主要是蛋；若只当普通炒蛋没大毛病，以赛螃蟹之名看则口感与味道都不像蟹肉。",
+            "price": 89,
+            "sourceTimestampSeconds": 106,
+            "evidence": [
+              {
+                "path": "evidence/BV1k3411P7Xn/source.json",
+                "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+                "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+                "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-105.jpg",
+                "sha256": "564cf03d24c7bf884171ea2eb217f0d3d05becdebe58c59fd7866e385a849ccd"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-106.jpg",
+                "sha256": "a700b0a0031fd5b314efede55c9c92b37b2aeef538c8d3d4e93d884dddd477d8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-107.jpg",
+                "sha256": "e78026c7bd0006cbec84723fd3c4c1b1fb71f9767a8a8b23efb6ea2826dabb34"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-108.jpg",
+                "sha256": "22c5146470b166206c898694bd07f5d9e8422aa233262492f5db73f2a7f56c24"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-113.jpg",
+                "sha256": "db5e0ed56c719560176f1ba351183d2a9d5993c348fb0df10d932893b0e6d0f9"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-119.jpg",
+                "sha256": "cfb011a2934edb0305e907735be2ef6792346f8048f4971293901a2052e30852"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-125.jpg",
+                "sha256": "4bb5e163a21ccd1faf1c21c86024df8fc103f4b599b4d0cf860dce3a705c047b"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-129.jpg",
+                "sha256": "ea8f69260eb8d2faf6f3ab337d02b1ca043ef0cd90c67b855582239285093959"
+              }
+            ]
+          },
+          {
+            "name": "破土而出",
+            "sentiment": "mixed",
+            "comment": "造型和名字有趣，羊肚菌内包虾馅炸制、卖相好；味道偏咸且没特别之处，作者觉得形式大于内容。",
+            "price": 129,
+            "sourceTimestampSeconds": 137,
+            "evidence": [
+              {
+                "path": "evidence/BV1k3411P7Xn/source.json",
+                "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+                "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+                "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-136.jpg",
+                "sha256": "a67258c261d344402c4c3c3b9c88b6c62dc08c0599cf7cdce1cc6ba69e169f55"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-137.jpg",
+                "sha256": "e69d92067ad5bcc40d27423515ada3000e166f4714426160f0a309db29b38cbf"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-138.jpg",
+                "sha256": "12a5ce97c11a8b68838899ac7e9f79f11120613f3fd18ea114bd7db16f1e4aa3"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-142.jpg",
+                "sha256": "9867a6a94d67c6f03ccdbe36c7648bb336088cb975f859eae09a28535ca619b2"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-153.jpg",
+                "sha256": "fcfae4123fdb2811d1b98a4adaf7392f26f9881e6e66800027ca7e1111afafe8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-158.jpg",
+                "sha256": "5750ba22f559991f02200df6667cf1d45869b02e956c7b34d204425da3fb7114"
+              }
+            ]
+          },
+          {
+            "name": "河豚肉拌饭",
+            "sentiment": "mixed",
+            "comment": "米饭品质不错、有弹性，剁椒汁像湘菜但没那么辣；作者认为只放点河豚对味道影响不大，没有单凭河豚名字称其鲜味突出。",
+            "price": 89,
+            "sourceTimestampSeconds": 164,
+            "evidence": [
+              {
+                "path": "evidence/BV1k3411P7Xn/source.json",
+                "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+                "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+                "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-164.jpg",
+                "sha256": "a9012504634d130ba15bb4d911f686fdd1e4e3b5830fa5e6016f1ba4dfb8d6af"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-165.jpg",
+                "sha256": "9bb65e0957d2a1ed78b0c3ac5c01c9d8c8a86b86dc421a3b3678a1382a0cc179"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-166.jpg",
+                "sha256": "378df9a0c1555b15e520558b9263e24466e02e438ac47bf44bebeed0f63c7bd9"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-175.jpg",
+                "sha256": "a4e7f4d7f1f8433279fed11c7eec23848a08285f5fda31a93287e275a7bb47f4"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-180.jpg",
+                "sha256": "15088645daf16c449318cfa4fe95fa5f36d443242458a48109ff873b412eebab"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-185.jpg",
+                "sha256": "99c071d74ca083e498edee08ae9d67386d8d30adf898063ebc98a529fdf7d1cc"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-189.jpg",
+                "sha256": "47bdb904b4006bdee1a4c6d4c6136402585ee6bb1bbec02b0c03634ce2114b60"
+              },
+              {
+                "path": "evidence/BV1k3411P7Xn/root51-194.jpg",
+                "sha256": "98ee43e629f1f02412dd4f9f9e1deb9088e3cb7baa06099336f221dc442fdf5b"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1k3411P7Xn/source.json",
+            "sha256": "493552c93be9a75f4243d265e97dd8f6fddc7e7c3dbe71dafd30f16322a657f8"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/original-view-api.json",
+            "sha256": "0d033db369a7ee672927647f72574d3d76a6acffd3cb7d678391f8953e781804"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/transcript-small.json",
+            "sha256": "366f6aeec4866e315445a0e7ac0dee5d6f1d03533ed6e474b57c96cffbd265cb"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-4.jpg",
+            "sha256": "397c14d592a6920e3f3464d1777a51cdc9a177a5944d7ea57b4ec5b7844ddeb4"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-5.jpg",
+            "sha256": "f7c56816f19567b9fbea3118060aa01ead056c71851f25174d57d21d7cd15377"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-6.jpg",
+            "sha256": "f16e31c4c7cd5c6ef7fd2d2038dbc73b7dc74feded2f98b88c04984c3fc79242"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-8.jpg",
+            "sha256": "fd5c54b9452bc0b647e05ffed4f460e2967a86f8188a646a2b49ac01a149608a"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-15.jpg",
+            "sha256": "047d290a31c807713a1de87be90bfc2a1d324c86b19982fa0105e419ea05672e"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-54.jpg",
+            "sha256": "f647b952cfa8f3236ac0e1298351276df60e2090ba2796fbd066cee8a376d61b"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-78.jpg",
+            "sha256": "04a809d2a7f3c0d2f222a675db11cbb8cdf6e4c6e6f16f366ccd8abfb86e2d91"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-106.jpg",
+            "sha256": "a700b0a0031fd5b314efede55c9c92b37b2aeef538c8d3d4e93d884dddd477d8"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-137.jpg",
+            "sha256": "e69d92067ad5bcc40d27423515ada3000e166f4714426160f0a309db29b38cbf"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-164.jpg",
+            "sha256": "a9012504634d130ba15bb4d911f686fdd1e4e3b5830fa5e6016f1ba4dfb8d6af"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-189.jpg",
+            "sha256": "47bdb904b4006bdee1a4c6d4c6136402585ee6bb1bbec02b0c03634ce2114b60"
+          },
+          {
+            "path": "evidence/BV1k3411P7Xn/root51-194.jpg",
+            "sha256": "98ee43e629f1f02412dd4f9f9e1deb9088e3cb7baa06099336f221dc442fdf5b"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV17541127qV:original",
+    "name": "黑天鹅法餐厅",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "法餐",
+    "sentiment": "not_recommended",
+    "dishes": [
+      "帝王蟹凉菜（原片食材描述）",
+      "鸭肉鸭肝冷盘（原片食材描述）",
+      "龙虾汤（原片食材描述）",
+      "日本扇贝配芦笋（原片食材描述）",
+      "鸭肝配蜗牛（原片食材描述）",
+      "烤鸽胸和油封腿",
+      "套餐甜品组合（5个，名称未明确）"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV17541127qV",
+        "url": "https://www.bilibili.com/video/BV17541127qV/",
+        "title": "黑天鹅法餐，吃过后根本不敢回头看，会特别伤感",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-05-04T03:50:00.000Z",
+        "summary": "三人法餐测评，开头总价中间数字被遮挡，只能确认另有15%服务费，不补全账单。环境与服务获肯定，但作者对菜品整体失望，推荐部分食材表现、甜品尚可，并非每道都差。菜名没有完整菜单字卡时用片中食材描述，不编造法文全称或套餐单价；具体分店未明确。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "帝王蟹凉菜（原片食材描述）",
+            "sentiment": "recommended",
+            "comment": "帝王蟹肉拆碎，上方有泡沫，酸味很淡，作者认为是不错的一道西式小凉菜；原片未给完整菜名及单价。",
+            "sourceTimestampSeconds": 26,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-17.jpg",
+                "sha256": "6419bd799476eb8ed4ee05becba46912fceb4648d72ea3c38bc0d0b1a6de4d5b"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-18.jpg",
+                "sha256": "8022b2f8265d208afea68035e5dea2783b5275e997370cd7b73816597437ea0b"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-22.jpg",
+                "sha256": "906d7d51947cd3b1c7caedaf8dc25dbfbe4b09d52d4ea94f6a85b081734062d6"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-27.jpg",
+                "sha256": "fcbe919b2639db9842d9aa51dc25a91e5e641c62ea97a4c3c59db15d1bc00b84"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-32.jpg",
+                "sha256": "4dcad1ff2b04e963151ff7a2861afdd84969c61906f6bccc0499e79df628c14f"
+              }
+            ]
+          },
+          {
+            "name": "鸭肉鸭肝冷盘（原片食材描述）",
+            "sentiment": "not_recommended",
+            "comment": "鸭肉与鸭肝制成，咸香味柔和但太腻，作者还吃到一小块骨头，认为这类菜不应该有骨渣，明确不好吃。",
+            "sourceTimestampSeconds": 35,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-35.jpg",
+                "sha256": "6bb4a432a6df617f322f06e674deaaeb9ff79e30dfd64ce109581ef1f0067864"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-36.jpg",
+                "sha256": "c8ac9bdee60c86def5d5fa38026ffc85c4bc0093e6d0225a0aca6b8f3da211c0"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-37.jpg",
+                "sha256": "a5e7b36ea67f521becbfb6f33ce52ff4ed7f115595f5ebf433b6a5b6c57bd6da"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-38.jpg",
+                "sha256": "c156f3469ce92edc5f0675c69918a4637958880690f0589971c0ad0bfa709a25"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-41.jpg",
+                "sha256": "39d2c71e53fd3eec6943d9a0f3b0be94c5ff76f9cb44facaec076f649804dfec"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-45.jpg",
+                "sha256": "276c29c91cc20ee81553c94ffed9e495315685b6c9e731d5a87f909ffea18c66"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-49.jpg",
+                "sha256": "c27752bb6a5814a1cdedde8a3bbfc0ffb62e36a5c5805c0dd2f9211cbd328c0f"
+              }
+            ]
+          },
+          {
+            "name": "龙虾汤（原片食材描述）",
+            "sentiment": "not_recommended",
+            "comment": "龙虾肉新鲜有弹性，但汁味苦、香菜味重，盖掉龙虾的鲜味，作者认为整道不好吃；原片字幕说鲜味不够，不误写为仅缺盐。",
+            "sourceTimestampSeconds": 53,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-52.jpg",
+                "sha256": "9c9efe8a98aaf884ad427a589701e1a8427ecd1185f89ec121d96403f4401853"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-53.jpg",
+                "sha256": "f4ec67ac8e2a9ccecb43595ebab74d7ad7f220cc6a15050e2bc596ebb103e96f"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-54.jpg",
+                "sha256": "d68d87c79701a1d7fceddf9d6a67a11981624caf1f2d8521b5b20409f9ac0fc7"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-58.jpg",
+                "sha256": "9e7e7fc3479495d3fc807fb991f57375c2da5e8ae82bff83be48332724917171"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-62.jpg",
+                "sha256": "329283a79fca8108c1ee336436b2da02e100e5dfafd8535b8240b4ef7d4dcf4b"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-64.jpg",
+                "sha256": "909d4d6ffb19697c1e3a794ab50a737c099fe8d0559d537445f123e892c27c57"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-68.jpg",
+                "sha256": "cdf8f4d4bf4f2d9a0d26dbc08c63efabda1f2a7570c364ae487de508be601bb7"
+              }
+            ]
+          },
+          {
+            "name": "日本扇贝配芦笋（原片食材描述）",
+            "sentiment": "recommended",
+            "comment": "扇贝嫩、鲜香、无杂味，炙过表面有焦色，芦笋也煮透，作者认为整道挺好；旁边酱汁仍觉得苦，单独保留不足。",
+            "sourceTimestampSeconds": 69,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-69.jpg",
+                "sha256": "7657f76bc321339b95e842fb1f7f77625657c12a5fe40e52a0d6b1db67004364"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-70.jpg",
+                "sha256": "f8f3cc5a95d1843a70a183d49de3ffb2d621f244480566eace27fc6a2e7b9ea2"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-72.jpg",
+                "sha256": "cb32d4f6d20fb0ef2ba9f62455214bc7e1eb0db2df65b85f0997fc8ee6f23ac5"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-75.jpg",
+                "sha256": "98f98ec1f4051fdc17f178dcaa3bff990ff33c29a9a2fdb4646e5683998ac971"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-79.jpg",
+                "sha256": "17dbaf5d25fc74071bba2fb185c7b3ee6056cad39eed0a419f06cd25a2819d40"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-81.jpg",
+                "sha256": "10305a1ae0bbfc26f238ccbd319ae638d9f3f064a38fcfe72f4e9756200fe5c6"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-85.jpg",
+                "sha256": "c9d273d51a345e2e0bd732ebe2c3a2ff9ffad8bdc1b1cf3d8385bcc6d621bf6b"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-87.jpg",
+                "sha256": "5293fc3430082766093e23754686f144b2378e16e0394baa00d56d4c67aa44e3"
+              }
+            ]
+          },
+          {
+            "name": "鸭肝配蜗牛（原片食材描述）",
+            "sentiment": "mixed",
+            "comment": "鸭肝选料、煎制不错，入口极嫩；蜗牛则被作者认为像罐头取出加热，接受不了这个价位下的口感。罐头判断属于其品尝感受，不当作已证实采购记录，也不把“一千块钱”说法填成这道售价。",
+            "sourceTimestampSeconds": 90,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-89.jpg",
+                "sha256": "6723da84dca55a5b717eaab17f15bdfe24930da22a7a98a8baadfb195fbdb9dd"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-90.jpg",
+                "sha256": "57b9d36d5db0d87ff21798b2ea4fc0e1efcd1b464f8090312c29676363f8b3d2"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-91.jpg",
+                "sha256": "5d8e5203dbd43b4f22dda4880afefa78cef4c7b8e1f873071084289372b93d0e"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-93.jpg",
+                "sha256": "49add1868adc321e69865f55348eeaaaf02741356d1ce6639dc5eb463587e539"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-96.jpg",
+                "sha256": "a193163a5f6a5b2a9bffd131d3695048e0d42747247f7c06b12790bbd3f7fef3"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-97.jpg",
+                "sha256": "2a0d4fdb33b0195036724374a0b2bf627cedf14b246ea87b64a103f51c750875"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-98.jpg",
+                "sha256": "223daaba09cde51f077c24b7ea702e76074c02baef5a1f6f691d4a051af7cd5f"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-101.jpg",
+                "sha256": "f25c337126662264abc5bb8d31da08f0e777a03bb0a84bf746c169e36c8ccb4d"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-103.jpg",
+                "sha256": "ad552fefcb4aac5d985cad771af89749374c9ef0e95567eccda51778887e60b5"
+              }
+            ]
+          },
+          {
+            "name": "烤鸽胸和油封腿",
+            "sentiment": "not_recommended",
+            "comment": "鸽胸内部红、作者觉得带血腥且无底味，明确难吃；油封腿味道较可取、像简单腊肉，但肉质不讲究汁水。整盘评价中同时保留对两部分的区别，不将其混为全好或全坏。",
+            "sourceTimestampSeconds": 108,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-106.jpg",
+                "sha256": "dd7a6b7c6d2ca5de50deaf1644a1bb1fbc09c600ecf91aada7bcb3b8bca07396"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-107.jpg",
+                "sha256": "82eead25d995e085ac31e70d5b8f59a355a3dd7ce0880e1ececd595f9e36737f"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-108.jpg",
+                "sha256": "192526f198b85681124f872ebf80f54d120433048b8d00c1a05066337038ae74"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-109.jpg",
+                "sha256": "e6f8d820be3f1bf842c534c8aad4eeaaaefb8784115426f880b46e6d4c94d922"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-120.jpg",
+                "sha256": "e1f27a3177d29feb72586f51339f90b7df4a3b4c16efedd8c7cba92f19e48eba"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-124.jpg",
+                "sha256": "a8276e15c63fa67e298e3ddf3f19ab2cf7e928e46d55d717abfcbb73176e2849"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-127.jpg",
+                "sha256": "622fe5c2b4751a6357bcc8700b2c281100850825bb65c4303f84a7c9f7ad0159"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-130.jpg",
+                "sha256": "d908d7b96c8c35378d325282139336e459ed7143cc2fa2c4904b628502083ebe"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-133.jpg",
+                "sha256": "97862c24b868a65cf7eae9f4650d1ea14c7025552cbefda172b69e044454df81"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-136.jpg",
+                "sha256": "082d0096ea00dd75d330de3eeb2c89600692b5c562c6dbbd5652edb93e29350b"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-140.jpg",
+                "sha256": "32a39fe77660ce361841465f19406101a647814e88ad0ffbedf773f3ea4cb6b9"
+              }
+            ]
+          },
+          {
+            "name": "套餐甜品组合（5个，名称未明确）",
+            "sentiment": "recommended",
+            "comment": "套餐最后配了5个甜品，作者说都还可以；没有逐一给出品名，不根据画面猜造五个菜名或拆分未知单价。",
+            "sourceTimestampSeconds": 148,
+            "evidence": [
+              {
+                "path": "evidence/BV17541127qV/source.json",
+                "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+              },
+              {
+                "path": "evidence/BV17541127qV/original-view-api.json",
+                "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+              },
+              {
+                "path": "evidence/BV17541127qV/transcript-small.json",
+                "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-144.jpg",
+                "sha256": "64234755bad6d37d236c2314981c2e8e91bb9c275ffdb6438c05cb4709f10cef"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-147.jpg",
+                "sha256": "d52526e17598e4e3369c70cff21a2b6be3f25f93c2634dfe2294c013f23c111a"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-148.jpg",
+                "sha256": "951e34c5c45748ff423d58348f34135f425790b5596fff27e3fbc3644d6b85af"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-149.jpg",
+                "sha256": "7f52bf3e051f1ea6fc4869a0325b8a7d409269613a05dde30b9a57513c82c606"
+              },
+              {
+                "path": "evidence/BV17541127qV/root51-151.jpg",
+                "sha256": "7450ebf3b3ebda3f6355820ab5e73c92af012d67a0dd36314a4b111a0797f083"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV17541127qV/source.json",
+            "sha256": "15724d845902165aca51d7412354af6bbddf4e6394198d2f6a856be082da1f8f"
+          },
+          {
+            "path": "evidence/BV17541127qV/original-view-api.json",
+            "sha256": "5bfe0d881ddb87456aab2caa8d6d3ba0f601d689a4eddef80305cedfd9b8eab8"
+          },
+          {
+            "path": "evidence/BV17541127qV/transcript-small.json",
+            "sha256": "6be95e6cb35ae5ea0d2ce211f92a1da1fa748b3af6f42518c04d546b45d85343"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-5.jpg",
+            "sha256": "3f432b2dd726779367f99e9ecdf56439c711cfae58f0e61c8b33c4ee82de0326"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-8.jpg",
+            "sha256": "bb1dfe9778613b4d20802c074b0f020488854f87930fdc1094b629c6eb6d9311"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-9.jpg",
+            "sha256": "c464e225a6eaebcaab875b19b4643a75755b2db24dd747daa897daa4aa264586"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-10.jpg",
+            "sha256": "1cbb70de9131d66a9886d8b8549984019b599a0a255239846b80ac211a3906a8"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-11.jpg",
+            "sha256": "47972936f7b60a8ee6885a1e13688d58cfec95ed935d88a158f3b73dab289df5"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-12.jpg",
+            "sha256": "7a2fc0b184534d005f4b4f26ef21c5765e0476b7481bed4c693ccdbcc65e8294"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-16.jpg",
+            "sha256": "743e094ece802e8581bb7759eecf70b384d028cffbace8afe7051315c8229588"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-27.jpg",
+            "sha256": "fcbe919b2639db9842d9aa51dc25a91e5e641c62ea97a4c3c59db15d1bc00b84"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-35.jpg",
+            "sha256": "6bb4a432a6df617f322f06e674deaaeb9ff79e30dfd64ce109581ef1f0067864"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-53.jpg",
+            "sha256": "f4ec67ac8e2a9ccecb43595ebab74d7ad7f220cc6a15050e2bc596ebb103e96f"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-69.jpg",
+            "sha256": "7657f76bc321339b95e842fb1f7f77625657c12a5fe40e52a0d6b1db67004364"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-90.jpg",
+            "sha256": "57b9d36d5db0d87ff21798b2ea4fc0e1efcd1b464f8090312c29676363f8b3d2"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-108.jpg",
+            "sha256": "192526f198b85681124f872ebf80f54d120433048b8d00c1a05066337038ae74"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-148.jpg",
+            "sha256": "951e34c5c45748ff423d58348f34135f425790b5596fff27e3fbc3644d6b85af"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-155.jpg",
+            "sha256": "fc97d94429ce00efcd96e9f847449a075171a4d54a73a97f11861536bc74f19d"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-160.jpg",
+            "sha256": "6ebb08abddaa91ce84070229cbe5f3fa8ea7675ebf249e7e85563f8fbdfd262b"
+          },
+          {
+            "path": "evidence/BV17541127qV/root51-164.jpg",
+            "sha256": "ccb9a9fc27f49535b45ba86ecae5d199306ec530e680ea946606d4e6b1adc609"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1nA4y1Q7bc:original",
+    "name": "萃华楼",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "鲁菜",
+    "sentiment": "recommended",
+    "dishes": [
+      "干烧大黄鱼",
+      "炸烹大虾",
+      "酱爆桃仁鸡",
+      "芝士南煎丸子",
+      "京葱烧红蘑"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1nA4y1Q7bc",
+        "url": "https://www.bilibili.com/video/BV1nA4y1Q7bc/",
+        "title": "特厨偷偷去八大楼之一的萃华楼暗探！一道菜竟然吃出了人生新体验？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-05-02T03:55:10.000Z",
+        "summary": "作者让同伴先点菜后进店暗探，整体认为老字号仍在创新，装修和多数菜品不错，只是干烧黄鱼仍可更好。视频没有明确结账总价，未将单价相加冒充账单；未试吃的葱烧海参只是聊天提及，不加入本店实评菜。具体分店未明确。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "干烧大黄鱼",
+            "sentiment": "mixed",
+            "comment": "鱼肉洁白、新鲜，干烧做法典型；但糖盐比例不够好，收汁后偏咸，里面还白、入味不足，作者认为中规中矩。",
+            "price": 398,
+            "sourceTimestampSeconds": 30,
+            "evidence": [
+              {
+                "path": "evidence/BV1nA4y1Q7bc/source.json",
+                "sha256": "516e32bed4e725b69ab011a7b7c01fa106f81aeb9f2dfa43cd48d3e8e1950ade"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/original-view-api.json",
+                "sha256": "9a4defe7f2fc17995da0acd1baad447984238b420c53adf8508b4d2b261fbd97"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/transcript-small.json",
+                "sha256": "84063f1bf2599d111110afe8b613cd66a0f95578e5178fb26c8a300edcdd2bbc"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-12.jpg",
+                "sha256": "bee9f59c296db5ccac88a1aa02dd00d22c54dcc6a390abaa3d4eb6dfc2c0c2c7"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-14.jpg",
+                "sha256": "caba7c9b425a2ee4ede762ebac9d8a9673aed4a630cac36fad9529b589fa6fef"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-15.jpg",
+                "sha256": "b54d153ba5915ebcfe173490e9299fa26031b01fcc3ff9cf629cf7d090eb9d7e"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-16.jpg",
+                "sha256": "642dc6b3f180eda0c8551768b3311cad74330ca3eb5539f795295d8c606a3b48"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-25.jpg",
+                "sha256": "f326b24574643bd86d206ffe9b1a2fb3e9d097b12a2522460da5bffd36311099"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-26.jpg",
+                "sha256": "6f4598af59153ef4b67c113d0fd447ad1a394c368daa047f3731c0d2110fe0a8"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-27.jpg",
+                "sha256": "383ac31fc352eba33d446e40cc49dad2d3e39d3f4a2fdaa4a9c4f8b55ec69d5e"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-28.jpg",
+                "sha256": "2ebfcc55b6b1ed1da4297d1788384ede1860ac4f2a7890f7ce15c81666689164"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-30.jpg",
+                "sha256": "2cb00147bf0a27bf77665f21ddf7606d32009a91683cf6803c6b368c5ecfaa2c"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-35.jpg",
+                "sha256": "03ec844240746af750bd5bc14377b80b16f8f2ab26dc0407df5bbcf4db2c84c1"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-37.jpg",
+                "sha256": "27bd34e1aff26468020b2caadc8e01aa5ecf5d2d9ba7770ba6248d931d690461"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-44.jpg",
+                "sha256": "b65ce6c37299c1ebac671e9b2e515d6edbdc61f5b5650feeb6f1155c23a691c3"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-49.jpg",
+                "sha256": "3f7f01d6a3c672226512d052f2025e9bedd23dc54097a520ec0fac8e47350ea5"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-52.jpg",
+                "sha256": "baf24112fe0b212b9576a58665992052eb8b7df88d4d7d4b5e1a40f4d77068f9"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-56.jpg",
+                "sha256": "8a22268d54ca856725d5de5111519ef4d2742c02b72dc1c09bbcc16462bf8465"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-59.jpg",
+                "sha256": "6e43f813b305074685f627c114d1136a8f4695151c313e14aca671592760a04f"
+              }
+            ]
+          },
+          {
+            "name": "炸烹大虾",
+            "sentiment": "recommended",
+            "comment": "虾足够新鲜，外皮酥脆，作者肯定其火候与原料，解释这类抓炒式做法只要虾新鲜就不容易难吃。菜名以原片字卡“炸烹大虾”为准。",
+            "price": 218,
+            "sourceTimestampSeconds": 62,
+            "evidence": [
+              {
+                "path": "evidence/BV1nA4y1Q7bc/source.json",
+                "sha256": "516e32bed4e725b69ab011a7b7c01fa106f81aeb9f2dfa43cd48d3e8e1950ade"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/original-view-api.json",
+                "sha256": "9a4defe7f2fc17995da0acd1baad447984238b420c53adf8508b4d2b261fbd97"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/transcript-small.json",
+                "sha256": "84063f1bf2599d111110afe8b613cd66a0f95578e5178fb26c8a300edcdd2bbc"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-61.jpg",
+                "sha256": "103b819e81a708472125d652ccc44125570de376486d4dc60c3750b809b2ad35"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-62.jpg",
+                "sha256": "48c6340c133071fae0534291bfc65bd3fa13b16a50607b42aab603719d303975"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-63.jpg",
+                "sha256": "3e317ae1e81b830bbf149637d38a90fc1ee46f5f9d7ddf45009ec587fb956900"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-66.jpg",
+                "sha256": "0158bf57845bf52d5bfef8fa3966f9dc4fe03a8e3a6047809019d5e5ab2e88be"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-70.jpg",
+                "sha256": "1d86f8af1b926da48c5497ddd7e6de9d49b68d08c0a16faee8746b462e09a553"
+              }
+            ]
+          },
+          {
+            "name": "酱爆桃仁鸡",
+            "sentiment": "recommended",
+            "comment": "鸡肉无腥、咸鲜刚好，酱的挂糊与份量控制合适，核桃炸得像碧根果一样香；盘子也是热的，作者明确觉得比此前一家好。",
+            "price": 68,
+            "sourceTimestampSeconds": 74,
+            "evidence": [
+              {
+                "path": "evidence/BV1nA4y1Q7bc/source.json",
+                "sha256": "516e32bed4e725b69ab011a7b7c01fa106f81aeb9f2dfa43cd48d3e8e1950ade"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/original-view-api.json",
+                "sha256": "9a4defe7f2fc17995da0acd1baad447984238b420c53adf8508b4d2b261fbd97"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/transcript-small.json",
+                "sha256": "84063f1bf2599d111110afe8b613cd66a0f95578e5178fb26c8a300edcdd2bbc"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-74.jpg",
+                "sha256": "ae7425f196fbabed2442bcecf69f60e9b71d1ed2071c3264ad4f27215df882a5"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-75.jpg",
+                "sha256": "09127968a8e0450fb58afcd6f9f0edca740bc0faba81e4ef193f9a97339d06b3"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-76.jpg",
+                "sha256": "55bcbe98d42ac2c936ff39a974756b55c7770cd47fb7dcc80ac7822019ac10f4"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-80.jpg",
+                "sha256": "ee1ee6748780e5b345ef3aa8f6a6ba4aa2c2d3d0ad4e3d6a97e522a08e3eba14"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-85.jpg",
+                "sha256": "ed6bdee5fd86a5ab3a806b809692280aadb65a78054066fdaf2946f79338438b"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-89.jpg",
+                "sha256": "9c04328ad0d8300dd492f2fd54f9804649284e89f7012547fd3a1b583d004676"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-95.jpg",
+                "sha256": "220d5676a09df69953584ade6e4b750c4e5900bd1ac161710d62b65cc746bfe5"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-99.jpg",
+                "sha256": "7fc3736222ef34805a492000530332031da074a2f58306e50a90d7309237a937"
+              }
+            ]
+          },
+          {
+            "name": "芝士南煎丸子",
+            "sentiment": "mixed",
+            "comment": "丸子本身咸香软嫩、火候合适；加芝士后盖掉肉香，味道不算难吃但有点怪，作者与同伴联想到汉堡肉饼，属于对创新的保留评价。",
+            "price": 78,
+            "sourceTimestampSeconds": 104,
+            "evidence": [
+              {
+                "path": "evidence/BV1nA4y1Q7bc/source.json",
+                "sha256": "516e32bed4e725b69ab011a7b7c01fa106f81aeb9f2dfa43cd48d3e8e1950ade"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/original-view-api.json",
+                "sha256": "9a4defe7f2fc17995da0acd1baad447984238b420c53adf8508b4d2b261fbd97"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/transcript-small.json",
+                "sha256": "84063f1bf2599d111110afe8b613cd66a0f95578e5178fb26c8a300edcdd2bbc"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-103.jpg",
+                "sha256": "756b36c69a57419725c611b6d1ff8160e3f312b5e53436706b30dc4b5c30a228"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-104.jpg",
+                "sha256": "b02785311e0379c414b4025f101bad8c1d0825fd98acfda2a0703934b1b8f93e"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-105.jpg",
+                "sha256": "0c04057e0beab3b805b77b0e806183dfadc90d7c567ed2ddf8711684d358a0aa"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-106.jpg",
+                "sha256": "702a6be445e9002f39c9c56d6a6084e52dc73a47547963bdbdf1e280f5528791"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-112.jpg",
+                "sha256": "534d345c2b341e25612ee86777af3462a61218de0c19a228b34c260ccdabd055"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-118.jpg",
+                "sha256": "a9a4086be3e1bbd5d065225f1b53d3acb7b822b971e4477746d267e6dac61bf5"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-124.jpg",
+                "sha256": "0cc67adca9f5612ca18ac19f82f70d42ee5aea17a6d9e300d5c832b6c238dce4"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-134.jpg",
+                "sha256": "af45180a66c96f054fc1b12c520029ce606e4b991ffade42463b48f58b7408d0"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-140.jpg",
+                "sha256": "5bc945f9e693d2e9262617bb2f32eb8a0123f2b285321bd034ebb38fd57fd680"
+              }
+            ]
+          },
+          {
+            "name": "京葱烧红蘑",
+            "sentiment": "recommended",
+            "comment": "小甜咸的葱烧口，葱香浓却没有盖住蘑菇本身的鲜香，作者认为做得特别好，是明确肯定的素菜。",
+            "price": 88,
+            "sourceTimestampSeconds": 149,
+            "evidence": [
+              {
+                "path": "evidence/BV1nA4y1Q7bc/source.json",
+                "sha256": "516e32bed4e725b69ab011a7b7c01fa106f81aeb9f2dfa43cd48d3e8e1950ade"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/original-view-api.json",
+                "sha256": "9a4defe7f2fc17995da0acd1baad447984238b420c53adf8508b4d2b261fbd97"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/transcript-small.json",
+                "sha256": "84063f1bf2599d111110afe8b613cd66a0f95578e5178fb26c8a300edcdd2bbc"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-149.jpg",
+                "sha256": "88cf39ac2533b7f8300ee0d18ffce76a95cbc917a1b873783ce4ada7fee14c88"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-150.jpg",
+                "sha256": "926d75cce98d25923a54b5195516a80a6ef376af82f1df7facd0d02072990635"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-151.jpg",
+                "sha256": "04bc9fd3f446d818fd9305ace6ed5cd43e033eaa6b6c49142a2ed1debaaf830a"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-152.jpg",
+                "sha256": "29570f309b520203ac2ca8017fd28a11c5be7dd007201e80cf2bf4f119134f43"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-156.jpg",
+                "sha256": "93dab056667e93f6b554fe8001242d2e15a4be8181d96aae7e813572e7865eb7"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-160.jpg",
+                "sha256": "59258f1e5aaa62d2f1515a5349906db296fd4d296e5ca3843fa30c34a2e40195"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-165.jpg",
+                "sha256": "e78d4d008a32765408739de6801fbc6ec6acf8ec80aa571cbab36a451ad0943d"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-169.jpg",
+                "sha256": "4e2bd50d26a6b0ebcecaf04d68c45e12ee2e147be1ae41a97ef06d3f23de8615"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-172.jpg",
+                "sha256": "e0ffbc1e880f4b7d0f114b103cc50a5186d84e65fdf992dd7523eff11b12f8e3"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-178.jpg",
+                "sha256": "477d3f277c3e3c422991611db5fe46f3774d9896dd3b2de3b0d42ae6cbed3004"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-181.jpg",
+                "sha256": "bc49135767127683ae6c2629eb954f4bff59eb7827df439ab16d13256ff7e793"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-184.jpg",
+                "sha256": "730d1bdbad5df22a323733b492c6535c381d3f91bd75e5dfa4a1b660baa5a66a"
+              },
+              {
+                "path": "evidence/BV1nA4y1Q7bc/root51-187.jpg",
+                "sha256": "c42f3fe47b965ad28e174a892121abd9a2678c7d2cc7c940fc968d0b93efb247"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1nA4y1Q7bc/source.json",
+            "sha256": "516e32bed4e725b69ab011a7b7c01fa106f81aeb9f2dfa43cd48d3e8e1950ade"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/original-view-api.json",
+            "sha256": "9a4defe7f2fc17995da0acd1baad447984238b420c53adf8508b4d2b261fbd97"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/transcript-small.json",
+            "sha256": "84063f1bf2599d111110afe8b613cd66a0f95578e5178fb26c8a300edcdd2bbc"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-3.jpg",
+            "sha256": "d53cb0027fcf236da38edfc85b2db168524a1bb046955cd2e8da09d4f4537a82"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-4.jpg",
+            "sha256": "e6167f5fdcaac0a393fa7ec62f9ac913fecd1c8768d7e211e7ce5c9bb9837748"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-5.jpg",
+            "sha256": "2dd23a84691bcdd794b44698650378b0a5c17a55bda5297ba87b96c99fc80e1c"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-7.jpg",
+            "sha256": "8cacdb4342f3565967c072837cc7c0996db462d6f14c5a600dd40676a1e9a08a"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-14.jpg",
+            "sha256": "caba7c9b425a2ee4ede762ebac9d8a9673aed4a630cac36fad9529b589fa6fef"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-30.jpg",
+            "sha256": "2cb00147bf0a27bf77665f21ddf7606d32009a91683cf6803c6b368c5ecfaa2c"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-62.jpg",
+            "sha256": "48c6340c133071fae0534291bfc65bd3fa13b16a50607b42aab603719d303975"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-74.jpg",
+            "sha256": "ae7425f196fbabed2442bcecf69f60e9b71d1ed2071c3264ad4f27215df882a5"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-104.jpg",
+            "sha256": "b02785311e0379c414b4025f101bad8c1d0825fd98acfda2a0703934b1b8f93e"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-149.jpg",
+            "sha256": "88cf39ac2533b7f8300ee0d18ffce76a95cbc917a1b873783ce4ada7fee14c88"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-178.jpg",
+            "sha256": "477d3f277c3e3c422991611db5fe46f3774d9896dd3b2de3b0d42ae6cbed3004"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-181.jpg",
+            "sha256": "bc49135767127683ae6c2629eb954f4bff59eb7827df439ab16d13256ff7e793"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-184.jpg",
+            "sha256": "730d1bdbad5df22a323733b492c6535c381d3f91bd75e5dfa4a1b660baa5a66a"
+          },
+          {
+            "path": "evidence/BV1nA4y1Q7bc/root51-187.jpg",
+            "sha256": "c42f3fe47b965ad28e174a892121abd9a2678c7d2cc7c940fc968d0b93efb247"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV15b411o7k3:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "mixed",
+    "pros": [
+      "米糠肠小炒够味",
+      "酱椒肉炒得透",
+      "油淋红椒香"
+    ],
+    "cons": [
+      "肘子烂但不入味、腥",
+      "肉皮炒得久却寡淡"
+    ],
+    "sourceText": "",
+    "name": "东风饮食店",
+    "province": "湖南省",
+    "city": "长沙市",
+    "cuisine": "湘菜",
+    "dishes": [
+      "肘子帝",
+      "大蒜炒肉皮",
+      "小炒米糠肠",
+      "酱椒土猪肉",
+      "特色炒饭",
+      "油淋红椒"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV15b411o7k3",
+        "url": "https://www.bilibili.com/video/BV15b411o7k3/",
+        "title": "隋卞一探 |湖南东风饮食店——特厨来了！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-23T04:05:00.000Z",
+        "summary": "长沙东风饮食店，三人295元、视频认为约四人量。菜有独特想法，部分炒菜好吃，肘子与肉皮仍有操作不足，整体褒贬不一。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "肘子帝",
+            "sentiment": "not_recommended",
+            "comment": "软烂火候到位，但辣椒酱油重味都没有进肉，肉腥仍重，满怀期待却很失望。",
+            "price": 68,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 15,
+            "evidence": [
+              {
+                "path": "evidence/BV15b411o7k3/transcript-small.json",
+                "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+              },
+              {
+                "path": "evidence/BV15b411o7k3/frame-15.0.jpg",
+                "sha256": "75b553252a17a5dcfa2a7a121c43774ea0f5c739821279c623cd6f1848e3ceb6"
+              }
+            ]
+          },
+          {
+            "name": "大蒜炒肉皮",
+            "sentiment": "mixed",
+            "comment": "猪皮处理干净、Q弹无腥，蒜煸黄、黄豆软烂；炒制时间够，但酱油等调料不足，表面寡淡。",
+            "price": 28,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 40,
+            "evidence": [
+              {
+                "path": "evidence/BV15b411o7k3/transcript-small.json",
+                "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+              },
+              {
+                "path": "evidence/BV15b411o7k3/frame-40.0.jpg",
+                "sha256": "1eff0e0a95dc4d62d8b2c27f511aa773f6bbcfe52f128de367d1fa459f63960d"
+              }
+            ]
+          },
+          {
+            "name": "小炒米糠肠",
+            "sentiment": "recommended",
+            "comment": "口感近猪大肠、有较重烟熏味，切丝配豆干芹菜辣椒，正常小炒味，比肉皮够味。",
+            "price": 48,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 78,
+            "evidence": [
+              {
+                "path": "evidence/BV15b411o7k3/transcript-small.json",
+                "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+              },
+              {
+                "path": "evidence/BV15b411o7k3/frame-78.0.jpg",
+                "sha256": "d3b90b0c8ede5d1cfcf07b99610ae35a05a717e021bf5823ccb920c02892ea7c"
+              }
+            ]
+          },
+          {
+            "name": "酱椒土猪肉",
+            "sentiment": "recommended",
+            "comment": "酱椒咸辣，肥瘦肉片爆炒，炒制时间与味道都透，认可。",
+            "price": 39,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 102,
+            "evidence": [
+              {
+                "path": "evidence/BV15b411o7k3/transcript-small.json",
+                "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+              },
+              {
+                "path": "evidence/BV15b411o7k3/frame-102.0.jpg",
+                "sha256": "6d91d8e10fcdc3357cad33b7684c387ed20e0124e8a340c17d81908037aa3d45"
+              }
+            ]
+          },
+          {
+            "name": "特色炒饭",
+            "sentiment": "mixed",
+            "comment": "细长米炒得较干香，配酱油葱花，只有米品种与普通炒饭不同，整体是正常味道。",
+            "price": 25,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 131,
+            "evidence": [
+              {
+                "path": "evidence/BV15b411o7k3/transcript-small.json",
+                "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+              },
+              {
+                "path": "evidence/BV15b411o7k3/frame-131.0.jpg",
+                "sha256": "4ac6a93fb8f861e4ddd9ac25588daee48f6d4e4fdc0a99cbd51a549b44905893"
+              }
+            ]
+          },
+          {
+            "name": "油淋红椒",
+            "sentiment": "recommended",
+            "comment": "红椒软、咸、香，豆豉青蒜配合，火候与入味都到；个人喜欢，建议多煸些蒜会更香，豆豉略干。",
+            "price": 26,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 145,
+            "evidence": [
+              {
+                "path": "evidence/BV15b411o7k3/transcript-small.json",
+                "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+              },
+              {
+                "path": "evidence/BV15b411o7k3/frame-145.0.jpg",
+                "sha256": "1801d33fcbefc11046ab661fd0ab88b50b99e822ff9e877259519820723b7fb9"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV15b411o7k3/source.json",
+            "sha256": "d50e37f198700dc05720a8e510cd5b14b0de34ade357041253adbc315e795c38"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/original-view-api.json",
+            "sha256": "ae2ee91e0cb17500366f7a2c379c632680f3cc0e089ec6085198e04eee531f87"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/transcript-small.json",
+            "sha256": "5f6b6253186530a83dac53da0a94506252be7920cf515038cc0d8b76597697e3"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-2.0.jpg",
+            "sha256": "ce4c30cd8fc38fbb340a6aaabfd78e18051fe91f92cd0c6279c75ffa0404b1b4"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-4.0.jpg",
+            "sha256": "9d6191d5b74b04782ca1ed1ee9b15bba84ae49858984e09abb24a54a7471044e"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-15.0.jpg",
+            "sha256": "75b553252a17a5dcfa2a7a121c43774ea0f5c739821279c623cd6f1848e3ceb6"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-40.0.jpg",
+            "sha256": "1eff0e0a95dc4d62d8b2c27f511aa773f6bbcfe52f128de367d1fa459f63960d"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-78.0.jpg",
+            "sha256": "d3b90b0c8ede5d1cfcf07b99610ae35a05a717e021bf5823ccb920c02892ea7c"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-102.0.jpg",
+            "sha256": "6d91d8e10fcdc3357cad33b7684c387ed20e0124e8a340c17d81908037aa3d45"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-131.0.jpg",
+            "sha256": "4ac6a93fb8f861e4ddd9ac25588daee48f6d4e4fdc0a99cbd51a549b44905893"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-145.0.jpg",
+            "sha256": "1801d33fcbefc11046ab661fd0ab88b50b99e822ff9e877259519820723b7fb9"
+          },
+          {
+            "path": "evidence/BV15b411o7k3/frame-180.0.jpg",
+            "sha256": "2851edce3733850e3d565566a9943908ad4681f4fc4da968b12e9b1c91e9e661"
+          }
+        ],
+        "totalCost": 295
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV12b411d7pQ:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "茄子与咸蛋黄香",
+      "百叶处理干净且入味",
+      "白辣椒土豆肉泥有创意"
+    ],
+    "cons": [
+      "皮蛋大小不均、大片不透味",
+      "腊猪脚汤带轻微发酵味、挑口味"
+    ],
+    "sourceText": "",
+    "name": "鲁哥饭庄",
+    "province": "湖南省",
+    "city": "长沙市",
+    "cuisine": "湘菜",
+    "dishes": [
+      "茄子咸蛋黄",
+      "酸萝卜牛百叶",
+      "皮蛋肉泥",
+      "白辣椒土豆肉泥",
+      "腊猪脚"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV12b411d7pQ",
+        "url": "https://www.bilibili.com/video/BV12b411d7pQ/",
+        "title": "隋卞一探 |有没有湖南人告诉我湖南到底有不好吃的饭店吗？鲁哥饭庄一湖南第四顿！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-21T04:00:00.000Z",
+        "summary": "长沙鲁哥饭庄，三人347元、约四人量。多道没吃过的搭配让博主觉得像来学习，整体明确推荐，腊味汤品需看个人接受程度。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "茄子咸蛋黄",
+            "sentiment": "recommended",
+            "comment": "炒出咸蛋黄香后被茄子吸收，沙沙咸香，觉得新鲜又非常好吃。",
+            "price": 35,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 17,
+            "evidence": [
+              {
+                "path": "evidence/BV12b411d7pQ/transcript-small.json",
+                "sha256": "988b38981444a9482e64ce18a849312d371224c35454074127cbdb7550d4e108"
+              },
+              {
+                "path": "evidence/BV12b411d7pQ/frame-17.0.jpg",
+                "sha256": "976bdddebe11c80f46d869736676fd4a7e4a398c9ceb1171f815dd2d3967da58"
+              }
+            ]
+          },
+          {
+            "name": "酸萝卜牛百叶",
+            "sentiment": "recommended",
+            "comment": "百叶有嚼劲韧性、无异味，处理干净，酸萝卜辣椒味炒得透、全部吸入，火候时间够。",
+            "price": 68,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 58,
+            "evidence": [
+              {
+                "path": "evidence/BV12b411d7pQ/transcript-small.json",
+                "sha256": "988b38981444a9482e64ce18a849312d371224c35454074127cbdb7550d4e108"
+              },
+              {
+                "path": "evidence/BV12b411d7pQ/frame-58.0.jpg",
+                "sha256": "e5b8e5b1d5031b6fbca5247cb682890eac4ceed736c003cd83264af3b718836f"
+              }
+            ]
+          },
+          {
+            "name": "皮蛋肉泥",
+            "sentiment": "recommended",
+            "comment": "肉泥火候没问题，咸香微辣；皮蛋块大小不均，大块味不透，小块合适，刀工精细一点会更好。",
+            "price": 32,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 99,
+            "evidence": [
+              {
+                "path": "evidence/BV12b411d7pQ/transcript-small.json",
+                "sha256": "988b38981444a9482e64ce18a849312d371224c35454074127cbdb7550d4e108"
+              },
+              {
+                "path": "evidence/BV12b411d7pQ/frame-99.0.jpg",
+                "sha256": "61254d5a46ef7449f1185dae0ca7f0779052a53fa359f8c00ac4dc78a57c614d"
+              }
+            ]
+          },
+          {
+            "name": "白辣椒土豆肉泥",
+            "sentiment": "recommended",
+            "comment": "其实是炸过的土豆粒，仍有脆口，油土豆香、肉粒香与白辣椒微辣融合，认为有特点、有创意。",
+            "price": 32,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 117,
+            "evidence": [
+              {
+                "path": "evidence/BV12b411d7pQ/transcript-small.json",
+                "sha256": "988b38981444a9482e64ce18a849312d371224c35454074127cbdb7550d4e108"
+              },
+              {
+                "path": "evidence/BV12b411d7pQ/frame-117.0.jpg",
+                "sha256": "41747a4fa8cd0bf45c8f735d1b9ccd854bb2fa297747aea33385fc05b08ce3fe"
+              }
+            ]
+          },
+          {
+            "name": "腊猪脚",
+            "sentiment": "mixed",
+            "comment": "猪脚香糯，有腊肉烟熏味；汤带一点发酵形成的气味，喜欢腊味可尝，不接受者别勉强。",
+            "price": 98,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 148,
+            "evidence": [
+              {
+                "path": "evidence/BV12b411d7pQ/transcript-small.json",
+                "sha256": "988b38981444a9482e64ce18a849312d371224c35454074127cbdb7550d4e108"
+              },
+              {
+                "path": "evidence/BV12b411d7pQ/frame-148.0.jpg",
+                "sha256": "5570ce09cf8f7a14ad913dd0aec4a398877053495e41e8863523c9d55466e078"
+              },
+              {
+                "path": "evidence/BV12b411d7pQ/frame-175.0.jpg",
+                "sha256": "73c8220a9c40a2c2a504b65f05e0face0fedc7f8bd967d05b3f4d9f89878ecc2"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV12b411d7pQ/source.json",
+            "sha256": "0a5cee29a2242c173a839c92456a07293b164d61f2607f9c69346754e88365dc"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/original-view-api.json",
+            "sha256": "d470d546c5d8cc69b9b71facc09693ef54e96a6fa8940e474f97b2a0b2aa7673"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/transcript-small.json",
+            "sha256": "988b38981444a9482e64ce18a849312d371224c35454074127cbdb7550d4e108"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-8.0.jpg",
+            "sha256": "a0ec120d78cfebdedd0d0930833a52993f72dc0d216af1a98ca181e30136a8c9"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-17.0.jpg",
+            "sha256": "976bdddebe11c80f46d869736676fd4a7e4a398c9ceb1171f815dd2d3967da58"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-58.0.jpg",
+            "sha256": "e5b8e5b1d5031b6fbca5247cb682890eac4ceed736c003cd83264af3b718836f"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-99.0.jpg",
+            "sha256": "61254d5a46ef7449f1185dae0ca7f0779052a53fa359f8c00ac4dc78a57c614d"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-117.0.jpg",
+            "sha256": "41747a4fa8cd0bf45c8f735d1b9ccd854bb2fa297747aea33385fc05b08ce3fe"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-148.0.jpg",
+            "sha256": "5570ce09cf8f7a14ad913dd0aec4a398877053495e41e8863523c9d55466e078"
+          },
+          {
+            "path": "evidence/BV12b411d7pQ/frame-195.0.jpg",
+            "sha256": "6fb45f110e775e886aa1509bb97928f24da29ed1ca3c99a2aa88b10f34f17d58"
+          }
+        ],
+        "totalCost": 347
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1dL411k7ra:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "皮蛋肉丸藏咸蛋黄、非常惊喜",
+      "鱼籽火锅香浓",
+      "酸辣椒肉下饭"
+    ],
+    "cons": [
+      "捞菜排骨两者味道不够融合"
+    ],
+    "sourceText": "",
+    "name": "秦娭毑皮蛋肉丸",
+    "province": "湖南省",
+    "city": "长沙市",
+    "cuisine": "湘菜家常菜",
+    "dishes": [
+      "鱼籽鱼泡火锅",
+      "皮蛋肉丸",
+      "捞菜排骨",
+      "酸辣椒炒肉"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1dL411k7ra",
+        "url": "https://www.bilibili.com/video/BV1dL411k7ra/",
+        "title": "隋卞一探 |苍蝇馆的一道菜竟然让特厨惊呼太nb了？！长沙第三顿——秦娭毑皮蛋肉丸！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-19T04:00:00.000Z",
+        "summary": "长沙秦娭毑皮蛋肉丸，小店三人原账249元、老板抹零实收240元。鱼籽火锅和皮蛋肉丸尤其惊喜，整体好评。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "鱼籽鱼泡火锅",
+            "sentiment": "recommended",
+            "comment": "鱼籽新鲜、有颗粒韧性，鱼泡配泡椒葱姜蒜很香；小火一直煮，酸辣汤吸得足，越煮越香。",
+            "price": 88,
+            "priceUnit": "锅",
+            "sourceTimestampSeconds": 15,
+            "evidence": [
+              {
+                "path": "evidence/BV1dL411k7ra/transcript-small.json",
+                "sha256": "5250a6dd111d79cbe55a17344cae717920df7d30cce6bed278bb97516802a739"
+              },
+              {
+                "path": "evidence/BV1dL411k7ra/frame-15.0.jpg",
+                "sha256": "d027079641f67fb3618d8f9b6f80ce14cf9f0bf8e891bc625681a3c04927b89e"
+              }
+            ]
+          },
+          {
+            "name": "皮蛋肉丸",
+            "sentiment": "recommended",
+            "comment": "表面有肉粒感，鲜肉与皮蛋味柔和，里面还藏咸蛋黄，最后沙香使味道更惊喜，明确赞好吃。",
+            "price": 49,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 57,
+            "evidence": [
+              {
+                "path": "evidence/BV1dL411k7ra/transcript-small.json",
+                "sha256": "5250a6dd111d79cbe55a17344cae717920df7d30cce6bed278bb97516802a739"
+              },
+              {
+                "path": "evidence/BV1dL411k7ra/frame-57.0.jpg",
+                "sha256": "5a60567e4715f86735a5a0561742b3d21fe5e02a4e9eb46cac6ce9c55e0aacc5"
+              },
+              {
+                "path": "evidence/BV1dL411k7ra/frame-85.0.jpg",
+                "sha256": "29be7f3948d9f34ed20594910dcb099eb239a34d9881f2801c7243eb643b19a2"
+              }
+            ]
+          },
+          {
+            "name": "捞菜排骨",
+            "sentiment": "mixed",
+            "comment": "带微酸微辣的捞菜与红烧小排分别都不难吃，但放一起不够融合，只算普通家常菜。",
+            "price": 49,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 126,
+            "evidence": [
+              {
+                "path": "evidence/BV1dL411k7ra/transcript-small.json",
+                "sha256": "5250a6dd111d79cbe55a17344cae717920df7d30cce6bed278bb97516802a739"
+              },
+              {
+                "path": "evidence/BV1dL411k7ra/frame-126.0.jpg",
+                "sha256": "21280c09075b236953ab5a3c040797dd0911cdbd4f3b390c41820581b4e872c4"
+              }
+            ]
+          },
+          {
+            "name": "酸辣椒炒肉",
+            "sentiment": "recommended",
+            "comment": "泡酸辣椒香，猪肉配葱姜蒜爆炒，蒜与肉火候合适、软香，复合味足，非常下饭。",
+            "price": 39,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 161,
+            "evidence": [
+              {
+                "path": "evidence/BV1dL411k7ra/transcript-small.json",
+                "sha256": "5250a6dd111d79cbe55a17344cae717920df7d30cce6bed278bb97516802a739"
+              },
+              {
+                "path": "evidence/BV1dL411k7ra/frame-161.0.jpg",
+                "sha256": "c81ca1d043066cedfb859c7a130e69006b71052b501bcb65355407410edaef89"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1dL411k7ra/source.json",
+            "sha256": "cd37a53fde0e43a5a5df7630f737a7bf78825ac8596a46e3f8ffb5707d08a29d"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/original-view-api.json",
+            "sha256": "a94cdcf0a35f80b7347ab4e8542f2e515d6d36a8eb6c6ead3261ef0f6fd6846f"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/transcript-small.json",
+            "sha256": "5250a6dd111d79cbe55a17344cae717920df7d30cce6bed278bb97516802a739"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-6.0.jpg",
+            "sha256": "2ce86289d99a724c4965f14ab5e70636d124905783eaf7d371da9e31881b9a13"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-8.0.jpg",
+            "sha256": "06b0a45ea7828909105f02ad6903d748b5c29846d9486f790b68184a9a0fd074"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-9.0.jpg",
+            "sha256": "f1d94d3738c12d5f0f96cfcce5459bb1b23dabf1fa96e6d7e586c604601ff3f3"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-10.0.jpg",
+            "sha256": "be1aa620f6b5d9a4b20256b93172dbd77f02068cd483925203ee6c10519681c9"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-15.0.jpg",
+            "sha256": "d027079641f67fb3618d8f9b6f80ce14cf9f0bf8e891bc625681a3c04927b89e"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-57.0.jpg",
+            "sha256": "5a60567e4715f86735a5a0561742b3d21fe5e02a4e9eb46cac6ce9c55e0aacc5"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-126.0.jpg",
+            "sha256": "21280c09075b236953ab5a3c040797dd0911cdbd4f3b390c41820581b4e872c4"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-161.0.jpg",
+            "sha256": "c81ca1d043066cedfb859c7a130e69006b71052b501bcb65355407410edaef89"
+          },
+          {
+            "path": "evidence/BV1dL411k7ra/frame-198.0.jpg",
+            "sha256": "e31b7923c85f85fdb65c20ca61ffe5e35687e4fed906675857a94f1292ccedbd"
+          }
+        ],
+        "totalCost": 240
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1Ux4y1A7TL:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "鱼丸弹脆鲜香",
+      "鱼汤浓香、极突出"
+    ],
+    "cons": [
+      "鸭脚筋只表面够味",
+      "炒肉锅温不够、复合香不足"
+    ],
+    "sourceText": "",
+    "name": "广殿渔村",
+    "province": "湖南省",
+    "city": "长沙市",
+    "cuisine": "湘菜与鱼丸汤",
+    "dishes": [
+      "卤牛肉下锅",
+      "口味鸭脚筋",
+      "广殿鱼丸",
+      "几种老坛辣椒炒肉"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1Ux4y1A7TL",
+        "url": "https://www.bilibili.com/video/BV1Ux4y1A7TL/",
+        "title": "隋卞一探 |长沙第二顿！广殿渔村！一道菜给小李都吃惊住了哈哈哈哈……",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-17T04:00:00.000Z",
+        "summary": "长沙广殿渔村，三人297元。其他菜家常、表现不突出，鱼丸汤却特别出色，把整店拔高，仍推荐来尝。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "卤牛肉下锅",
+            "sentiment": "recommended",
+            "comment": "带筋牛肉卤得软烂、咸香足，配蒜、青蒜与酱油炒，家常下饭，不难吃。",
+            "price": 46,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 19,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ux4y1A7TL/transcript-small.json",
+                "sha256": "d8c3e06c4e7cda66e658818d7bceea0a345ea431980207c775a90f941384bcc6"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-19.0.jpg",
+                "sha256": "66310bc0cf7121f17c5f7f1e70cd8c8d34504d3e7ea9303659e2e5d6c627da88"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-20.0.jpg",
+                "sha256": "e8ce5b61c73e40642573847276cc1148bdee2953201930b4cfc4f75a59814e70"
+              }
+            ]
+          },
+          {
+            "name": "口味鸭脚筋",
+            "sentiment": "mixed",
+            "comment": "蒜姜辣椒香很猛，但只在表面，里面没味；不算难吃，认为在不久炒变硬的前提下加强底味会更好。",
+            "price": 48,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 33,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ux4y1A7TL/transcript-small.json",
+                "sha256": "d8c3e06c4e7cda66e658818d7bceea0a345ea431980207c775a90f941384bcc6"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-33.0.jpg",
+                "sha256": "b587986c6073a5aa9a23fbc689fcf6c330dd7c862dc55770fc2857ca18e34729"
+              }
+            ]
+          },
+          {
+            "name": "广殿鱼丸",
+            "sentiment": "recommended",
+            "comment": "鱼丸非常新鲜，弹脆鲜香无腥杂；鱼骨等熬成浓白汤，配葱辣椒有湖南风格，称是探店以来最好喝的鱼丸汤，格外推荐。",
+            "price": 78,
+            "priceUnit": "盆",
+            "sourceTimestampSeconds": 72,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ux4y1A7TL/transcript-small.json",
+                "sha256": "d8c3e06c4e7cda66e658818d7bceea0a345ea431980207c775a90f941384bcc6"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-72.0.jpg",
+                "sha256": "1093c1e2395eb01a5a488b7d3cd38e41bff97dec834c19f02f5525161b72a9b4"
+              }
+            ]
+          },
+          {
+            "name": "几种老坛辣椒炒肉",
+            "sentiment": "mixed",
+            "comment": "肉软嫩、咸辣够，但多种辣椒的复合香不如预期，蒜还是白的、炝锅温度不足；认为在北京可算优秀，在长沙只是一般。",
+            "price": 36,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 136,
+            "evidence": [
+              {
+                "path": "evidence/BV1Ux4y1A7TL/transcript-small.json",
+                "sha256": "d8c3e06c4e7cda66e658818d7bceea0a345ea431980207c775a90f941384bcc6"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-136.0.jpg",
+                "sha256": "5838b89d5fe6b29fda3e5f5add6584904c627ad95bd211ba6743fcfd3307f93a"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-142.0.jpg",
+                "sha256": "21b6f99558f53138e2dd94138c645c978c1e4c04926cfcd7e31529b6814c274b"
+              },
+              {
+                "path": "evidence/BV1Ux4y1A7TL/frame-148.0.jpg",
+                "sha256": "9f58c00c6f420dc2a193e67d63f911d65ac67e90ab9677920d4a0a3394d5d771"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1Ux4y1A7TL/source.json",
+            "sha256": "d35a39cd93b7f60c67881bb0f972ef65bd2c30950af614f7662185d47cbac615"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/original-view-api.json",
+            "sha256": "684649cebf251dfd02b561cdbafb2c31dd5cbad2dbb9e02843244b1cae66eb68"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/transcript-small.json",
+            "sha256": "d8c3e06c4e7cda66e658818d7bceea0a345ea431980207c775a90f941384bcc6"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-9.0.jpg",
+            "sha256": "d7170476fdb95c416fe0f79e7d6fb3da9a385791eed577b3e82b7aaff7e9e3fa"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-10.0.jpg",
+            "sha256": "adabae165114418d9375e875ba49b5a2094e54aa74217e3d040fff36567e8033"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-11.0.jpg",
+            "sha256": "a2b97f8a5e0dd00bedca35da3a37c04f989f3a28181d091a9da6799938b6c35b"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-19.0.jpg",
+            "sha256": "66310bc0cf7121f17c5f7f1e70cd8c8d34504d3e7ea9303659e2e5d6c627da88"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-33.0.jpg",
+            "sha256": "b587986c6073a5aa9a23fbc689fcf6c330dd7c862dc55770fc2857ca18e34729"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-72.0.jpg",
+            "sha256": "1093c1e2395eb01a5a488b7d3cd38e41bff97dec834c19f02f5525161b72a9b4"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-136.0.jpg",
+            "sha256": "5838b89d5fe6b29fda3e5f5add6584904c627ad95bd211ba6743fcfd3307f93a"
+          },
+          {
+            "path": "evidence/BV1Ux4y1A7TL/frame-168.0.jpg",
+            "sha256": "17c8a2c61f7e968a572c6163d1cbb05b4a7f4bfc377d1365095863287d4050c6"
+          }
+        ],
+        "totalCost": 297
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1sT411q7Jz:original",
+    "name": "炊烟小炒黄牛肉",
+    "branch": "",
+    "province": "湖南省",
+    "city": "长沙市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "湘菜",
+    "price": null,
+    "sentiment": "mixed",
+    "dishes": [
+      "炊烟小炒黄牛肉",
+      "毛氏红烧肉",
+      "藠头炒蛋",
+      "剁椒鱼头",
+      "桂花冰糖湘莲"
+    ],
+    "pros": [
+      "藠头炒蛋香，鱼新鲜",
+      "红烧肉软烂，湘莲粉糯"
+    ],
+    "cons": [
+      "牛肉配垫笋无味，实际肉量有限",
+      "湘莲部分莲子心未去、苦"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1sT411q7Jz",
+        "url": "https://www.bilibili.com/video/BV1sT411q7Jz/",
+        "title": "隋卞一探 |湖南上海排队王——炊烟小炒黄牛肉！走进联合国的湘菜？",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-27T04:02:09.000Z",
+        "summary": "长沙炊烟小炒黄牛肉，三人373元。部分菜好吃，但整体商超店水平不如旅途中吃过的几家小店、价却明显高，未因宣传或排队作强推荐。",
+        "sentiment": "mixed",
+        "sourceTimestampSeconds": 38,
+        "evidenceTimestampSeconds": [
+          38,
+          86,
+          117,
+          140,
+          168
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1sT411q7Jz/audio.m4a",
+            "sha256": "74af5210bcf1e670b2e5dccf7777171dc1a02c7b8ac10979ccb56da5f46c2214"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-10.0.jpg",
+            "sha256": "6cf40ed49570d992a7540ecf01c907c1d78155a0c50bcedd550e8b65c9bfaea2"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-117.0.jpg",
+            "sha256": "d481af0b8057c136dfce963084086e8ced1a929725c0c29e36f25b19e6436d90"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-12.0.jpg",
+            "sha256": "79f0607407bab2dd3cff90d0240642c065fa24824b0a857b04da646a490de7b7"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-140.0.jpg",
+            "sha256": "ba81b8db5056a962f854799e05fc6726e71dfcd25c72a382b328d76eb0371ed0"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-168.0.jpg",
+            "sha256": "c8ba854daec23cfbf1d4f5c5a448b4f6ab8f22eaf14de668c003ed6a02b3b4e3"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-216.0.jpg",
+            "sha256": "cae09bed999c6d72ef066b2b396e44ab000d49e4c92fb1287b86af9d9523b8f1"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-38.0.jpg",
+            "sha256": "9b2b867405f4b78a6645ee487d74037ee204c5bd9049006e65be492ace3eae71"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/frame-86.0.jpg",
+            "sha256": "49e01a919afa34a3eaa3a7f5d1a783d799f7c82f0e6129a6720746f1c42276e6"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/original-view-api.json",
+            "sha256": "17f507f2108d38a53ce8f8bd8d81c919964efce587b2c9b63ac5f590460aab94"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/review-notes-batch50-original.md",
+            "sha256": "7b43c6da7cc7d4fe59eae46ea438d081b88a7d1a109a1172dc0a63bde2abdbb8"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/review-video.mp4",
+            "sha256": "b65faaa18d691808532d0a2f70134a692b37ef232570dda24d5823f8167bb50c"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/source.json",
+            "sha256": "f9a7d1ffaa5427b95c899be4e4d65a3c276865347283df1a657080ab3cc7ac54"
+          },
+          {
+            "path": "evidence/BV1sT411q7Jz/transcript-small.json",
+            "sha256": "1ccc4f1cfe4907d225a7bbb826d07840721cb6cafcae635353b18ada68c45f2c"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "炊烟小炒黄牛肉",
+            "sentiment": "mixed",
+            "comment": "82元，整体咸鲜香辣，底部垫笋显盘高，笋仅焯水、没味只有粉感，认为与另一连锁小炒肉水平相近。上菜时讨论牛肉带血，服务员称七分熟可吃，属于当时说法、不作食安建议。",
+            "sourceTimestampSeconds": 38,
+            "evidence": [
+              {
+                "path": "evidence/BV1sT411q7Jz/transcript-small.json",
+                "sha256": "1ccc4f1cfe4907d225a7bbb826d07840721cb6cafcae635353b18ada68c45f2c"
+              },
+              {
+                "path": "evidence/BV1sT411q7Jz/frame-38.0.jpg",
+                "sha256": "9b2b867405f4b78a6645ee487d74037ee204c5bd9049006e65be492ace3eae71"
+              }
+            ],
+            "price": 82
+          },
+          {
+            "name": "毛氏红烧肉",
+            "sentiment": "recommended",
+            "comment": "79元，肥肉好嚼、火候足、瘦肉有韧性，作为红烧肉可以、不难吃；咸香无甜，与自己认识的毛氏做法不同。",
+            "sourceTimestampSeconds": 86,
+            "evidence": [
+              {
+                "path": "evidence/BV1sT411q7Jz/transcript-small.json",
+                "sha256": "1ccc4f1cfe4907d225a7bbb826d07840721cb6cafcae635353b18ada68c45f2c"
+              },
+              {
+                "path": "evidence/BV1sT411q7Jz/frame-86.0.jpg",
+                "sha256": "49e01a919afa34a3eaa3a7f5d1a783d799f7c82f0e6129a6720746f1c42276e6"
+              }
+            ],
+            "price": 79
+          },
+          {
+            "name": "藠头炒蛋",
+            "sentiment": "recommended",
+            "comment": "32元，用藠头杆切段与蛋炒，淡酒香和蒜香相衬，二者一起特别香，明确好吃。",
+            "sourceTimestampSeconds": 117,
+            "evidence": [
+              {
+                "path": "evidence/BV1sT411q7Jz/transcript-small.json",
+                "sha256": "1ccc4f1cfe4907d225a7bbb826d07840721cb6cafcae635353b18ada68c45f2c"
+              },
+              {
+                "path": "evidence/BV1sT411q7Jz/frame-117.0.jpg",
+                "sha256": "d481af0b8057c136dfce963084086e8ced1a929725c0c29e36f25b19e6436d90"
+              }
+            ],
+            "price": 32
+          },
+          {
+            "name": "剁椒鱼头",
+            "sentiment": "recommended",
+            "comment": "78元，小份鱼头非常新鲜，蒸后肉白松散，咸鲜香、略辣，觉得好吃。",
+            "sourceTimestampSeconds": 140,
+            "evidence": [
+              {
+                "path": "evidence/BV1sT411q7Jz/transcript-small.json",
+                "sha256": "1ccc4f1cfe4907d225a7bbb826d07840721cb6cafcae635353b18ada68c45f2c"
+              },
+              {
+                "path": "evidence/BV1sT411q7Jz/frame-140.0.jpg",
+                "sha256": "ba81b8db5056a962f854799e05fc6726e71dfcd25c72a382b328d76eb0371ed0"
+              }
+            ],
+            "price": 78
+          },
+          {
+            "name": "桂花冰糖湘莲",
+            "sentiment": "mixed",
+            "comment": "18元，莲子品质好、粉糯，冰糖桂花香淡雅；部分莲子心没去而苦，建议去净。",
+            "sourceTimestampSeconds": 168,
+            "evidence": [
+              {
+                "path": "evidence/BV1sT411q7Jz/transcript-small.json",
+                "sha256": "1ccc4f1cfe4907d225a7bbb826d07840721cb6cafcae635353b18ada68c45f2c"
+              },
+              {
+                "path": "evidence/BV1sT411q7Jz/frame-168.0.jpg",
+                "sha256": "c8ba854daec23cfbf1d4f5c5a448b4f6ab8f22eaf14de668c003ed6a02b3b4e3"
+              }
+            ],
+            "price": 18
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 373
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1Qk4y1x7EC:original",
+    "name": "笨萝卜",
+    "branch": "",
+    "province": "湖南省",
+    "city": "长沙市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "湘菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "香辣油泼皮蛋",
+      "湘土菌子肉片汤",
+      "香煎金钱蛋",
+      "醋蒸鸡",
+      "酸菜炒粉皮",
+      "紫苏鲜田螺"
+    ],
+    "pros": [
+      "皮蛋、鸡蛋便宜香，醋蒸鸡入味不腻",
+      "酸菜粉皮搭配很好、复合香足"
+    ],
+    "cons": [
+      "田螺炒久偏老发干",
+      "本次排队约一小时四十分钟"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1Qk4y1x7EC",
+        "url": "https://www.bilibili.com/video/BV1Qk4y1x7EC/",
+        "title": "隋卞一探 |一说来湖南就无数人给我安利笨萝卜！四个人吃了一百多还没吃完……",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-25T04:00:00.000Z",
+        "summary": "长沙笨萝卜，四人162元，去饮料菜价144元，觉得价格很低、出品调味在线，和四方坪水平接近，建议看哪家排队少去哪家。紫苏田螺偏老仍保留。",
+        "sentiment": "recommended",
+        "sourceTimestampSeconds": 19,
+        "evidenceTimestampSeconds": [
+          19,
+          45,
+          63,
+          89,
+          112,
+          149
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1Qk4y1x7EC/audio.m4a",
+            "sha256": "b530519d93717ea64b9762e8bfe4a45dac93c37f5374f30608d8d9f5746901ed"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-112.0.jpg",
+            "sha256": "8cb2a48f0f44ddcf197e4ebaf96cd152504b1ccd30f4e07d432cf5d53bcefae4"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-149.0.jpg",
+            "sha256": "d1b577f85a3f692b6c64af13f6fd161e635e63619f4534292a41f8b952f15e57"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-189.0.jpg",
+            "sha256": "e535c6908ddf83cfd9843588d3f8d910c4281c08dabd3a9c28892073262f89e1"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-19.0.jpg",
+            "sha256": "ee6bf7eb0157e04487fcbb9cc898f4e8ac2a0d60592715dd9b835df3691cbdbd"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-192.0.jpg",
+            "sha256": "7c105c204eb4146b4b3ba588d7e4e0657853c534cad9c54e89496ddb48525935"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-45.0.jpg",
+            "sha256": "81f9d9154519d4011b319ec56406121ba0361d36a0e869fda52452b35ac3cca5"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-62.0.jpg",
+            "sha256": "efa57285d9049596e805e20e877b485b5c9e349eb6acb35bb66ddb51f28c3301"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-63.0.jpg",
+            "sha256": "cf8c0b24773388498a3374e4d775226df7f37805e7ffd5c8c48924dee3703c08"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-64.0.jpg",
+            "sha256": "bde862c33cf8f02d064299590fe064ea8dfd80d62bb54bae5aff8451768f8416"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-8.0.jpg",
+            "sha256": "c1f34fb61b8c63f43a48a6b4cd68defc876144b929088b0ac63af13a4cbbf144"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-87.0.jpg",
+            "sha256": "13a5bc0bd18de390efb82c6f6736943b02b6178cfd64f85e7e14c1163427af46"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-88.0.jpg",
+            "sha256": "36a67c254a93d697bef638d1d3dcb411c439bed42c3f31dd5a5739ff2fbfefda"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-89.0.jpg",
+            "sha256": "f073401e31aa2d07232956a18ebc07254f69904c1e0c1cbf138bcc697bf18807"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-9.0.jpg",
+            "sha256": "adfb02c4f0bcae6c3dab9079ea667d07ab34e50925860a672b9d4f1fe3f3b667"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/frame-90.0.jpg",
+            "sha256": "34f166bf7cd6d0ecc2374fd793e1868e73a5878d11b85228557c44991dca2162"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/original-view-api.json",
+            "sha256": "0b78f355975824587fcd78fada9beb8ee6fb8bbb0b42196f28a3e27761bb0833"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/review-notes-batch50-original.md",
+            "sha256": "696d9036a6e563e6f848d0cdc63eee28e83cf90944cb3578afd14fb9fa004f3f"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/review-video.mp4",
+            "sha256": "0a067cea475271c1cc0a24cd047e9e82a4f3f0cfd53c55b088fd59b1f5c2915d"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/source.json",
+            "sha256": "782b24c5e910b6097621424a269fc18159b325bd6013e46d49f71db63c8e1355"
+          },
+          {
+            "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+            "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "香辣油泼皮蛋",
+            "sentiment": "recommended",
+            "comment": "8元，溏心皮蛋配油泼辣椒，很香而并非看起来那么辣，觉得很不错。",
+            "sourceTimestampSeconds": 19,
+            "evidence": [
+              {
+                "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+                "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+              },
+              {
+                "path": "evidence/BV1Qk4y1x7EC/frame-19.0.jpg",
+                "sha256": "ee6bf7eb0157e04487fcbb9cc898f4e8ac2a0d60592715dd9b835df3691cbdbd"
+              }
+            ],
+            "price": 8
+          },
+          {
+            "name": "湘土菌子肉片汤",
+            "sentiment": "recommended",
+            "comment": "22元，肉片轻上浆、滑嫩嚼香，蘑菇香融汤，调味简单好喝且便宜。",
+            "sourceTimestampSeconds": 45,
+            "evidence": [
+              {
+                "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+                "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+              },
+              {
+                "path": "evidence/BV1Qk4y1x7EC/frame-45.0.jpg",
+                "sha256": "81f9d9154519d4011b319ec56406121ba0361d36a0e869fda52452b35ac3cca5"
+              }
+            ],
+            "price": 22
+          },
+          {
+            "name": "香煎金钱蛋",
+            "sentiment": "recommended",
+            "comment": "22元，煮蛋切片炸后葱姜蒜辣椒酱油炒，复合香足，略辣，与此前好吃版本接近，明确肯定。",
+            "sourceTimestampSeconds": 63,
+            "evidence": [
+              {
+                "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+                "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+              },
+              {
+                "path": "evidence/BV1Qk4y1x7EC/frame-63.0.jpg",
+                "sha256": "cf8c0b24773388498a3374e4d775226df7f37805e7ffd5c8c48924dee3703c08"
+              }
+            ],
+            "price": 22
+          },
+          {
+            "name": "醋蒸鸡",
+            "sentiment": "recommended",
+            "comment": "38元，酸香已入肉，汁咸鲜酸辣，油虽不少但醋香解腻，感觉新鲜有趣。",
+            "sourceTimestampSeconds": 89,
+            "evidence": [
+              {
+                "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+                "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+              },
+              {
+                "path": "evidence/BV1Qk4y1x7EC/frame-89.0.jpg",
+                "sha256": "f073401e31aa2d07232956a18ebc07254f69904c1e0c1cbf138bcc697bf18807"
+              }
+            ],
+            "price": 38
+          },
+          {
+            "name": "酸菜炒粉皮",
+            "sentiment": "recommended",
+            "comment": "19元，粉皮软嫩吸味，葱姜蒜辣椒酱油炝锅香特别足，咸香辣复合，与酸菜搭得很好，明确好吃。",
+            "sourceTimestampSeconds": 112,
+            "evidence": [
+              {
+                "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+                "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+              },
+              {
+                "path": "evidence/BV1Qk4y1x7EC/frame-112.0.jpg",
+                "sha256": "8cb2a48f0f44ddcf197e4ebaf96cd152504b1ccd30f4e07d432cf5d53bcefae4"
+              }
+            ],
+            "price": 19
+          },
+          {
+            "name": "紫苏鲜田螺",
+            "sentiment": "mixed",
+            "comment": "29元，炒久有点老、口感干，但也充分吸进锅里调味，整体味还行；建议先润油改善口感。",
+            "sourceTimestampSeconds": 149,
+            "evidence": [
+              {
+                "path": "evidence/BV1Qk4y1x7EC/transcript-small.json",
+                "sha256": "62d3df9a6936078700981675c082a4d344c27e9c3e5b8529cca2b0286361e70e"
+              },
+              {
+                "path": "evidence/BV1Qk4y1x7EC/frame-149.0.jpg",
+                "sha256": "d1b577f85a3f692b6c64af13f6fd161e635e63619f4534292a41f8b952f15e57"
+              }
+            ],
+            "price": 29
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 162
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1gP411Z7wd:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "大刀牛肉重料炒透",
+      "腊肉干香",
+      "金钱蛋入味",
+      "卤肉复合香突出"
+    ],
+    "cons": [
+      "小炒肉蒜未煸够、香气较弱"
+    ],
+    "sourceText": "",
+    "name": "四方坪三十栋饭店",
+    "province": "湖南省",
+    "city": "长沙市",
+    "cuisine": "湘菜",
+    "dishes": [
+      "大刀牛肉",
+      "风吹萝卜干腊肉",
+      "金钱蛋",
+      "三十栋炒卤肉",
+      "小炒肉"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1gP411Z7wd",
+        "url": "https://www.bilibili.com/video/BV1gP411Z7wd/",
+        "title": "隋卞一探 |特厨终于来长沙了！网红店——四方坪三十栋！看看怎么样！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-16T04:00:00.000Z",
+        "summary": "长沙四方坪三十栋饭店，三人208元，视频认为约四五人量。大部分菜惊艳、明确推荐，小炒肉相对普通。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "大刀牛肉",
+            "sentiment": "recommended",
+            "comment": "牛肉有韧性、带筋处有口感，蒜辣椒用料足，炒得透、入口浓香。视频小份字卡35+10，附加10元具体项目未明确。",
+            "price": 45,
+            "priceUnit": "小份（字卡35+10）",
+            "sourceTimestampSeconds": 41,
+            "evidence": [
+              {
+                "path": "evidence/BV1gP411Z7wd/transcript-small.json",
+                "sha256": "207ee78c2fd1ceb4a0b7aa01905fe0ffed927524ab39ec17b2695f9a66dda58b"
+              },
+              {
+                "path": "evidence/BV1gP411Z7wd/frame-41.0.jpg",
+                "sha256": "bb5f69c9223df4ffaf2b2ec7cc96789953f295d256f57dc46ebd8266fee92f02"
+              }
+            ]
+          },
+          {
+            "name": "风吹萝卜干腊肉",
+            "sentiment": "recommended",
+            "comment": "老腊肉烟熏香浓，萝卜干细、肉薄，旺火爆炒把味道炒出来，微回苦的地方风味也认可，觉得很好吃。",
+            "price": 45,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 65,
+            "evidence": [
+              {
+                "path": "evidence/BV1gP411Z7wd/transcript-small.json",
+                "sha256": "207ee78c2fd1ceb4a0b7aa01905fe0ffed927524ab39ec17b2695f9a66dda58b"
+              },
+              {
+                "path": "evidence/BV1gP411Z7wd/frame-65.0.jpg",
+                "sha256": "fcbdcbaa2d57062803acca7258ff66aa4ac6c6a399ee02256b83bdd053b460a1"
+              }
+            ]
+          },
+          {
+            "name": "金钱蛋",
+            "sentiment": "recommended",
+            "comment": "厚切鸡蛋炸后焦香，吸足酱油，蒜与辣椒香强，家常但不随便，很好吃。",
+            "price": 22,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 90,
+            "evidence": [
+              {
+                "path": "evidence/BV1gP411Z7wd/transcript-small.json",
+                "sha256": "207ee78c2fd1ceb4a0b7aa01905fe0ffed927524ab39ec17b2695f9a66dda58b"
+              },
+              {
+                "path": "evidence/BV1gP411Z7wd/frame-90.0.jpg",
+                "sha256": "ac25ad9fb457fc9b8ae128433ce35aed37eb88d6af83a41005fb24e38119c5b9"
+              }
+            ]
+          },
+          {
+            "name": "三十栋炒卤肉",
+            "sentiment": "recommended",
+            "comment": "看着肥却不腻，蒜青蒜辣椒重料也不盖卤肉本香，炒出新的复合香，明确好吃。",
+            "price": 37,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 124,
+            "evidence": [
+              {
+                "path": "evidence/BV1gP411Z7wd/transcript-small.json",
+                "sha256": "207ee78c2fd1ceb4a0b7aa01905fe0ffed927524ab39ec17b2695f9a66dda58b"
+              },
+              {
+                "path": "evidence/BV1gP411Z7wd/frame-124.0.jpg",
+                "sha256": "fddfed9ebe90af24a835ab41491a3eecb0e3ccdec16d7cd1895cbf6744bbf832"
+              }
+            ]
+          },
+          {
+            "name": "小炒肉",
+            "sentiment": "mixed",
+            "comment": "辣椒与肉选得好、并不难吃，但蒜没煸黄、炝锅香不足，复合味较淡，不如前几道惊艳。",
+            "price": 37,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 149,
+            "evidence": [
+              {
+                "path": "evidence/BV1gP411Z7wd/transcript-small.json",
+                "sha256": "207ee78c2fd1ceb4a0b7aa01905fe0ffed927524ab39ec17b2695f9a66dda58b"
+              },
+              {
+                "path": "evidence/BV1gP411Z7wd/frame-149.0.jpg",
+                "sha256": "9ccb452555822aa6783e7ccd5465a1f3a50d73e0cf174124944cc937c3635c5d"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1gP411Z7wd/source.json",
+            "sha256": "7af031ccefd55ecdc0200a85d86c1366d7da280994a31f095d102d399bfd75fe"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/original-view-api.json",
+            "sha256": "f3351ac6284d670ac144d6b6939f316790e5d885fc3c3036ec86bac460ad91fb"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/transcript-small.json",
+            "sha256": "207ee78c2fd1ceb4a0b7aa01905fe0ffed927524ab39ec17b2695f9a66dda58b"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-9.0.jpg",
+            "sha256": "96b2037c2daae52eb5e95966a52a649763be30caaf2e8ee3f22c8b267ef00da0"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-11.0.jpg",
+            "sha256": "4677d143cc4528b1001ce5dc776556222b78b2e76a9e6ff3beb7ca63a1da8992"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-41.0.jpg",
+            "sha256": "bb5f69c9223df4ffaf2b2ec7cc96789953f295d256f57dc46ebd8266fee92f02"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-65.0.jpg",
+            "sha256": "fcbdcbaa2d57062803acca7258ff66aa4ac6c6a399ee02256b83bdd053b460a1"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-90.0.jpg",
+            "sha256": "ac25ad9fb457fc9b8ae128433ce35aed37eb88d6af83a41005fb24e38119c5b9"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-124.0.jpg",
+            "sha256": "fddfed9ebe90af24a835ab41491a3eecb0e3ccdec16d7cd1895cbf6744bbf832"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-149.0.jpg",
+            "sha256": "9ccb452555822aa6783e7ccd5465a1f3a50d73e0cf174124944cc937c3635c5d"
+          },
+          {
+            "path": "evidence/BV1gP411Z7wd/frame-182.0.jpg",
+            "sha256": "54b780c0fc2e791669d9bb139f5da1f9866b2a1bf6347d09064f7aaac7978bb1"
+          }
+        ],
+        "totalCost": 208
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1AX4y1S7tQ:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "量大实惠",
+      "牛肉品质好",
+      "鲤鱼酥嫩、糖醋合适",
+      "芙蓉干贝火候好"
+    ],
+    "cons": [
+      "烤鸭原料品质一般",
+      "大肠外层略皮韧"
+    ],
+    "sourceText": "",
+    "name": "登瀛楼",
+    "province": "天津市",
+    "city": "天津市",
+    "cuisine": "津鲁菜",
+    "dishes": [
+      "黄焖两样",
+      "登瀛楼特色烤鸭",
+      "九转大肠",
+      "罾蹦鲤鱼",
+      "芙蓉干贝"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1AX4y1S7tQ",
+        "url": "https://www.bilibili.com/video/BV1AX4y1S7tQ/",
+        "title": "隋卞一探 |天津老字号登瀛楼！隋卞一探，真假立现！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-14T04:00:00.000Z",
+        "summary": "天津登瀛楼，三人498元、视频认为约六人量。环境与菜品整体规矩、在水平以上，量大实惠。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "黄焖两样",
+            "sentiment": "recommended",
+            "comment": "牛肉品质好、软烂咸香，汤里有花椒油香，认为好吃。",
+            "price": 58,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 16,
+            "evidence": [
+              {
+                "path": "evidence/BV1AX4y1S7tQ/transcript-small.json",
+                "sha256": "56d33495035a2a6ef9df2f7da1712cf3165be0ee7a1774bb5cafa44e0e8c8dff"
+              },
+              {
+                "path": "evidence/BV1AX4y1S7tQ/frame-16.0.jpg",
+                "sha256": "7dbe377e572d9bd7ed8ae8c53b4454dad022afc54a3935898ca0035daef708fd"
+              }
+            ]
+          },
+          {
+            "name": "登瀛楼特色烤鸭",
+            "sentiment": "recommended",
+            "comment": "皮烤得香、火候与手法不错，鸭子原料品质一般，但整体味道在68元半套价位认可。",
+            "price": 68,
+            "priceUnit": "半套",
+            "sourceTimestampSeconds": 42,
+            "evidence": [
+              {
+                "path": "evidence/BV1AX4y1S7tQ/transcript-small.json",
+                "sha256": "56d33495035a2a6ef9df2f7da1712cf3165be0ee7a1774bb5cafa44e0e8c8dff"
+              },
+              {
+                "path": "evidence/BV1AX4y1S7tQ/frame-42.0.jpg",
+                "sha256": "30907dbc17b9a6cf08e5ca992cec26d874e588fc0b171457891ec271518b235e"
+              }
+            ]
+          },
+          {
+            "name": "九转大肠",
+            "sentiment": "recommended",
+            "comment": "内层软烂，外层高温炸后略皮韧、烧的时间偏短；甜咸香辣口，118元量不贵，认为探店中属中上。",
+            "price": 118,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 82,
+            "evidence": [
+              {
+                "path": "evidence/BV1AX4y1S7tQ/transcript-small.json",
+                "sha256": "56d33495035a2a6ef9df2f7da1712cf3165be0ee7a1774bb5cafa44e0e8c8dff"
+              },
+              {
+                "path": "evidence/BV1AX4y1S7tQ/frame-82.0.jpg",
+                "sha256": "228c082831a24008a8c5f52087f1b7e8f95f3268736fb4c3321d5c719f2dee8e"
+              }
+            ]
+          },
+          {
+            "name": "罾蹦鲤鱼",
+            "sentiment": "recommended",
+            "comment": "带鳞炸得外酥内鲜嫩多汁，糖醋口准确、酸甜不抢，认为见过的此菜中算很好。",
+            "price": 98,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 117,
+            "evidence": [
+              {
+                "path": "evidence/BV1AX4y1S7tQ/transcript-small.json",
+                "sha256": "56d33495035a2a6ef9df2f7da1712cf3165be0ee7a1774bb5cafa44e0e8c8dff"
+              },
+              {
+                "path": "evidence/BV1AX4y1S7tQ/frame-117.0.jpg",
+                "sha256": "c1adb4a46770961439682a6cfb10ca39eb45a671f1fce0251c158f9920863e6b"
+              }
+            ]
+          },
+          {
+            "name": "芙蓉干贝",
+            "sentiment": "recommended",
+            "comment": "靠干贝提供鲜香，蛋白炒得洁白滑嫩、火候讲究，认可好吃。",
+            "price": 78,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 141,
+            "evidence": [
+              {
+                "path": "evidence/BV1AX4y1S7tQ/transcript-small.json",
+                "sha256": "56d33495035a2a6ef9df2f7da1712cf3165be0ee7a1774bb5cafa44e0e8c8dff"
+              },
+              {
+                "path": "evidence/BV1AX4y1S7tQ/frame-141.0.jpg",
+                "sha256": "15f74b587396c77d0b715e02f169f0fcd1f6c30e340380ecd8c736f2b29cdf92"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1AX4y1S7tQ/source.json",
+            "sha256": "cf65120907fe79e66b8471157e75df2946973e64bde4040e2bf50ba34a2bd037"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/original-view-api.json",
+            "sha256": "25cb958c5533eae70c684dcf081e65c49c34a9a4f306c30d734fe9dc64e6bbb1"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/transcript-small.json",
+            "sha256": "56d33495035a2a6ef9df2f7da1712cf3165be0ee7a1774bb5cafa44e0e8c8dff"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-6.0.jpg",
+            "sha256": "8c704dd13e6ce6d98616524a41bca7e230a9cd2e5b54ff42019999c2dd46c7d7"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-16.0.jpg",
+            "sha256": "7dbe377e572d9bd7ed8ae8c53b4454dad022afc54a3935898ca0035daef708fd"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-42.0.jpg",
+            "sha256": "30907dbc17b9a6cf08e5ca992cec26d874e588fc0b171457891ec271518b235e"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-82.0.jpg",
+            "sha256": "228c082831a24008a8c5f52087f1b7e8f95f3268736fb4c3321d5c719f2dee8e"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-117.0.jpg",
+            "sha256": "c1adb4a46770961439682a6cfb10ca39eb45a671f1fce0251c158f9920863e6b"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-141.0.jpg",
+            "sha256": "15f74b587396c77d0b715e02f169f0fcd1f6c30e340380ecd8c736f2b29cdf92"
+          },
+          {
+            "path": "evidence/BV1AX4y1S7tQ/frame-163.0.jpg",
+            "sha256": "ce5b1c14ddb1fb4feabd855518977736ae78bdfd7db6dd77fa3c1cf71133bb09"
+          }
+        ],
+        "totalCost": 498
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1u84y1N7Mh:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "便宜量大",
+      "番茄鸡片咸鲜顺序准确",
+      "孜然羊肉薄糊香",
+      "牛肉朴实实在"
+    ],
+    "cons": [
+      "炖丸子像半成品、普通"
+    ],
+    "sourceText": "",
+    "name": "宏玉祥黄门脸餐厅",
+    "province": "天津市",
+    "city": "天津市",
+    "cuisine": "天津家常菜",
+    "dishes": [
+      "鱼香鸡丝",
+      "番茄鸡片",
+      "孜然羊肉",
+      "小碗炖丸子",
+      "爆炒牛肉片",
+      "哥的汤"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1u84y1N7Mh",
+        "url": "https://www.bilibili.com/video/BV1u84y1N7Mh/",
+        "title": "隋卞一探 |探店以来从没见过十块钱一份的菜！！天津苍蝇馆——黄门脸！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-12T04:00:00.000Z",
+        "summary": "天津宏玉祥黄门脸餐厅，三人原账194元、抹零190元，点了约四人量。虽店小但多数菜不糊弄，便宜、量大、实惠，整体好评。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "鱼香鸡丝",
+            "sentiment": "recommended",
+            "comment": "葱姜蒜炝锅的家常味，像早年学厨时味道，配尖椒，很下饭。",
+            "price": 10,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 41,
+            "evidence": [
+              {
+                "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+                "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-41.0.jpg",
+                "sha256": "1094f14340e7e1170607df1326b1005cfe1fd6e364de3b98d74c7288aed03608"
+              }
+            ]
+          },
+          {
+            "name": "番茄鸡片",
+            "sentiment": "recommended",
+            "comment": "鸡胸上浆滑油配番茄酱，先咸鲜、后微番茄酸，顺序正确，不是一味酸甜，纯肉没配料很实在。",
+            "price": 18,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 59,
+            "evidence": [
+              {
+                "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+                "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-59.0.jpg",
+                "sha256": "c184a3b5076d347fd241e958341c1777ed8a9d709be37da37c1f83b9a5ed6511"
+              }
+            ]
+          },
+          {
+            "name": "孜然羊肉",
+            "sentiment": "recommended",
+            "comment": "孜然炒过很香，肉外糊薄如蝉衣，突出肉香，比厚糊做法好吃。",
+            "price": 65,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 92,
+            "evidence": [
+              {
+                "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+                "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-92.0.jpg",
+                "sha256": "7bc9054db8a7d77d44fa90b7692831ddc80a93bd0e26ca71664b7ca2b1d0051a"
+              }
+            ]
+          },
+          {
+            "name": "小碗炖丸子",
+            "sentiment": "not_recommended",
+            "comment": "觉得太一般、像半成品丸子，不喜欢这种口感。半成品来源为博主判断，未获店方确认。",
+            "price": 22,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 118,
+            "evidence": [
+              {
+                "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+                "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-118.0.jpg",
+                "sha256": "f15b863367fce87e0e2a7c56c554b070807d8711c852f34b428326dae77d0f0a"
+              }
+            ]
+          },
+          {
+            "name": "爆炒牛肉片",
+            "sentiment": "recommended",
+            "comment": "牛肉滑油回锅，蒜末酱油等咸鲜味，整盘纯肉、无配料，朴实又实在，肉味香。",
+            "price": 55,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 139,
+            "evidence": [
+              {
+                "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+                "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-139.0.jpg",
+                "sha256": "0c0863acbf21d79de9de1d36afb8c70fb4d6dc37e04934fbe6d8b3dc3e80ae69"
+              }
+            ]
+          },
+          {
+            "name": "哥的汤",
+            "sentiment": "recommended",
+            "comment": "鸡蛋和面疙瘩配番茄味，咸鲜，鸡蛋和面使疙瘩久放不胀，冷天喝着舒服。",
+            "price": 20,
+            "priceUnit": "盆",
+            "sourceTimestampSeconds": 176,
+            "evidence": [
+              {
+                "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+                "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-175.0.jpg",
+                "sha256": "4474d4188f9d8020c845b27841f620a2b4b237fb7b14d5549e9453cf557a38ef"
+              },
+              {
+                "path": "evidence/BV1u84y1N7Mh/frame-176.0.jpg",
+                "sha256": "96f410b2f02fc008a12c8f428777e68e6da8a3b7ab6adb582e9ab8063c619c01"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1u84y1N7Mh/source.json",
+            "sha256": "69cbdd76520d5cdce19f055a20755328f4f5ba2adf3278d9f1fcfae6ffbb2670"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/original-view-api.json",
+            "sha256": "b62f7045fc75bec04a2234a2b11284cf2efc61919700284d872a55dc7ae766d4"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/transcript-small.json",
+            "sha256": "37fba228eeafe8ef4e77bfee8aadf9f65998020a9aac06387018b8a751776c97"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-3.0.jpg",
+            "sha256": "36da17f497d2fa0f5f9d93068b2427be2e801ec778ff2bab3153c42d6793cc94"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-6.0.jpg",
+            "sha256": "c9f0ca41f098bf225a94c433a1e41c4074dbd053297c7da9e3ddb10a6da989fb"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-7.0.jpg",
+            "sha256": "e649dbf16d9076560881a4c83d64c791ad327a652369f9bf932e2f7389163f4d"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-41.0.jpg",
+            "sha256": "1094f14340e7e1170607df1326b1005cfe1fd6e364de3b98d74c7288aed03608"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-59.0.jpg",
+            "sha256": "c184a3b5076d347fd241e958341c1777ed8a9d709be37da37c1f83b9a5ed6511"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-92.0.jpg",
+            "sha256": "7bc9054db8a7d77d44fa90b7692831ddc80a93bd0e26ca71664b7ca2b1d0051a"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-118.0.jpg",
+            "sha256": "f15b863367fce87e0e2a7c56c554b070807d8711c852f34b428326dae77d0f0a"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-139.0.jpg",
+            "sha256": "0c0863acbf21d79de9de1d36afb8c70fb4d6dc37e04934fbe6d8b3dc3e80ae69"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-176.0.jpg",
+            "sha256": "96f410b2f02fc008a12c8f428777e68e6da8a3b7ab6adb582e9ab8063c619c01"
+          },
+          {
+            "path": "evidence/BV1u84y1N7Mh/frame-210.0.jpg",
+            "sha256": "b5fc5277f44da3aca7eb9a522b0549795783d141191cfdc044abfd80d4342260"
+          }
+        ],
+        "totalCost": 190
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1GX4y1S73d:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "not_recommended",
+    "pros": [],
+    "cons": [
+      "红菜汤过甜",
+      "牛排温度与煎香不足",
+      "罐焖牛肉不入味、汤弱",
+      "炸猪排老且缺底味",
+      "焗蜗牛淡而腻"
+    ],
+    "sourceText": "",
+    "name": "起士林",
+    "province": "天津市",
+    "city": "天津市",
+    "cuisine": "西餐",
+    "dishes": [
+      "红菜汤",
+      "西冷牛排",
+      "德式咸猪肘",
+      "起士林罐焖牛肉",
+      "起士林炸猪排",
+      "香草焗蜗牛配蒜面包"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1GX4y1S73d",
+        "url": "https://www.bilibili.com/video/BV1GX4y1S73d/",
+        "title": "隋卞一探 |褒贬不一的天津名店——起士林？！！特厨来了！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-10T04:00:00.000Z",
+        "summary": "天津起士林，三人826元。整体吃得不舒服，多道基础菜不到期待，博主建议降低预期，不推荐为味道专程来。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "红菜汤",
+            "sentiment": "not_recommended",
+            "comment": "甜度过高，慢慢回味才有淡酸和菜汤味，明显不合期待。",
+            "price": 25,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 10,
+            "evidence": [
+              {
+                "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+                "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-10.0.jpg",
+                "sha256": "68f9e279f474a2bf0ebfc8e7489f35f284fd53cb3bc4c220a93916bfc2562653"
+              }
+            ]
+          },
+          {
+            "name": "西冷牛排",
+            "sentiment": "not_recommended",
+            "comment": "中部煎香不足，薄牛排放冷盘迅速降温、上桌温度一般；认为解冻失水影响质感，基础牛排没有做好。",
+            "price": 288,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 39,
+            "evidence": [
+              {
+                "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+                "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-39.0.jpg",
+                "sha256": "4440eead49431e8490ff952fd4c7ee129e4bb409524bc9392a161f17a6bd07ca"
+              }
+            ]
+          },
+          {
+            "name": "德式咸猪肘",
+            "sentiment": "mixed",
+            "comment": "博主判断为购入熟制原料再简单加热，味道主要来自原料本身，认为店内加工有限；采购来源未确认。",
+            "price": 158,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 83,
+            "evidence": [
+              {
+                "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+                "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-83.0.jpg",
+                "sha256": "d9b358598199acc9b9c855d57d6529e140818d9e349559b46ae494ae0b0954a9"
+              }
+            ]
+          },
+          {
+            "name": "起士林罐焖牛肉",
+            "sentiment": "not_recommended",
+            "comment": "封皮有焦味，牛肉里面没汤汁味，汤淡薄、盐糖不足而黄油腻，牛肉选料一般、块大纤维粗不好咬。",
+            "price": 108,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 117,
+            "evidence": [
+              {
+                "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+                "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-117.0.jpg",
+                "sha256": "52d6e90fc819ccec1963f1a917925d39d9ef7a81b5a1659a81b8555d3bf8e049"
+              }
+            ]
+          },
+          {
+            "name": "起士林炸猪排",
+            "sentiment": "not_recommended",
+            "comment": "肉没有底味、发老，有淡酸和松散感；博主怀疑不是当日现制，具体制作时间未确认。",
+            "price": 68,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 164,
+            "evidence": [
+              {
+                "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+                "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-164.0.jpg",
+                "sha256": "bbf00c3bfd279c55dd67a62af46a19dbea47e1edbfdfbc6fddd93cf46ae52590"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-165.0.jpg",
+                "sha256": "0612b8449500d688b33dde735ef01a190a1004707fa6c8fed91277a979cfd1dd"
+              }
+            ]
+          },
+          {
+            "name": "香草焗蜗牛配蒜面包",
+            "sentiment": "not_recommended",
+            "comment": "蜗牛味很淡、油多油腻，香草酱也没带出味，没有想吃第二口的感觉。",
+            "price": 85,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 204,
+            "evidence": [
+              {
+                "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+                "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+              },
+              {
+                "path": "evidence/BV1GX4y1S73d/frame-204.0.jpg",
+                "sha256": "ec405a7ce9715b2ba5cc81aab449eb8e2677d5e4b033bc18e8ae7a43af6024a8"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1GX4y1S73d/source.json",
+            "sha256": "fd28f704c44b61969f36394e5180a7b8892913037f3776829c73c6d5d38fa25e"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/original-view-api.json",
+            "sha256": "65be26dc0bfb8dca49b79661e78f1831b8d8b4304401499d2c1d9f2ae47b2540"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/transcript-small.json",
+            "sha256": "0d441cf5c74bd07af782259203b5c7c070f50439f838701f2e05580193707143"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-7.0.jpg",
+            "sha256": "b174f4e41ee765aad651c7dcd822ed5820f4d4761e41a0ce5f0e3760405ac6c0"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-10.0.jpg",
+            "sha256": "68f9e279f474a2bf0ebfc8e7489f35f284fd53cb3bc4c220a93916bfc2562653"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-11.0.jpg",
+            "sha256": "16fa3df61126b5ebdc72564b29653005a301bed15912c72d99ee37a77c35a409"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-39.0.jpg",
+            "sha256": "4440eead49431e8490ff952fd4c7ee129e4bb409524bc9392a161f17a6bd07ca"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-83.0.jpg",
+            "sha256": "d9b358598199acc9b9c855d57d6529e140818d9e349559b46ae494ae0b0954a9"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-117.0.jpg",
+            "sha256": "52d6e90fc819ccec1963f1a917925d39d9ef7a81b5a1659a81b8555d3bf8e049"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-164.0.jpg",
+            "sha256": "bbf00c3bfd279c55dd67a62af46a19dbea47e1edbfdfbc6fddd93cf46ae52590"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-204.0.jpg",
+            "sha256": "ec405a7ce9715b2ba5cc81aab449eb8e2677d5e4b033bc18e8ae7a43af6024a8"
+          },
+          {
+            "path": "evidence/BV1GX4y1S73d/frame-237.0.jpg",
+            "sha256": "48e446f9949b721e8a41de40c5a528fea46466d417e11f708b44be44b3633602"
+          }
+        ],
+        "totalCost": 826
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1FT411D7an:original",
+    "name": "惠丰堂",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "鲁菜",
+    "price": null,
+    "sentiment": "mixed",
+    "dishes": [
+      "老北京干炸丸子",
+      "芫爆散丹",
+      "火爆腰花",
+      "九转大肠",
+      "烧烩爪尖",
+      "葱烧黄玉参"
+    ],
+    "pros": [
+      "老北京干炸丸子：隋坡肯定外层层层酥脆、肥瘦比例合适，认为48元的水准很棒；同行嘉宾也认可制作工艺与性价比。",
+      "葱烧黄玉参：隋坡称这道在当桌中味道出色，葱的火候合适，海参烧透，汁黏口且放了一阵仍保持状态，味做得很棒。"
+    ],
+    "cons": [
+      "芫爆散丹：隋坡觉得散丹前期处理偏老、还需多煮一会，调味差一点醋和胡椒粉；同行嘉宾觉得鸿宾楼的更上口。",
+      "火爆腰花：隋坡指出汁芡偏多，不够爆炒利落；咸鲜和糖的成分基本够。同行嘉宾也认为手法与传统爆炒有差异。",
+      "九转大肠：隋坡认为酸甜苦辣咸五味不全，盐的底味略欠，糖味就显得飘；同行嘉宾指出肉桂、砂仁和胡椒等香味，不代表所有味型都做足。",
+      "烧烩爪尖：入口酸，带胡椒的辣咸，像醋溜或葱烧海参串了味，葱香却看不见；隋坡觉得这个味型很神奇，同行嘉宾也提到与传统味道不同。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1FT411D7an",
+        "url": "https://www.bilibili.com/video/BV1FT411D7an/",
+        "title": "隋卞一探|老北京八大堂--惠丰堂！双特厨联手检查作业！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-02-15T03:54:43.000Z",
+        "summary": "北京老字号，当次四人。总价字幕打码为1?61，无法确定完整金额。隋坡总体认为还算可以，丸子与葱烧黄玉参突出；同行嘉宾认为团队还需在做菜细节上沉淀。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "老北京干炸丸子",
+            "price": 48,
+            "sentiment": "recommended",
+            "comment": "隋坡肯定外层层层酥脆、肥瘦比例合适，认为48元的水准很棒；同行嘉宾也认可制作工艺与性价比。",
+            "sourceTimestampSeconds": 23,
+            "evidence": [
+              {
+                "path": "evidence/BV1FT411D7an/transcript-small.json",
+                "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-23.jpg",
+                "sha256": "9204aa96e15fa8392cb2d4171ad8bc0d3b54af6f858ba3b356a952460dc5adfc"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-27.jpg",
+                "sha256": "a2dced658332b47c7fd5e5c817b0d727d05e9950f0a88b0367145658f41745e9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-31.jpg",
+                "sha256": "de7c283f904c449ef0ee7f9d308c460022426f082268e7522c3d1f7bb67b6bdc"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-35.jpg",
+                "sha256": "f2516e944c91e387d76eb0fe75165d991a670a6b548eb5860d3af56560deccd3"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-39.jpg",
+                "sha256": "37d2ec74df26edc4b33cea7b344888a752a9c4f3fb12cf1d9deff159b0896d99"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-43.jpg",
+                "sha256": "66bad865d8fef675fb4e63a87b6f0eeefb0211ffa76b4e03233a06720d9969bb"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-47.jpg",
+                "sha256": "f9c04da55f89bf866f3e1f91952c61935936fa9c30dbd4243c4a8c8538610157"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-51.jpg",
+                "sha256": "2e1dda90080736ec447a9949995388fd6256ceb1e32fb08ff19711991e937b18"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-55.jpg",
+                "sha256": "c8018d0543b99ef5419f4f46568e4c0c0bd311304fb45f74a725433b04f486ac"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-59.jpg",
+                "sha256": "6188d983d0d9ee709476851f40e1169a947dcda2d302bbcc3f7a41fb0d428e80"
+              }
+            ]
+          },
+          {
+            "name": "芫爆散丹",
+            "price": 108,
+            "sentiment": "mixed",
+            "comment": "隋坡觉得散丹前期处理偏老、还需多煮一会，调味差一点醋和胡椒粉；同行嘉宾觉得鸿宾楼的更上口。",
+            "sourceTimestampSeconds": 61,
+            "evidence": [
+              {
+                "path": "evidence/BV1FT411D7an/transcript-small.json",
+                "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-61.jpg",
+                "sha256": "1646539622a379cfde894196dfa00e546802fdd8d7b0cb8d1b488797140b33d9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-62.jpg",
+                "sha256": "d4c6acd866a6b10fc70ef747df8bcb283954ae052bad8e7c840bb0f31dd48881"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-63.jpg",
+                "sha256": "3e2a9db418477131d7641fc12569a5cc0b73a744ff4e73511e7f9b859ea6aa78"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-67.jpg",
+                "sha256": "1e6e25e37a8bbe445feff4729c1448608e21bbf27c646cd53bc01ff96a8843f7"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-71.jpg",
+                "sha256": "e33409ab172a2d37a2b5f4a30527aec63ccb39be9409520b84cbf2aff2bf4606"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-75.jpg",
+                "sha256": "b1ce8dd4287f72d1d0d125c4e6526e9f1d328944eb34f9c602a32574d624da9c"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-79.jpg",
+                "sha256": "0ea29635a7404a7087b6fcd74e8dfaf7525af5fad0cd2da14c9b92b3335df767"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-83.jpg",
+                "sha256": "79597b451faf5f10fde6249799b2bb289068d25f57303d11cebff0171d0b225f"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-87.jpg",
+                "sha256": "9588239e1f0eed78f007816d49790c8c277c13eed7629589091b98755b9c371c"
+              }
+            ]
+          },
+          {
+            "name": "火爆腰花",
+            "price": 88,
+            "sentiment": "mixed",
+            "comment": "隋坡指出汁芡偏多，不够爆炒利落；咸鲜和糖的成分基本够。同行嘉宾也认为手法与传统爆炒有差异。",
+            "sourceTimestampSeconds": 148,
+            "evidence": [
+              {
+                "path": "evidence/BV1FT411D7an/transcript-small.json",
+                "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-148.jpg",
+                "sha256": "8128178cc69ba14d5309e664d8d8baff2deab678b26526bea7dfd84176bfe044"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-149.jpg",
+                "sha256": "5eb4c932ecf003f0703ccb5ac5deb39d7443cf72d2ad3991b85d502c7482c99d"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-151.jpg",
+                "sha256": "138db758a15ced28a0bfe7458c57151ad5782cd20060f9c1e7287cc096c5c392"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-155.jpg",
+                "sha256": "be5a87c6c847113edcb6256b659a80b657c2bfd3d09d9ae8a574900e9b2529e4"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-159.jpg",
+                "sha256": "3568e244dfd5d4be92133a94354cf23fe257a558a446e669a6150025026ed527"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-163.jpg",
+                "sha256": "44039032b9b621d0ab15078b01c76c74f103244575954fd4cca943aba37e3dba"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-167.jpg",
+                "sha256": "965deb994f87670d538d70c73ab5c641543b5cd0c9e4526b44fd3f9c0bc3199e"
+              }
+            ]
+          },
+          {
+            "name": "九转大肠",
+            "price": 138,
+            "sentiment": "mixed",
+            "comment": "隋坡认为酸甜苦辣咸五味不全，盐的底味略欠，糖味就显得飘；同行嘉宾指出肉桂、砂仁和胡椒等香味，不代表所有味型都做足。",
+            "sourceTimestampSeconds": 171,
+            "evidence": [
+              {
+                "path": "evidence/BV1FT411D7an/transcript-small.json",
+                "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-171.jpg",
+                "sha256": "612d57ed41fecaeb5371b728b7cdd18a2d5959533f81357f5a70bf60ca63f109"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-175.jpg",
+                "sha256": "3daf0d27f9defcabe22e0b13554b830c07d748ace900fd97271e35f3ca78dcea"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-179.jpg",
+                "sha256": "d65c65909d0021657fe0f190af1c660b5bc20433e27d248fb90a1b565281eaee"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-183.jpg",
+                "sha256": "a5d465eb095c018c1c415edf9ccd206e7d127ed6fbdd318af7bfadc858fa9075"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-187.jpg",
+                "sha256": "7aadfc48c808da12bbb7cfbcf7aab86715d7c18a34a4f0bf01549388ff3c4530"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-191.jpg",
+                "sha256": "3a1027e3dab55d6152c1c9d520573dbecd2a9ac0edeb2d1a7371cdc8d2162811"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-195.jpg",
+                "sha256": "0f14aacf8e935cdb11041132c290c5f083c68ea8ae8adfab126de0e613de5e9f"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-199.jpg",
+                "sha256": "8b05bbf3258116e26d80d950021698b8ff42c0b805ccbd831a52375a13da0b07"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-203.jpg",
+                "sha256": "498a289c12d0e08e9fe5e9543a5d3d0f79d296ffbcd622253bb2a03781e08a0a"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-207.jpg",
+                "sha256": "5bee3829db5c89c1db89f11fedc9e274bf27dbeb91057b7ba9f866c9abb9bce8"
+              }
+            ]
+          },
+          {
+            "name": "烧烩爪尖",
+            "price": 158,
+            "sentiment": "not_recommended",
+            "comment": "入口酸，带胡椒的辣咸，像醋溜或葱烧海参串了味，葱香却看不见；隋坡觉得这个味型很神奇，同行嘉宾也提到与传统味道不同。",
+            "sourceTimestampSeconds": 211,
+            "evidence": [
+              {
+                "path": "evidence/BV1FT411D7an/transcript-small.json",
+                "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-211.jpg",
+                "sha256": "a1219da323c35eb176a65ed67617e0bdd38255bebc8c82e1ba097846faec0e7c"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-215.jpg",
+                "sha256": "75dc135ececa62794f240d4e0e17be2d303a546e0304684f46b25b94f18882ca"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-219.jpg",
+                "sha256": "f28a818d3518f864bb8cbe33c973afba7ca6a37b956c3bb4c84f62d57559ac91"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-223.jpg",
+                "sha256": "7507c165a406c7592dfe5156cd712b147328d655635a0967af353eabfe787047"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-227.jpg",
+                "sha256": "6c5a4783c2976861cc73c72d7f27b9724695e5f265db0cbfbf90ec95c18a83fd"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-231.jpg",
+                "sha256": "94d2cd651fc1235a9f01e0282b378a7387f955828b45955bcbf4e8246dc2b335"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-235.jpg",
+                "sha256": "6aad5a0707fa95ac86c86c1278bf599ef318ac4281062430e7ad51cd901ec044"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-239.jpg",
+                "sha256": "9921229f9a904ed5ef4723568f701c7b8c425b41e93af63a75a1aa185f4392e2"
+              }
+            ]
+          },
+          {
+            "name": "葱烧黄玉参",
+            "price": 238,
+            "sentiment": "recommended",
+            "comment": "隋坡称这道在当桌中味道出色，葱的火候合适，海参烧透，汁黏口且放了一阵仍保持状态，味做得很棒。",
+            "sourceTimestampSeconds": 243,
+            "evidence": [
+              {
+                "path": "evidence/BV1FT411D7an/transcript-small.json",
+                "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-243.jpg",
+                "sha256": "dface74e1e924c812f0097db99405c22ff4096020518a6c396a1c466ef75c124"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-247.jpg",
+                "sha256": "a7cd302816635a8b5f612abb6ee98a35037b0089c0e7e6027e5fd7636dfa6b22"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-251.jpg",
+                "sha256": "339d9b62a50b2b57b452e45a23e9436e40e2c39facda33745f8b061c14de94d1"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-255.jpg",
+                "sha256": "1ae24b6ad1db23990c14b03bc6884ac29b0cf931757583a0c7d78442d35dc6a7"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-259.jpg",
+                "sha256": "8a34b0a147484197611de065b8870658f6d849a21877a1f5739a05234e2310c5"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-263.jpg",
+                "sha256": "69d53ad4926a61e852ea97daadd0adcef721f3db1c848d05682ce8e6d0ec218e"
+              },
+              {
+                "path": "evidence/BV1FT411D7an/dish-new53-267.jpg",
+                "sha256": "0217147db755f5f92a0704f310d834937f7ade6e15a5b81cd0ffdccea0e25020"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1FT411D7an/source.json",
+            "sha256": "ad26fa5d7d27bf27d425b88cf7872b652048c965c69c96ca4c00819b9cc1fd3d"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/original-view-api.json",
+            "sha256": "245d99d46a80b757b16a9a2617807862339046e376180f40b801405398e341a9"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/transcript-small.json",
+            "sha256": "b82814d01a6338f66ee99daaed7f05fa81a4c87ffecc878000038ab8a565f1b9"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-19.jpg",
+            "sha256": "0f52cfde37b17ddd2247c3d9ddae97ed9850a39aa9695137ed00a47d2e08bf52"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-23.jpg",
+            "sha256": "9204aa96e15fa8392cb2d4171ad8bc0d3b54af6f858ba3b356a952460dc5adfc"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-61.jpg",
+            "sha256": "1646539622a379cfde894196dfa00e546802fdd8d7b0cb8d1b488797140b33d9"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-148.jpg",
+            "sha256": "8128178cc69ba14d5309e664d8d8baff2deab678b26526bea7dfd84176bfe044"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-171.jpg",
+            "sha256": "612d57ed41fecaeb5371b728b7cdd18a2d5959533f81357f5a70bf60ca63f109"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-211.jpg",
+            "sha256": "a1219da323c35eb176a65ed67617e0bdd38255bebc8c82e1ba097846faec0e7c"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-243.jpg",
+            "sha256": "dface74e1e924c812f0097db99405c22ff4096020518a6c396a1c466ef75c124"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-270.jpg",
+            "sha256": "24923bf11b8915fb6350a28fb781cab4e012e8877e3c364ca9a99f8f2a6638f8"
+          },
+          {
+            "path": "evidence/BV1FT411D7an/dish-new53-299.jpg",
+            "sha256": "5a4c5342cd22ff72406853baf2755a4e3ea6efa26f22f838bc424bcd851edb95"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1Kv4y1473R:original",
+    "name": "利苑酒家",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "粤菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "葱爆日式牛肉粒",
+      "玻璃脆皮乳鸽",
+      "酱烧金沙骨",
+      "明火香煲腊味饭",
+      "贵妃鸡"
+    ],
+    "pros": [
+      "玻璃脆皮乳鸽：皮脆肉嫩，闻着无鸽肉腥气，味入得透；作者与自己吃过的其他店比较，觉得汁水稍少，但肉香、脆度不错。",
+      "酱烧金沙骨：肉新鲜，表面酥脆、里面软嫩，蒜香与蜜汁、芝麻香搭配好，调口不错，作者觉得挺好吃。",
+      "贵妃鸡：近似白斩鸡却更香，皮脆嫩鲜香，选鸡好、烹调严格，保留适度皮下脂肪；作者认为地段与服务也构成定价，不宜只与街边鸡档比较。"
+    ],
+    "cons": [
+      "葱爆日式牛肉粒：普通牛肉腌后软滑鲜嫩，师傅技术不错，没吃出牛肉之外的腌味；但粗葱炒后有微苦，作者不建议这样使用，其他方面认可。",
+      "明火香煲腊味饭：腊味与米饭正常，米饭有酱油色但没有明显酱味；锅巴另盛一盘，很酥脆香。作者认为与普通煲仔饭相比，主要差别是锅巴单独装盘，价格高不少。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1Kv4y1473R",
+        "url": "https://www.bilibili.com/video/BV1Kv4y1473R/",
+        "title": "隋卞一探 |利苑酒家几十年，听说出来的名厨占据了粤菜江湖的半壁江山！所以才叫粤菜黄埔！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-02-10T04:00:00.000Z",
+        "summary": "当次三人，原片总额打码为1?88、注明含10%服务费，完整总额未知。作者认为总体味道不错，只有部分细节和腊味饭性价比还可调整。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "葱爆日式牛肉粒",
+            "price": 298,
+            "sentiment": "mixed",
+            "comment": "普通牛肉腌后软滑鲜嫩，师傅技术不错，没吃出牛肉之外的腌味；但粗葱炒后有微苦，作者不建议这样使用，其他方面认可。",
+            "sourceTimestampSeconds": 19,
+            "evidence": [
+              {
+                "path": "evidence/BV1Kv4y1473R/transcript-small.json",
+                "sha256": "47d4c5c570aec537f619aecd26f8d0930a871873c1845dee4e09d8afdb322a9b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-19.jpg",
+                "sha256": "ef66d1365ac28087c8a5b7a4414cfec16049cebf5cafa35f55c4514368da714c"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-23.jpg",
+                "sha256": "bce04497b0fa2565d998a1048d33c063bd4b50c1a95b9384b8ada7251ada94dc"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-27.jpg",
+                "sha256": "5d3d9a79afb03c8c36bfe41e8929a4170c4401eea5ba741ff97bb4f7d26a3212"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-31.jpg",
+                "sha256": "a4915288d94690f3723e993ed0d786a0628deb19f9837016f5b2dac16ba6a255"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-35.jpg",
+                "sha256": "9242b4feb92b12a82eab5285a55ceb9a8aa8feefab4d603350a09fa4984964a5"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-39.jpg",
+                "sha256": "7efc35f83added1af7777b55a7fcc7771a263a8dcfe287d4c137a4e08f2cb7f0"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-43.jpg",
+                "sha256": "21d771257318784b07e507901c5581f99795cba0f542a565f95b08d1fb5c6172"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-47.jpg",
+                "sha256": "25cb772f393ca712eb82428890435a36cc4b45824429f213e019700c5b158042"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-51.jpg",
+                "sha256": "2210c8017b2331ae196c548788faa3cb3cabf99151287744b4aa94d4e87f66f1"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-55.jpg",
+                "sha256": "90beb28776a92059399881c29490d3d919b44d72c4aef88b295c12a17c7dd5bc"
+              }
+            ]
+          },
+          {
+            "name": "玻璃脆皮乳鸽",
+            "price": 100,
+            "priceUnit": "只",
+            "sentiment": "recommended",
+            "comment": "皮脆肉嫩，闻着无鸽肉腥气，味入得透；作者与自己吃过的其他店比较，觉得汁水稍少，但肉香、脆度不错。",
+            "sourceTimestampSeconds": 56,
+            "evidence": [
+              {
+                "path": "evidence/BV1Kv4y1473R/transcript-small.json",
+                "sha256": "47d4c5c570aec537f619aecd26f8d0930a871873c1845dee4e09d8afdb322a9b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-56.jpg",
+                "sha256": "156da54f4b1424d84ca9180687345a3f02b8b567e3211d98242eb31f1c7b8378"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-57.jpg",
+                "sha256": "965bcc4d03ffe6046d3029b21c1830f158dbc219bba9daa2ad9fa65b9481cad2"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-59.jpg",
+                "sha256": "df103eb0c865c23f9c767de90044a7562bd81b710e1ac41d8e52472edd788bd3"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-63.jpg",
+                "sha256": "e46ac025f198e4f49a34e092459d5660a3cf6bd25a489838b810ea2cc06e7dc2"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-67.jpg",
+                "sha256": "fc3a0981a798ed910f65b12d9f19f3616a4efd67c06cd558ba9f8be1fb72558b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-71.jpg",
+                "sha256": "63c41973f0510c1ab3be8708c88a86425c13c610695077ce20871647415afa23"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-75.jpg",
+                "sha256": "be41a7c98155fdcc65b369cd82e9acfde4a40b0109940666db8555dc1913cb74"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-79.jpg",
+                "sha256": "4db5c54ae1f71a03a81ae321d741a3601ac5dce5def8c8367acbf4b792c3b0fa"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-83.jpg",
+                "sha256": "949438bce0272dbaa73109de60685bb310bb904183071ef337bae1a324f2ab45"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-87.jpg",
+                "sha256": "bed53b59a0b45cf96d8ec006c34801c426b846769eb83de5944136958dc31bb9"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-91.jpg",
+                "sha256": "032e1e057369e3a7b481b8cd1b6060620240f13b444f6449024de98712d85c6f"
+              }
+            ]
+          },
+          {
+            "name": "酱烧金沙骨",
+            "price": 98,
+            "sentiment": "recommended",
+            "comment": "肉新鲜，表面酥脆、里面软嫩，蒜香与蜜汁、芝麻香搭配好，调口不错，作者觉得挺好吃。",
+            "sourceTimestampSeconds": 96,
+            "evidence": [
+              {
+                "path": "evidence/BV1Kv4y1473R/transcript-small.json",
+                "sha256": "47d4c5c570aec537f619aecd26f8d0930a871873c1845dee4e09d8afdb322a9b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-96.jpg",
+                "sha256": "05433ac035b8c1831ec7b8051aa970e627ddd6a2272c555fea99b8c13288490b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-97.jpg",
+                "sha256": "c09071bb48f02810d1f8b0cf4e755a2f7e0984bbed46fcb3475efdf06372d896"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-99.jpg",
+                "sha256": "d92584769bb19b36ea7c9a6250439f96c24dac0921289fbb08ad6bb1f382babb"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-103.jpg",
+                "sha256": "4d3c0c5beaefc74543732e2a1b24637119ccc7dc7f73a7e07a1fc40450a8abd5"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-107.jpg",
+                "sha256": "53964d254e5e60c8fb5bac43aadc82d4a300f56281636d6b5e5ed6cad500a8de"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-111.jpg",
+                "sha256": "a253d213055ca23e71638a3b13dee19c72a3df8ff9e8ccec98f33467037a3e46"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-115.jpg",
+                "sha256": "cf6ba086859adf47ad94fee3e701c5cf6f1813e6c7fa5417671a4099d3639364"
+              }
+            ]
+          },
+          {
+            "name": "明火香煲腊味饭",
+            "price": 120,
+            "priceUnit": "两位",
+            "sentiment": "mixed",
+            "comment": "腊味与米饭正常，米饭有酱油色但没有明显酱味；锅巴另盛一盘，很酥脆香。作者认为与普通煲仔饭相比，主要差别是锅巴单独装盘，价格高不少。",
+            "sourceTimestampSeconds": 119,
+            "evidence": [
+              {
+                "path": "evidence/BV1Kv4y1473R/transcript-small.json",
+                "sha256": "47d4c5c570aec537f619aecd26f8d0930a871873c1845dee4e09d8afdb322a9b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-119.jpg",
+                "sha256": "9df45ff959e745d306b75930e2b6cee93de9e8301e1ac73f7f072ef186b342c4"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-123.jpg",
+                "sha256": "10f667ee1485d8ebb2e2959b26928bb2a119e11a29edadcd48d9c1901d97f171"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-127.jpg",
+                "sha256": "6b76246d21716651afe0aa798525193f4f03cef1ce5e17cfcc30fd70d025e7c4"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-131.jpg",
+                "sha256": "f98e849fb5ff9711b01f12a896d57bc9d3d6d522a88e5781ff5bc24e481e8864"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-135.jpg",
+                "sha256": "c7e9bf162ff09a9636bcc205c09e25c1a3cd5e85f6f6459b55e80eed4f043458"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-139.jpg",
+                "sha256": "b4bc94f48fa7139d9c9fce016f5d12513f60e4cc7eaf3065bfd16ca9ec20c86a"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-143.jpg",
+                "sha256": "79c3e5f7577266ec3b16cc2ac04061724d1611a5d1dc13b243dde92fba405b8d"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-147.jpg",
+                "sha256": "8a61bb502fdac5640385796358c1c0a297bd9ccf5f2d90914ae8713217520aa6"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-151.jpg",
+                "sha256": "6ed8c3ba63238bb2465872fc4f50c20ed5d08f31678a7f68a2161a8932a2a49a"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-155.jpg",
+                "sha256": "ec7eb372d5078558121b813c027795221cd7070e756be380264c9c19ada873db"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-159.jpg",
+                "sha256": "cd04be08cff649d58fa0c2c0780b9027606e5552966ad165e752a1dec0337f23"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-163.jpg",
+                "sha256": "885739c2bd2f505f4c0e00a5aae7aa0384535499cd8c46549e13cb7ae8f885f7"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-167.jpg",
+                "sha256": "69bda0f0c76624f923470b9fcdf55f75eca1f9a8693055a61d33f06ba2f29b75"
+              }
+            ]
+          },
+          {
+            "name": "贵妃鸡",
+            "price": 145,
+            "priceUnit": "半只",
+            "sentiment": "recommended",
+            "comment": "近似白斩鸡却更香，皮脆嫩鲜香，选鸡好、烹调严格，保留适度皮下脂肪；作者认为地段与服务也构成定价，不宜只与街边鸡档比较。",
+            "sourceTimestampSeconds": 169,
+            "evidence": [
+              {
+                "path": "evidence/BV1Kv4y1473R/transcript-small.json",
+                "sha256": "47d4c5c570aec537f619aecd26f8d0930a871873c1845dee4e09d8afdb322a9b"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-169.jpg",
+                "sha256": "d52c0c546c6af3e28f38d32e5ded27c28d06821bbf4e4fa8d64d5eddf9be0f5f"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-170.jpg",
+                "sha256": "86523500eb5c52c49ecab9a01a86d02d91b4aec6127c7355fb4d5ca47b30a9db"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-171.jpg",
+                "sha256": "4b45bda89d437f492cdeebe48bb8552e303ba616a1c035781eb0bcfcd06269c4"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-175.jpg",
+                "sha256": "ca1f432f6893e472a52758c87be37a96fdad747e3bfc052f6684ddb8328adae1"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-179.jpg",
+                "sha256": "bffcb7f4b9fc2cc11eecbd5c43e6d16aa16108279bba635e1499a585574e7ab0"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-183.jpg",
+                "sha256": "88c2d590bb41633e3537010c704ff2b74845e6d5eb62c929e02869c292933b3d"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-187.jpg",
+                "sha256": "6d74acc2706a8147b815566d1db8ca2da8b6ff41c61e87368ceefdea9cc6ae7a"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-191.jpg",
+                "sha256": "41c613279a91ee4cf943bb0f0eee7ad53813051ef64b58b9bd1b6487d1a4a76f"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-195.jpg",
+                "sha256": "6c5c788e268062ed4f85fc80ce8774c5c0a3714bdaa7cf9da5dfb6b465fc1212"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-199.jpg",
+                "sha256": "fbb4eb99a58d8bf1f08d80f9c498a051f7d9292b699b8dea1ebb748909b897e5"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-203.jpg",
+                "sha256": "ec151ec319a39b81480f378154241b9e6062279635b7aa3d1489e14780b6dcde"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-207.jpg",
+                "sha256": "24654880988478c021eeb4a509313ac763e7790e85340695ab475a8b06abaa1a"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-211.jpg",
+                "sha256": "1ee80c4a77ccf8979b2bb85280d6235843f0cbbcb693922f5dcd467704246278"
+              },
+              {
+                "path": "evidence/BV1Kv4y1473R/dish-new53-215.jpg",
+                "sha256": "2c9c677c5cdc1ee1d3bc033f5d68b1b41a583a9c8da034fbab57f9a32cb72e37"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1Kv4y1473R/source.json",
+            "sha256": "d2c94eb5749d76f68a3e2600196203e2ec1e3e284bf855a0ebbb993615cd2c7c"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/original-view-api.json",
+            "sha256": "0f3ca56910b8681756b5bb2254459316a5beb4fef791967a46ebd5da3c9b8509"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/transcript-small.json",
+            "sha256": "47d4c5c570aec537f619aecd26f8d0930a871873c1845dee4e09d8afdb322a9b"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-7.jpg",
+            "sha256": "9ce13f01350faf84e3485db42e0012fe36a24b8ee207794f973ca43c3fa74681"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-10.jpg",
+            "sha256": "11d2a14b3b7a36308a0933a0c9340887c328adabb1f7679ebf6712f7ebfd138e"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-11.jpg",
+            "sha256": "744c286923cfcb9a832de76b3f22de3da15156b3893da0a9e7bd00a08a95d96c"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-19.jpg",
+            "sha256": "ef66d1365ac28087c8a5b7a4414cfec16049cebf5cafa35f55c4514368da714c"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-56.jpg",
+            "sha256": "156da54f4b1424d84ca9180687345a3f02b8b567e3211d98242eb31f1c7b8378"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-96.jpg",
+            "sha256": "05433ac035b8c1831ec7b8051aa970e627ddd6a2272c555fea99b8c13288490b"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-119.jpg",
+            "sha256": "9df45ff959e745d306b75930e2b6cee93de9e8301e1ac73f7f072ef186b342c4"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-169.jpg",
+            "sha256": "d52c0c546c6af3e28f38d32e5ded27c28d06821bbf4e4fa8d64d5eddf9be0f5f"
+          },
+          {
+            "path": "evidence/BV1Kv4y1473R/dish-new53-223.jpg",
+            "sha256": "e80ba860e041d1e27205640f0fca78b2650a9ee818908ffe3ba7e7ea710cf991"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1AM411v7nV:original",
+    "name": "德兴馆",
+    "branch": "",
+    "province": "上海市",
+    "city": "上海市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "上海小吃",
+    "price": null,
+    "sentiment": "not_recommended",
+    "dishes": [
+      "黄鱼面",
+      "鲜肉小笼",
+      "德兴三鲜大面",
+      "菜肉大馄饨"
+    ],
+    "pros": [],
+    "cons": [
+      "黄鱼面：汤是葱姜炝锅配酱油，比较简单；作者判断黄鱼不是当日炸，口感不新鲜，面条既糟又有夹生感，怀疑提前半煮后再烫热。",
+      "德兴三鲜大面：与黄鱼面同样的汤、同样易断且糟的面条。鳝鱼像罐装酥带鱼味，有土腥、前期处理欠佳；酱肘本身普通，拆骨压片后还见毛，作者不满意。",
+      "菜肉大馄饨：作者判断是速冻、提前煮后再烫热，馄饨皮也糟，口感像酒店早餐保温后回烫的状态。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1AM411v7nV",
+        "url": "https://www.bilibili.com/video/BV1AM411v7nV/",
+        "title": "隋卞一探|18xx年的老字号德兴馆！笑容不是开心，是吃的有点无语！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-02-04T04:00:00.000Z",
+        "summary": "上海当次三人共138元。作者认为相较其他面馆优势不明显，面条、浇头处理和馄饨口感都有问题。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "黄鱼面",
+            "price": 35,
+            "sentiment": "not_recommended",
+            "comment": "汤是葱姜炝锅配酱油，比较简单；作者判断黄鱼不是当日炸，口感不新鲜，面条既糟又有夹生感，怀疑提前半煮后再烫热。",
+            "sourceTimestampSeconds": 27,
+            "evidence": [
+              {
+                "path": "evidence/BV1AM411v7nV/transcript-small.json",
+                "sha256": "6deb3d7273a32bb6ab40a108e2887f2e53e0f70d59908a3bc47d6989ca1328c4"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-19.jpg",
+                "sha256": "60ec821b8b7dd432524dcbc7b1d35803570fbd2a667da0f57d9aeb953992bb9a"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-23.jpg",
+                "sha256": "dceb094a2b12aeebed4c04f8674dd294fa9c4ae61c65a3edcb7871d09870d725"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-27.jpg",
+                "sha256": "288ea9400b1ec24f705e739404b494fc9fde60352b2ca0da3d4f7e56745514a8"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-31.jpg",
+                "sha256": "3c74ab9e317e7fdb29ee763f5b0039454f44fc2c3baa8c3ad0d18045c175aaa2"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-35.jpg",
+                "sha256": "9453ab1cc714f87ffcac58d687de4f15fa72577d678930b586f8d0e245401bcd"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-39.jpg",
+                "sha256": "7973debd86191e1a060e7aa1d6dd1c248bf2691bb0da0e531b7e7ba67969339a"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-43.jpg",
+                "sha256": "2260dcbdd0fbc45bf1348a785b62221b7a1a4acb431e6c6fd314fb2d6d2e2925"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-47.jpg",
+                "sha256": "1f541809f43fd12bfea0559ca4d4a27448eeda424b122d3fee0618674dd5f687"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-51.jpg",
+                "sha256": "b086a10da5a117b0a8df820ae23a14bdb01d644b75c2fc96da4394c2b4a3959c"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-55.jpg",
+                "sha256": "4178fb89a2bb269631b7573ee5d24175457442d3447ef3c642a12f18d0a4e34c"
+              }
+            ]
+          },
+          {
+            "name": "鲜肉小笼",
+            "price": 16,
+            "sentiment": "unknown",
+            "comment": "作者查看并品尝小笼，主要指出褶数、褶形过于统一；这一段没有给出清楚的味道评价。",
+            "sourceTimestampSeconds": 57,
+            "evidence": [
+              {
+                "path": "evidence/BV1AM411v7nV/transcript-small.json",
+                "sha256": "6deb3d7273a32bb6ab40a108e2887f2e53e0f70d59908a3bc47d6989ca1328c4"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-57.jpg",
+                "sha256": "50047b6cdc5a565fc8f3e02f51c935bbd86cd33a63ae020d00c2c365c256c23f"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-58.jpg",
+                "sha256": "aad9008fb2159cc011f5fea2ce9e71b7336058588bad44e693e9663c8ccd8af2"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-59.jpg",
+                "sha256": "634121a12617cae10137ff96ec7474a24c2650850bb651a029ccbb7f31322299"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-63.jpg",
+                "sha256": "bc80d1e510eac3713ee74c7be70be5837053d96323d66a0fea256d87417143c2"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-67.jpg",
+                "sha256": "9366d211527dc67169a2e0ff671e8a9ee6f4b5c7d3c922787a7c0ef127fd5657"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-71.jpg",
+                "sha256": "80f4b87b5ba4b648678e1828e73765f6844f2fedcdf6efb59647ddfe1d2d7b81"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-75.jpg",
+                "sha256": "8d4fc4dd52117d1216d496882139dbb65546973bfd6b6587bb5139b607748e39"
+              }
+            ]
+          },
+          {
+            "name": "德兴三鲜大面",
+            "price": 53,
+            "sentiment": "not_recommended",
+            "comment": "与黄鱼面同样的汤、同样易断且糟的面条。鳝鱼像罐装酥带鱼味，有土腥、前期处理欠佳；酱肘本身普通，拆骨压片后还见毛，作者不满意。",
+            "sourceTimestampSeconds": 79,
+            "evidence": [
+              {
+                "path": "evidence/BV1AM411v7nV/transcript-small.json",
+                "sha256": "6deb3d7273a32bb6ab40a108e2887f2e53e0f70d59908a3bc47d6989ca1328c4"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-79.jpg",
+                "sha256": "a1cfd9db9deecc03bf2c6ac7160cbb58b2584eefc2c0abc202045579e124855f"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-83.jpg",
+                "sha256": "da15ad5ec79d5d7c3d1e00a2fae4c6b47c088dea19d80b197333bba7b2d44da3"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-87.jpg",
+                "sha256": "94e9b2c55115bc8f047d6e7a3479276132a5fdccdb47baa5ff899a78ba926d7d"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-91.jpg",
+                "sha256": "cc190aa5d99b0b50515aecdfa0c860af939ea12cc5dd164cdcd783a9753949cf"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-95.jpg",
+                "sha256": "4b4c9efb3c2b6786058920a938c63c52ea248701d22203a49b9cbbad8383e682"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-99.jpg",
+                "sha256": "15a78bb637219429f499753ac8b359bd930c2c860d3953876635836ac471cc5d"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-103.jpg",
+                "sha256": "1985d2be747a3d25606b604f3e37775a2787e3382aa399f2641ac2adec1703d4"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-107.jpg",
+                "sha256": "dfe2acb1b3877a71f599d1c41bb7610f26bd86846df4b7646afb62478f0d9a0d"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-111.jpg",
+                "sha256": "ebcfc486c2f2b3e1d36fff6ced762c1895550fd6cb1f10afe91e1787325c7023"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-115.jpg",
+                "sha256": "57910c73a543127d959e54f7fff444754a5ed9069a45d62775da00b0bf3b79b5"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-119.jpg",
+                "sha256": "0ef20832e5844b4e07ae119c2a77803f484436a8967704a0a8a581230cd82841"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-123.jpg",
+                "sha256": "8ccf8e3698eb9d26ed2871b5bac68ec947dd6161d43ff9da3240141f97d213a6"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-127.jpg",
+                "sha256": "d0811272dd9b7a4d3eb45ae2b5ff261cc1a6a25c1947af69f3831371f244f50c"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-131.jpg",
+                "sha256": "47b9d17e82b63dd0403433534db882f3c933335efa60e8485b522c88223c2115"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-135.jpg",
+                "sha256": "afc53616077506473a4f6e3dc1edd66558033b9676930369a4d220efc9701445"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-139.jpg",
+                "sha256": "4fdbc4a77a3b9d952105c2e6782844c694166c9bdb1d34a9928dee1c1ea2c35e"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-143.jpg",
+                "sha256": "75b50a3b88a4f37c938b1136a544a8b2b7829c30f97a875901e63d7e367ac779"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-147.jpg",
+                "sha256": "ce388b5873810fec6e8e8acad9dfdc4dc0606b7a86065ef6c47ace29cfbcba5f"
+              }
+            ]
+          },
+          {
+            "name": "菜肉大馄饨",
+            "price": 18,
+            "sentiment": "not_recommended",
+            "comment": "作者判断是速冻、提前煮后再烫热，馄饨皮也糟，口感像酒店早餐保温后回烫的状态。",
+            "sourceTimestampSeconds": 163,
+            "evidence": [
+              {
+                "path": "evidence/BV1AM411v7nV/transcript-small.json",
+                "sha256": "6deb3d7273a32bb6ab40a108e2887f2e53e0f70d59908a3bc47d6989ca1328c4"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-155.jpg",
+                "sha256": "7c2afae7fec09f4f7eda34a2bb53df871e990e5fbfe8a56790056a9e88d037b7"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-159.jpg",
+                "sha256": "dce21ff7d8acabc609ffe2da11783c4ac00deedce44072225a113b019320f205"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-163.jpg",
+                "sha256": "e0758363766ddb9967cee3b4a41fd552692e61a986cb8bb1dd15dfa77eabc838"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-167.jpg",
+                "sha256": "0369ddd3e140cf01db9a12d014f2215ef1d964ecf94436c8a162bff29a8e110b"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-171.jpg",
+                "sha256": "65a9ea6f694f55b95ab870d86eb4cfc51fc8d13090148dd36978edb181368e93"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-175.jpg",
+                "sha256": "2e1bf0f4aae2a10825d620bd39f7fda32e0bd1c18dfb0e18817cb3bdf606f262"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-179.jpg",
+                "sha256": "1d28da7991a623f3e600f481347ea7e40ff2c7a1814f94fd9c068b9331a98f8c"
+              },
+              {
+                "path": "evidence/BV1AM411v7nV/dish-new53-183.jpg",
+                "sha256": "2799bd1f45e19b921360328b7bbec94d04b8211ea6e3176efd186d34c97c8921"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1AM411v7nV/source.json",
+            "sha256": "1d0a0579986eb5f9c0a38d3e27f577147b4d22e0f608c0343b14bb5718666941"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/original-view-api.json",
+            "sha256": "3b3de6b3449679dfe44c3644896606709e082caf26c77698ed0bc21f8db0c6e0"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/transcript-small.json",
+            "sha256": "6deb3d7273a32bb6ab40a108e2887f2e53e0f70d59908a3bc47d6989ca1328c4"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-11.jpg",
+            "sha256": "ac0cda8ec62bc654f94a3c0ad0d401d1fc422988fa6ae7cbf0d9e230cc7cce78"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-27.jpg",
+            "sha256": "288ea9400b1ec24f705e739404b494fc9fde60352b2ca0da3d4f7e56745514a8"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-51.jpg",
+            "sha256": "b086a10da5a117b0a8df820ae23a14bdb01d644b75c2fc96da4394c2b4a3959c"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-57.jpg",
+            "sha256": "50047b6cdc5a565fc8f3e02f51c935bbd86cd33a63ae020d00c2c365c256c23f"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-79.jpg",
+            "sha256": "a1cfd9db9deecc03bf2c6ac7160cbb58b2584eefc2c0abc202045579e124855f"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-119.jpg",
+            "sha256": "0ef20832e5844b4e07ae119c2a77803f484436a8967704a0a8a581230cd82841"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-135.jpg",
+            "sha256": "afc53616077506473a4f6e3dc1edd66558033b9676930369a4d220efc9701445"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-171.jpg",
+            "sha256": "65a9ea6f694f55b95ab870d86eb4cfc51fc8d13090148dd36978edb181368e93"
+          },
+          {
+            "path": "evidence/BV1AM411v7nV/dish-new53-191.jpg",
+            "sha256": "d2de0404894fc339d315c9376adc076aab2541e0f22e052903fbf4fcde7562e8"
+          }
+        ],
+        "totalCost": 138
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1uR4y1Y7vS:original",
+    "name": "桂圆餐厅",
+    "branch": "",
+    "province": "天津市",
+    "city": "天津市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "天津菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "罾蹦鲤鱼",
+      "老爆三",
+      "桂圆肘子",
+      "八珍豆腐",
+      "黑蒜子牛肉粒",
+      "津门一爆"
+    ],
+    "pros": [
+      "桂圆肘子：拆骨后先酱再蒸，软烂程度没问题，普通酱肘风味，作者认为还不错。",
+      "黑蒜子牛肉粒：牛肉有嚼劲和韧性，配炸蒜与现加黑胡椒碎，辛辣、胡椒香重，作者认为味道和价格都好。"
+    ],
+    "cons": [
+      "罾蹦鲤鱼：带鳞炸得酥，热汁浇上仍冒泡，炸鱼没问题；汁的甜味和咸味不够，酸得偏冲不柔和，作者建议加姜丝、蒜等香味。",
+      "老爆三：腰子有骚味，肉片和肝下锅时油温不够高，口感有嚼劲、偏老，作者指出这些火候问题。",
+      "八珍豆腐：鸡蛋豆腐拍粉炸，配鲜香菇、墨鱼花、扇贝、虾仁和鱿鱼等，原料新鲜度够；汁主要咸鲜、稍甜和胡椒味，葱姜蒜香不明显，味不够厚重，但分量和66元价格实惠。",
+      "津门一爆：猪肚不太好嚼，海蜇非常脆；咸味、香菜、胡椒和蒜香组成家常味，谈不上特别好吃，也不算难吃。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1uR4y1Y7vS",
+        "url": "https://www.bilibili.com/video/BV1uR4y1Y7vS/",
+        "title": "隋卞一探|天津老字号——桂圆餐厅！特厨来了！（偷偷说一下！又一次羡慕天津的物价了）",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-30T04:00:00.000Z",
+        "summary": "天津家常馆，原片开头标四人557元。作者认为部分味道有小瑕疵，但便宜、量大、实惠，整体对得起价钱。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "罾蹦鲤鱼",
+            "price": 79,
+            "sentiment": "mixed",
+            "comment": "带鳞炸得酥，热汁浇上仍冒泡，炸鱼没问题；汁的甜味和咸味不够，酸得偏冲不柔和，作者建议加姜丝、蒜等香味。",
+            "sourceTimestampSeconds": 15,
+            "evidence": [
+              {
+                "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+                "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-15.jpg",
+                "sha256": "8f925817e70938e529be75882accfac18ee21af09791d7293fed8e70c8d8e9fa"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-19.jpg",
+                "sha256": "e8c2549ad193b9f2f2b3ae84f853736b56848b2bcc1fc2b058285849b7e8eee4"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-23.jpg",
+                "sha256": "e8c9bf0d5e74a269eadb2f1ff8297d1c8ca32bc1fb7117f1a72a289a002838f1"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-27.jpg",
+                "sha256": "ce68924605c8aea3424e178721de3a25126b06384b581d37b27b4ad477cafedd"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-31.jpg",
+                "sha256": "f4755786ceed4f199f30e845ddf08f1cafd810f193359d50932c714d50557a81"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-35.jpg",
+                "sha256": "c5883665339f32125b298c1ce95a82e6a0fa47f69d30e48d5e98e4eb07cd69c2"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-39.jpg",
+                "sha256": "b11971d6e07ed58909af9cf01a78ee09e0084d383456e32130a6cb20aa0a243a"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-43.jpg",
+                "sha256": "fa340db3f2e3d3a2b2e4eeb5474ed8d117913bb1609d3e62c7506f8472c35a97"
+              }
+            ]
+          },
+          {
+            "name": "老爆三",
+            "price": 48,
+            "sentiment": "mixed",
+            "comment": "腰子有骚味，肉片和肝下锅时油温不够高，口感有嚼劲、偏老，作者指出这些火候问题。",
+            "sourceTimestampSeconds": 44,
+            "evidence": [
+              {
+                "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+                "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-44.jpg",
+                "sha256": "90ba31eee783c47fe818d91e0419ec5c3428249ff430e0262bdf9b875b3e7689"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-45.jpg",
+                "sha256": "03afabec1fd6d1220b284d967bc6bfa20ad111ad4091e694e3f557a3a5cbf0c7"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-47.jpg",
+                "sha256": "03e8a825db2719215897876767e9f227cd10a3625e099412a53f4127bed25322"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-51.jpg",
+                "sha256": "b3add74e6032188df97c7d61be9d5328f31c32fbba6b157800c37de501c2cf00"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-55.jpg",
+                "sha256": "a9c5471ba125359c61701fd5ff8ae74e68c99c23d19d14ab10be55b22c2166df"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-59.jpg",
+                "sha256": "00507f0f52317a796750682828384bee09ece4a33fd714a88ef11290de0c73ef"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-63.jpg",
+                "sha256": "5a93e79ff1c48f67f83c473554e85c2389a42ef7c3d7b9eb4e1ac7bdf2277efc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-67.jpg",
+                "sha256": "b89308a8d0c74d01a1967b23cf182622161138ccc8b487fed57b69c8cdca3613"
+              }
+            ]
+          },
+          {
+            "name": "桂圆肘子",
+            "price": 88,
+            "sentiment": "recommended",
+            "comment": "拆骨后先酱再蒸，软烂程度没问题，普通酱肘风味，作者认为还不错。",
+            "sourceTimestampSeconds": 72,
+            "evidence": [
+              {
+                "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+                "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-72.jpg",
+                "sha256": "4edd79da54bf4ff48f579aefea1c542a0bc800ca0371749cafdc035da8617885"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-73.jpg",
+                "sha256": "baad36d61de271154c7664f7cc0da51b99cf225445cbffd5e33b68d83033e4a4"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-75.jpg",
+                "sha256": "6b08ccea43275f04a447f40c0325d6720f9e5e69f67a23e8e014d905e2f32e21"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-79.jpg",
+                "sha256": "f14a1096a87b578860f2c5e3821e5d0cfba47dbea8ca3b24763c63c999294fbb"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-83.jpg",
+                "sha256": "a1d0036c67f6d030ef2fa6fa97d4ce198bc549f5ccd31ca4e5ed67afd3cc27cf"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-87.jpg",
+                "sha256": "436f08c9891533c752d07b021bfef95b0f7152b559e38a2d5ce61a2d8376beaf"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-91.jpg",
+                "sha256": "33a7952dde0877589a4bf9824289652647d455249e910191c09d67676ded53e0"
+              }
+            ]
+          },
+          {
+            "name": "八珍豆腐",
+            "price": 66,
+            "sentiment": "mixed",
+            "comment": "鸡蛋豆腐拍粉炸，配鲜香菇、墨鱼花、扇贝、虾仁和鱿鱼等，原料新鲜度够；汁主要咸鲜、稍甜和胡椒味，葱姜蒜香不明显，味不够厚重，但分量和66元价格实惠。",
+            "sourceTimestampSeconds": 95,
+            "evidence": [
+              {
+                "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+                "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-95.jpg",
+                "sha256": "10dc0c93733d588ac07a2fdd5c5c1bae90637cf48b4dd21ddbe2f8b0d480567f"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-99.jpg",
+                "sha256": "0fa8e82eeac3b80fa97259e8f93898711f734ffd5b17baf0fe2c2123c74de104"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-103.jpg",
+                "sha256": "14ed36b014fa74439b9f79435b645a2ab9343593b8000daf79e6bde648ecceed"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-107.jpg",
+                "sha256": "a92fc40a4c16ff1864a14c3f1b21c35796a0c318b294b0cd4171c26ce3c6a890"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-111.jpg",
+                "sha256": "6828b400e8afee10d084159cd560ba4a6a8c5306578e347f9ef4303341b07e79"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-115.jpg",
+                "sha256": "e72e00f8a6943a1f356ecec0ab08b4ff058f0fdf77706e0dcdd1d728121bcc7b"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-119.jpg",
+                "sha256": "25a7c80e637285316a4f2bf6569043e3a870ab85457dc052e2c12f6416b04a9e"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-123.jpg",
+                "sha256": "71b0b58e45bf3a7cb4f08fc23fbd4829711a2c68190d4382f74f85c7036a2af5"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-127.jpg",
+                "sha256": "05c1f80fcf973a28798e4ab1b354f75dc16b4a6804316bb3d70c3dea8ef61b98"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-131.jpg",
+                "sha256": "62202a59dcacf7404557c23d7f86a9a665a4fda1fd1a2e11d7f45e9ea4ca7062"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-135.jpg",
+                "sha256": "19c4200a07a8e048545719f07fed38c284ae67bdc046c7709f581bccfb25935c"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-139.jpg",
+                "sha256": "83ccf071dea6947ea9df679b4ae44e59aff3824bea33fd403022f38d8f11f9ed"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-143.jpg",
+                "sha256": "778bfc661c9a6ce23da230f21a547b1eb8bc993250f89baadabb273c0889cc70"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-147.jpg",
+                "sha256": "602410217763b3000378c234a444825effab36c78e176864568bbc25b344f93c"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-151.jpg",
+                "sha256": "d093eac266760b9535013550f0fd3802ca706f4657bc94bd85bc3b7e1bed77a2"
+              }
+            ]
+          },
+          {
+            "name": "黑蒜子牛肉粒",
+            "price": 78,
+            "sentiment": "recommended",
+            "comment": "牛肉有嚼劲和韧性，配炸蒜与现加黑胡椒碎，辛辣、胡椒香重，作者认为味道和价格都好。",
+            "sourceTimestampSeconds": 153,
+            "evidence": [
+              {
+                "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+                "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-153.jpg",
+                "sha256": "f365d18bc7adad596a7312bdcd6e41ddb4f7a7cb29f9777dab3799db7f40bc7b"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-155.jpg",
+                "sha256": "08c898ee73a251e0ccb9cb5fdb51dd9eb3a3bb9dbd081cc45c866234c7a04dc2"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-159.jpg",
+                "sha256": "a8d819ba75e013aac0a030a379475d036004d0f66c055e47e1b41792c72a1019"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-163.jpg",
+                "sha256": "359eb316e70241478d71781d5248b4bd928913b05a7541d7b9e62cbb7714e0fe"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-167.jpg",
+                "sha256": "80b2366505fcad4cb8782d0b0fd02196ec740646a2aee60939ed95dc431f39a9"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-171.jpg",
+                "sha256": "b0b4d269987515a650ab51ecbda8d0679110e3d26be83ba1fc025be58d750af4"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-175.jpg",
+                "sha256": "41c6af9566747e77c3da5ab1d03a7878028a036afa89e171cc890451ecd55963"
+              }
+            ]
+          },
+          {
+            "name": "津门一爆",
+            "price": 52,
+            "sentiment": "mixed",
+            "comment": "猪肚不太好嚼，海蜇非常脆；咸味、香菜、胡椒和蒜香组成家常味，谈不上特别好吃，也不算难吃。",
+            "sourceTimestampSeconds": 179,
+            "evidence": [
+              {
+                "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+                "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-179.jpg",
+                "sha256": "cf5c8d29a14895732bb95a57723cab0e97784781504c1c9bfeb498ce780aa93b"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-183.jpg",
+                "sha256": "c09472078fb34771b84c73a208157f3cd188e4b57c8856a8e4fee8a80ecc3e6b"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-187.jpg",
+                "sha256": "b9c777ba37ce6435bf323f087337cb7e5216052ccf1ccc035a76bc5605a83d95"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-191.jpg",
+                "sha256": "77444040681c8ef06a25c93fb93d45f619475539980f141c5c45bcf2c86f24a6"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-195.jpg",
+                "sha256": "f127297e3e3187ce70f0fa46906d18d6713f986b4b9ea896ab26c92ba6211b88"
+              },
+              {
+                "path": "evidence/BV1uR4y1Y7vS/dish-new53-199.jpg",
+                "sha256": "fa93077c82e7e1c4b078c18bcb6bfc4caac630c117f563a7038361936d035340"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1uR4y1Y7vS/source.json",
+            "sha256": "01c9f05ad0d8cf1d0857c2df6f70d88deee8d82529cb49bd8672039ba3d79cb4"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/original-view-api.json",
+            "sha256": "9b1ee51a758dd3fad56f1ab487bedb29a92e9f51e5a76294411a3c361e4d9234"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/transcript-small.json",
+            "sha256": "6dfa52e3da928d7d8574dcf346e6f39c97b330e13774fd29db1652f6f99582fc"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-8.jpg",
+            "sha256": "ea3a24ce424101cb572584e63d89c868fd5311cdc2b50d8db749bded32b1d5c8"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-9.jpg",
+            "sha256": "5de59969cf4071eeae5209f640921f1c8562e128d8ba2d9e5bb85c256376cd10"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-15.jpg",
+            "sha256": "8f925817e70938e529be75882accfac18ee21af09791d7293fed8e70c8d8e9fa"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-44.jpg",
+            "sha256": "90ba31eee783c47fe818d91e0419ec5c3428249ff430e0262bdf9b875b3e7689"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-72.jpg",
+            "sha256": "4edd79da54bf4ff48f579aefea1c542a0bc800ca0371749cafdc035da8617885"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-95.jpg",
+            "sha256": "10dc0c93733d588ac07a2fdd5c5c1bae90637cf48b4dd21ddbe2f8b0d480567f"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-153.jpg",
+            "sha256": "f365d18bc7adad596a7312bdcd6e41ddb4f7a7cb29f9777dab3799db7f40bc7b"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-179.jpg",
+            "sha256": "cf5c8d29a14895732bb95a57723cab0e97784781504c1c9bfeb498ce780aa93b"
+          },
+          {
+            "path": "evidence/BV1uR4y1Y7vS/dish-new53-207.jpg",
+            "sha256": "5ecc76223e2fe2260b518841223ef2e83dadb06c2b3953606d143cc7af15c32f"
+          }
+        ],
+        "totalCost": 557
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV17v4y137VB:original",
+    "name": "海底捞（北京外卖测评，配送分店未明确）",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "火锅",
+    "sentiment": "not_recommended",
+    "dishes": [
+      "麻酱蘸料",
+      "内蒙特色沙葱羊肉卷",
+      "捞派肥牛",
+      "捞派鸭肠",
+      "牛筋丸",
+      "午餐肉",
+      "捞派脆毛肚"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV17v4y137VB",
+        "url": "https://www.bilibili.com/video/BV17v4y137VB/",
+        "title": "当特厨遇到了海底捞的外卖，带你探一探到底怎么样？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-05T04:01:08.000Z",
+        "summary": "北京疫情期间在院内吃海底捞外卖，配送分店未知。配套用品齐全，但作者认为脱离堂食服务后性价比很低；番茄底像番茄酱兑水、麻辣底麻味明显。毛肚标200克，作者控水后家用秤显示169克，按本次视频称量与个人不满记录，不扩大为所有门店或当前配送情况。未给结账总价。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "麻酱蘸料",
+            "sentiment": "mixed",
+            "comment": "蘸料偏甜，配羊肉一起尝时作者指出这一点，没有给单独售价。",
+            "sourceTimestampSeconds": 83,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-80.jpg",
+                "sha256": "da0dd340309ce58783e83e1e015d3dc1ba4b2356179b1bd0b884d7acf16c738b"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-83.jpg",
+                "sha256": "d245c3cfaed7096fb00873d327ee7febf9db7ddaa5f1cf3db4a9845715c3d717"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-89.jpg",
+                "sha256": "2b4d054072822a088ed9240eefc4e3ab2672c315ffb64f469ee59b51d5d5f0e1"
+              }
+            ]
+          },
+          {
+            "name": "内蒙特色沙葱羊肉卷",
+            "sentiment": "mixed",
+            "comment": "羊肉嫩、肥瘦相间，品质还可以；放麻辣锅里后不容易分出沙葱特色，作者认为价格不便宜。原售卖规格200克54元，不把其随口换算值当原菜单价。",
+            "price": 54,
+            "priceUnit": "200克",
+            "sourceTimestampSeconds": 74,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-73.jpg",
+                "sha256": "202508fd2b0be981e8919d788ef919797e67fdae26bd14169c14273bafb53885"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-74.jpg",
+                "sha256": "ae1d64ff9d4fbe1915c7b031216c9fdeae0d809e80add2b10ce1f778eb83a220"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-75.jpg",
+                "sha256": "ad0874ffa32db994300ae26cbd98dbb360fbe9853b63449e2a8ed05aa5fa0548"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-76.jpg",
+                "sha256": "4d27931f6b781bda0a18dc96f72323c085f91ef2ec4bceafd13deef751b6d032"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-80.jpg",
+                "sha256": "da0dd340309ce58783e83e1e015d3dc1ba4b2356179b1bd0b884d7acf16c738b"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-83.jpg",
+                "sha256": "d245c3cfaed7096fb00873d327ee7febf9db7ddaa5f1cf3db4a9845715c3d717"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-89.jpg",
+                "sha256": "2b4d054072822a088ed9240eefc4e3ab2672c315ffb64f469ee59b51d5d5f0e1"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-94.jpg",
+                "sha256": "19c03fc04ecd4f6d506fdbc81ad153562b20ebad90ae79943d1577fb4a9467dc"
+              }
+            ]
+          },
+          {
+            "name": "捞派肥牛",
+            "sentiment": "mixed",
+            "comment": "白口吃牛味不特别足，作者认为肉不老、品质说得过去；按本次200克74元，性价比不高。",
+            "price": 74,
+            "priceUnit": "200克",
+            "sourceTimestampSeconds": 97,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-96.jpg",
+                "sha256": "5d0d3c2ed12598608f9456c0e0c0afc0f53e3499eb002047fddfb834a2030d1e"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-97.jpg",
+                "sha256": "feca03eda632cc4015247eb42e1a7f8132ab99cae2445912a6d653120587d4eb"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-98.jpg",
+                "sha256": "ee30a64c9db89b70bb1600806f8457f0a72fb5f95dd77a264c41a7b24366f674"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-103.jpg",
+                "sha256": "6e4166704c100ebc167d149c26912afbc83085019363947412052d1781bfbdbb"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-107.jpg",
+                "sha256": "2035f6726623abf0bd99733af33b700134313f93dc7097b5218424978cbc672d"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-113.jpg",
+                "sha256": "b49b50594e4ac7a4974bf67dd42a606a97a953c306a97ef085b59c23f4d0224b"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-115.jpg",
+                "sha256": "bf4cde5872d9afea65ff3b49f3c8affb24e7808539011072dbc4eaf57be64675"
+              }
+            ]
+          },
+          {
+            "name": "捞派鸭肠",
+            "sentiment": "mixed",
+            "comment": "洗得干净、脆嫩，没有鸭肠脏气味，原料处理获肯定，但价格仍高。",
+            "price": 52,
+            "priceUnit": "200克",
+            "sourceTimestampSeconds": 117,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-115.jpg",
+                "sha256": "bf4cde5872d9afea65ff3b49f3c8affb24e7808539011072dbc4eaf57be64675"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-116.jpg",
+                "sha256": "f91378b6b22fe4319e170816b3aa15f252055330558aa66a922bde7ed7934035"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-117.jpg",
+                "sha256": "32adead4242300c7ba7e7e1e16d6572daf20aa657432a31d47377bd8ced2c6c8"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-118.jpg",
+                "sha256": "21215023110b504417e5f0beba705a56682c6c49f6e3f431835da439f06df01d"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-119.jpg",
+                "sha256": "b7d67ee2fdf07d1c94de6d091589772c0dcd14f250ae741f011617ce51b0e8af"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-125.jpg",
+                "sha256": "b924c04f53ba4ce9e5871398cb571e91df4b89130ff61b64405a484e2dbb8b7b"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-128.jpg",
+                "sha256": "aa63e588209ded27a3d3a037044ab2a3119840e0f1cc28a39e4bc6b1af19dd1f"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-132.jpg",
+                "sha256": "8458ac2d89996d81587ddf5e632fb9a355f0ff249191dba6166c50fae350faee"
+              }
+            ]
+          },
+          {
+            "name": "牛筋丸",
+            "sentiment": "recommended",
+            "comment": "咬起来脆弹，牛肉味很足，作者觉得来自牛肉本身香味，肯定口感与风味。",
+            "price": 42,
+            "priceUnit": "14个",
+            "sourceTimestampSeconds": 137,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-136.jpg",
+                "sha256": "746d95440c84e8b7bcbc6d429b1df2b07d0741602c18a63c9fc182bce9f0b732"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-137.jpg",
+                "sha256": "c1d4505a511bde6c31ccb20ed23146465b227becbb521420fb6ab0f368f87530"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-138.jpg",
+                "sha256": "3eae1b0fbfa60aaa095ba3bd586fdd3ae1b2e3a7331bdd57bd9ef64c6e7e746d"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-142.jpg",
+                "sha256": "969e9d639659580baf435e5ab69f83a39d3a6996ef77096e6cfcf9b791fae0d2"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-146.jpg",
+                "sha256": "386ef96f939c81827e3a56da9faf12c52921c39263d76260f411883aa5392a60"
+              }
+            ]
+          },
+          {
+            "name": "午餐肉",
+            "sentiment": "mixed",
+            "comment": "12片约半罐42元，作者尝过后主要对价格表示不值，没额外给出特别口味结论。",
+            "price": 42,
+            "priceUnit": "12片",
+            "sourceTimestampSeconds": 150,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-149.jpg",
+                "sha256": "09e01270fb50c1e754f341e51a7a6350e416690e43dbc9dbdab0998a6999838c"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-150.jpg",
+                "sha256": "de1980c5eadcb2dbe1064a7436c7d9b2f6e36d70dbb4407504d56b250045f542"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-151.jpg",
+                "sha256": "835e94cc00bbc51c1b0f0a4f60f357158579246eb12a9d53fe7bf995603ac0f1"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-155.jpg",
+                "sha256": "9d8d2665b556835a6f372f7fc7a8c47844762a63089fe5cd974c3229573e234a"
+              }
+            ]
+          },
+          {
+            "name": "捞派脆毛肚",
+            "sentiment": "mixed",
+            "comment": "处理干净、新鲜程度够，味道本身可取；但作者在片中称量控水后169克，少于标称200克，因此不满。本条是本次视频的称量记录，不代表官方计量检验。",
+            "price": 80,
+            "priceUnit": "200克",
+            "sourceTimestampSeconds": 160,
+            "evidence": [
+              {
+                "path": "evidence/BV17v4y137VB/source.json",
+                "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/original-view-api.json",
+                "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/transcript-small.json",
+                "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-159.jpg",
+                "sha256": "56130893b20fdfb026b3f090ca483187fea2828e0c5a197e9fd8a4fe75991083"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-160.jpg",
+                "sha256": "2fab21c8dc2bbb284500779bad7fdcbc33059dd0866f269a0c8f3ce5d76dd732"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-161.jpg",
+                "sha256": "692cc8738593fc8eebb243097b7ff8b4428e11b8c286f90c42128029a5748bb6"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-162.jpg",
+                "sha256": "12b69d7b68e3671753d02c7b60023cdcda2e2df2ed4d86b28135a16031dc63fd"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-168.jpg",
+                "sha256": "af5ce548929a12c7350ffb715f70a18a12773ce39cb8b7cfe6e44d995946ce85"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-173.jpg",
+                "sha256": "2a50570a28e205ff462b8cba831c5a376517c20d6a11fc632efeb27a618b26db"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-175.jpg",
+                "sha256": "7afc598bfee66c53f071c3c1bb5f252cfffc66bd88487d0da38639f50e8d103d"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-177.jpg",
+                "sha256": "0a1c343e63a21e88867dddf578197095af51a032b2bd4cee5e8543be753a4f73"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-180.jpg",
+                "sha256": "a0f3486ec920bb1ba48b749816e729986a8775fc9a0b3587a675d978a6c4196e"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-188.jpg",
+                "sha256": "6b4404c56126395bab422521c6627b92eb59be4d74df8675c8df818c4221075d"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-193.jpg",
+                "sha256": "e1208181a84178bd633a9af15468b952dbbe35c6f472c790fe7d7c21f5e58822"
+              },
+              {
+                "path": "evidence/BV17v4y137VB/root54-198.jpg",
+                "sha256": "153b9f3c84c9feb49b5f3a08d6d4e88b792813271ffb1c3d09c659fe7c6fd945"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV17v4y137VB/source.json",
+            "sha256": "77e2afcebacf3fbd02c3389be93623cb0e6b8f3c8652d02833a3def22837b273"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/original-view-api.json",
+            "sha256": "8bef3746493e75155ec6975026c1100c3ea21f31c51bf3403c186745324c04cc"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/transcript-small.json",
+            "sha256": "d41e0bda6154d1dcd9a2ff8ae8f0eebafcdb046fd8ac1c083db8cda61833c189"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-3.jpg",
+            "sha256": "377d326c0e677c20a1c9d2494bdf3299e08c0bd815ca0d5a0199d0d07d470782"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-8.jpg",
+            "sha256": "b5e23e1f57565cb10494ade28f1525df46589bfd988bea81aa0c64b5a1b7e9cd"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-15.jpg",
+            "sha256": "c64b137b29d43dc43f30a135751aa3f854623083532307edbb7e014db53f16a8"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-20.jpg",
+            "sha256": "87af16d71f39d1eccfc5b5d6b79e1f5625d1f92c20f460944dfd96e29115dfca"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-26.jpg",
+            "sha256": "1824b4ca275c6934b43079fe6cff20d70b5dd098e6b975b974502a8944e0266a"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-37.jpg",
+            "sha256": "f9fcfa330968daee9f77e185b596c7f0c17907648121505adb15d07936b938c3"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-38.jpg",
+            "sha256": "c1de4448d3f57d369fe9056752d50ad088cde6816cd227f7d34eeada13149ae8"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-41.jpg",
+            "sha256": "eb3479c1d286d6d258f3e4ee5dbfafc07c0feefad5003efc5717b22454cd7ff0"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-45.jpg",
+            "sha256": "4ed2838b1ab151fe305e3032339c3b279f4a598f4dde1a9be7f459fef3bcd475"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-47.jpg",
+            "sha256": "320c7e448e8e2944e1ef5bba7619ce3978fae8b4036b366c7304c36efaca37e7"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-48.jpg",
+            "sha256": "f1e7ebdad380f36aca403d0f29886e0909c5fa24ac38f0237e79bb071165573c"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-50.jpg",
+            "sha256": "ce4c000d0bbc2152c9b08619dfe212e22b973939c5c234ab39eb331abb59ca24"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-53.jpg",
+            "sha256": "2db883bfa235aba9e0e0f05f1bf2a56a246697aaae4ba84c96cd61d771411ce1"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-57.jpg",
+            "sha256": "cbc2dad1eda4405d5b77a6f1fecb7defdb0209702570ce17202a9001b590827a"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-61.jpg",
+            "sha256": "687dab93481c47c1d23551e7b1c808a09e75c45f56bfed72304d3e42ac33e464"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-66.jpg",
+            "sha256": "9d322f66ee1c24989d0ba84c59e8b05010856360cd8d4d345fe0de1067c88c83"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-74.jpg",
+            "sha256": "ae1d64ff9d4fbe1915c7b031216c9fdeae0d809e80add2b10ce1f778eb83a220"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-97.jpg",
+            "sha256": "feca03eda632cc4015247eb42e1a7f8132ab99cae2445912a6d653120587d4eb"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-117.jpg",
+            "sha256": "32adead4242300c7ba7e7e1e16d6572daf20aa657432a31d47377bd8ced2c6c8"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-137.jpg",
+            "sha256": "c1d4505a511bde6c31ccb20ed23146465b227becbb521420fb6ab0f368f87530"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-150.jpg",
+            "sha256": "de1980c5eadcb2dbe1064a7436c7d9b2f6e36d70dbb4407504d56b250045f542"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-160.jpg",
+            "sha256": "2fab21c8dc2bbb284500779bad7fdcbc33059dd0866f269a0c8f3ce5d76dd732"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-173.jpg",
+            "sha256": "2a50570a28e205ff462b8cba831c5a376517c20d6a11fc632efeb27a618b26db"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-177.jpg",
+            "sha256": "0a1c343e63a21e88867dddf578197095af51a032b2bd4cee5e8543be753a4f73"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-180.jpg",
+            "sha256": "a0f3486ec920bb1ba48b749816e729986a8775fc9a0b3587a675d978a6c4196e"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-198.jpg",
+            "sha256": "153b9f3c84c9feb49b5f3a08d6d4e88b792813271ffb1c3d09c659fe7c6fd945"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-202.jpg",
+            "sha256": "a6c9d804e865945956178d106e996eebb535ef6c7ba9c6a15b7f4c521b4d3b69"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-207.jpg",
+            "sha256": "3feab29b6240d14dd47df50265d0a9f3affda89101ea810e8cb28b49ed43f3c8"
+          },
+          {
+            "path": "evidence/BV17v4y137VB/root54-214.jpg",
+            "sha256": "d9769ea42c4a8d1ad7cefece19d11fa04b447aa67efa485f27a41d1fcc223f39"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV17B4y197Xa:original",
+    "name": "甬府尊鲜",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "宁波菜",
+    "sentiment": "mixed",
+    "dishes": [
+      "酱汁蒸带鱼",
+      "红膏白蟹蟹骨酱",
+      "黄鱼狮子头",
+      "招牌十八斩",
+      "手工宁波汤圆",
+      "烧椒皮蛋"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV17B4y197Xa",
+        "url": "https://www.bilibili.com/video/BV17B4y197Xa/",
+        "title": "特厨隋卞 |这可能是我吃过最贵的宁波菜了—甬府尊鲜",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-05-19T04:00:00.000Z",
+        "summary": "两人账单在原片以1???遮挡，保留未知，可确认含10%服务费。作者觉得菜价很高，多数菜没有足够吸引力，汤圆好吃；单价与服务费分开，未从菜价反算账单，也不把招牌写成当前经营保证。具体城市和分店未明确。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "酱汁蒸带鱼",
+            "sentiment": "not_recommended",
+            "comment": "鱼肠部分没有洗净，吃后发苦，作者认为不太行。",
+            "price": 188,
+            "sourceTimestampSeconds": 23,
+            "evidence": [
+              {
+                "path": "evidence/BV17B4y197Xa/source.json",
+                "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/original-view-api.json",
+                "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/transcript-small.json",
+                "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-22.jpg",
+                "sha256": "f80715e4601997bb22bf1c02883459d85332165e9c6d1192e56b1e21b4614a69"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-23.jpg",
+                "sha256": "0cad6de2b6b08b2c582be3573e90a7da9cee9a0730f10234c05336bc5c0bd4ed"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-24.jpg",
+                "sha256": "b78286a97295e48d6807dc85be139405c3fe6174b276699c39dc5f72624769f9"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-25.jpg",
+                "sha256": "bd7cc2ccd8cee30c7331af8cf89d4c1d6f31b9d68dfa2ce7d2a94c4ad076dc5a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-28.jpg",
+                "sha256": "88b3995ef49894976f0f9a12116e3b025ef18d93cb5756e275311d60f5462962"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-30.jpg",
+                "sha256": "8c4e41a7423cdbb83acb2f2115864294decbbd6de9b92955d582f987c4a3f288"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-33.jpg",
+                "sha256": "6190164aaa1b1700b89c01fb5cf1230cd6f7e2b251ec857e6581938a52913ef9"
+              }
+            ]
+          },
+          {
+            "name": "红膏白蟹蟹骨酱",
+            "sentiment": "mixed",
+            "comment": "蟹新鲜、黄多、有嚼劲，配年糕；味道像普通姜葱炒蟹，没有特别吸引之处，作者认为458元很贵。原片字卡将红膏写作“红高”，此处以食材常用字展示。",
+            "price": 458,
+            "sourceTimestampSeconds": 34,
+            "evidence": [
+              {
+                "path": "evidence/BV17B4y197Xa/source.json",
+                "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/original-view-api.json",
+                "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/transcript-small.json",
+                "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-33.jpg",
+                "sha256": "6190164aaa1b1700b89c01fb5cf1230cd6f7e2b251ec857e6581938a52913ef9"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-34.jpg",
+                "sha256": "a4451cbb6e3f8c239b0701e8c75443d2bfe28beeb7826d65c48aebe81bde8b7e"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-35.jpg",
+                "sha256": "9723ac9af808be9b2a76786c8a88f846ae129cd9d03d8f2f350f6cea001b370b"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-36.jpg",
+                "sha256": "5d9dee7a10646dd36259e54bcfc62ad6641025191ef6036e717af873b5f39e7a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-37.jpg",
+                "sha256": "7c6b628f3e45de9c4070934c4d349350d5331e93ad4723a9c77eba1fcc1c259b"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-40.jpg",
+                "sha256": "98e6582ebdbe3a271f9f31eda23758c3d4ee06109992403a0a825a008786b8cc"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-44.jpg",
+                "sha256": "60db4d5a5b8f012f9833fdda8cbe50b996aad89e8d3f1e386a8ae8a86d34d00c"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-48.jpg",
+                "sha256": "0f8a9256ae0cb97dca50daade463722dd1753305cc970b05f21473366a7e72a0"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-53.jpg",
+                "sha256": "31ce10d20085e720304ab7da66b5d96372fc400b03615c25d95de6cb4520aed5"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-56.jpg",
+                "sha256": "ec82dbf8322876dc30fbe17594205659bb173c02fe4085ae603f0c14be94c508"
+              }
+            ]
+          },
+          {
+            "name": "黄鱼狮子头",
+            "sentiment": "mixed",
+            "comment": "黄鱼新鲜，松茸汤有香味；但狮子头煮的时间不足而偏硬，盐味也偏弱，作者认为多炖一会、补少许盐会更好。",
+            "price": 158,
+            "sourceTimestampSeconds": 57,
+            "evidence": [
+              {
+                "path": "evidence/BV17B4y197Xa/source.json",
+                "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/original-view-api.json",
+                "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/transcript-small.json",
+                "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-57.jpg",
+                "sha256": "b6803c6716705137663bfc1dfda671a7e8f3bd8e1ea57143839e966f4a43f51d"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-58.jpg",
+                "sha256": "c109591165208e2dc154a5805bafe231b3a03512821e127117028f7a415b2c67"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-59.jpg",
+                "sha256": "d006e06c93f6ff892b1f4d30233783b19b71301128cd335d80f0997711e8c2d7"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-63.jpg",
+                "sha256": "5b33130cdff2482723fe74235a58e4536cfeb3d850ae9de4170725e295521281"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-70.jpg",
+                "sha256": "554334475d1e245e497444815693bb92c487114845e2503a770293304dc74492"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-75.jpg",
+                "sha256": "d17dc1acc7cde0c2c69079eff15ae4382f3ad8a628ed5ed98bd5f8e6f898543e"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-79.jpg",
+                "sha256": "ea4574a60267cf450e9296aab0e3db698136019349d41892584611f9d0ce37e3"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-84.jpg",
+                "sha256": "b0f102c8027322fae36da4a203958436e8be5382136b96009695e049c109b54b"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-87.jpg",
+                "sha256": "90949c3d0e27666003668dfd10f09c595bb711f4339db9e9afa3b87f209c9116"
+              }
+            ]
+          },
+          {
+            "name": "招牌十八斩",
+            "sentiment": "mixed",
+            "comment": "生腌蟹切得好、每块带黄，肉和蟹膏细腻软滑；没有完全腌透，蘸汁后更好一些，作者总体说还好。",
+            "price": 228,
+            "sourceTimestampSeconds": 88,
+            "evidence": [
+              {
+                "path": "evidence/BV17B4y197Xa/source.json",
+                "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/original-view-api.json",
+                "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/transcript-small.json",
+                "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-87.jpg",
+                "sha256": "90949c3d0e27666003668dfd10f09c595bb711f4339db9e9afa3b87f209c9116"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-88.jpg",
+                "sha256": "953b221c1099e7e593af80677ef84543b8639e91695337f1a43a2048ed91ce1b"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-89.jpg",
+                "sha256": "435ab01d5680b20780e174c1eadc9acd5f73f92b97b6915504457d29805348ba"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-90.jpg",
+                "sha256": "7d5df72a9100d43f2eababe9d51e886e1784970d0925eab1bb7d3f1265c11eff"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-95.jpg",
+                "sha256": "3237fcc2cb1b756ca0a47c3e27e05e99ba56388164e5a78544fc52d5b050dc9a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-102.jpg",
+                "sha256": "f5cfec6eb3619ea8c207f8e727d98bec175f8bbf059fd0e1870965714186307a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-108.jpg",
+                "sha256": "b23d80d191e3544260452cd6fa16d8c5c11e351233ce3b0e8adc870724d11c26"
+              }
+            ]
+          },
+          {
+            "name": "手工宁波汤圆",
+            "sentiment": "recommended",
+            "comment": "黑芝麻馅打得细，嚼着香、甜而不腻，皮薄；作者认为即使10元一个，也是好吃的汤圆。",
+            "price": 10,
+            "priceUnit": "个",
+            "sourceTimestampSeconds": 113,
+            "evidence": [
+              {
+                "path": "evidence/BV17B4y197Xa/source.json",
+                "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/original-view-api.json",
+                "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/transcript-small.json",
+                "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-112.jpg",
+                "sha256": "60fdfb62b9027a87bd08b29e449c1aab4923803e2db658f1aea3435c7dfd2b96"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-113.jpg",
+                "sha256": "4c69d0c5b2dddfc5832baeca2802cb564514ff82c27c2e9f902193d778e4a692"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-114.jpg",
+                "sha256": "b4b3330351d5fc15ed14b214674d8d760bf947acc2ca67a5fab7ccd67ef660d3"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-117.jpg",
+                "sha256": "cd7c20942695bf912e6bd07b0eb60f8a048876bb6463c3740eb520db33d4b371"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-122.jpg",
+                "sha256": "7b5019ae74d6047a1c0ff88cd90b084cbbe7ff52e1e364fa950f2a6294a1f44e"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-126.jpg",
+                "sha256": "acffbcda508bf6ef9642b5bbbd0e6e769a189991a6b7821a13b643d4cf38cd32"
+              }
+            ]
+          },
+          {
+            "name": "烧椒皮蛋",
+            "sentiment": "mixed",
+            "comment": "两枚松花蛋48元，味道和常见皮蛋差不多，作者主要觉得价格高，没有特别惊喜。",
+            "price": 48,
+            "priceUnit": "2枚",
+            "sourceTimestampSeconds": 127,
+            "evidence": [
+              {
+                "path": "evidence/BV17B4y197Xa/source.json",
+                "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/original-view-api.json",
+                "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/transcript-small.json",
+                "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-126.jpg",
+                "sha256": "acffbcda508bf6ef9642b5bbbd0e6e769a189991a6b7821a13b643d4cf38cd32"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-127.jpg",
+                "sha256": "6a48b28a5b8e24764642b3a82ad4a60804a99340e6e5c34f34e041d28df79714"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-128.jpg",
+                "sha256": "87da6ee15ece6e22344356937ac17e8f8bc9f948137aaae19d58dbd697afed8e"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-129.jpg",
+                "sha256": "d2b621d544ac7971b62200987de3e282317824a683ad0a63d1659d5b91acc365"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-130.jpg",
+                "sha256": "8c187391baf95245e77714582a54d50f0a9c1e864e80f04dbc217f6d89c324f2"
+              },
+              {
+                "path": "evidence/BV17B4y197Xa/root54-136.jpg",
+                "sha256": "4a1c0b01a2910c81ed52ac649ab2874af763f12a74ed1a8e821390698baec463"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV17B4y197Xa/source.json",
+            "sha256": "1ce64999b3db7ccbc231ceeae5276949210bcdf9b7f32c51358e68b38ce4ccea"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/original-view-api.json",
+            "sha256": "8b163c9ce84ffcf8a4cbb013a5898f0bfab40eaa426184e3392c9d887525a48a"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/transcript-small.json",
+            "sha256": "5177974c40b0a4ec3706bb6f2646e78a6d75eebdbd3ca7bb7cd73c60e5cd07f6"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-4.jpg",
+            "sha256": "1d4e460717364f7713c5c8fa1084f71fa3fdcd068ada3081fd8a22fe7661a501"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-5.jpg",
+            "sha256": "31a6dae8325e16d7699343cce0c8dd6ecccc2df91d66170dd6e6f33e1709e42c"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-6.jpg",
+            "sha256": "16d3b817c765bf5531758e0026b73501e44423af36c042fbec448b6d0b377b63"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-7.jpg",
+            "sha256": "85e8257922044643d3d283c8d0327b7d1bf4fe554444b82acece7f55b79597d5"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-23.jpg",
+            "sha256": "0cad6de2b6b08b2c582be3573e90a7da9cee9a0730f10234c05336bc5c0bd4ed"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-34.jpg",
+            "sha256": "a4451cbb6e3f8c239b0701e8c75443d2bfe28beeb7826d65c48aebe81bde8b7e"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-36.jpg",
+            "sha256": "5d9dee7a10646dd36259e54bcfc62ad6641025191ef6036e717af873b5f39e7a"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-57.jpg",
+            "sha256": "b6803c6716705137663bfc1dfda671a7e8f3bd8e1ea57143839e966f4a43f51d"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-88.jpg",
+            "sha256": "953b221c1099e7e593af80677ef84543b8639e91695337f1a43a2048ed91ce1b"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-113.jpg",
+            "sha256": "4c69d0c5b2dddfc5832baeca2802cb564514ff82c27c2e9f902193d778e4a692"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-127.jpg",
+            "sha256": "6a48b28a5b8e24764642b3a82ad4a60804a99340e6e5c34f34e041d28df79714"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-140.jpg",
+            "sha256": "24ee369bb523619ff1f9ab3dc2958960fe76a9a3256cc79323eab80eda95f2a6"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-141.jpg",
+            "sha256": "74feef909b8b68877a6b01a623ff0995435fbf2b9b901f1442ba125351cb86ab"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-142.jpg",
+            "sha256": "5810b75132a122fa957a25e5a05e92b548dd222ce2aba7ee068e5f77f256854e"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-143.jpg",
+            "sha256": "60e844103da8aebe851f1bd58209dafb81ab7b6dda7725e7d76624af4caa5ae9"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-144.jpg",
+            "sha256": "d0ca49f706b474e25ad22c26236cc0be6e912db442a854cafd7dd6d2ce848a28"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-145.jpg",
+            "sha256": "efe76cd3693062160fdafb383c28c0effba1e8de09a759cb612ee5ee476351b7"
+          },
+          {
+            "path": "evidence/BV17B4y197Xa/root54-150.jpg",
+            "sha256": "3f48d6d0b924e23d540a0acc17715ecd61e45e2fb640c682f36a8cb8065cf6c5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1AY4y1k7NG:original",
+    "name": "同庆楼（外卖测评，分店未明确）",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "徽菜",
+    "sentiment": "mixed",
+    "dishes": [
+      "窖香臭鳜鱼",
+      "招牌红烧肉",
+      "至尊黄鳝煲",
+      "蚌埠绿豆饼",
+      "黄山扣子香菇"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1AY4y1k7NG",
+        "url": "https://www.bilibili.com/video/BV1AY4y1k7NG/",
+        "title": "百年老字号—同庆楼. 真实水平到底怎么样！今天特厨（们）带你们真探！",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-05-17T04:00:00.000Z",
+        "summary": "隋坡与老冯一起测评同庆楼外卖，5菜当时544.5元。两人最感兴趣的是臭鳜鱼，认为外卖状态下仍有技术功底；红烧肉火候、调味和香菇回苦的问题均保留。包装始于1925、原片称差3年百年，均是拍摄当时的介绍，不推算当前店龄或认证称号。具体配送分店未明确。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "窖香臭鳜鱼",
+            "sentiment": "recommended",
+            "comment": "鱼肉白、紧实Q弹，原料味道正，作者和同伴都肯定技术；不足是煎制、烧汁渗透还差些时间，若持续加热吃会更入味。原产地加工是片中基于味道的判断，不作供应链证明。",
+            "price": 198,
+            "sourceTimestampSeconds": 28,
+            "evidence": [
+              {
+                "path": "evidence/BV1AY4y1k7NG/source.json",
+                "sha256": "1d6fae442954ae11785082745f14e6d9dd01e1eab7c4e076fa261e1abd758c07"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/original-view-api.json",
+                "sha256": "cc146eb93647407137cee2c5cf2ad2201988a3b89e8c3bb568b94cedb2670ae0"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/transcript-small.json",
+                "sha256": "b06fb9f3958def9c5e523f1ca4fc203c84b0e8de1f679e787395f49fde360929"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-27.jpg",
+                "sha256": "dd148a8cc241ce4acaf1960772db1c9149d7fc770b813c8b969361dd4d05a068"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-28.jpg",
+                "sha256": "586caf4346af395b6a8f57fb2ce4a46a668ffe8f9704792215d78a9d0096e67c"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-29.jpg",
+                "sha256": "1b237618b65f2dc8c8321bd81122255afac2c91533759358fb2be6e4af1e56e1"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-30.jpg",
+                "sha256": "8d29d97f46bbe6daafbd3b5e686a56f2b3e5d28b612474f296da3fcf64098855"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-32.jpg",
+                "sha256": "5cf38f5696bba84275b1f6f0f187677e41083b9b2e25348e0595b3d192f8b620"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-37.jpg",
+                "sha256": "460d6f836b7a8708883421e847b0a659b427ae441056e1ab515e735bb6b38a85"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-40.jpg",
+                "sha256": "9b0296d085c399221a521f6629d61b72852a3540b0a0425661761ee43b722fce"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-45.jpg",
+                "sha256": "bfd534dc645f88e69a1bc792ff2919e7f28c1764c6fb7a8499575b68bd36fd6b"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-49.jpg",
+                "sha256": "8450b54003e069440b606759cb39d066fb075dfe5c6aaa79b0def3d5658d6892"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-55.jpg",
+                "sha256": "6b99fa9a3948cc31a9a4a98a3484127a2319685d6c1d712667ec9c6ad9ae6b8d"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-63.jpg",
+                "sha256": "30f618a7a00a011fee9cae42362de9a91c44cd5c4f4ddd469e92a9142e766328"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-68.jpg",
+                "sha256": "aa0a3ed84339ceca026f464ccc110a23c553698da6cb4475ea75a2ada20bbfec"
+              }
+            ]
+          },
+          {
+            "name": "招牌红烧肉",
+            "sentiment": "not_recommended",
+            "comment": "肉选得不错，但甜味突出、盐味不足，肉香没衬出来；皮韧、瘦肉偏柴，作者和同伴认为油炸与后续浸泡、焖制火候欠妥。",
+            "price": 88,
+            "priceUnit": "6块",
+            "sourceTimestampSeconds": 73,
+            "evidence": [
+              {
+                "path": "evidence/BV1AY4y1k7NG/source.json",
+                "sha256": "1d6fae442954ae11785082745f14e6d9dd01e1eab7c4e076fa261e1abd758c07"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/original-view-api.json",
+                "sha256": "cc146eb93647407137cee2c5cf2ad2201988a3b89e8c3bb568b94cedb2670ae0"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/transcript-small.json",
+                "sha256": "b06fb9f3958def9c5e523f1ca4fc203c84b0e8de1f679e787395f49fde360929"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-72.jpg",
+                "sha256": "c791e886df1d289b7c6f189acffa65aa6bc1682abd6f4e2e6c99d55146f3e29b"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-73.jpg",
+                "sha256": "2d7e77006661daa71b6d1bad2696ebe3c4a4cda5dcef186b1166437062c0051d"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-74.jpg",
+                "sha256": "3844228386fc8f41e40dd9e02cfd402be8349eb265345bcef446eb9a6a672073"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-75.jpg",
+                "sha256": "fd15f21afb94b106a3945ea8982ab96b367daab1104c3a894ba714a290753132"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-85.jpg",
+                "sha256": "ce60a3e4b1c5b23e4abd2f819e201d6583f3cb96a89ad329f726c46e327565da"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-94.jpg",
+                "sha256": "5523bd31ff2c7f147a87e5e2eba13f1f203b43f94c63162b90ba1a7db006af75"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-98.jpg",
+                "sha256": "bc35b65943aa6fff7f7a9d8b04e5ea14f1c2b0e95e57f28e07a8f8317d388b7d"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-105.jpg",
+                "sha256": "32d8a82bf6e2b62e32530e89f70ae3508ebd88633ab72af178ba45d2ad15cde7"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-111.jpg",
+                "sha256": "bf1328ee00f76cf10f656c252e08687caa5c50850cfbce83e54f9897eabe4ad4"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-119.jpg",
+                "sha256": "56e2bd4973d4d00a4c1ea8085f0d167c051e8d626e716ca449effdfc29953b89"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-128.jpg",
+                "sha256": "ab274b8701a8053c4220fb976402466483377c569e96fa96a5b4f33027c899b1"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-134.jpg",
+                "sha256": "8d1f67aeb6571382357081a4aa84b15e082b3148596922acc5b5733513ad3f4a"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-139.jpg",
+                "sha256": "a8ae3072cce6c4aafb1d225a980550e2eadd0fb332b609149b99c5ec9f98941f"
+              }
+            ]
+          },
+          {
+            "name": "至尊黄鳝煲",
+            "sentiment": "mixed",
+            "comment": "黄鳝新鲜、无异味，配虎皮尖椒咸鲜有清香，辣度不高、料量还可以；作者建议再多煸炒一点，让锅气更厚。",
+            "price": 188,
+            "sourceTimestampSeconds": 140,
+            "evidence": [
+              {
+                "path": "evidence/BV1AY4y1k7NG/source.json",
+                "sha256": "1d6fae442954ae11785082745f14e6d9dd01e1eab7c4e076fa261e1abd758c07"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/original-view-api.json",
+                "sha256": "cc146eb93647407137cee2c5cf2ad2201988a3b89e8c3bb568b94cedb2670ae0"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/transcript-small.json",
+                "sha256": "b06fb9f3958def9c5e523f1ca4fc203c84b0e8de1f679e787395f49fde360929"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-139.jpg",
+                "sha256": "a8ae3072cce6c4aafb1d225a980550e2eadd0fb332b609149b99c5ec9f98941f"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-140.jpg",
+                "sha256": "bc1cddb610c010a96b462eb31cd9afd869dcb0b421fc24e3b61ba4518f4dbc42"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-141.jpg",
+                "sha256": "0d8daad40e3c668a4e6ad372b508a2ca19168986820d95b13aabfd8381b4913c"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-142.jpg",
+                "sha256": "b63ce4a2b07a36f5be6387837426bd5b0d8377c159f3afe4b3edbf81076a5f18"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-146.jpg",
+                "sha256": "8418ed8f2861771ff41aee905d5cd4873a087b8770f8a535023f6e73a38f2aaa"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-151.jpg",
+                "sha256": "85299f02db093cd75044dffa928933fa7e47df45b682fef2e2c4bc0472c3c137"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-157.jpg",
+                "sha256": "ea929c98a37e989df5e0b27129bdbe3ffe619745433292a68dcf48fe5b4a5b49"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-163.jpg",
+                "sha256": "19c28d3056ae5fd5eadfd823e14db5c21d2b15b9c5c5abaceea50680b42297f9"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-169.jpg",
+                "sha256": "19da53dcf92dc3f89db67806dbb5428d0ae2d6068ac3f193d7a50e007838c2a5"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-174.jpg",
+                "sha256": "faa610f915ce46bb35ff6edfef39713b8732ebd8e5d78d8a88b97bee8ad20720"
+              }
+            ]
+          },
+          {
+            "name": "蚌埠绿豆饼",
+            "sentiment": "mixed",
+            "comment": "绿豆面摊成薄饼后切小圆片，与辣椒青菜咸肉炒，简单咸鲜、不难吃；作者视作安徽地方家乡风味，不按甜点绿豆糕理解。",
+            "price": 24,
+            "sourceTimestampSeconds": 175,
+            "evidence": [
+              {
+                "path": "evidence/BV1AY4y1k7NG/source.json",
+                "sha256": "1d6fae442954ae11785082745f14e6d9dd01e1eab7c4e076fa261e1abd758c07"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/original-view-api.json",
+                "sha256": "cc146eb93647407137cee2c5cf2ad2201988a3b89e8c3bb568b94cedb2670ae0"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/transcript-small.json",
+                "sha256": "b06fb9f3958def9c5e523f1ca4fc203c84b0e8de1f679e787395f49fde360929"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-174.jpg",
+                "sha256": "faa610f915ce46bb35ff6edfef39713b8732ebd8e5d78d8a88b97bee8ad20720"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-175.jpg",
+                "sha256": "47f3f83bc0b2ff5b159f01d61050e3607d635cfebb77a46ae86ee0bdb296f2f6"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-176.jpg",
+                "sha256": "d270b90343ad0ea368562dc8b9fd1750da5615937411ac451e5a235523790ce6"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-177.jpg",
+                "sha256": "af1d68ee55375ef6a0ad89cb064a68fb27bf615516f3c705c530ae12307cf359"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-183.jpg",
+                "sha256": "4efc41489463b5100ab4d020e4eba2bc49729085e2ed2c92389f15e266035bdc"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-190.jpg",
+                "sha256": "43968aa28ae005cad9059d6e8278cb5c06c11ae16f6ee1b9d545c3f8c1f5f6ae"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-197.jpg",
+                "sha256": "125993195822e9589093bb91407b7cc881fa3bbabbc864c1db1ed1f10f9968e3"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-203.jpg",
+                "sha256": "c41c1f9fa0492920e5001a636fd25265582b40729a8b72b0f98fc40cb845a673"
+              }
+            ]
+          },
+          {
+            "name": "黄山扣子香菇",
+            "sentiment": "not_recommended",
+            "comment": "小干香菇泡发后入味，但越吃越苦；两位作者认为泡发和处理欠缺，若处理好本可不错。未给可靠单价，不从总价差额倒推。",
+            "sourceTimestampSeconds": 211,
+            "evidence": [
+              {
+                "path": "evidence/BV1AY4y1k7NG/source.json",
+                "sha256": "1d6fae442954ae11785082745f14e6d9dd01e1eab7c4e076fa261e1abd758c07"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/original-view-api.json",
+                "sha256": "cc146eb93647407137cee2c5cf2ad2201988a3b89e8c3bb568b94cedb2670ae0"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/transcript-small.json",
+                "sha256": "b06fb9f3958def9c5e523f1ca4fc203c84b0e8de1f679e787395f49fde360929"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-210.jpg",
+                "sha256": "11158ae9582ba3aac59e0bc94b27cec57872fa7a9d3c1617b6c2e6cd95accae0"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-211.jpg",
+                "sha256": "303cdd39ae4d24e6d35ac35c13b4aaaa1046fb21daa38a0e5e289a7ff3117d1d"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-212.jpg",
+                "sha256": "9dae852a82ea3c77b912153f2d82712a427d19e3bd4cf97bf25151a66185219c"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-213.jpg",
+                "sha256": "e39fa1d115d21e146c222e7b55d278a303dcf51c4f9206e0979ba41fc9dcc940"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-217.jpg",
+                "sha256": "be9d800195bd3cecb4e745da657653143a8c6de9b9d095d95019e1a998934928"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-225.jpg",
+                "sha256": "31fcc002361c7687fd613e51338aa6368dc9c92681d6f89c927cca4e4024c21c"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-228.jpg",
+                "sha256": "4661c5f313089b49b4ea8137ae98737d9c0f73a876e722beb1ee442344898687"
+              },
+              {
+                "path": "evidence/BV1AY4y1k7NG/root54-235.jpg",
+                "sha256": "a9597b4591a20d872b53c331e99bbe9e06a8a5b967525c776049d254baa7302d"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1AY4y1k7NG/source.json",
+            "sha256": "1d6fae442954ae11785082745f14e6d9dd01e1eab7c4e076fa261e1abd758c07"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/original-view-api.json",
+            "sha256": "cc146eb93647407137cee2c5cf2ad2201988a3b89e8c3bb568b94cedb2670ae0"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/transcript-small.json",
+            "sha256": "b06fb9f3958def9c5e523f1ca4fc203c84b0e8de1f679e787395f49fde360929"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-3.jpg",
+            "sha256": "5911e54212495e04276ab67a1c6ad4d1cd8c9bbafeba184bb8ac76451fe4d69d"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-15.jpg",
+            "sha256": "b44b7cc394dcc90657f5ca832309ad98084cfe7947d94c73403b01cde98acbdd"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-16.jpg",
+            "sha256": "5fb304663d6879138061e8d6a40a028ac9932896b746c23e095d3638e07e7069"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-18.jpg",
+            "sha256": "17a79d27ed91ff97d2234df64126c05a80aa09a760d38e71eea4732667b20814"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-20.jpg",
+            "sha256": "4f88bfccef7ec3df70562e3cb5f1b265a99e503010237963bda9f0af6ef1ae2c"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-23.jpg",
+            "sha256": "0e64b9200262069a89a772a172ff1c5ebd367dbf8eff82f06d6f79a3288244c5"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-28.jpg",
+            "sha256": "586caf4346af395b6a8f57fb2ce4a46a668ffe8f9704792215d78a9d0096e67c"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-73.jpg",
+            "sha256": "2d7e77006661daa71b6d1bad2696ebe3c4a4cda5dcef186b1166437062c0051d"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-140.jpg",
+            "sha256": "bc1cddb610c010a96b462eb31cd9afd869dcb0b421fc24e3b61ba4518f4dbc42"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-175.jpg",
+            "sha256": "47f3f83bc0b2ff5b159f01d61050e3607d635cfebb77a46ae86ee0bdb296f2f6"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-211.jpg",
+            "sha256": "303cdd39ae4d24e6d35ac35c13b4aaaa1046fb21daa38a0e5e289a7ff3117d1d"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-237.jpg",
+            "sha256": "0e398e7d6e24a249ad07c17649f0250941aa78a7007f1dcce300efe8377c0d24"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-238.jpg",
+            "sha256": "a6cdebf1075cf2bb1c98caa99716e238a8b5cd8b1952041be45ace6718e7ac01"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-239.jpg",
+            "sha256": "f521597b2ba3fbfb1a9e91b3f5b272ec1aefe5e6d3d3dee6aed74bf419ba47a6"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-245.jpg",
+            "sha256": "e86ddba1d015edb6ed1f301cccd1dada40cf7b96c55353f894af531e50f8b649"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-252.jpg",
+            "sha256": "46069cf26e8d830e4a9f0563a3eccb7b7e7793356b9a2137f9896acbe9fc94e3"
+          },
+          {
+            "path": "evidence/BV1AY4y1k7NG/root54-260.jpg",
+            "sha256": "cfaff86daada3768d3368a05f01d84a83975b0aff076586583cd92a2880d072c"
+          }
+        ],
+        "totalCost": 544.5
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1bY411c7YH:original",
+    "name": "胡大饭馆（北京簋街，分店未明确）",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "小龙虾/宵夜",
+    "sentiment": "recommended",
+    "dishes": [
+      "辣卤四拼",
+      "藤椒腰花",
+      "蒜蓉小龙虾",
+      "十三香小龙虾",
+      "椒盐皮皮虾"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1bY411c7YH",
+        "url": "https://www.bilibili.com/video/BV1bY411c7YH/",
+        "title": "特厨隋卞 | 夏天到了 就得吃宵夜  特厨带你吃北京宵夜最著名的簋街“胡大”",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-05-10T04:00:00.000Z",
+        "summary": "两人当时499元。本次因大规格小龙虾售罄，只吃到6元一只的小规格，作者认为新鲜、做得可以但小、吃得不过瘾，皮皮虾也不错；腰花普通、卤味对个人太辣的保留不省略。不是对其他未试规格或整条簋街的排名。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "辣卤四拼",
+            "sentiment": "mixed",
+            "comment": "豆干、猪耳、金钱肚、鸭肠卤得透、味道足，作者觉得好吃、适合下酒，但对自己太辣、不想再吃第二口；其对中央厨房的推测不当作独立核实采购。",
+            "price": 58,
+            "sourceTimestampSeconds": 13,
+            "evidence": [
+              {
+                "path": "evidence/BV1bY411c7YH/source.json",
+                "sha256": "3bb61674104d9a3c3597f27f65439eca93a8840009a37b4b3842e8a33cebf4a3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/original-view-api.json",
+                "sha256": "b85ae708e95d4a277a6fc07b7aa93f715a92b5584d2bb60c60437d141ed8cf41"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/transcript-small.json",
+                "sha256": "488048d01867ff53b7a01c2487dc331a5b3b3374afc0f3c0bb2d6175e4d16aa3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-12.jpg",
+                "sha256": "d75bad279c3635b888cd96c7df6c2419b198bdf0c96e60c07db364a86e836622"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-13.jpg",
+                "sha256": "1cf8219b02c93c7405896f6d453ac1d4ae8c9f92556ffd3eba294b04c1c070e0"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-14.jpg",
+                "sha256": "ee80429f22cc6a8b6e432fa683d64aa245c2f12f050c2a73b8d4fe3e1ca983ef"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-17.jpg",
+                "sha256": "47cb49f5d4e628d45699e7d8e1d3fa241bf078b437320c22bf7e73e5654ec64f"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-20.jpg",
+                "sha256": "f7ef12e0a3319044c028b4b7b82c117bd9f742852a607ab1c51ffe13bb19d31d"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-23.jpg",
+                "sha256": "1fab5ea73f81c4a564a2fb671c1a4a9af64ab1463f156cc117b4fff124a17ff7"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-26.jpg",
+                "sha256": "10a4c97288f4a33214d2869e750e86024f3a1f1b0eeba1fe32cbda68622d8fc1"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-30.jpg",
+                "sha256": "9399ec579e80aa4ac508983d6720ca548e40c869de24df4ea027fd7f99821616"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-36.jpg",
+                "sha256": "e553ae18aeddcfae603d6700269f8142fbda753c0b05d8fee3200ef1c24a22ff"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-40.jpg",
+                "sha256": "60435143c23cc0a3b048cdd3720776197185cc4789160507c99d85124ab20a75"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-43.jpg",
+                "sha256": "fb379f654ffbe679a075d88ee5850cc4b2ffadda6e07df8cb5494694c84a47d3"
+              }
+            ]
+          },
+          {
+            "name": "藤椒腰花",
+            "sentiment": "mixed",
+            "comment": "腰花刀工漂亮，本身仍有一点腰臊味；莴笋有咸味底，麻椒与鲜藤椒炒出的麻味不刺激，作者认为中规中矩。其关于没有额外香精的判断只代表品尝感受。",
+            "price": 69,
+            "sourceTimestampSeconds": 44,
+            "evidence": [
+              {
+                "path": "evidence/BV1bY411c7YH/source.json",
+                "sha256": "3bb61674104d9a3c3597f27f65439eca93a8840009a37b4b3842e8a33cebf4a3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/original-view-api.json",
+                "sha256": "b85ae708e95d4a277a6fc07b7aa93f715a92b5584d2bb60c60437d141ed8cf41"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/transcript-small.json",
+                "sha256": "488048d01867ff53b7a01c2487dc331a5b3b3374afc0f3c0bb2d6175e4d16aa3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-43.jpg",
+                "sha256": "fb379f654ffbe679a075d88ee5850cc4b2ffadda6e07df8cb5494694c84a47d3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-44.jpg",
+                "sha256": "4d34d7a179bafb03904244180511825b689fb547079519772c428bc270e7e8e8"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-45.jpg",
+                "sha256": "b78ed761b44b7ab73096bc3c73d1e8c3054e8685f620de98b9183c88c35022af"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-46.jpg",
+                "sha256": "d3964abe2d27026caa590742fdf1cf3cbcada479c21d0c3246db3b76ef109eb9"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-50.jpg",
+                "sha256": "1fe97064806e59f1f0ab81189fa3a1c6257a5e9b21c2fa46ba679582096d8975"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-60.jpg",
+                "sha256": "4c5d359ecc324f3d0b368c2c9484fb83cca47b993543d72a1eddc1d12bbae35b"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-65.jpg",
+                "sha256": "7a73e0c7f4ef1223ef744f5d377801a91f8239e97eca7236f71ac5df11b9b2e8"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-71.jpg",
+                "sha256": "bc0f2a8638ca688dd6c07a1f2923211911ee5173f1de799c442cd6c7ec3c4c7a"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-74.jpg",
+                "sha256": "75f0f5b8fdeb3608491f954f36ab71b635896208732b7baefe734c1eb03ae0b7"
+              }
+            ]
+          },
+          {
+            "name": "蒜蓉小龙虾",
+            "sentiment": "recommended",
+            "comment": "清理干净、壳薄、肉质新鲜，蒜香浓；比作者在湖北吃过的略有差距，但绝对不难吃。小规格肉少，不能冒称大只；料汁配送的说法来自其询问店员。",
+            "price": 6,
+            "priceUnit": "只",
+            "sourceTimestampSeconds": 75,
+            "evidence": [
+              {
+                "path": "evidence/BV1bY411c7YH/source.json",
+                "sha256": "3bb61674104d9a3c3597f27f65439eca93a8840009a37b4b3842e8a33cebf4a3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/original-view-api.json",
+                "sha256": "b85ae708e95d4a277a6fc07b7aa93f715a92b5584d2bb60c60437d141ed8cf41"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/transcript-small.json",
+                "sha256": "488048d01867ff53b7a01c2487dc331a5b3b3374afc0f3c0bb2d6175e4d16aa3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-74.jpg",
+                "sha256": "75f0f5b8fdeb3608491f954f36ab71b635896208732b7baefe734c1eb03ae0b7"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-75.jpg",
+                "sha256": "d30c7b60d085dd4efa44ea997bc1b98dd19f4c96315140f9143eac567ebfbdb2"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-76.jpg",
+                "sha256": "3a96bab37eea64b1e9a11146d78c8f136ce7aa30c059d60447bd5cd2676ea62b"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-77.jpg",
+                "sha256": "feb110d2e827c656e7959c6bcb90321aa8fc829f48e5d29391f604e2b5ae5c6a"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-83.jpg",
+                "sha256": "95dda24969865cbd8b9bc2e8ff997967424aef7647387c7a813ba4baef341ca0"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-89.jpg",
+                "sha256": "3967f744904bb95195cd35e6eb1b6c62bc3345ffc04b87d70b5de9dce8cc549b"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-96.jpg",
+                "sha256": "e11034a54927168c0a9c8af994a1525032d793344aea414348b332a3fe24d602"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-102.jpg",
+                "sha256": "71bcbbcf4804c521d56ef4ce76b12f42986aaacef64b5773a2d745973fdd55bd"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-105.jpg",
+                "sha256": "eaef7555ac54fea523fcd8182dc4dad674b59eafd926e1147f51a5ed534d4e4d"
+              }
+            ]
+          },
+          {
+            "name": "十三香小龙虾",
+            "sentiment": "recommended",
+            "comment": "刚上桌十三香很香，与蒜蓉款同样新鲜；稍辣一点但作者也能接受，整体觉得可以，规格同为小只。",
+            "price": 6,
+            "priceUnit": "只",
+            "sourceTimestampSeconds": 125,
+            "evidence": [
+              {
+                "path": "evidence/BV1bY411c7YH/source.json",
+                "sha256": "3bb61674104d9a3c3597f27f65439eca93a8840009a37b4b3842e8a33cebf4a3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/original-view-api.json",
+                "sha256": "b85ae708e95d4a277a6fc07b7aa93f715a92b5584d2bb60c60437d141ed8cf41"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/transcript-small.json",
+                "sha256": "488048d01867ff53b7a01c2487dc331a5b3b3374afc0f3c0bb2d6175e4d16aa3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-124.jpg",
+                "sha256": "75e71ed4470e497627f5fd1153cc5ba3613db24a35ef5318f1a9a105c4711fe0"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-125.jpg",
+                "sha256": "cb69cc30cc30db50e6c057d9fd8c6c681f8ce3b7cd0b615e2690071a87cd9ac6"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-126.jpg",
+                "sha256": "196f0d96fb897ffbbc179fc8f7fa006d29e9c57d807885a0d1d1484cd6f79f77"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-127.jpg",
+                "sha256": "4acbe2a94280444d7689c7fc1216b59a5d9bee96b984de75cce5763d78fd9ede"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-133.jpg",
+                "sha256": "c624a15e3acf5582a4b606d21bb5451a11c392626e85e49c1e9d96e3cece01d6"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-138.jpg",
+                "sha256": "cfc8bb865921cedfad51307ddb3b20d8ae4db3486b95857ba7785c1dd2b75af6"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-142.jpg",
+                "sha256": "64bec18da3737d9e4d93a415f831c57b8d055164fb972c6f42687e031a030ca6"
+              }
+            ]
+          },
+          {
+            "name": "椒盐皮皮虾",
+            "sentiment": "recommended",
+            "comment": "虾无异味、新鲜，面包糠和炸蒜香，偏避风塘式而非作者熟悉的椒盐；外皮炸酥，嚼得动，作者觉得可以。其目测重量不写成已称净重或定价规格。",
+            "price": 118,
+            "sourceTimestampSeconds": 158,
+            "evidence": [
+              {
+                "path": "evidence/BV1bY411c7YH/source.json",
+                "sha256": "3bb61674104d9a3c3597f27f65439eca93a8840009a37b4b3842e8a33cebf4a3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/original-view-api.json",
+                "sha256": "b85ae708e95d4a277a6fc07b7aa93f715a92b5584d2bb60c60437d141ed8cf41"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/transcript-small.json",
+                "sha256": "488048d01867ff53b7a01c2487dc331a5b3b3374afc0f3c0bb2d6175e4d16aa3"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-157.jpg",
+                "sha256": "1222d5e086d1fa8abe8c3485357bb130d7c38e00cf0b7f59011f31c1c3c84d37"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-158.jpg",
+                "sha256": "c33516bd6ebea66a74abab87ce1dd73954aa13f1d215d9c4d73ead7110410003"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-159.jpg",
+                "sha256": "abc463655726decd5c3b43efd27942422ec4cf99795117cff7c3988a1c404165"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-160.jpg",
+                "sha256": "a00c560dcc097037e9c31037cdabface1ce910e0c6fa43d6df662fffd3994743"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-164.jpg",
+                "sha256": "38d29fed3e746cda2ce226569d252b6cad4742c5e35cc0347688b694929ecfeb"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-168.jpg",
+                "sha256": "1a0778054260006e26f868b0591111df155a56a36db44f24723c25ba20546ac8"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-173.jpg",
+                "sha256": "8c1d561695e1e93edd6b01827d1ac4237e9dcd5ca68bdb9d2d190bda5a91a2a0"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-178.jpg",
+                "sha256": "c3ce2e8c6c4038a48e344e667d47725f875ca306a1b9073941613b86dfc892ed"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-183.jpg",
+                "sha256": "2e6194660a6342a2c7e138b59da40babc7056a5da276ee7b61af2462a557acbe"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-188.jpg",
+                "sha256": "4da3a720cab9dca04d4196679b43f9acbd39e64ef79c9db1835f469979b93428"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-192.jpg",
+                "sha256": "3c949336c2cacfe5968db57a7278ee2d966eeb14ae49a6461611c0b7d91727b7"
+              },
+              {
+                "path": "evidence/BV1bY411c7YH/root54-196.jpg",
+                "sha256": "ed1ed3485ea69299622a9f44224e479c1f611a53ec8fa68428f3d72acc2d2e94"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1bY411c7YH/source.json",
+            "sha256": "3bb61674104d9a3c3597f27f65439eca93a8840009a37b4b3842e8a33cebf4a3"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/original-view-api.json",
+            "sha256": "b85ae708e95d4a277a6fc07b7aa93f715a92b5584d2bb60c60437d141ed8cf41"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/transcript-small.json",
+            "sha256": "488048d01867ff53b7a01c2487dc331a5b3b3374afc0f3c0bb2d6175e4d16aa3"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-4.jpg",
+            "sha256": "4275505618c06983d6dcf3da6188686a245cadaa0b4521ffb21825d635ad5166"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-5.jpg",
+            "sha256": "7119330a12ee6f3c4accc7948c437f1723a1c0d135c231fa6180b8636c1f1a2e"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-6.jpg",
+            "sha256": "2df597802c90a1928e97a0a166d2063a46929e07351ab295b01abed1d2fc7120"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-7.jpg",
+            "sha256": "5b76bb9d8c1cf98010cb84569ac46a7ff0472f308f607db7cf1acaea7c9fd2ca"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-7.4.jpg",
+            "sha256": "ef35e78a528f6cd0d5acfd9ab50d2458fe552b8ed35b07289018bdef52b106c9"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-8.jpg",
+            "sha256": "40dcbcbf6689cd008d17423760c8963a22115cae4c11dd703ad7264c46474c8b"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-13.jpg",
+            "sha256": "1cf8219b02c93c7405896f6d453ac1d4ae8c9f92556ffd3eba294b04c1c070e0"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-44.jpg",
+            "sha256": "4d34d7a179bafb03904244180511825b689fb547079519772c428bc270e7e8e8"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-75.jpg",
+            "sha256": "d30c7b60d085dd4efa44ea997bc1b98dd19f4c96315140f9143eac567ebfbdb2"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-125.jpg",
+            "sha256": "cb69cc30cc30db50e6c057d9fd8c6c681f8ce3b7cd0b615e2690071a87cd9ac6"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-158.jpg",
+            "sha256": "c33516bd6ebea66a74abab87ce1dd73954aa13f1d215d9c4d73ead7110410003"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-183.jpg",
+            "sha256": "2e6194660a6342a2c7e138b59da40babc7056a5da276ee7b61af2462a557acbe"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-188.jpg",
+            "sha256": "4da3a720cab9dca04d4196679b43f9acbd39e64ef79c9db1835f469979b93428"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-192.jpg",
+            "sha256": "3c949336c2cacfe5968db57a7278ee2d966eeb14ae49a6461611c0b7d91727b7"
+          },
+          {
+            "path": "evidence/BV1bY411c7YH/root54-196.jpg",
+            "sha256": "ed1ed3485ea69299622a9f44224e479c1f611a53ec8fa68428f3d72acc2d2e94"
+          }
+        ],
+        "totalCost": 499
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1hN411c7Wg:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "not_recommended",
+    "pros": [
+      "刺身选料尚可",
+      "蛋挞奶香标准",
+      "服务与环境好"
+    ],
+    "cons": [
+      "套餐菜性价比低",
+      "猪手底盐不足",
+      "松露鸡缺松露味",
+      "海参未入味",
+      "阳春面随意"
+    ],
+    "sourceText": "",
+    "name": "道千汇私房菜",
+    "province": "",
+    "city": "",
+    "cuisine": "私房融合菜",
+    "dishes": [
+      "鱼子酱三文鱼刺身拼盘",
+      "烧椒脱骨黑猪手",
+      "菊花豆腐汤",
+      "X酱爆泰国大虾球",
+      "黑松露煎清远鸡",
+      "葱烧关西参",
+      "和牛蛋挞",
+      "阳春面"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1hN411c7Wg",
+        "url": "https://www.bilibili.com/video/BV1hN411c7Wg/",
+        "title": "隋卞一探 | 这可能是探店以来最血亏的店了……",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-07T03:51:49.000Z",
+        "summary": "道千汇私房菜，两位698元套餐，合计1605.4元含15%服务费。服务不错、环境好，但菜品多处不合期待，认为钱主要花在环境与服务上，整体不推荐。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "鱼子酱三文鱼刺身拼盘",
+            "sentiment": "recommended",
+            "comment": "认为原料选材还可以，比后面的烹调菜更强。",
+            "sourceTimestampSeconds": 26,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-26.0.jpg",
+                "sha256": "2678f827a12115a42d10ae756a4548e7a1ff823d9f8585ac48c78fc95ea29b0f"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-27.0.jpg",
+                "sha256": "978b05fa5d2c0feff170fa62b35a643e37822c7c538df0cb365bfa3d385454ca"
+              }
+            ]
+          },
+          {
+            "name": "烧椒脱骨黑猪手",
+            "sentiment": "mixed",
+            "comment": "猪手弹香、有淡酱香，做法简单，底盐不足，烧椒酱的香未充分体现。",
+            "sourceTimestampSeconds": 41,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-41.0.jpg",
+                "sha256": "755da81586448c819fe06fbfde90e73e035bdbaf0c0b2e10ee486e6a4c298a7f"
+              }
+            ]
+          },
+          {
+            "name": "菊花豆腐汤",
+            "sentiment": "not_recommended",
+            "comment": "松茸与鸡汤味不浓，觉得在698元每位套餐里用模具成形豆腐汤过于随意，质疑价值。",
+            "sourceTimestampSeconds": 75,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-75.0.jpg",
+                "sha256": "8afbc72a8c489c2e50f7eec7a37f546b9213af965e28617932df53f6ec9ac9ce"
+              }
+            ]
+          },
+          {
+            "name": "X酱爆泰国大虾球",
+            "sentiment": "mixed",
+            "comment": "虾脆嫩、表面有酱炒香；博主觉得口感近常用的厄瓜多尔虾，对所称泰国虾有疑问，具体产地未确认。",
+            "sourceTimestampSeconds": 105,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-105.0.jpg",
+                "sha256": "d93ecbd4880a53fac284304eff1966f34d0cbce90dd299097f1e677c346bdded"
+              }
+            ]
+          },
+          {
+            "name": "黑松露煎清远鸡",
+            "sentiment": "not_recommended",
+            "comment": "没看到也没吃出松露味，干葱盖过所谓松露香，实际体验像洋葱炒鸡。",
+            "sourceTimestampSeconds": 125,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-125.0.jpg",
+                "sha256": "ba45e46b5d1335739ac5cd4d96cfbd9d59bce8910a962ffe43dd0a2ef722b08b"
+              }
+            ]
+          },
+          {
+            "name": "葱烧关西参",
+            "sentiment": "not_recommended",
+            "comment": "汁咸鲜回甜、胶质浓，但海参脆而不入味、火候不足，切开还往外渗水，觉得大海参被浪费。",
+            "sourceTimestampSeconds": 156,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-156.0.jpg",
+                "sha256": "ed03d334eccbfe2dcba7d8413925237f6a866999ca91b05e31309b7ac1f0323f"
+              }
+            ]
+          },
+          {
+            "name": "和牛蛋挞",
+            "sentiment": "mixed",
+            "comment": "蛋挞本身奶香标准、值得表扬；和牛切成细小粒，奶香盖住肉味，吃不出是否牛肉，觉得搭配与呈现不理想。",
+            "sourceTimestampSeconds": 205,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-205.0.jpg",
+                "sha256": "97f17497ac4b262b95f76b36278bec58117b10e0e851baf86a38c0064798437a"
+              }
+            ]
+          },
+          {
+            "name": "阳春面",
+            "sentiment": "not_recommended",
+            "comment": "汤像普通酱油清汤，酱油未熬制、少油香，面条和装盘随意，认为不符合高价套餐应有的用心。",
+            "sourceTimestampSeconds": 306,
+            "evidence": [
+              {
+                "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+                "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-306.0.jpg",
+                "sha256": "bab5bd303308ab8d5df75ea8ff252ebfb55578b9589aa9734abdfa929d8fd1f2"
+              },
+              {
+                "path": "evidence/BV1hN411c7Wg/frame-307.0.jpg",
+                "sha256": "41b9e763fe9080701c8916dba41e3bfafb26049ba0592f1133b40615c302dd45"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1hN411c7Wg/source.json",
+            "sha256": "5177c9f8e4a138a2c3738cd0e1d1e76bd1820c62eaf16fb3b558721faed7fc66"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/original-view-api.json",
+            "sha256": "b6eff46ac55969a544854b00b7072e9d7979fed45aaf86889b6b2f831e7e552d"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/transcript-small.json",
+            "sha256": "dd05845f9ea27db84b35b85104999f16cc0ee75f290e74963fa14d80982d45ae"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-10.0.jpg",
+            "sha256": "9139f430902c6eaa25027f79bd1f29c67d2374bc1416beafdf6d8a7ce4e87b5e"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-12.0.jpg",
+            "sha256": "59f80c5ed268d6e7b5d42352868167023765a38be41c0bbd4d62c222de12829f"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-26.0.jpg",
+            "sha256": "2678f827a12115a42d10ae756a4548e7a1ff823d9f8585ac48c78fc95ea29b0f"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-41.0.jpg",
+            "sha256": "755da81586448c819fe06fbfde90e73e035bdbaf0c0b2e10ee486e6a4c298a7f"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-75.0.jpg",
+            "sha256": "8afbc72a8c489c2e50f7eec7a37f546b9213af965e28617932df53f6ec9ac9ce"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-105.0.jpg",
+            "sha256": "d93ecbd4880a53fac284304eff1966f34d0cbce90dd299097f1e677c346bdded"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-125.0.jpg",
+            "sha256": "ba45e46b5d1335739ac5cd4d96cfbd9d59bce8910a962ffe43dd0a2ef722b08b"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-156.0.jpg",
+            "sha256": "ed03d334eccbfe2dcba7d8413925237f6a866999ca91b05e31309b7ac1f0323f"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-205.0.jpg",
+            "sha256": "97f17497ac4b262b95f76b36278bec58117b10e0e851baf86a38c0064798437a"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-306.0.jpg",
+            "sha256": "bab5bd303308ab8d5df75ea8ff252ebfb55578b9589aa9734abdfa929d8fd1f2"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-366.0.jpg",
+            "sha256": "9836588b6e4b5e54f00bd80632b7c5fddea8e496c30f37e74dc5ea197f39b90d"
+          },
+          {
+            "path": "evidence/BV1hN411c7Wg/frame-367.0.jpg",
+            "sha256": "cb9665ab9c42ec7d9357ed687c78c228eeb05bd88d14494df4b6c19edb204cf2"
+          }
+        ],
+        "totalCost": 1605.4
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1dj411M78f:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "not_recommended",
+    "pros": [
+      "罗勒口蘑新鲜、味协调",
+      "牛肉饼皮薄馅实"
+    ],
+    "cons": [
+      "招牌烤鸭油多不酥脆香",
+      "肝尖干老柴",
+      "黄鱼缺陈雕香与配料融合"
+    ],
+    "sourceText": "",
+    "name": "泰钰丰无糖烤鸭",
+    "province": "天津市",
+    "city": "天津市",
+    "cuisine": "烤鸭与家常菜",
+    "dishes": [
+      "罗勒拌口蘑",
+      "招牌蜂蜜烤鸭",
+      "裕丰炒肝尖",
+      "陈雕鸡汤蒸黄鱼",
+      "京葱牛肉饼"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1dj411M78f",
+        "url": "https://www.bilibili.com/video/BV1dj411M78f/",
+        "title": "隋卞一探 |据说是天津烤鸭的扛把子？味道到底怎么样？今天特厨带你探一探！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-06T04:00:00.000Z",
+        "summary": "天津泰钰丰无糖烤鸭，总消费687元；开头称三人、结尾称四人。蘑菇与牛肉饼不错，其余尤其招牌烤鸭很一般，整体不推荐为烤鸭专程来。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "罗勒拌口蘑",
+            "sentiment": "recommended",
+            "comment": "口蘑新鲜软嫩，罗勒叶与花椒油味重却协调、不抢，很舒服。",
+            "price": 38,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 18,
+            "evidence": [
+              {
+                "path": "evidence/BV1dj411M78f/transcript-small.json",
+                "sha256": "e2427f05773b2ca00e04ad9b8760efe9b4b4bfc1d06b3db826fd1b944bb3137f"
+              },
+              {
+                "path": "evidence/BV1dj411M78f/frame-18.0.jpg",
+                "sha256": "5b1a36689dd01fbd4db9a8a0d0f7445a801461b02c7997a1c2798fdffb839418"
+              },
+              {
+                "path": "evidence/BV1dj411M78f/frame-19.0.jpg",
+                "sha256": "e675a79ac08f9d07dfcea13cf55e62e416c1cdd3bd49d47753ed95d5d72621b4"
+              }
+            ]
+          },
+          {
+            "name": "招牌蜂蜜烤鸭",
+            "sentiment": "not_recommended",
+            "comment": "油没有充分烤出，皮不酥不脆不香，认为提前烤半熟再回炉影响出油与火候；店方解释“无糖”为蜂蜜替代麦芽糖，并非没有糖。",
+            "price": 218,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 39,
+            "evidence": [
+              {
+                "path": "evidence/BV1dj411M78f/transcript-small.json",
+                "sha256": "e2427f05773b2ca00e04ad9b8760efe9b4b4bfc1d06b3db826fd1b944bb3137f"
+              },
+              {
+                "path": "evidence/BV1dj411M78f/frame-39.0.jpg",
+                "sha256": "7f97f42e20167493657d5a64d325aca31990571dfdd65a441be2a425b7113091"
+              }
+            ]
+          },
+          {
+            "name": "裕丰炒肝尖",
+            "sentiment": "not_recommended",
+            "comment": "猪肝干老柴，没有汁水，认为前处理及滑油温度不合适，明显失望。",
+            "price": 48,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 120,
+            "evidence": [
+              {
+                "path": "evidence/BV1dj411M78f/transcript-small.json",
+                "sha256": "e2427f05773b2ca00e04ad9b8760efe9b4b4bfc1d06b3db826fd1b944bb3137f"
+              },
+              {
+                "path": "evidence/BV1dj411M78f/frame-120.0.jpg",
+                "sha256": "c8d8b0528a5425e0a2f6aac91c816aa885c7ca745a0b09ec355e84197b971651"
+              }
+            ]
+          },
+          {
+            "name": "陈雕鸡汤蒸黄鱼",
+            "sentiment": "not_recommended",
+            "comment": "摆盘好看，但没有陈年花雕或普通花雕香，笋片咸肉像装饰、味道不融合，近普通清蒸黄鱼。",
+            "price": 158,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 150,
+            "evidence": [
+              {
+                "path": "evidence/BV1dj411M78f/transcript-small.json",
+                "sha256": "e2427f05773b2ca00e04ad9b8760efe9b4b4bfc1d06b3db826fd1b944bb3137f"
+              },
+              {
+                "path": "evidence/BV1dj411M78f/frame-150.0.jpg",
+                "sha256": "358ffc20e9cc57a5214e5eabda868558318f59c8a07d4ec2a47defdc85715248"
+              }
+            ]
+          },
+          {
+            "name": "京葱牛肉饼",
+            "sentiment": "recommended",
+            "comment": "皮薄馅厚，牛肉多、葱适量，馅打水少、层次与肉感实在，38元表现好。",
+            "price": 38,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 185,
+            "evidence": [
+              {
+                "path": "evidence/BV1dj411M78f/transcript-small.json",
+                "sha256": "e2427f05773b2ca00e04ad9b8760efe9b4b4bfc1d06b3db826fd1b944bb3137f"
+              },
+              {
+                "path": "evidence/BV1dj411M78f/frame-185.0.jpg",
+                "sha256": "8869442817c008bffce253672f117f0b5bef4c050526739a2b042316846e8e69"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1dj411M78f/source.json",
+            "sha256": "2d3f74f8774561f5a43cee76714b6544a7b75509ee53dfc430dbc9f28c294f06"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/original-view-api.json",
+            "sha256": "027e04fc1d1e287f565af45dbd5416a1bba3878393a71492efe9b98bddbb78e9"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/transcript-small.json",
+            "sha256": "e2427f05773b2ca00e04ad9b8760efe9b4b4bfc1d06b3db826fd1b944bb3137f"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-9.0.jpg",
+            "sha256": "c720496ffa389509749aecbca693e8e48da217cb4da1625718144d123e277237"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-10.0.jpg",
+            "sha256": "5a033340599e32b09ec304f28354ac59f5f3052af7067846f111a12fb0c990f7"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-18.0.jpg",
+            "sha256": "5b1a36689dd01fbd4db9a8a0d0f7445a801461b02c7997a1c2798fdffb839418"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-39.0.jpg",
+            "sha256": "7f97f42e20167493657d5a64d325aca31990571dfdd65a441be2a425b7113091"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-120.0.jpg",
+            "sha256": "c8d8b0528a5425e0a2f6aac91c816aa885c7ca745a0b09ec355e84197b971651"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-150.0.jpg",
+            "sha256": "358ffc20e9cc57a5214e5eabda868558318f59c8a07d4ec2a47defdc85715248"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-185.0.jpg",
+            "sha256": "8869442817c008bffce253672f117f0b5bef4c050526739a2b042316846e8e69"
+          },
+          {
+            "path": "evidence/BV1dj411M78f/frame-260.0.jpg",
+            "sha256": "3d433d253f1040e07adf7c0cd7b2ca6716a4f66a9fae5a3679556dd828abe9c0"
+          }
+        ],
+        "totalCost": 687
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1x24y137t8:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "mixed",
+    "pros": [
+      "恋香牛肉风味新鲜",
+      "酱肉选料与酱香好",
+      "小鸡炖蘑菇汤香"
+    ],
+    "cons": [
+      "锅包肉缺葱姜复合香",
+      "海参汤各原料不融合、海参少",
+      "价格偏高"
+    ],
+    "sourceText": "",
+    "name": "止观小馆",
+    "province": "",
+    "city": "",
+    "cuisine": "东北菜",
+    "dishes": [
+      "渔家拉皮",
+      "老式锅包肉",
+      "辽河口恋香牛肉",
+      "家乡蒸酱肉",
+      "酸菜海参汤",
+      "小鸡炖蘑菇"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1x24y137t8",
+        "url": "https://www.bilibili.com/video/BV1x24y137t8/",
+        "title": "隋卞一探 |米其林东北菜？止观小馆特厨测评！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-03-04T04:00:00.000Z",
+        "summary": "止观小馆，三人用餐、含10%服务费。菜有亮点也有不足，博主认为环境位置配商务宴请较合适，普通人想大口吃更适合街边店；总价字卡中间一位未完整显示，精确总额未知。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "渔家拉皮",
+            "sentiment": "mixed",
+            "comment": "肉丝、小炸鱼配拉皮，芥末辣与蒜汁香、咸味，口味接近普通家常拉皮。",
+            "price": 99,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 17,
+            "evidence": [
+              {
+                "path": "evidence/BV1x24y137t8/transcript-small.json",
+                "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-17.0.jpg",
+                "sha256": "85c6f5d2a175a30cd2d4c2a7496e7d5534834949a7410e6d2c34ee058ad05d02"
+              }
+            ]
+          },
+          {
+            "name": "老式锅包肉",
+            "sentiment": "mixed",
+            "comment": "入口酥脆，但缺葱姜烹炒复合香，更像炸肉裹糖醋汁，认为老式做法少了传统味。",
+            "price": 99,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 30,
+            "evidence": [
+              {
+                "path": "evidence/BV1x24y137t8/transcript-small.json",
+                "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-30.0.jpg",
+                "sha256": "8e64298e040fd50dd6f244b67e883a5b11bdbb8a828b4d4ed11e7cc895d07c02"
+              }
+            ]
+          },
+          {
+            "name": "辽河口恋香牛肉",
+            "sentiment": "recommended",
+            "comment": "牛肉似炸后裹薄糖汁，甜咸、微焦香、回口花椒香，风味新鲜，认可好吃。",
+            "price": 299,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 53,
+            "evidence": [
+              {
+                "path": "evidence/BV1x24y137t8/transcript-small.json",
+                "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-53.0.jpg",
+                "sha256": "a011a044443d78362faeb1e493f0e435c44bf2203ad765dc20976f9c224b7cbf"
+              }
+            ]
+          },
+          {
+            "name": "家乡蒸酱肉",
+            "sentiment": "recommended",
+            "comment": "酱香浓且透，五花肉选料精、没有杂味，认为做得好；腌晒步骤是博主根据口感推测。",
+            "price": 199,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 92,
+            "evidence": [
+              {
+                "path": "evidence/BV1x24y137t8/transcript-small.json",
+                "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-92.0.jpg",
+                "sha256": "333e5c8185009caf83b6b394d85046231375ca5346070b821228603e75016eb9"
+              }
+            ]
+          },
+          {
+            "name": "酸菜海参汤",
+            "sentiment": "mixed",
+            "comment": "汤酸辣胡椒味重、开胃，但海参量少，海参与海带酸菜各是各味、不融合，觉得169元不值。",
+            "price": 169,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 128,
+            "evidence": [
+              {
+                "path": "evidence/BV1x24y137t8/transcript-small.json",
+                "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-128.0.jpg",
+                "sha256": "198bf667dcf5fc511865038a677119b5bc563e77511ee41ecd7f42aa5eedf1c4"
+              }
+            ]
+          },
+          {
+            "name": "小鸡炖蘑菇",
+            "sentiment": "recommended",
+            "comment": "鸡汤香浓、鸡选料好，肉炖软烂仍有嚼劲，榛蘑也好，把传统家常做法升级，没大毛病。",
+            "price": 189,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 179,
+            "evidence": [
+              {
+                "path": "evidence/BV1x24y137t8/transcript-small.json",
+                "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-179.0.jpg",
+                "sha256": "4dff63b044f1272900e6d3ac9f29b7f7a467abf4528e99876b22d29d98642ad1"
+              },
+              {
+                "path": "evidence/BV1x24y137t8/frame-180.0.jpg",
+                "sha256": "099368500dcc328214d8fe9aa18442298421d7a3f15d8d3458be17b96c556d8f"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1x24y137t8/source.json",
+            "sha256": "f564ae186ba42fd9f4acbfa778a70a174ffd68899f6e1afe47d6173c25008a0f"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/original-view-api.json",
+            "sha256": "e2dae6470507b3121289a32ec173006089bca6016f68f941629b0f868eee9695"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/transcript-small.json",
+            "sha256": "9e51e27f18a250d4a262d614ccdc6c085a10abbd31702f1ca85a6584e05b56b1"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-8.0.jpg",
+            "sha256": "915ba614a0218211a819d54cf550ba7d4c363fe6cad39e1c82e8ac385b300a85"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-9.0.jpg",
+            "sha256": "c8c54e2ccd602ca208c543d7834ae607a62a6cd2c02135d5fec8347dc0c74631"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-11.0.jpg",
+            "sha256": "c6ba5a55476aaaab05451d5bab636f1c363bf151fb51d3c0eed2ffda276d9738"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-17.0.jpg",
+            "sha256": "85c6f5d2a175a30cd2d4c2a7496e7d5534834949a7410e6d2c34ee058ad05d02"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-30.0.jpg",
+            "sha256": "8e64298e040fd50dd6f244b67e883a5b11bdbb8a828b4d4ed11e7cc895d07c02"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-53.0.jpg",
+            "sha256": "a011a044443d78362faeb1e493f0e435c44bf2203ad765dc20976f9c224b7cbf"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-92.0.jpg",
+            "sha256": "333e5c8185009caf83b6b394d85046231375ca5346070b821228603e75016eb9"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-128.0.jpg",
+            "sha256": "198bf667dcf5fc511865038a677119b5bc563e77511ee41ecd7f42aa5eedf1c4"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-179.0.jpg",
+            "sha256": "4dff63b044f1272900e6d3ac9f29b7f7a467abf4528e99876b22d29d98642ad1"
+          },
+          {
+            "path": "evidence/BV1x24y137t8/frame-212.0.jpg",
+            "sha256": "830dd9992a740f1c17e0ef268e00630fa89018a2b56277d729141cd238ddb80b"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV15M411w7QQ:original",
+    "branch": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "sentiment": "recommended",
+    "pros": [
+      "量大便宜",
+      "牛肉选料好",
+      "牛窝骨软弹香",
+      "小炒实在",
+      "羊排新鲜多汁"
+    ],
+    "cons": [
+      "羊排外淀粉稍多"
+    ],
+    "sourceText": "",
+    "name": "同发号饭庄",
+    "province": "天津市",
+    "city": "天津市",
+    "cuisine": "津菜与清真家常菜",
+    "dishes": [
+      "糖醋芝麻里脊",
+      "黄焖牛肉",
+      "红烧牛窝骨",
+      "同发小炒",
+      "孜然羊排"
+    ],
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV15M411w7QQ",
+        "url": "https://www.bilibili.com/video/BV15M411w7QQ/",
+        "title": "隋卞一探 |来天津必吃？天津老字号——同发号饭庄！这是2023年的物价？",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-02-25T04:00:00.000Z",
+        "summary": "天津同发号饭庄，总消费414元，博主估约七八人量，一个菜都没吃完。选料好、简单做法突出原味，明确称好吃不贵。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "糖醋芝麻里脊",
+            "sentiment": "recommended",
+            "comment": "牛肉切条挂糊炸、裹天津糖醋汁，先白醋酸后甜咸，地方风味、不难吃，牛肉用料实惠。",
+            "price": 38,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 34,
+            "evidence": [
+              {
+                "path": "evidence/BV15M411w7QQ/transcript-small.json",
+                "sha256": "4ee5f6ffaa44f1463e8fedc268b418595562b7cde14e6b56507a2cbcc79b1a10"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-34.0.jpg",
+                "sha256": "6d06b116d6e4bc7acc2b4263fc6db80f207d0983fea726523d1c5ea1444586dd"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-62.0.jpg",
+                "sha256": "27c050d6b8baa43fe317f9f75704eef55bd93d08e1948858e66eab12e26ec847"
+              }
+            ]
+          },
+          {
+            "name": "黄焖牛肉",
+            "sentiment": "recommended",
+            "comment": "牛肉部位肥瘦相间，炖软烂、香料极少，突出肉本味，品质好、58元实惠。",
+            "price": 58,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 65,
+            "evidence": [
+              {
+                "path": "evidence/BV15M411w7QQ/transcript-small.json",
+                "sha256": "4ee5f6ffaa44f1463e8fedc268b418595562b7cde14e6b56507a2cbcc79b1a10"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-65.0.jpg",
+                "sha256": "7ac1fbf810cc90894e94a9b81aacf706d2c3a6dc4f430de495d5a5f15c3cd264"
+              }
+            ]
+          },
+          {
+            "name": "红烧牛窝骨",
+            "sentiment": "recommended",
+            "comment": "口感像牛肉加蹄筋、软弹香，红烧调味简单，所有调料服务原料本味，选料好。",
+            "price": 76,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 106,
+            "evidence": [
+              {
+                "path": "evidence/BV15M411w7QQ/transcript-small.json",
+                "sha256": "4ee5f6ffaa44f1463e8fedc268b418595562b7cde14e6b56507a2cbcc79b1a10"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-106.0.jpg",
+                "sha256": "83f0fd9a341f52201e14e253410721b3fe2b7397ce0169de7c295122ce108f3a"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-107.0.jpg",
+                "sha256": "e1fcff68c593659b0683a2d649b1f514cdafe72b5f412279f7bb04631bcceb16"
+              }
+            ]
+          },
+          {
+            "name": "同发小炒",
+            "sentiment": "recommended",
+            "comment": "肉丝、豆芽、韭菜、鱿鱼等家常炒合菜，盐胡椒调味简单，28元一大盘很实在。",
+            "price": 28,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 154,
+            "evidence": [
+              {
+                "path": "evidence/BV15M411w7QQ/transcript-small.json",
+                "sha256": "4ee5f6ffaa44f1463e8fedc268b418595562b7cde14e6b56507a2cbcc79b1a10"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-154.0.jpg",
+                "sha256": "7f5a31cf31c1ac4cda7177c6cc30f0480c421abd555501229bda08dfe413699c"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-155.0.jpg",
+                "sha256": "67371a5de6ffa4e7a1f5b60412f4808422f7b047c502145dece28e163fd7f823"
+              }
+            ]
+          },
+          {
+            "name": "孜然羊排",
+            "sentiment": "recommended",
+            "comment": "羊肉新鲜无冰箱杂味，煮后拍粉炸配孜然洋葱，火候好、内部汁水在，挺好吃；建议淀粉少些以提升口感。",
+            "price": 78,
+            "priceUnit": "份",
+            "sourceTimestampSeconds": 171,
+            "evidence": [
+              {
+                "path": "evidence/BV15M411w7QQ/transcript-small.json",
+                "sha256": "4ee5f6ffaa44f1463e8fedc268b418595562b7cde14e6b56507a2cbcc79b1a10"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-171.0.jpg",
+                "sha256": "f89c2a8ea32c2c205dfd3a0f32a0600493cc2718888489967a6606997d890204"
+              },
+              {
+                "path": "evidence/BV15M411w7QQ/frame-208.0.jpg",
+                "sha256": "2643371002eb29dd1da8fcbd55448e3b2139bded3d1b3ca4ad14df9cb0b27c13"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV15M411w7QQ/source.json",
+            "sha256": "09c5dce49923d970e96adc617762da971a1b2c2ba2d6434e2c09fd8fae02faf4"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/original-view-api.json",
+            "sha256": "444fe48bb8da5894622349f40eec5b616ea40bff604a06e98efd375072842b49"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/transcript-small.json",
+            "sha256": "4ee5f6ffaa44f1463e8fedc268b418595562b7cde14e6b56507a2cbcc79b1a10"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-12.0.jpg",
+            "sha256": "d026594704ab592f7e4230db6769b1f2a9e0704a94f4e460f1249412dc89dbca"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-34.0.jpg",
+            "sha256": "6d06b116d6e4bc7acc2b4263fc6db80f207d0983fea726523d1c5ea1444586dd"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-65.0.jpg",
+            "sha256": "7ac1fbf810cc90894e94a9b81aacf706d2c3a6dc4f430de495d5a5f15c3cd264"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-106.0.jpg",
+            "sha256": "83f0fd9a341f52201e14e253410721b3fe2b7397ce0169de7c295122ce108f3a"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-154.0.jpg",
+            "sha256": "7f5a31cf31c1ac4cda7177c6cc30f0480c421abd555501229bda08dfe413699c"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-171.0.jpg",
+            "sha256": "f89c2a8ea32c2c205dfd3a0f32a0600493cc2718888489967a6606997d890204"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-208.0.jpg",
+            "sha256": "2643371002eb29dd1da8fcbd55448e3b2139bded3d1b3ca4ad14df9cb0b27c13"
+          },
+          {
+            "path": "evidence/BV15M411w7QQ/frame-235.0.jpg",
+            "sha256": "14c0d76d4493ff714b8550e665c501ab4b6ec56d1fb318ce8bde9e4afe9ae2e2"
+          }
+        ],
+        "totalCost": 414
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1yM411t77u:original",
+    "name": "兰心餐厅",
+    "branch": "",
+    "province": "上海市",
+    "city": "上海市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "上海菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "兰心红烧肉",
+      "酱爆猪肝",
+      "草头圈子",
+      "兰心酱鸭",
+      "苔条糍饭糕"
+    ],
+    "pros": [
+      "兰心红烧肉：选肉好，皮很有嚼劲，没有异味，脂肪吃着脆；生肉切块直接炖的家常风格，浓油赤酱而香，作者非常认可。",
+      "酱爆猪肝：甜咸口，微辣来自尖椒而非黑胡椒；猪肝嫩，切得薄厚合适，作者觉得做得可以。",
+      "草头圈子：选大肠头，软烂又保留嚼头和韧性，越嚼越香；闻着略有大肠味，入口没吃出来，火候最合适。",
+      "兰心酱鸭：甜咸酱汁特别香，带一点烟熏味，鸭肉并非很紧实的风格，作者觉得挺好吃。",
+      "苔条糍饭糕：海苔香浓，糯米煮熟拌苔条、冷却切片再炸，外酥里糯，作者觉得像小零食，很好吃但有点油。"
+    ],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1yM411t77u",
+        "url": "https://www.bilibili.com/video/BV1yM411t77u/",
+        "title": "隋卞一探|大家一听说我来上海了，澜心餐厅被推荐了好多次！今天它来了！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-28T04:00:00.000Z",
+        "summary": "上海当次三人共492元、约四人量。作者表示所有实测菜都推荐，是回北京后仍会想念的一餐。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "兰心红烧肉",
+            "price": 98,
+            "sentiment": "recommended",
+            "comment": "选肉好，皮很有嚼劲，没有异味，脂肪吃着脆；生肉切块直接炖的家常风格，浓油赤酱而香，作者非常认可。",
+            "sourceTimestampSeconds": 16,
+            "evidence": [
+              {
+                "path": "evidence/BV1yM411t77u/transcript-small.json",
+                "sha256": "792dbd53f3cb02a1b31dbff37e0a52767b4abcfcbf87cd2a0aa0d7753d0532f9"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-16.jpg",
+                "sha256": "f7c96c4522f96e48766aa8a0ec7d78a0744d85c2f872eb951841fc13abbf7da1"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-17.jpg",
+                "sha256": "8ebae00ac62bf159f75751ef0a7a31d2a0776ba227766db716b5f094e37634cf"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-19.jpg",
+                "sha256": "1af8c0454982ea8ba184faecba8bb7255547361cbc1937dbe7e700fffb68d7f2"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-23.jpg",
+                "sha256": "d4c7e25cda5fdb0239025916da9550dcee931c5fe0b059b5fa2c32beeb293ac9"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-27.jpg",
+                "sha256": "3ab9adbd9738071fd9abde1c20a8e63b95b888bd3b2bfca854dd38a3a4efc923"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-31.jpg",
+                "sha256": "0119af9cc5f0505a4a96d9437e757f8df97e99e5bd0053c43777afbfeb3403e7"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-35.jpg",
+                "sha256": "5c47159ef4232a4d0881649db1c013b8aeb4e6a1769a1b3a6cff512420776126"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-39.jpg",
+                "sha256": "8ed108a5cb1209316e5e984b02594df85ef1307633ce8e0a431be59a5ca5945e"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-43.jpg",
+                "sha256": "27b401ff90bd7526b731adb8e89de257ac19ea6d0afa36a9bd191b8211d7cee6"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-47.jpg",
+                "sha256": "e9197e045bc17300264e7e9fc0cef6e1342a2fc73c5201c1bf0bfaa1ff9a89dd"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-51.jpg",
+                "sha256": "c5603f3edb6650d2b9ae2f4237199fc5968886ad4f454aed1d01943fe01cae67"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-55.jpg",
+                "sha256": "fe720e2e0755ee918ebb691fca9e1114ed87b74d5a150679ca3c28a915ff3f5b"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-59.jpg",
+                "sha256": "f4bb7d6489dfca482fc09a981cd1baca7a39c2e6c5ddb7d88dab860daa4615f6"
+              }
+            ]
+          },
+          {
+            "name": "酱爆猪肝",
+            "price": 52,
+            "sentiment": "recommended",
+            "comment": "甜咸口，微辣来自尖椒而非黑胡椒；猪肝嫩，切得薄厚合适，作者觉得做得可以。",
+            "sourceTimestampSeconds": 63,
+            "evidence": [
+              {
+                "path": "evidence/BV1yM411t77u/transcript-small.json",
+                "sha256": "792dbd53f3cb02a1b31dbff37e0a52767b4abcfcbf87cd2a0aa0d7753d0532f9"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-63.jpg",
+                "sha256": "ecf3f607b4c4d95b1be645a71af53b36408d29777ee829fc8668981e08738a0f"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-67.jpg",
+                "sha256": "c8affeed6193c6e32c8b5e30fa39218650cd346255063ab4bca295d9c8fd8c9e"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-71.jpg",
+                "sha256": "4058707de6d124337d4ef3a6ab2899adea04dbab92586a0b943592eb89716d17"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-75.jpg",
+                "sha256": "7a22f5fa33555ccaf975af04383464140898e4698f610c6ad9c6e78f8e512cfa"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-79.jpg",
+                "sha256": "bafde983c99ca3d0af1bd992979ac588134db9d50873e5d37016371522681dc4"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-83.jpg",
+                "sha256": "3021f3297eefe91dbc3491ce9aa23de4fb16740b90c6437947019c4e63b94a52"
+              }
+            ]
+          },
+          {
+            "name": "草头圈子",
+            "price": 98,
+            "sentiment": "recommended",
+            "comment": "选大肠头，软烂又保留嚼头和韧性，越嚼越香；闻着略有大肠味，入口没吃出来，火候最合适。",
+            "sourceTimestampSeconds": 87,
+            "evidence": [
+              {
+                "path": "evidence/BV1yM411t77u/transcript-small.json",
+                "sha256": "792dbd53f3cb02a1b31dbff37e0a52767b4abcfcbf87cd2a0aa0d7753d0532f9"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-87.jpg",
+                "sha256": "643eac67f17187a2f20e9edd0efec8415a84fea5bad0ada22b0c273677a054b2"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-91.jpg",
+                "sha256": "5e03f4f785d4e9133a61e56ea4279a99a607802f56e8ea3c8a8bab0cc6a1dbe6"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-95.jpg",
+                "sha256": "799693375f4a9f1f5e4baf0c6d0ed8e489d17982d1630a12fc680f90eb8ec2b6"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-99.jpg",
+                "sha256": "9b2f0f2b3bb14edb2e67e0c5f2e0b59391ef6253c5f99248b9f1bd8c6a3b5845"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-103.jpg",
+                "sha256": "146bbe0a46c2fbd2151cfe467634ef2c8e1f8ae838b028bea9d6b7dabccae8ed"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-107.jpg",
+                "sha256": "e15b330e8e2a3c553df30d3537ba7b45e03d5c4abd6a0b6b0da5eedf831b5598"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-111.jpg",
+                "sha256": "55e86b6f772acc8bd1d3bd94b67dd00eabcf02a5be7b92d300fba8c678119f30"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-115.jpg",
+                "sha256": "d278cd29e966467f9c8135134134ba96e3636278616b27e5f789e07b0c0242f2"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-119.jpg",
+                "sha256": "d2c80c29a2afe9f15d0a790a41a18fbe18419595cbdbb1fde26f21e0284a4a90"
+              }
+            ]
+          },
+          {
+            "name": "兰心酱鸭",
+            "price": 48,
+            "sentiment": "recommended",
+            "comment": "甜咸酱汁特别香，带一点烟熏味，鸭肉并非很紧实的风格，作者觉得挺好吃。",
+            "sourceTimestampSeconds": 123,
+            "evidence": [
+              {
+                "path": "evidence/BV1yM411t77u/transcript-small.json",
+                "sha256": "792dbd53f3cb02a1b31dbff37e0a52767b4abcfcbf87cd2a0aa0d7753d0532f9"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-123.jpg",
+                "sha256": "dda158a7eeffece0381c5e72a9f63d710b3ff32f2d4b2e1db6317c050d03de08"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-127.jpg",
+                "sha256": "6cf1ec7fcbb821044effb5181ee8e271871f31de8f87cf5d7c13a70431a9bf4f"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-131.jpg",
+                "sha256": "4b0fc64c24912dad3235ca054bc03bcbc2c10f7c9682288b1066ffb6f0a44995"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-135.jpg",
+                "sha256": "26fe60c18f6aa95e8303e1329fc1d19f40c61c6be7e3e2182fdb06d8d74694b4"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-139.jpg",
+                "sha256": "df5675d68c7ce847da2fc562ace2b07e406a7f5997348dff9804a5871a4c4070"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-143.jpg",
+                "sha256": "ad413adf6752f0120be87d0fbeade7ebf3c061cb93deecec2a0b88ab0c25cf88"
+              }
+            ]
+          },
+          {
+            "name": "苔条糍饭糕",
+            "price": 28,
+            "sentiment": "recommended",
+            "comment": "海苔香浓，糯米煮熟拌苔条、冷却切片再炸，外酥里糯，作者觉得像小零食，很好吃但有点油。",
+            "sourceTimestampSeconds": 147,
+            "evidence": [
+              {
+                "path": "evidence/BV1yM411t77u/transcript-small.json",
+                "sha256": "792dbd53f3cb02a1b31dbff37e0a52767b4abcfcbf87cd2a0aa0d7753d0532f9"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-147.jpg",
+                "sha256": "fad5fe060718a6178e968eacc36729c8756eb8ca563a1ccf6757262e1d6b7828"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-151.jpg",
+                "sha256": "a80cac9f206950b0e901a98e49d0cdd4f250d4e094e4004cd956a5be7f4225c5"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-155.jpg",
+                "sha256": "6d747330acf62926961f605e2a4f08a92068da1bc6c6acdde6db74b9a37df1c1"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-159.jpg",
+                "sha256": "cf65e5308c40d65c2ac356cdb20b21623ccf04c4d6ed7fd311734ff4ad709f3b"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-163.jpg",
+                "sha256": "bdf8bec87b075d1cb844282acd0630421dbcdcc6099dc887d2ba17d08c85a3a3"
+              },
+              {
+                "path": "evidence/BV1yM411t77u/dish-new53-167.jpg",
+                "sha256": "5993388f755c855f87fb2032f90e88b4ecd0450a3b37bf8c636319be4cb94451"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1yM411t77u/source.json",
+            "sha256": "fc72d0e24b30b877b94f5e179ff2dfe45770066fba4ab11e1b327e4bb9f571ab"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/original-view-api.json",
+            "sha256": "0339163173851495ca1f6b831b2eb1a6d3b2b0434bd67e50abc194934222cd0d"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/transcript-small.json",
+            "sha256": "792dbd53f3cb02a1b31dbff37e0a52767b4abcfcbf87cd2a0aa0d7753d0532f9"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-7.jpg",
+            "sha256": "2f4c9424cb51cb25fd7ef2e9f21fbb7daf8e4976ba130418ee0955a33bae2cb8"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-9.jpg",
+            "sha256": "8b68a3eee417e447ec73320539ff9457bb2daa1528ac07aea9af39ca7d6852c1"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-16.jpg",
+            "sha256": "f7c96c4522f96e48766aa8a0ec7d78a0744d85c2f872eb951841fc13abbf7da1"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-63.jpg",
+            "sha256": "ecf3f607b4c4d95b1be645a71af53b36408d29777ee829fc8668981e08738a0f"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-87.jpg",
+            "sha256": "643eac67f17187a2f20e9edd0efec8415a84fea5bad0ada22b0c273677a054b2"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-123.jpg",
+            "sha256": "dda158a7eeffece0381c5e72a9f63d710b3ff32f2d4b2e1db6317c050d03de08"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-147.jpg",
+            "sha256": "fad5fe060718a6178e968eacc36729c8756eb8ca563a1ccf6757262e1d6b7828"
+          },
+          {
+            "path": "evidence/BV1yM411t77u/dish-new53-171.jpg",
+            "sha256": "68235ab26782764d534a585186a833944e414528f7e54964627c8ef8f7d42e6b"
+          }
+        ],
+        "totalCost": 492
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1LT41127T5:original",
+    "name": "利德顺小老饭庄",
+    "branch": "",
+    "province": "天津市",
+    "city": "天津市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "天津菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "芝麻牛肉",
+      "锅塌三样",
+      "松鼠鱼",
+      "芫爆肚丝",
+      "老味番茄牛肉"
+    ],
+    "pros": [
+      "芝麻牛肉：牛肉先卤熟，再拍粉拖蛋蘸芝麻炸；里面牛肉本来就香，外面炸芝麻更香，分量大，作者十分满意。",
+      "锅塌三样：牛肉、虾仁和鸡蛋配汁，咸鲜；材料与做法并不特殊，但配上分量和48元定价，作者认为很好。",
+      "松鼠鱼：草鱼外焦里嫩，汁酸甜适中，作者认为不错；建议刀工的刺形再长一点、拍粉方法改进，口感还能更好。",
+      "芫爆肚丝：肚新鲜无异味，口感对，胡椒和盐味都足，这么大一盘很实惠；作者建议再烹一点醋增香。"
+    ],
+    "cons": [
+      "老味番茄牛肉：牛肋条肥瘦相间、软烂入味，吸足番茄酱汁；作者觉得似有花椒油，搭配有一点怪，但并不难吃。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1LT41127T5",
+        "url": "https://www.bilibili.com/video/BV1LT41127T5/",
+        "title": "隋卞一探|隋卞一探|来天津必来？小老饭庄！到底好吃吗？真探来了！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-26T04:00:00.000Z",
+        "summary": "天津当次四人共412元、点了约六人份量。作者认为味道和价格同时好，值得推荐；所述正常点菜人均五六十仅为视频当时的判断。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "芝麻牛肉",
+            "price": 78,
+            "sentiment": "recommended",
+            "comment": "牛肉先卤熟，再拍粉拖蛋蘸芝麻炸；里面牛肉本来就香，外面炸芝麻更香，分量大，作者十分满意。",
+            "sourceTimestampSeconds": 16,
+            "evidence": [
+              {
+                "path": "evidence/BV1LT41127T5/transcript-small.json",
+                "sha256": "8d115cd15f9384b190724855409493b2a3947eeb7288cb8fd0af1bae027503a9"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-16.jpg",
+                "sha256": "a9a001427cbd462de4f794bddca2dafc2b4d18bb727fa1b39b62cb9b6f8cef3b"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-17.jpg",
+                "sha256": "c1722de63e7ac336938d542021cd932f33a238ebbc6205d37d79a83d36d4a19d"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-19.jpg",
+                "sha256": "e5049a79fcb22be9ace89f1483b8a5eaa359efb7880ab6866927f7a7103d8031"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-23.jpg",
+                "sha256": "49765084992bf4f13a5fffd422002cc393a0779cae2ffc21f610c78056d7f3e0"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-27.jpg",
+                "sha256": "d35f9156667f58e71e6f4c65e65f3fd17908de6c70c6167f6115d1ddb4214c81"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-31.jpg",
+                "sha256": "d03ae7d9c2e61d4f3347f01b2e6176e700e1937175638484f4b74c04b1ca3159"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-35.jpg",
+                "sha256": "fa0c9b6d8c429686ba3d32e53d1c838902d4b9092984ae5a6ba1ddb9d772aa34"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-39.jpg",
+                "sha256": "0589a1dca091d3dc3f163fd010ec6416b52cff8bd3e69fd850c949a8f7a898d9"
+              }
+            ]
+          },
+          {
+            "name": "锅塌三样",
+            "price": 48,
+            "sentiment": "recommended",
+            "comment": "牛肉、虾仁和鸡蛋配汁，咸鲜；材料与做法并不特殊，但配上分量和48元定价，作者认为很好。",
+            "sourceTimestampSeconds": 40,
+            "evidence": [
+              {
+                "path": "evidence/BV1LT41127T5/transcript-small.json",
+                "sha256": "8d115cd15f9384b190724855409493b2a3947eeb7288cb8fd0af1bae027503a9"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-40.jpg",
+                "sha256": "1a0b6c11c9d7e61bfba0ef33428b88f71e93877209e3a05b616317c7b5d23895"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-41.jpg",
+                "sha256": "a8c2c76205a79f5f9a345da306ba6515f84e1799cc1edfafd931476e6baa84cc"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-43.jpg",
+                "sha256": "58aa0b946eee1db1cb553fd1a583771a13be12e1de2ece821ca87e325679c462"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-47.jpg",
+                "sha256": "3d59421b6b4f80448f017a44061cb95f6e72c04c58f2e2b227754e8d9b2397d9"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-51.jpg",
+                "sha256": "2c329fd330616f5c70791d3f111b50753e1f46dddf14df884305fa91bf1947ab"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-55.jpg",
+                "sha256": "a61776a7f88c51107d98247da11c2c4e288d2d99de9f7472ff3022b4d5222bb2"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-59.jpg",
+                "sha256": "aa166c02b8d1f2d4de8846403f53585d0c52a9bb9d8e2b12d9ffa279a7a291cf"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-63.jpg",
+                "sha256": "bcc3e4b753b88c39fccb79ad32259c098e6e77fd9e6351dfbe7d1dd2c9bfd5fd"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-67.jpg",
+                "sha256": "d50e4ef1f7740c54268c8e7241351704bcc41edc2c07776e6c4f379cd3c32d43"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-71.jpg",
+                "sha256": "de3013fa37725e85dc70894923e28f508886e9da4f5a43300e3afcc76c01601b"
+              }
+            ]
+          },
+          {
+            "name": "松鼠鱼",
+            "price": 78,
+            "sentiment": "recommended",
+            "comment": "草鱼外焦里嫩，汁酸甜适中，作者认为不错；建议刀工的刺形再长一点、拍粉方法改进，口感还能更好。",
+            "sourceTimestampSeconds": 75,
+            "evidence": [
+              {
+                "path": "evidence/BV1LT41127T5/transcript-small.json",
+                "sha256": "8d115cd15f9384b190724855409493b2a3947eeb7288cb8fd0af1bae027503a9"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-75.jpg",
+                "sha256": "7fa8bb336c6e4fd5b95ff9ce294d7c38060f182cdc574af3290dc4f64e3ad6f8"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-79.jpg",
+                "sha256": "c747d3eb4ad05548369da5ab5dbc2852bb643421b0dc9afe06456e361fed3322"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-83.jpg",
+                "sha256": "eefbdd67e1093d541ea66d750665f4e543c69bee9f184d7e35921352baa09918"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-87.jpg",
+                "sha256": "d1cd9a14f5fb7948275ab77522c7eb64c4eda730726522044331164b886c6518"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-91.jpg",
+                "sha256": "e18480d1ff003fc08f5a28835fd7a404b85430518009ce276bd2a3c8a9d82efd"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-95.jpg",
+                "sha256": "a438bdf101271eae3ca1293844444f3d69022f9279cc258372ee884650c291b7"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-99.jpg",
+                "sha256": "dad20e7133e064ff533dd9ecf0fde57c5321aea96c1a326c1758b490deeee5f4"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-103.jpg",
+                "sha256": "86bab37b3a374ebebca968ba2d1228e8a994cdd270f30c475cdf6e73dacc77e0"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-107.jpg",
+                "sha256": "4368a30e44d85e64396c082247b6907128a11871df6916b38c21361961e4212e"
+              }
+            ]
+          },
+          {
+            "name": "芫爆肚丝",
+            "price": 48,
+            "sentiment": "recommended",
+            "comment": "肚新鲜无异味，口感对，胡椒和盐味都足，这么大一盘很实惠；作者建议再烹一点醋增香。",
+            "sourceTimestampSeconds": 108,
+            "evidence": [
+              {
+                "path": "evidence/BV1LT41127T5/transcript-small.json",
+                "sha256": "8d115cd15f9384b190724855409493b2a3947eeb7288cb8fd0af1bae027503a9"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-108.jpg",
+                "sha256": "4ac84c28b35e4e7c0a3eca2e89e4bfb4e9e8513e496bd920079e3adbf1b00cda"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-109.jpg",
+                "sha256": "f0e2a2a7f27e3afc3f5ea908d43c0e289e3bae1c6c02fdf8f41c4771ad1e6b80"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-111.jpg",
+                "sha256": "eb626f3669bb47188dd68dd29dc89e108612ae966299f92543f57d212f5473f1"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-115.jpg",
+                "sha256": "8bc415d86f506445aadeec3edf58784094306cef52c2f807ab8e0359356d92f1"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-119.jpg",
+                "sha256": "b42eeb829d5e96ef571363fc1caeab816cca8f3e1fee44490fea4c4d510a00a6"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-123.jpg",
+                "sha256": "99176b760daa23f0fa12260429a7e95676ae1cc5e79935be1114b13b0d29b2fa"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-127.jpg",
+                "sha256": "af4343ead89d2949d21ae0175bedc64b2fcc79abc026c323e9acb19106c9017e"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-131.jpg",
+                "sha256": "9635dab6e0a7e9bd11234921145afd396ee17c1b36212a35c2c799927062b894"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-135.jpg",
+                "sha256": "4bf977a914d48a5cbe30238fe68f612cd04d3bc03db1ef1b3764bf586e17c5c4"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-139.jpg",
+                "sha256": "339e5859d61a9741dc29f35e42405d410d96c44fa27f22a1d98a88455403a850"
+              }
+            ]
+          },
+          {
+            "name": "老味番茄牛肉",
+            "price": 68,
+            "sentiment": "mixed",
+            "comment": "牛肋条肥瘦相间、软烂入味，吸足番茄酱汁；作者觉得似有花椒油，搭配有一点怪，但并不难吃。",
+            "sourceTimestampSeconds": 140,
+            "evidence": [
+              {
+                "path": "evidence/BV1LT41127T5/transcript-small.json",
+                "sha256": "8d115cd15f9384b190724855409493b2a3947eeb7288cb8fd0af1bae027503a9"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-140.jpg",
+                "sha256": "4e50d4ed25e7bc6eecb0b708984fc544de24c70fff67c29695847f6ac645c083"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-141.jpg",
+                "sha256": "1ff04fd0c4eff50bc05107825a71b6133bdd14a9fb01504541ec87dd009387b2"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-143.jpg",
+                "sha256": "e8ec246f0674bb97e6387a9e2b242b521b6c614500adeda1fb73d3ca8b91a782"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-147.jpg",
+                "sha256": "ba94a1c2fbac68c12360b48b2bfd9ba72cf51e842da0bc6215fa9566adefd005"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-151.jpg",
+                "sha256": "940df4fce566f75103090604f58969b4becd64cae487500065b8792a4c6485f2"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-155.jpg",
+                "sha256": "6db7798b39a70b0ba2d11fba5cce8bc797d36262907d8877b303c3d90d5f72a6"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-159.jpg",
+                "sha256": "7999f4d88f0aeb20f5631a1f3a66567704cb3b465f4ae8b30e212e6dd9db4286"
+              },
+              {
+                "path": "evidence/BV1LT41127T5/dish-new53-163.jpg",
+                "sha256": "3f7b21376863b3e5c1a994945ac39171a3ce21c7f3b6c28b7e0ee2fcc3bc609f"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1LT41127T5/source.json",
+            "sha256": "5de71eaebcebf9fff5295e0007de579fb474c21b0197c2672df66948f392d0b9"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/original-view-api.json",
+            "sha256": "adf202b4bf6282f06a1aa2175b1cbaeb428b19623fae081fc2dc0201aec154ab"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/transcript-small.json",
+            "sha256": "8d115cd15f9384b190724855409493b2a3947eeb7288cb8fd0af1bae027503a9"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-7.jpg",
+            "sha256": "280e2757e2b599bb9b9ebb01c5b0c9267f4a2e90c9b208fe70070253287cae89"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-8.jpg",
+            "sha256": "9eaa33b5c7c57666b0e20e22c56a6e614d127ed522691f05c70d1afaedc536bd"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-16.jpg",
+            "sha256": "a9a001427cbd462de4f794bddca2dafc2b4d18bb727fa1b39b62cb9b6f8cef3b"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-40.jpg",
+            "sha256": "1a0b6c11c9d7e61bfba0ef33428b88f71e93877209e3a05b616317c7b5d23895"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-75.jpg",
+            "sha256": "7fa8bb336c6e4fd5b95ff9ce294d7c38060f182cdc574af3290dc4f64e3ad6f8"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-108.jpg",
+            "sha256": "4ac84c28b35e4e7c0a3eca2e89e4bfb4e9e8513e496bd920079e3adbf1b00cda"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-140.jpg",
+            "sha256": "4e50d4ed25e7bc6eecb0b708984fc544de24c70fff67c29695847f6ac645c083"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-167.jpg",
+            "sha256": "4a9f27387b9ce6fb0efb7fe0446cccf642cb09bb4ab8bda890b287ca7860dee9"
+          },
+          {
+            "path": "evidence/BV1LT41127T5/dish-new53-195.jpg",
+            "sha256": "b4b2462ebe563b0df7217b26d2f5e95b024a505f67ad4f6da76ef3d65ef5c1cb"
+          }
+        ],
+        "totalCost": 412
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1MG4y1F7Fs:original",
+    "name": "京兆尹",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "素食",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "缤纷有机鲜蔬珍",
+      "野生红菇汤",
+      "荨麻草籽竹笙蛋",
+      "浓香花菇搭配喜马拉雅黑松露",
+      "桃胶山珍焖瓦罐",
+      "沉香美人米",
+      "白松露玉豆腐",
+      "山楂糖壳甜点（原片未明确专名）",
+      "牛肝菌藜麦派",
+      "鲜菇珍菌焖饭"
+    ],
+    "pros": [
+      "缤纷有机鲜蔬珍：多种食材新鲜，处理简单而选料好；百合甘甜，萝卜和棕榈芯等保留食材本味，作者认可。",
+      "野生红菇汤：菌香浓度高，入口近似松茸而细品有区别；没有肉汤仍能调出厚香，作者称赞用料和手艺。",
+      "荨麻草籽竹笙蛋：竹笙蛋脆嫩咸香，保留本味，煎制后有黑松露油香，其他香味不抢，作者觉得简单外观下花了心思。",
+      "浓香花菇搭配喜马拉雅黑松露：花菇等带淡淡酱香咸鲜，黑醋制成的颗粒咬开带微酸咸，为原有味道添跳跃感。",
+      "桃胶山珍焖瓦罐：入口菌香、回味带南瓜清甜；桃胶完整、软滑略脆，处理干净，没有胶质杂味，吸进了汤味。作者认为很好喝，觉得没有明显味精涩口感。",
+      "沉香美人米：芡实米清炒配甜豌豆，味道纯净无杂味；作者建议展示时给干冰浇的水换成普洱茶，可增添香味。",
+      "牛肝菌藜麦派：按类似惠灵顿的方式处理，牛肝菌咸香中带甜口；作者认为这餐多道菜的味都拿捏得准。",
+      "鲜菇珍菌焖饭：菌香浓厚、咸香合适，每粒米有弹性不糟粉；多种蘑菇的味已融进饭里，作者说比自己做过的菌炒更香。"
+    ],
+    "cons": [
+      "白松露玉豆腐：白松露品质很好、香气足，用量多到作者建议减半；与蛋白同吃形成复合香，小菜精做，但对作者个人而言整体没有特别惊艳，主要贵在松露。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1MG4y1F7Fs",
+        "url": "https://www.bilibili.com/video/BV1MG4y1F7Fs/",
+        "title": "隋卞一探|顶流！国内唯一轮胎三星的素菜餐厅—京兆尹！中餐特厨来评鉴！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-24T04:00:00.000Z",
+        "summary": "北京当次三人共5044元，含15%服务费。作者认为昂贵，但能吃到每道菜的想法与手艺，整体很值；各单品未明确价格。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "缤纷有机鲜蔬珍",
+            "sentiment": "recommended",
+            "comment": "多种食材新鲜，处理简单而选料好；百合甘甜，萝卜和棕榈芯等保留食材本味，作者认可。",
+            "sourceTimestampSeconds": 23,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-19.jpg",
+                "sha256": "155ed1bcfcdf56bdbe4d3357c548b8999bedfabce5fe10d43238becec3f8bbe2"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-23.jpg",
+                "sha256": "da9a28424869e812460adec52ed23bcafd9a4631cf5090d93b199afc32a58e41"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-27.jpg",
+                "sha256": "ae67797af1ef5fe288b97cd479d3e58a339ecf86aa0f2d31ab0479baac3f2dc1"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-31.jpg",
+                "sha256": "2faa871a41cec7ff5cd7a267d2c02742aab167736b1c717277d9b860715ab637"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-35.jpg",
+                "sha256": "0b2f846d75c544c2ddd13a59f9d2796b91c4aa97de93654d0eaada767a8ca706"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-39.jpg",
+                "sha256": "a92b118c5e2bcc09edf4d6cbe5e17db5334733853b2379f9b4b426aaca013da8"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-43.jpg",
+                "sha256": "486ebe9539353410da03a15417a4e013a9bd30d885c8b93e9c1c9b5ae5495612"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-47.jpg",
+                "sha256": "5321e5e2e6cb4cdbca12825a1cd0e165536809c80cb905d7bd0d5416ce10825d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-51.jpg",
+                "sha256": "ba0891c7fae6f2900852e06b6ed50b2405f8f0b452276c65b4b9480c4d3d27c7"
+              }
+            ]
+          },
+          {
+            "name": "野生红菇汤",
+            "sentiment": "recommended",
+            "comment": "菌香浓度高，入口近似松茸而细品有区别；没有肉汤仍能调出厚香，作者称赞用料和手艺。",
+            "sourceTimestampSeconds": 55,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-55.jpg",
+                "sha256": "5416334de0ee2136d250ffabe47d4e61ca9853c71039992397b9331f9edd16e6"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-59.jpg",
+                "sha256": "84c612a6ef8dc780d0f19c8ece8fe5eaeedd65cfc577ae92cd32d3c3d24d53d2"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-63.jpg",
+                "sha256": "675d43e43d7434d7322932037bb8200bef891dfc5df1d02d93ec7b02c0e3706b"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-67.jpg",
+                "sha256": "87ef8cd2e79f4880a4c2bb5dfe596eb5c22b54dc4010f84decc4817788ea9fac"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-71.jpg",
+                "sha256": "8d7c8c1262268c7fbfb1e6e248e17bd9e4ace6ed1b580b080fc4e7c75b29bd23"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-74.jpg",
+                "sha256": "f0d0cf479165777ab23d50edfe3a0df15a09d5696fbda9f739297cbaa6f779d9"
+              }
+            ]
+          },
+          {
+            "name": "荨麻草籽竹笙蛋",
+            "sentiment": "recommended",
+            "comment": "竹笙蛋脆嫩咸香，保留本味，煎制后有黑松露油香，其他香味不抢，作者觉得简单外观下花了心思。",
+            "sourceTimestampSeconds": 75,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-75.jpg",
+                "sha256": "1226d8d18561e1bae4e978b6b704f2d6192db281255e7529fee5cbec8a3c0e5d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-76.jpg",
+                "sha256": "689d98fc5ff27c08b044f6e4f2ca46374b6fcc76f8b76ce784a048a3dd032c35"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-79.jpg",
+                "sha256": "963643ea63a57266ae72badc8a91493f4d4721c40d6cae92f2e99a9417601e13"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-83.jpg",
+                "sha256": "db14944c4bfb7c3f0a31c3da134bdf9a5ad44dfdb609076115ce32979e5bc750"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-87.jpg",
+                "sha256": "737fa22bd31f461e30df2a89f772e0061d458c3b8b43618d2b6d1c4687ef1c0e"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-91.jpg",
+                "sha256": "02df52cae9f995ab5cb87ae286c87f742e2701a1898af6f7c9ea52b2fd400a80"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-95.jpg",
+                "sha256": "6e6d6d31a3dd7cbc2d4d7d90cb7f79723fe57216018f7bf2efe8f749bfb90466"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-99.jpg",
+                "sha256": "c0c522834ad29b652684a352a8b31f91f083eb2b7fc4d6ce2ecb04dfc211f9e7"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-103.jpg",
+                "sha256": "be93d4a030a5f16a256dba17da29da480519435747252454094af3d00feaa71f"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-107.jpg",
+                "sha256": "ab0619a5f5f9bea17bc3948f0706d3536ef632d276c7705b4e3ce64b3d239c8a"
+              }
+            ]
+          },
+          {
+            "name": "浓香花菇搭配喜马拉雅黑松露",
+            "sentiment": "recommended",
+            "comment": "花菇等带淡淡酱香咸鲜，黑醋制成的颗粒咬开带微酸咸，为原有味道添跳跃感。",
+            "sourceTimestampSeconds": 115,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-115.jpg",
+                "sha256": "dacfc156f06525636794715cad5081bc6be7f71dd2e46a374c259504bef0b891"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-119.jpg",
+                "sha256": "1ea467a1999cbe5feb27f02edf50c2be10d32a9e65a87147a532c051b9534fcb"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-123.jpg",
+                "sha256": "b8a4d9c302efd09c2bb8a9020d9a8da000654bdd0400d68f8c3119926b683d97"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-127.jpg",
+                "sha256": "5f4528af106e09a5111e902efcc5bc74c31af71876094c67781c9a2c0c35ff66"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-131.jpg",
+                "sha256": "34db5ff748bb8759e5ea3b0c80cbca06e1fc0aa1875d982318198931c1c42edd"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-135.jpg",
+                "sha256": "0d6ccf0ca6a0c0d55d6f0452a3cbc5a4a72629ac00c020f9d73f2f1922321158"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-139.jpg",
+                "sha256": "10c06f14dfe9d40728d75858ce00f348e31860d0696f92f10507e6002a7f30e9"
+              }
+            ]
+          },
+          {
+            "name": "桃胶山珍焖瓦罐",
+            "sentiment": "recommended",
+            "comment": "入口菌香、回味带南瓜清甜；桃胶完整、软滑略脆，处理干净，没有胶质杂味，吸进了汤味。作者认为很好喝，觉得没有明显味精涩口感。",
+            "sourceTimestampSeconds": 143,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-143.jpg",
+                "sha256": "23874d6fe58940f99f8366ec2747bfb5b32dcf4c02bf90494c4590055c901d02"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-147.jpg",
+                "sha256": "c258f14da3695148d24ce54d1fae3144668a6d1cbe295e0f547733c98d019c30"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-151.jpg",
+                "sha256": "1e84a023f1f77545de5b1354eeb8699c4e6c7adb0d80ad3d92e722c488272b74"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-155.jpg",
+                "sha256": "fc1a9948972e130c6b08a816ba4ea51745ad3a254391096d7a0197a2a250ffa0"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-159.jpg",
+                "sha256": "140b559f58b7950245d3bc90d2d9ee0b199f8dc10fc4833c3c0f466e17949134"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-163.jpg",
+                "sha256": "da5c10500d917f8eed000351d4141a003eab5c5c3b3b47ce1feefc918038eacc"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-167.jpg",
+                "sha256": "78d91a714d08ec74644249eb5f8cda70c266b2a2f10d5384b46a229376ad3077"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-171.jpg",
+                "sha256": "9cd4caf8f5fb2b796c23d8a324345585bfe613606912342ed7e14a916977359f"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-175.jpg",
+                "sha256": "0101adf46aa9be39751cb3396ccfb788f245520d71927c7a3aa94db469f52b44"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-179.jpg",
+                "sha256": "15c74459930eb29e0c7590637bbdf2bf98e75e5a6d7f2b4898f39b3006e716f8"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-183.jpg",
+                "sha256": "d07437224003bfd2dc6f29d693a963ea1d4c17e4cd2f16b976945b70e0399112"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-187.jpg",
+                "sha256": "165f49bbc341e6824e15fdd9c9ffe8c7f3193ac029b71900bc9c24f6ed9c8ec5"
+              }
+            ]
+          },
+          {
+            "name": "沉香美人米",
+            "sentiment": "recommended",
+            "comment": "芡实米清炒配甜豌豆，味道纯净无杂味；作者建议展示时给干冰浇的水换成普洱茶，可增添香味。",
+            "sourceTimestampSeconds": 191,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-191.jpg",
+                "sha256": "74be3f573d497a864be980a17b1a51be20de8ade6b2411e4603d3e486e7a2449"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-195.jpg",
+                "sha256": "bcd161bec9cfde1060421743cbd74d5fe6244838813a11026c72c49ae4f675b8"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-199.jpg",
+                "sha256": "c6a59254cd91bfb26bb061ade036d15f64e8f553f5fdd025b3c61807435bb8c2"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-203.jpg",
+                "sha256": "849aecdac6c6017c77e5f78b7e8ac2cd8129280b6cd1902b32971b4925fe125b"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-207.jpg",
+                "sha256": "75e5c7141139aaad87ab781e84c5b681c988fc2061950c2506b4cdd1311501c6"
+              }
+            ]
+          },
+          {
+            "name": "白松露玉豆腐",
+            "sentiment": "mixed",
+            "comment": "白松露品质很好、香气足，用量多到作者建议减半；与蛋白同吃形成复合香，小菜精做，但对作者个人而言整体没有特别惊艳，主要贵在松露。",
+            "sourceTimestampSeconds": 211,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-211.jpg",
+                "sha256": "c044aa67a120eddec6d551e0e1ae5398ea928c061abd6bc61d7aaa73c485f538"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-215.jpg",
+                "sha256": "43ca24a59da01d019e3a965a8536184644b2a9fed950c45365a075c507dd66e8"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-219.jpg",
+                "sha256": "032c9c7045a41ddc325d397b949c6ac14beb8ed6dbe5aab040c5e576ba4af8fb"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-223.jpg",
+                "sha256": "3237230de3fd498d9a3c30bb9d2e9567430f013a132da167acbf830966f66cf2"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-227.jpg",
+                "sha256": "9080c6662f0c11ef6b24062dae47e24af41048ca8664de7596659f3122e89e4e"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-231.jpg",
+                "sha256": "4c549913da007d00524b1f63d242c9cd083ef86f5c00eb34befcf7a01e75c3a4"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-235.jpg",
+                "sha256": "030ddc361f8e84906b8d0f5c9604e141ae44c35cf1e2c644c95fc74655a5cfb5"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-239.jpg",
+                "sha256": "97757dfb19ac317cd46f1d6560a524a82aa2404ff9a6ec195a9c71da0783c7ec"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-243.jpg",
+                "sha256": "d5189a0b147c2e93754e87899c8b0809bbf637162aa64784b6e9b7b3ca98ecc1"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-247.jpg",
+                "sha256": "02f089fadb4cd16112421c35f1f2053dc39fcea9bcd2ff8f2434b2eb64b63f36"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-251.jpg",
+                "sha256": "dea23543a253721011e25d71423c5053bf85a5df8e0ba658597ab008bba14888"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-255.jpg",
+                "sha256": "5def1db271f28196d9f685a882e79b2357ac1545f55dc5dda056db9cfd1c0b3a"
+              }
+            ]
+          },
+          {
+            "name": "山楂糖壳甜点（原片未明确专名）",
+            "sentiment": "unknown",
+            "comment": "作者实际品尝并描述山楂果泥捏成糖状、穿签，外面挂糖壳，类似分子料理版糖葫芦；未给出明确好坏评价。",
+            "sourceTimestampSeconds": 259,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-257.jpg",
+                "sha256": "3f71905b388d33d50f31833b8e4abb8a1f31d4808c4ec12a38cf896caf8a4d65"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-258.jpg",
+                "sha256": "a7462c312fced2fd5eef33709f3cb32cb4df916073ae0bebef6cc1a3fb2922b9"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-259.jpg",
+                "sha256": "1cf57746b9b057291f5a60db942b503d6909cc82e79a1ad7a536e14f5088d191"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-263.jpg",
+                "sha256": "970023499ff2a5b961774db44067dbab7f18cdf56cb2c1d19ac612effa411d43"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-267.jpg",
+                "sha256": "eb8b6eaf81537dfef9e85f73be6a1daa58573e462284a2c170b2e3264106d47b"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-271.jpg",
+                "sha256": "8727e99dfe9ac08da954bb41653a48d8fc061b9601bb77efb8a2b981b1fa7905"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-275.jpg",
+                "sha256": "d88ebe2389628306322e2c55c134ef7131357dc34863a96a5b0ba423cbe953d2"
+              }
+            ]
+          },
+          {
+            "name": "牛肝菌藜麦派",
+            "sentiment": "recommended",
+            "comment": "按类似惠灵顿的方式处理，牛肝菌咸香中带甜口；作者认为这餐多道菜的味都拿捏得准。",
+            "sourceTimestampSeconds": 277,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-277.jpg",
+                "sha256": "8ed12f51cb9ea6440992bae5054a58022b59b92e972739f600109fbe924ba372"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-279.jpg",
+                "sha256": "df79ac72375363cd03ac1966fee56c530a467d8da29d32e73b0a42c31ed8863f"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-283.jpg",
+                "sha256": "3f5fe3eeb71f8b115828e563e21c9f4bf296f4416facb7743e9a1f4a857cb49a"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-287.jpg",
+                "sha256": "cee06d81489b37bc3906a39792cd46a8f0cde916684bac1aea3c745846d17d4b"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-291.jpg",
+                "sha256": "6be7d6821190ac6b179391b99420f76467264d9cd72b4448a581257f169db581"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-295.jpg",
+                "sha256": "f4faac12851f5a64f55d1a52d1f83f8f2e36cedf9f9e41eb2a3d649c04e697cc"
+              }
+            ]
+          },
+          {
+            "name": "鲜菇珍菌焖饭",
+            "sentiment": "recommended",
+            "comment": "菌香浓厚、咸香合适，每粒米有弹性不糟粉；多种蘑菇的味已融进饭里，作者说比自己做过的菌炒更香。",
+            "sourceTimestampSeconds": 297,
+            "evidence": [
+              {
+                "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+                "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-297.jpg",
+                "sha256": "a5757d8eeb6841880619f2d8e02d3708ae34f07d9413e1f4af69bee431414640"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-299.jpg",
+                "sha256": "a72cc14f6481e5772734190ae16094eff8130f7fb30d92a2a0af727a0f72ddf9"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-303.jpg",
+                "sha256": "927ce17e641fe7cb8a0abecd6993fc9cbbf4cca098efc80e438ae0c456f2a29d"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-307.jpg",
+                "sha256": "46698724f8368178e78ea091c7a1f53e0375b0daf21945e1bb122b9e1be9c21f"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-311.jpg",
+                "sha256": "04b0cb97221d8782d60d30c004e0a601448221b7c136aa06985897c829eb50f8"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-315.jpg",
+                "sha256": "9ffb7e84d7518962a58f545c24fbfd71e21f9ab4aae609c4a598009edc194198"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-319.jpg",
+                "sha256": "6901f3ccd874a89e0c4b535cce414f283eda3b54eb28b88a6e70a535fdd8b793"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-323.jpg",
+                "sha256": "7ae8bf853738d6d5faea4fa9fcfb01f869d2acb66a89bc53e40587d8f1fe3fda"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-327.jpg",
+                "sha256": "6b4ebc10191139cfa2780407974ad36b8621d84ff8084afc23130fa2d3590301"
+              },
+              {
+                "path": "evidence/BV1MG4y1F7Fs/dish-new53-331.jpg",
+                "sha256": "9fbadd56d7c993f71d97bd6b9d3a18450bf02e9267b43018b6119df75fc55909"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1MG4y1F7Fs/source.json",
+            "sha256": "7c74f0791786d96c68a6338ec233cf87d3f89491350b16879dd6e0eeadeb3f30"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/original-view-api.json",
+            "sha256": "a67422acb4d4f457649e1b50a8c07e3a4494355861b14945974c5cd13401ff3d"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/transcript-small.json",
+            "sha256": "8ed367344d465e86c1376468c3d8bedce2c4053d72512757b19dd6956995897d"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-11.jpg",
+            "sha256": "56d61e9c93f60a0e7136ef5073f0f5117ea44bd2a30b35aa7b5f7274d74b52fc"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-12.jpg",
+            "sha256": "692b5fbac777faea4b1d56952592d8e6c1df824e54126bbb02bcbc33868e3e3d"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-55.jpg",
+            "sha256": "5416334de0ee2136d250ffabe47d4e61ca9853c71039992397b9331f9edd16e6"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-75.jpg",
+            "sha256": "1226d8d18561e1bae4e978b6b704f2d6192db281255e7529fee5cbec8a3c0e5d"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-115.jpg",
+            "sha256": "dacfc156f06525636794715cad5081bc6be7f71dd2e46a374c259504bef0b891"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-143.jpg",
+            "sha256": "23874d6fe58940f99f8366ec2747bfb5b32dcf4c02bf90494c4590055c901d02"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-191.jpg",
+            "sha256": "74be3f573d497a864be980a17b1a51be20de8ade6b2411e4603d3e486e7a2449"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-211.jpg",
+            "sha256": "c044aa67a120eddec6d551e0e1ae5398ea928c061abd6bc61d7aaa73c485f538"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-259.jpg",
+            "sha256": "1cf57746b9b057291f5a60db942b503d6909cc82e79a1ad7a536e14f5088d191"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-277.jpg",
+            "sha256": "8ed12f51cb9ea6440992bae5054a58022b59b92e972739f600109fbe924ba372"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-297.jpg",
+            "sha256": "a5757d8eeb6841880619f2d8e02d3708ae34f07d9413e1f4af69bee431414640"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-333.jpg",
+            "sha256": "1dfcdefaf7dbdc732d846576942f623613ec42ab0e52af4fa32539ce0e04e2ec"
+          },
+          {
+            "path": "evidence/BV1MG4y1F7Fs/dish-new53-335.jpg",
+            "sha256": "843c990f6b19597baf7f047604b250b1b3ba863e064705eaaa5f18eb8c5d36b6"
+          }
+        ],
+        "totalCost": 5044
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1BG4y1F77c:original",
+    "name": "宫宴",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "cuisine": "宴席中餐",
+    "price": null,
+    "sentiment": "not_recommended",
+    "dishes": [
+      "淮南豆腐汤",
+      "花雕芙蓉蒸虾球",
+      "宫廷烤鸭",
+      "酸汤宁夏滩羊",
+      "佛跳墙"
+    ],
+    "pros": [],
+    "cons": [
+      "淮南豆腐汤：汤奶白有鲜香，作者怀疑有奶制品但尝不出，认为技术尚可；豆腐有淡淡卤水香，同碗鱼肉炖的时间不足、还不太入味。",
+      "花雕芙蓉蒸虾球：花雕酒味浓，盖过虾和水蛋鲜香，作者觉得不好；虾球像滑炒后放上，整体融合欠佳。",
+      "宫廷烤鸭：鸭卷为保温一直用蒸汽加热，饼变糟不筋道，鸭肉湿、皮不脆，与皮酥肉嫩的烤鸭体验相差大，作者不认可。",
+      "酸汤宁夏滩羊：酸辣很直给，近似酸菜鱼汤，没有羊汤香；羊肉部位柴，作者觉得像熟羊肉配现成酸汤，融合和选料都欠佳。",
+      "佛跳墙：汤味调得还行，但浓度不够、舀起略透明；有鲍鱼、鱼肚、虾球等，作者认为和套餐价位相比用料与汤的厚重感不足。"
+    ],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1BG4y1F77c",
+        "url": "https://www.bilibili.com/video/BV1BG4y1F77c/",
+        "title": "隋卞一探|听说这里吃饭的流程和古代皇宫一样？特厨来看看到底怎么回事！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-22T04:00:00.000Z",
+        "summary": "北京演出式用餐，当次三人总额打码为1?94，完整金额未知。作者认为看表演和体验有意思，但单论吃饭还有更好选择，表演比餐食更精彩。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "淮南豆腐汤",
+            "sentiment": "mixed",
+            "comment": "汤奶白有鲜香，作者怀疑有奶制品但尝不出，认为技术尚可；豆腐有淡淡卤水香，同碗鱼肉炖的时间不足、还不太入味。",
+            "sourceTimestampSeconds": 40,
+            "evidence": [
+              {
+                "path": "evidence/BV1BG4y1F77c/transcript-small.json",
+                "sha256": "9d278ce04d93eac96d3ed37351995308711fe55a6c12ffe66e028cfd74255f24"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-40.jpg",
+                "sha256": "6cb182f0eca425f2b9c9306e41da43c65628f00be71a43770e3deb6b9038144e"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-41.jpg",
+                "sha256": "9e754245cf44593b6544a621291a250c41fccea2d2f3e0481c6eb842d3ee8fe1"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-43.jpg",
+                "sha256": "0bbde3e4ce95cf5b4ad519091904c6cd08a4ebf9094b62c1489060dab54c73d9"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-47.jpg",
+                "sha256": "bd7937711b698ca668d3bedc2a8dc2f29b650429b57e7794cb9ff1e4ecd86266"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-51.jpg",
+                "sha256": "a3d85a265056efd5d099ca9b461d2d09aa750acd22084ade25204dd629fcad8b"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-55.jpg",
+                "sha256": "a2a70be35f5b6f2e744c7822716edc5cc3657b5c1d2ab06d0c5b0d22672aef95"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-59.jpg",
+                "sha256": "86546d949cd9e0201c3dec282bd8929e26bd1c78f1c97f003dd22cb03f33c731"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-60.jpg",
+                "sha256": "6ed413d9d0e2671a67317fb394083104432282b75c733a72c60516701cd3f2bc"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-61.jpg",
+                "sha256": "3dc78ab5c13bb920f80235ec5a3385b82adabafd09d4b2a4655c338a82cd65be"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-63.jpg",
+                "sha256": "db2c7c2f77deb5a91957cbced07afbce12f7cdd987358b1fd2ac3bbb3afa2661"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-64.jpg",
+                "sha256": "69a95d9e2a0757932396e62265b6cea287449ed10d8940c880d7f445ef755c4c"
+              }
+            ]
+          },
+          {
+            "name": "花雕芙蓉蒸虾球",
+            "sentiment": "not_recommended",
+            "comment": "花雕酒味浓，盖过虾和水蛋鲜香，作者觉得不好；虾球像滑炒后放上，整体融合欠佳。",
+            "sourceTimestampSeconds": 65,
+            "evidence": [
+              {
+                "path": "evidence/BV1BG4y1F77c/transcript-small.json",
+                "sha256": "9d278ce04d93eac96d3ed37351995308711fe55a6c12ffe66e028cfd74255f24"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-65.jpg",
+                "sha256": "52dfc81bd079b1611163616a718724ba1013aca0baedcaa6b0bc4bd5fb443330"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-67.jpg",
+                "sha256": "d42271070330b2bc1b206ea5d190c2ffa6abdfada397bfe9be1ce0eebf152ee7"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-71.jpg",
+                "sha256": "03e5f3defb5663684036a05284223e4adc7bf7734afcd9317485fcf7f719b384"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-75.jpg",
+                "sha256": "50e2928bda90cdd726364c073b4c081ab7861fe1e2f3e6fb6595f07c005719cd"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-79.jpg",
+                "sha256": "19a46202453cf916135f1ecc6e88d0ebc3fde6d37dc06870a1f7f52e84e7d0ef"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-83.jpg",
+                "sha256": "39e6db0bda4fad6bb697870fcfe020351f5222910619044d587a07cc264aa04b"
+              }
+            ]
+          },
+          {
+            "name": "宫廷烤鸭",
+            "sentiment": "not_recommended",
+            "comment": "鸭卷为保温一直用蒸汽加热，饼变糟不筋道，鸭肉湿、皮不脆，与皮酥肉嫩的烤鸭体验相差大，作者不认可。",
+            "sourceTimestampSeconds": 101,
+            "evidence": [
+              {
+                "path": "evidence/BV1BG4y1F77c/transcript-small.json",
+                "sha256": "9d278ce04d93eac96d3ed37351995308711fe55a6c12ffe66e028cfd74255f24"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-101.jpg",
+                "sha256": "7f21046d02887ddad706d0346243d7897dc8168a89c2f48f93c7456b666f16a9"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-103.jpg",
+                "sha256": "f581291f94faff2c4a1617fa4e4d171bd8ebbce5484d14361742d6e2b3ef3faf"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-107.jpg",
+                "sha256": "6c46d5968a0f6e300c2fd43b93cf7ecba9523392f996dbb74138248efa86e26b"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-111.jpg",
+                "sha256": "6268522888e75ddeaf499e091a909787630b44e90d39bb664f8254b2c9e798f8"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-115.jpg",
+                "sha256": "636bb84ab29e6d0944f7d291b5414d8b6d7810f858a43ff34e2a3d53f8d5b65c"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-119.jpg",
+                "sha256": "8f190a9a9ee86eabb240ab7d10f3f7bcbcd66f0e3b32b367db3b9e6bf07f5aac"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-123.jpg",
+                "sha256": "c369561eeac50fa387426cb065e66164057a3ad7b750e65027b9b8f42a67ce43"
+              }
+            ]
+          },
+          {
+            "name": "酸汤宁夏滩羊",
+            "sentiment": "not_recommended",
+            "comment": "酸辣很直给，近似酸菜鱼汤，没有羊汤香；羊肉部位柴，作者觉得像熟羊肉配现成酸汤，融合和选料都欠佳。",
+            "sourceTimestampSeconds": 135,
+            "evidence": [
+              {
+                "path": "evidence/BV1BG4y1F77c/transcript-small.json",
+                "sha256": "9d278ce04d93eac96d3ed37351995308711fe55a6c12ffe66e028cfd74255f24"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-135.jpg",
+                "sha256": "391d6b3c5a18aac43398bea9e97ab85d539a7228223cfae2ff8aea70d56f89f5"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-139.jpg",
+                "sha256": "5e9e09ecf2a1be33bce8ae90714a815f764c4a97d6edd930b8e6b3485a1f0321"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-143.jpg",
+                "sha256": "33b82cd51a7fa950d7dbbf7cbc074ea256d10814748d65fe63df7a552242be56"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-147.jpg",
+                "sha256": "bfc8ba5018d2c4602ae924c65ec5a00510a5523d26e978a173d2c82c6ab3730b"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-151.jpg",
+                "sha256": "d4c38aaa5a728dce66c96b3c4b244968ee286f05326ed29f2cfc3ae2408574ac"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-155.jpg",
+                "sha256": "14afc62d112a9454a9a60811a68f71e4a663c38441bbd5aee0f80d7c63de7e92"
+              }
+            ]
+          },
+          {
+            "name": "佛跳墙",
+            "sentiment": "mixed",
+            "comment": "汤味调得还行，但浓度不够、舀起略透明；有鲍鱼、鱼肚、虾球等，作者认为和套餐价位相比用料与汤的厚重感不足。",
+            "sourceTimestampSeconds": 157,
+            "evidence": [
+              {
+                "path": "evidence/BV1BG4y1F77c/transcript-small.json",
+                "sha256": "9d278ce04d93eac96d3ed37351995308711fe55a6c12ffe66e028cfd74255f24"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-157.jpg",
+                "sha256": "f82b73d5c6d0375b58e4e144ebc375e7f7e7909e82d1e1ee94a7647dc9a6ced9"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-159.jpg",
+                "sha256": "13a40f268e1b355bf1d8282b007e114f02bdb64e8a01e2dfc4bbe1c26d125fca"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-163.jpg",
+                "sha256": "c32731a9f4fc8bb21dbf2ec6097af22ccf6309fa9d418bd1daf3ebd793cde694"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-167.jpg",
+                "sha256": "814f2b0b10b0d9aa0b069e683ac2c262fdbe931bb0559a750374e1a149492528"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-171.jpg",
+                "sha256": "762ffbb4411535e8320305c91db9fc1b0bce58c16198c38ffa302ed83197f65f"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-175.jpg",
+                "sha256": "356efac6ca9ddfcbe276dfafcdbbad18f315a88234fc088fa7ac745a2083a228"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-179.jpg",
+                "sha256": "64f1c0d712dbfaa9901355e8c8622fd84626b801fb25a64e65dba9b78d970f9e"
+              },
+              {
+                "path": "evidence/BV1BG4y1F77c/dish-new53-183.jpg",
+                "sha256": "7d418dedb9451b07c912cf7c62490d20a613719084f2a4cc32763d404427ff84"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1BG4y1F77c/source.json",
+            "sha256": "60aa003be25236cac1b5fcff8fe3afa6eb7a124a50d8c05c87b1e0833bc1bcfb"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/original-view-api.json",
+            "sha256": "805f33e3f4da3c44aa356f440e0ca1a6ea0ced7c70f968f767d796756d283917"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/transcript-small.json",
+            "sha256": "9d278ce04d93eac96d3ed37351995308711fe55a6c12ffe66e028cfd74255f24"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-5.jpg",
+            "sha256": "5e8ed31a429fe44ca345fced838fa8ac4bfb7f8236dab8b0483afe8cbb704e07"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-7.jpg",
+            "sha256": "32100a3a9733d3c10c55f4da198a5765286d167e4be73716aa6e66aeebb884f0"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-40.jpg",
+            "sha256": "6cb182f0eca425f2b9c9306e41da43c65628f00be71a43770e3deb6b9038144e"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-61.jpg",
+            "sha256": "3dc78ab5c13bb920f80235ec5a3385b82adabafd09d4b2a4655c338a82cd65be"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-65.jpg",
+            "sha256": "52dfc81bd079b1611163616a718724ba1013aca0baedcaa6b0bc4bd5fb443330"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-101.jpg",
+            "sha256": "7f21046d02887ddad706d0346243d7897dc8168a89c2f48f93c7456b666f16a9"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-135.jpg",
+            "sha256": "391d6b3c5a18aac43398bea9e97ab85d539a7228223cfae2ff8aea70d56f89f5"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-157.jpg",
+            "sha256": "f82b73d5c6d0375b58e4e144ebc375e7f7e7909e82d1e1ee94a7647dc9a6ced9"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-191.jpg",
+            "sha256": "3fab5ad945e305b3f33ee24e2c2b5d03808d269c748ec22e2fe82cd869a5f1e7"
+          },
+          {
+            "path": "evidence/BV1BG4y1F77c/dish-new53-199.jpg",
+            "sha256": "50506ae15e991e5d17c9ce3877e62e31c0e064bd0539376cbe466e54d0d8337d"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1Y24y1e7UK:original",
+    "name": "人和馆",
+    "branch": "",
+    "province": "上海市",
+    "city": "上海市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "本帮菜",
+    "price": null,
+    "sentiment": "recommended",
+    "dishes": [
+      "糟香小黄鱼",
+      "金牌红烧肉",
+      "青浦莲塘茭白炒鳝丝",
+      "炖糟太湖白鱼",
+      "舍得"
+    ],
+    "pros": [
+      "糟香鱼味正，红烧肉肉香突出",
+      "鳝丝茭白软滑与清脆相配",
+      "菜心嫩甜配鸡油香"
+    ],
+    "cons": [],
+    "visits": [
+      {
+        "bvid": "BV1Y24y1e7UK",
+        "url": "https://www.bilibili.com/video/BV1Y24y1e7UK/",
+        "title": "隋卞一探|天时不如地利，地利不如人和。上海轮胎一星——人和馆！特厨来了！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-08T04:00:00.000Z",
+        "summary": "上海人和馆，本次三人533元、约四人菜量。五道全部好评，尤其糟香小黄鱼与舍得，非常明确推荐，认为探店以来少见一道都没翻车的店。星级为拍摄时介绍。",
+        "sentiment": "recommended",
+        "sourceTimestampSeconds": 20,
+        "evidenceTimestampSeconds": [
+          20,
+          40,
+          74,
+          106,
+          156
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1Y24y1e7UK/audio.m4a",
+            "sha256": "09615c64b8f4cd79984bc67b0745c0777246247d5b0c3e3524e69332ddd6b6a3"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-10.0.jpg",
+            "sha256": "d03102a8e13efbaa941d1af392434ef67b5d7cb08396b927abc7c970b4d2a782"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-106.0.jpg",
+            "sha256": "d6c8dfe47c15839b053c75a8f2e10232836a26ccebb24d1bd79b09d80dd13f93"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-11.0.jpg",
+            "sha256": "dc6bce8ac9295c00ddc0e3d3c4a4575624d2109b3fdd767940177c2d295f34af"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-156.0.jpg",
+            "sha256": "7216d8edbeed894016b3c9541b7991592d07c6d3afe3f80319f08af9752cf70f"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-188.0.jpg",
+            "sha256": "9b3b2464b90615ff19ead557fee57f55d8d2225dd01e791a4ff3dcb201f48127"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-20.0.jpg",
+            "sha256": "26a45a30d2368dd0d7fc22206d38340c10d68c6d7a7560ff9cfdd9bf48612f3f"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-40.0.jpg",
+            "sha256": "6898d40dafc0b2fd11e0aba448d51d52fc4a662fd79e1f605c8fa65ac4b3fb95"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/frame-74.0.jpg",
+            "sha256": "ab33cceb83cb16fd60d3252f8e604ca1bf4d4c7df95a521bb903d78d0782d19d"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/original-view-api.json",
+            "sha256": "b0658a181a5e4be92e61c003768a066084732c84310124a9bb21e273a1f24594"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/review-notes-batch55-original.md",
+            "sha256": "08b043346209ab5ace572569ccedcc4a49a681e8fcf379903c86a1b160494f33"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/review-video.mp4",
+            "sha256": "63c6e3d408db309184df42c0a73680b9e1d8d0196c8a03fd596a2224cfcf80a3"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/source.json",
+            "sha256": "8ab84de49c30ae35149f225b89409d9874f9f0c43ec6193de1a4ff788f7798b1"
+          },
+          {
+            "path": "evidence/BV1Y24y1e7UK/transcript-small.json",
+            "sha256": "128268010e9ddc733aaa9a66c9a9d7f33d29fa71997c4d0868ec5093ecb88987"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "糟香小黄鱼",
+            "sentiment": "recommended",
+            "comment": "45元，鱼软烂、肉白新鲜，浓糟香烧入味，味正很香，明确非常好吃。",
+            "sourceTimestampSeconds": 20,
+            "evidence": [
+              {
+                "path": "evidence/BV1Y24y1e7UK/transcript-small.json",
+                "sha256": "128268010e9ddc733aaa9a66c9a9d7f33d29fa71997c4d0868ec5093ecb88987"
+              },
+              {
+                "path": "evidence/BV1Y24y1e7UK/frame-20.0.jpg",
+                "sha256": "26a45a30d2368dd0d7fc22206d38340c10d68c6d7a7560ff9cfdd9bf48612f3f"
+              }
+            ],
+            "price": 45
+          },
+          {
+            "name": "金牌红烧肉",
+            "sentiment": "recommended",
+            "comment": "27元一位，猪肉好、无重腥臊，外汁甜咸恰到好处，最大程度呈现肉香，认可金牌称呼。",
+            "sourceTimestampSeconds": 40,
+            "evidence": [
+              {
+                "path": "evidence/BV1Y24y1e7UK/transcript-small.json",
+                "sha256": "128268010e9ddc733aaa9a66c9a9d7f33d29fa71997c4d0868ec5093ecb88987"
+              },
+              {
+                "path": "evidence/BV1Y24y1e7UK/frame-40.0.jpg",
+                "sha256": "6898d40dafc0b2fd11e0aba448d51d52fc4a662fd79e1f605c8fa65ac4b3fb95"
+              }
+            ],
+            "price": 27
+          },
+          {
+            "name": "青浦莲塘茭白炒鳝丝",
+            "sentiment": "recommended",
+            "comment": "99元，鳝鱼软滑新鲜无异味，甜咸调味配油激葱蒜香，茭白清脆，二者搭配很好吃。",
+            "sourceTimestampSeconds": 74,
+            "evidence": [
+              {
+                "path": "evidence/BV1Y24y1e7UK/transcript-small.json",
+                "sha256": "128268010e9ddc733aaa9a66c9a9d7f33d29fa71997c4d0868ec5093ecb88987"
+              },
+              {
+                "path": "evidence/BV1Y24y1e7UK/frame-74.0.jpg",
+                "sha256": "ab33cceb83cb16fd60d3252f8e604ca1bf4d4c7df95a521bb903d78d0782d19d"
+              }
+            ],
+            "price": 99
+          },
+          {
+            "name": "炖糟太湖白鱼",
+            "sentiment": "recommended",
+            "comment": "129元半片，肉洁白细腻、鲜嫩肥美，回口鱼香甜，黄酒糟汁酒香比小黄鱼浓，清蒸刚熟火候好，非常好吃。",
+            "sourceTimestampSeconds": 106,
+            "evidence": [
+              {
+                "path": "evidence/BV1Y24y1e7UK/transcript-small.json",
+                "sha256": "128268010e9ddc733aaa9a66c9a9d7f33d29fa71997c4d0868ec5093ecb88987"
+              },
+              {
+                "path": "evidence/BV1Y24y1e7UK/frame-106.0.jpg",
+                "sha256": "d6c8dfe47c15839b053c75a8f2e10232836a26ccebb24d1bd79b09d80dd13f93"
+              }
+            ],
+            "price": 129
+          },
+          {
+            "name": "舍得",
+            "sentiment": "recommended",
+            "comment": "45元，青菜去老梗留嫩心，软中带脆、清甜，鸡油香与菜心相衬，连不爱菜的同行也抢着吃，极为满意。",
+            "sourceTimestampSeconds": 156,
+            "evidence": [
+              {
+                "path": "evidence/BV1Y24y1e7UK/transcript-small.json",
+                "sha256": "128268010e9ddc733aaa9a66c9a9d7f33d29fa71997c4d0868ec5093ecb88987"
+              },
+              {
+                "path": "evidence/BV1Y24y1e7UK/frame-156.0.jpg",
+                "sha256": "7216d8edbeed894016b3c9541b7991592d07c6d3afe3f80319f08af9752cf70f"
+              }
+            ],
+            "price": 45
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 533
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1i3411S7FM:original",
+    "name": "和平饭店",
+    "branch": "",
+    "province": "上海市",
+    "city": "上海市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "本帮菜",
+    "price": null,
+    "sentiment": "mixed",
+    "dishes": [
+      "桂花糯米藕",
+      "小坛冰沙醉鸡",
+      "老上海熏鱼",
+      "笋干宝塔肉",
+      "油酱烧毛蟹",
+      "八宝葫芦鸭"
+    ],
+    "pros": [
+      "熏鱼甜咸味正、新鲜",
+      "毛蟹鲜、浓油赤酱"
+    ],
+    "cons": [
+      "醉鸡回味不喜欢、肉老",
+      "宝塔肉内白无味",
+      "葫芦鸭腥味、卖相及馅料性价比不佳"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1i3411S7FM",
+        "url": "https://www.bilibili.com/video/BV1i3411S7FM/",
+        "title": "隋卞一探| 听说在老上海不管发生什么事，来这都能解决？！上海和平饭店味道到底怎么样？",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-06T04:10:45.000Z",
+        "summary": "上海和平饭店，三人用餐，账单含15%服务费、总额在画面遮挡未确定。熏鱼和毛蟹不错，但醉鸡、宝塔肉、葫芦鸭一般，认为地段景观能解释部分价格，出品仍有不足。",
+        "sentiment": "mixed",
+        "sourceTimestampSeconds": 28,
+        "evidenceTimestampSeconds": [
+          28,
+          46,
+          80,
+          116,
+          166,
+          190
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1i3411S7FM/audio.m4a",
+            "sha256": "f296f4023f47effce96be660388b2b2562bff562e77c5a913e04685c856eeab3"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-10.0.jpg",
+            "sha256": "59b64dfabf9be07ec9b672555b7f9f625d39dc876bd136db162e4e8149e8c5b5"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-116.0.jpg",
+            "sha256": "1133f86424bfbd5e04c645aa03b1ec4f60238fb378fc8b69be67479547099656"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-166.0.jpg",
+            "sha256": "98ea2d54d4306ee002c27a0b8cf9793960534906ae2a68caef1f3b408fea53ca"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-190.0.jpg",
+            "sha256": "21b9caf4baf7b78461b421d87e806a6834f95eeaa81991e3e97df08ae581a905"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-260.0.jpg",
+            "sha256": "85e8c5f4dd1b9223f38bb8a70b6bb508c44a6730a93f2f77e835ffaac265f72f"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-28.0.jpg",
+            "sha256": "29890457d85acc2120b7fb0daa4d85fc862e5e97f9278b17f09ad471c2b5b69f"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-46.0.jpg",
+            "sha256": "9560dbb97296601df3ec555ea65dc43aec2428bdbb6540379e5ae17febd89d45"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-8.0.jpg",
+            "sha256": "a8a17c531c220bea0347a63102054967cda01e931f66e433de71b821027b1b80"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/frame-80.0.jpg",
+            "sha256": "8fd40f55d7b9851eb3f1a83e1740baaeaca4c0ed1e1dd275e55b82d2b2595429"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/original-view-api.json",
+            "sha256": "6fe8276b73aee45c2fde37c92d5429f64ff5739dd076c526ffff49f1d95cf1b2"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/review-notes-batch55-original.md",
+            "sha256": "11c61d70daa757012b05649b52230298b7f2e12e6f365598ed1a4f73977de1fa"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/review-video.mp4",
+            "sha256": "e391e99bb612312342a24d3565a49221ad2ec83217c8a5b5230579a4f63a316f"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/source.json",
+            "sha256": "60e035e93084d35c91f788bb59680038231090ea8f6dc04d9509f5c0860a3ce8"
+          },
+          {
+            "path": "evidence/BV1i3411S7FM/transcript-small.json",
+            "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "桂花糯米藕",
+            "sentiment": "mixed",
+            "comment": "98元，热吃，甜度口味与北京常见版本差不多，主要区别是更贵，没特别惊喜。",
+            "sourceTimestampSeconds": 28,
+            "evidence": [
+              {
+                "path": "evidence/BV1i3411S7FM/transcript-small.json",
+                "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+              },
+              {
+                "path": "evidence/BV1i3411S7FM/frame-28.0.jpg",
+                "sha256": "29890457d85acc2120b7fb0daa4d85fc862e5e97f9278b17f09ad471c2b5b69f"
+              }
+            ],
+            "price": 98
+          },
+          {
+            "name": "小坛冰沙醉鸡",
+            "sentiment": "not_recommended",
+            "comment": "128元，酒香浓、咸口无甜，冰冷鸡皮下脂肪回味上来，个人不喜欢，结尾也说肉偏老。",
+            "sourceTimestampSeconds": 46,
+            "evidence": [
+              {
+                "path": "evidence/BV1i3411S7FM/transcript-small.json",
+                "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+              },
+              {
+                "path": "evidence/BV1i3411S7FM/frame-46.0.jpg",
+                "sha256": "9560dbb97296601df3ec555ea65dc43aec2428bdbb6540379e5ae17febd89d45"
+              }
+            ],
+            "price": 128
+          },
+          {
+            "name": "老上海熏鱼",
+            "sentiment": "recommended",
+            "comment": "198元，鱼品质不错、无腥味，甜咸香正，与师傅教过的味很接近，结尾明确很好吃。",
+            "sourceTimestampSeconds": 80,
+            "evidence": [
+              {
+                "path": "evidence/BV1i3411S7FM/transcript-small.json",
+                "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+              },
+              {
+                "path": "evidence/BV1i3411S7FM/frame-80.0.jpg",
+                "sha256": "8fd40f55d7b9851eb3f1a83e1740baaeaca4c0ed1e1dd275e55b82d2b2595429"
+              }
+            ],
+            "price": 198
+          },
+          {
+            "name": "笋干宝塔肉",
+            "sentiment": "not_recommended",
+            "comment": "268元，外汁尚可，内部白、没有酱味，认为凉肉片黏住使汁没进去，整体很一般。加工原因是博主判断。",
+            "sourceTimestampSeconds": 116,
+            "evidence": [
+              {
+                "path": "evidence/BV1i3411S7FM/transcript-small.json",
+                "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+              },
+              {
+                "path": "evidence/BV1i3411S7FM/frame-116.0.jpg",
+                "sha256": "1133f86424bfbd5e04c645aa03b1ec4f60238fb378fc8b69be67479547099656"
+              }
+            ],
+            "price": 268
+          },
+          {
+            "name": "油酱烧毛蟹",
+            "sentiment": "recommended",
+            "comment": "198元，蟹特别新鲜无腥异味，典型浓油赤酱甜咸，胜在原料新鲜，觉得可以。",
+            "sourceTimestampSeconds": 166,
+            "evidence": [
+              {
+                "path": "evidence/BV1i3411S7FM/transcript-small.json",
+                "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+              },
+              {
+                "path": "evidence/BV1i3411S7FM/frame-166.0.jpg",
+                "sha256": "98ea2d54d4306ee002c27a0b8cf9793960534906ae2a68caef1f3b408fea53ca"
+              }
+            ],
+            "price": 198
+          },
+          {
+            "name": "八宝葫芦鸭",
+            "sentiment": "not_recommended",
+            "comment": "468元，馅为糯米肉栗香菇鸭胗笋丁等，认为配不上高价；鸭皮下腥味重、切除尾部过多造成卖相破，整体更不满意。",
+            "sourceTimestampSeconds": 190,
+            "evidence": [
+              {
+                "path": "evidence/BV1i3411S7FM/transcript-small.json",
+                "sha256": "a8173036615438917f357a6ba12ffa795fcc46bf0943593c931e570b327f6ae2"
+              },
+              {
+                "path": "evidence/BV1i3411S7FM/frame-190.0.jpg",
+                "sha256": "21b9caf4baf7b78461b421d87e806a6834f95eeaa81991e3e97df08ae581a905"
+              }
+            ],
+            "price": 468
+          }
+        ],
+        "dishReviewComplete": true
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1ad4y177Uz:original",
+    "name": "狗不理",
+    "branch": "",
+    "province": "天津市",
+    "city": "天津市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "天津包子",
+    "price": null,
+    "sentiment": "not_recommended",
+    "dishes": [
+      "爽口脆黄瓜",
+      "传统猪肉包",
+      "传统三鲜包",
+      "什锦素包",
+      "百年酱肉包"
+    ],
+    "pros": [
+      "爽口脆黄瓜酸甜合适、配包子好"
+    ],
+    "cons": [
+      "猪肉包缺肉香，三鲜改善有限",
+      "酱肉包回苦，包制不统一"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1ad4y177Uz",
+        "url": "https://www.bilibili.com/video/BV1ad4y177Uz/",
+        "title": "隋卞一探 |网上风评一直不好的天津老字号——狗不理！真实情况到底怎么样？特厨来了！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-04T04:00:00.000Z",
+        "summary": "天津狗不理，本次四人374元。来吃包子却认为最好吃的是黄瓜，猪肉香被香油盖住，酱肉包回苦、包制褶数不标准，整体没有再来的欲望。",
+        "sentiment": "not_recommended",
+        "sourceTimestampSeconds": 15,
+        "evidenceTimestampSeconds": [
+          15,
+          28,
+          64,
+          84,
+          116
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1ad4y177Uz/audio.m4a",
+            "sha256": "2dad6dbd77dff730aefd20a096689b6ee78b2822fa7f3508d275b3383dbe89ab"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-116.0.jpg",
+            "sha256": "3fd59d607c9f2519c075f5350d6e5e8be3e550df6d3d6d0f152bc5ed085b1f71"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-15.0.jpg",
+            "sha256": "dd7ace7df5c00be24a557da0227ed415607c38e27bb9e2b362802cfc965fdadd"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-153.0.jpg",
+            "sha256": "f55159baaa567440b83bfa807753f84206355d99ed2c070662bf9f5c0b54825c"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-28.0.jpg",
+            "sha256": "875e4dd4b713b30b2a7530c67ef146a7efc4f6e403630e642ff3886be1505030"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-5.0.jpg",
+            "sha256": "070fa078d44e51cd8d42a640afcc43d01c731779a4509fdf449baab16dfa45bc"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-63.0.jpg",
+            "sha256": "9e08d907e2dcc4b28591454d7ff33676f32231cb9d5054a8754686589359b848"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-64.0.jpg",
+            "sha256": "e2a4cef04d359889d724cffed8b3a74a6e5125b8a517d098ab81903155a114c5"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-65.0.jpg",
+            "sha256": "ccf0e8896afdc7cc5395d2ca008ce07e86321a66bb437c5e52c44ba73c3a4025"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-66.0.jpg",
+            "sha256": "64a545f51f78dcc96660704f7187a5d04c1e3891db9c2b172f7c8cb6b2ef5fa1"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/frame-84.0.jpg",
+            "sha256": "7f2c991bb2ab918100573f62e962bbe9fd4fc78ade21bdaec4f1bf80212f5ec8"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/original-view-api.json",
+            "sha256": "27aae3e45a2b6fb23f8134694235fb00142565b88009b35a42f6090ddb39539e"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/review-notes-batch55-original.md",
+            "sha256": "a359badfd0fcf84ba53dde7ab65dd92bfe01354ceb25fe0e07ea9b674f1f73e7"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/review-video.mp4",
+            "sha256": "b13f2e36e8273ac08ca6e94f4aae1b4ce21e8b1eba7ad2aff133b97cf389386a"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/source.json",
+            "sha256": "901dbaabde7c6b361a71e91e933e466b9d18ebdf29a4323b853d21be1f32acc3"
+          },
+          {
+            "path": "evidence/BV1ad4y177Uz/transcript-small.json",
+            "sha256": "8fd8d54c5ac523db3805e8b0ef94b9f277685295ed408566068794e0d4800543"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "爽口脆黄瓜",
+            "sentiment": "recommended",
+            "comment": "38元，杀水后糖醋盐汁泡，酸甜适中，做得不错，特别适合配包子。",
+            "sourceTimestampSeconds": 15,
+            "evidence": [
+              {
+                "path": "evidence/BV1ad4y177Uz/transcript-small.json",
+                "sha256": "8fd8d54c5ac523db3805e8b0ef94b9f277685295ed408566068794e0d4800543"
+              },
+              {
+                "path": "evidence/BV1ad4y177Uz/frame-15.0.jpg",
+                "sha256": "dd7ace7df5c00be24a557da0227ed415607c38e27bb9e2b362802cfc965fdadd"
+              }
+            ],
+            "price": 38
+          },
+          {
+            "name": "传统猪肉包",
+            "sentiment": "not_recommended",
+            "comment": "46元八个，馅无异味但没有猪肉香，满嘴重香油味；认为不像当天打馅是个人判断，整体不想再来。",
+            "sourceTimestampSeconds": 28,
+            "evidence": [
+              {
+                "path": "evidence/BV1ad4y177Uz/transcript-small.json",
+                "sha256": "8fd8d54c5ac523db3805e8b0ef94b9f277685295ed408566068794e0d4800543"
+              },
+              {
+                "path": "evidence/BV1ad4y177Uz/frame-28.0.jpg",
+                "sha256": "875e4dd4b713b30b2a7530c67ef146a7efc4f6e403630e642ff3886be1505030"
+              }
+            ],
+            "price": 46
+          },
+          {
+            "name": "传统三鲜包",
+            "sentiment": "mixed",
+            "comment": "48元八个，猪肉馅加很小虾仁，比猪肉包好吃一点但改善不多。",
+            "sourceTimestampSeconds": 64,
+            "evidence": [
+              {
+                "path": "evidence/BV1ad4y177Uz/transcript-small.json",
+                "sha256": "8fd8d54c5ac523db3805e8b0ef94b9f277685295ed408566068794e0d4800543"
+              },
+              {
+                "path": "evidence/BV1ad4y177Uz/frame-64.0.jpg",
+                "sha256": "e2a4cef04d359889d724cffed8b3a74a6e5125b8a517d098ab81903155a114c5"
+              }
+            ],
+            "price": 48
+          },
+          {
+            "name": "什锦素包",
+            "sentiment": "mixed",
+            "comment": "48元八个，木耳白菜胡萝卜馅新鲜、清脆，咸度合适、味正常；各包褶数不一，工艺标准化不足。",
+            "sourceTimestampSeconds": 84,
+            "evidence": [
+              {
+                "path": "evidence/BV1ad4y177Uz/transcript-small.json",
+                "sha256": "8fd8d54c5ac523db3805e8b0ef94b9f277685295ed408566068794e0d4800543"
+              },
+              {
+                "path": "evidence/BV1ad4y177Uz/frame-84.0.jpg",
+                "sha256": "7f2c991bb2ab918100573f62e962bbe9fd4fc78ade21bdaec4f1bf80212f5ec8"
+              }
+            ],
+            "price": 48
+          },
+          {
+            "name": "百年酱肉包",
+            "sentiment": "not_recommended",
+            "comment": "36元四个，剁碎酱肉配韭菜，刚吃还行，细品回苦不舒服，猜香料偏多，馅也不大。",
+            "sourceTimestampSeconds": 116,
+            "evidence": [
+              {
+                "path": "evidence/BV1ad4y177Uz/transcript-small.json",
+                "sha256": "8fd8d54c5ac523db3805e8b0ef94b9f277685295ed408566068794e0d4800543"
+              },
+              {
+                "path": "evidence/BV1ad4y177Uz/frame-116.0.jpg",
+                "sha256": "3fd59d607c9f2519c075f5350d6e5e8be3e550df6d3d6d0f152bc5ed085b1f71"
+              }
+            ],
+            "price": 36
+          }
+        ],
+        "dishReviewComplete": true,
+        "totalCost": 374
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV1xD4y157D4:original",
+    "name": "白家大院",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": null,
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "locationSource": "",
+    "cuisine": "宫廷菜",
+    "price": null,
+    "sentiment": "not_recommended",
+    "dishes": [
+      "小碗鹿肉",
+      "乌龙吐珠",
+      "抓炒腰花",
+      "樱桃肉",
+      "御用佛跳墙",
+      "炉肉白菜"
+    ],
+    "pros": [
+      "鹿肉处理干净、海参有韧性无砂",
+      "炉肉本身无明显问题"
+    ],
+    "cons": [
+      "几道菜盐味不足，腰花汁大刀工差",
+      "樱桃肉中间不入味、肥腻",
+      "佛跳墙汤浓香不足、鲍鱼不理想",
+      "炉肉白菜火小不够保温"
+    ],
+    "visits": [
+      {
+        "bvid": "BV1xD4y157D4",
+        "url": "https://www.bilibili.com/video/BV1xD4y157D4/",
+        "title": "隋卞一探 |北京价格天花板的宫廷菜，听说是正经宫廷传下来的。竟然做的这么敷衍？！",
+        "authorMid": 1462401621,
+        "publishedAt": "2023-01-01T03:50:00.000Z",
+        "summary": "北京白家大院，三人用餐含15%服务费，总额画面遮为2??9，精确数未知。理解大院与人员成本高，但觉得师傅有技术却细节敷衍，宫廷菜高价未呈现相称出品。",
+        "sentiment": "not_recommended",
+        "sourceTimestampSeconds": 29,
+        "evidenceTimestampSeconds": [
+          29,
+          65,
+          178,
+          206,
+          253,
+          307
+        ],
+        "reviewedAt": "2026-12-04",
+        "evidence": [
+          {
+            "path": "evidence/BV1xD4y157D4/audio.m4a",
+            "sha256": "1fe0e3e31255a1aff859291c808215e47f391a875f55efe34820b69f31cc39f0"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-178.0.jpg",
+            "sha256": "43c438f2a6d4cbb6707e7410e6dd10dce8e6d3f61c05d699e04f5bdd0b6a42eb"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-206.0.jpg",
+            "sha256": "773ba488066b2d16d81fdc6718004604966e5a07250b7ece3350e87ea772359b"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-253.0.jpg",
+            "sha256": "69528e63825b0a6ae4ef6119118c6fdd7805f0e9360684c286638438979a3001"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-29.0.jpg",
+            "sha256": "90ece84b252cd2e395848c2be0802199757128d8206e3d8102096f1d5c8e6a4d"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-307.0.jpg",
+            "sha256": "32740e55a600ac0ba5680beb96d9d75af17668a922d7d133474d0e7e9df6cb2f"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-365.0.jpg",
+            "sha256": "cd3baa038cab381e0755648817b5f09e20dff6dab00df2180baf2a6b0c800556"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-380.0.jpg",
+            "sha256": "b24fbc0e492566429c1a32dc1d5ba67484c362679a7b37c59a1cbb846125734f"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-65.0.jpg",
+            "sha256": "af33b70768f9196a535ece7aa89993d2db4e552f55e2df9b2106c3aebc59bcd1"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/frame-7.0.jpg",
+            "sha256": "087f8b92aeff4e3a0483c2cba45753cb7d37286686274801cd7f862a632b4172"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/original-view-api.json",
+            "sha256": "4c16e3ca2f228fb22201a0c2cbaa480dd5cf4e93a947b5bc8147591c159be1cd"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/review-notes-batch55-original.md",
+            "sha256": "bc58f9a80a52efbf1b4913c46d4b345475aaabdc4be3ce6b12df005b554cb4ad"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/review-video.mp4",
+            "sha256": "12608643eea50bbbb18e8c21e4690edc0ccf08e40f80f160d356f3e15ce3cec7"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/source.json",
+            "sha256": "02755b4d42906a5fe759cab738b13d1dc111a476445421f5eae735f18894232b"
+          },
+          {
+            "path": "evidence/BV1xD4y157D4/transcript-small.json",
+            "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+          }
+        ],
+        "reviewedDishes": [
+          {
+            "name": "小碗鹿肉",
+            "sentiment": "mixed",
+            "comment": "268元，异味处理干净、炖软烂，少量八角桂皮香，但少一点盐，若咸味足会更咸香。",
+            "sourceTimestampSeconds": 29,
+            "evidence": [
+              {
+                "path": "evidence/BV1xD4y157D4/transcript-small.json",
+                "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+              },
+              {
+                "path": "evidence/BV1xD4y157D4/frame-29.0.jpg",
+                "sha256": "90ece84b252cd2e395848c2be0802199757128d8206e3d8102096f1d5c8e6a4d"
+              }
+            ],
+            "price": 268
+          },
+          {
+            "name": "乌龙吐珠",
+            "sentiment": "mixed",
+            "comment": "498元，海参品质与韧性不错，没砂、烧透，勾芡还可以，但盐味略不足、配菜心大小不齐，认为高价细节还应做好。",
+            "sourceTimestampSeconds": 65,
+            "evidence": [
+              {
+                "path": "evidence/BV1xD4y157D4/transcript-small.json",
+                "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+              },
+              {
+                "path": "evidence/BV1xD4y157D4/frame-65.0.jpg",
+                "sha256": "af33b70768f9196a535ece7aa89993d2db4e552f55e2df9b2106c3aebc59bcd1"
+              }
+            ],
+            "price": 498
+          },
+          {
+            "name": "抓炒腰花",
+            "sentiment": "not_recommended",
+            "comment": "228元，小酸甜口对，但汁芡太大，不是应有利落酥香状态，腰花刀工后形状糟、不好看，认为只做成一半。",
+            "sourceTimestampSeconds": 178,
+            "evidence": [
+              {
+                "path": "evidence/BV1xD4y157D4/transcript-small.json",
+                "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+              },
+              {
+                "path": "evidence/BV1xD4y157D4/frame-178.0.jpg",
+                "sha256": "43c438f2a6d4cbb6707e7410e6dd10dce8e6d3f61c05d699e04f5bdd0b6a42eb"
+              }
+            ],
+            "price": 228
+          },
+          {
+            "name": "樱桃肉",
+            "sentiment": "not_recommended",
+            "comment": "418元，五花肉切小方保形，中间没入味；汁应更甜浓以解肥腻，目前状态配近五百价不合适。",
+            "sourceTimestampSeconds": 206,
+            "evidence": [
+              {
+                "path": "evidence/BV1xD4y157D4/transcript-small.json",
+                "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+              },
+              {
+                "path": "evidence/BV1xD4y157D4/frame-206.0.jpg",
+                "sha256": "773ba488066b2d16d81fdc6718004604966e5a07250b7ece3350e87ea772359b"
+              }
+            ],
+            "price": 418
+          },
+          {
+            "name": "御用佛跳墙",
+            "sentiment": "not_recommended",
+            "comment": "688元，小鲍海参鱼肚鱼翅等料不算少，但鱼翅味一般、汤浓度香度不够，鲍鱼小且灰黑、口感不理想，总体味一般。",
+            "sourceTimestampSeconds": 253,
+            "evidence": [
+              {
+                "path": "evidence/BV1xD4y157D4/transcript-small.json",
+                "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+              },
+              {
+                "path": "evidence/BV1xD4y157D4/frame-253.0.jpg",
+                "sha256": "69528e63825b0a6ae4ef6119118c6fdd7805f0e9360684c286638438979a3001"
+              }
+            ],
+            "price": 688
+          },
+          {
+            "name": "炉肉白菜",
+            "sentiment": "not_recommended",
+            "comment": "198元，炉肉像烤五花、没毛病，白菜汤像普通白菜炖肉，炉火小达不到保温开锅，肥肉温度不够影响体验。",
+            "sourceTimestampSeconds": 307,
+            "evidence": [
+              {
+                "path": "evidence/BV1xD4y157D4/transcript-small.json",
+                "sha256": "793f14571b52200763882e3f56852fe8d9b0f739bb2f33e1314c416b7e3635c8"
+              },
+              {
+                "path": "evidence/BV1xD4y157D4/frame-307.0.jpg",
+                "sha256": "32740e55a600ac0ba5680beb96d9d75af17668a922d7d133474d0e7e9df6cb2f"
+              }
+            ],
+            "price": 198
+          }
+        ],
+        "dishReviewComplete": true
+      }
+    ],
+    "reviewedAt": "2026-12-04"
+  },
+  {
+    "id": "suipo:BV11N4y137Zm:original",
+    "name": "玉华台",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "淮扬菜",
+    "sentiment": "recommended",
+    "dishes": [
+      "东坡肉",
+      "干炸小丸子",
+      "山石脆鳝",
+      "大煮干丝",
+      "鲜虾扒白菜"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV11N4y137Zm",
+        "url": "https://www.bilibili.com/video/BV11N4y137Zm/",
+        "title": "特厨隋卞 |你们疯狂私信的百年老店-玉华台，这么难做的传统菜在这还有所保留真的很开心~",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-21T04:00:01.000Z",
+        "summary": "当时总账397。作者第一次因排队没吃上，本次终于尝到，认为味道都不错、价格不贵，尤其开心仍能吃到难做的传统脆鳝。原片百年老字号是拍摄当时的介绍，城市与具体分店未明确。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "东坡肉",
+            "sentiment": "recommended",
+            "comment": "炖透入味、绵软，肥肉入口化而不是油腻，咸香；作者认为是糖与酱油的传统做法，不因颜色没那么鲜艳而作差评。",
+            "price": 49,
+            "sourceTimestampSeconds": 15,
+            "evidence": [
+              {
+                "path": "evidence/BV11N4y137Zm/source.json",
+                "sha256": "f14de77c4c9963d635c415decd48039e8b801d608b6076fceef659a62bffa86e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/original-view-api.json",
+                "sha256": "a05b958cb24c7fdd96d6f162c847637d8026735370729f69a08feaaa96cae7d7"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/transcript-small.json",
+                "sha256": "8de8721a1afb6b317bfdc057fea22386216d53abdbeea758b46540f9ae4905d2"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-14.jpg",
+                "sha256": "58faac430e44f1e548d48f609f4675f5a40473651601d9e83d2dda478bb7557b"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-15.jpg",
+                "sha256": "ac4ac5a192405dfbc234341c7465b9e73af839d708240f220062ac8864fc029e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-16.jpg",
+                "sha256": "b75cd8bf17e07e03323acb0bea7d4a6dec099eb0ac21583d26c1a40fb39de1d9"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-20.jpg",
+                "sha256": "af0663e36dc12fddb11956d9474e120e85dfd156db56666f427246de2c4147db"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-24.jpg",
+                "sha256": "614c69e23dfa0233525091077f58c5d753dffb99b829078a6e7c64563b663f93"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-29.jpg",
+                "sha256": "191b69bec690d92eeb068c9c0f462701091d5f9a40a115f3be6efc0124b2953e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-35.jpg",
+                "sha256": "19f3218ab21c76f3896f7c22d9f9beac82e08acec12c161746a3b6b314199f9d"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-36.jpg",
+                "sha256": "e12c7c99c6739a99aa61509103d86195332316d624d895706bb36d7fabd23a32"
+              }
+            ]
+          },
+          {
+            "name": "干炸小丸子",
+            "sentiment": "recommended",
+            "comment": "外酥咸香、带芝麻香，肉馅颗粒稍粗但不影响味道口感；花椒盐焙得香而不麻，蘸后解腻增香，作者明确好吃。",
+            "price": 49,
+            "sourceTimestampSeconds": 37,
+            "evidence": [
+              {
+                "path": "evidence/BV11N4y137Zm/source.json",
+                "sha256": "f14de77c4c9963d635c415decd48039e8b801d608b6076fceef659a62bffa86e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/original-view-api.json",
+                "sha256": "a05b958cb24c7fdd96d6f162c847637d8026735370729f69a08feaaa96cae7d7"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/transcript-small.json",
+                "sha256": "8de8721a1afb6b317bfdc057fea22386216d53abdbeea758b46540f9ae4905d2"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-36.jpg",
+                "sha256": "e12c7c99c6739a99aa61509103d86195332316d624d895706bb36d7fabd23a32"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-37.jpg",
+                "sha256": "a3c18d3ce15bb9d45b5c068de753ed67e9ef7fbc5e825b595e0db2afab7fea5d"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-38.jpg",
+                "sha256": "287d13e26112c54a320e1f9138fc44b6be59bca0db4f6b959fab9ec91b8ffe63"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-41.jpg",
+                "sha256": "78a2d339efafc67f75a86afd9aad49d53b005e0d8051b8916479486062984f4a"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-45.jpg",
+                "sha256": "6e253acd2d7e215a9a760982b8fa8d53d219da36a595b7847b7925e7e7bda60a"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-49.jpg",
+                "sha256": "74f15e80826109bf1e2d4b670f6fb894cb4331e13c973708912b90fb381ae36e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-55.jpg",
+                "sha256": "440572a70d4168e56bb356075a373f6b6ee6d39a6d1038cbfcb72d3c58483eec"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-62.jpg",
+                "sha256": "5e30f02839ff5f7558fcad9ad39c50609efd8a8197b48175b7ab25df4d395b35"
+              }
+            ]
+          },
+          {
+            "name": "山石脆鳝",
+            "sentiment": "recommended",
+            "comment": "酥脆、小酸甜口，调味火候刚好；作者解释油温与时间很难掌握，多炸易糊、少炸不脆，认为这道传统菜保留得很难得。",
+            "price": 198,
+            "sourceTimestampSeconds": 64,
+            "evidence": [
+              {
+                "path": "evidence/BV11N4y137Zm/source.json",
+                "sha256": "f14de77c4c9963d635c415decd48039e8b801d608b6076fceef659a62bffa86e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/original-view-api.json",
+                "sha256": "a05b958cb24c7fdd96d6f162c847637d8026735370729f69a08feaaa96cae7d7"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/transcript-small.json",
+                "sha256": "8de8721a1afb6b317bfdc057fea22386216d53abdbeea758b46540f9ae4905d2"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-64.jpg",
+                "sha256": "4116a03acf762fd5bcd49df5243be2d4300b6b2ec62edf522f9e42f53d5d8ba4"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-65.jpg",
+                "sha256": "38a7c3947a3c49fff4b663101085d4f9c40a9f3fbcf8c2c649d06ca7da01511b"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-66.jpg",
+                "sha256": "1930f8fedd4a59fad78822f84043894bacd6bea87b49515cab3a1326dff16dea"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-70.jpg",
+                "sha256": "80bc5362d2cce91a5880041811e67c26cac70b0072085c6377a7dd6de55d9c82"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-75.jpg",
+                "sha256": "825f55ecf2a0f4abe9241ce4e842eda513e8d7ce2f79adeecf0952bce8579019"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-81.jpg",
+                "sha256": "5ea152dc8c2d18ae2991822c9cd607b0b73295c10226b99e0b9b87f717373e6c"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-90.jpg",
+                "sha256": "7b2c91ab4e0b8c56185967f179c3173dea1dcc8ceb2f5e6e7972863b188afaeb"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-97.jpg",
+                "sha256": "410096886927becd7729301d83c3c3f5ff30077e4bf320d9803adf411e0d1af2"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-98.jpg",
+                "sha256": "cf5700c9bc19365751c2dd0ad807ffeea961a7365f6b7f4a0be681ac5e89872c"
+              }
+            ]
+          },
+          {
+            "name": "大煮干丝",
+            "sentiment": "recommended",
+            "comment": "干丝的豆香融入汤中，咸鲜、淡淡鸡油香；不是特别浓的鸡汤，但作者认为39元的小份达到这个品质就可以。",
+            "price": 39,
+            "priceUnit": "小份",
+            "sourceTimestampSeconds": 99,
+            "evidence": [
+              {
+                "path": "evidence/BV11N4y137Zm/source.json",
+                "sha256": "f14de77c4c9963d635c415decd48039e8b801d608b6076fceef659a62bffa86e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/original-view-api.json",
+                "sha256": "a05b958cb24c7fdd96d6f162c847637d8026735370729f69a08feaaa96cae7d7"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/transcript-small.json",
+                "sha256": "8de8721a1afb6b317bfdc057fea22386216d53abdbeea758b46540f9ae4905d2"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-98.jpg",
+                "sha256": "cf5700c9bc19365751c2dd0ad807ffeea961a7365f6b7f4a0be681ac5e89872c"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-99.jpg",
+                "sha256": "0c2be9b17903384a0b012922110584013cb342d465ce327f26e5e7ccc3f961c7"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-100.jpg",
+                "sha256": "ad0d4c4b876c6f4c31fce0e95f048c4bda6ac1f47f062ceeea3f467b783347cd"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-105.jpg",
+                "sha256": "9a9f8a1ba3888c67e5c2300df52be5072da4838a3e49b376648975bbb1dda43c"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-110.jpg",
+                "sha256": "ba7ec6a5895771d73e3b9fee7380da122c854d6467015963aba98c72fcf2cba5"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-115.jpg",
+                "sha256": "e2a1e08af8e5a8bf3b270ce42470522f00e99ce3f43a01b83f33849757ba9236"
+              }
+            ]
+          },
+          {
+            "name": "鲜虾扒白菜",
+            "sentiment": "mixed",
+            "comment": "白菜咸香，带一点脆感而非十分软烂，汁有鸡汤味，配虾与青豆，作者认为是简单家常菜、没有特别问题。",
+            "price": 32,
+            "sourceTimestampSeconds": 116,
+            "evidence": [
+              {
+                "path": "evidence/BV11N4y137Zm/source.json",
+                "sha256": "f14de77c4c9963d635c415decd48039e8b801d608b6076fceef659a62bffa86e"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/original-view-api.json",
+                "sha256": "a05b958cb24c7fdd96d6f162c847637d8026735370729f69a08feaaa96cae7d7"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/transcript-small.json",
+                "sha256": "8de8721a1afb6b317bfdc057fea22386216d53abdbeea758b46540f9ae4905d2"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-115.jpg",
+                "sha256": "e2a1e08af8e5a8bf3b270ce42470522f00e99ce3f43a01b83f33849757ba9236"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-116.jpg",
+                "sha256": "421906f497c07871b01cdd32e5bb5f748c71f9226c7a768d92174eaf20ef28e0"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-117.jpg",
+                "sha256": "a5cc2304637ac97e12cd9e610a232fdce09af59164788d6309b6eb24e856138f"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-118.jpg",
+                "sha256": "eaa2970462236253301991c1a4939d14fc74f5cd2bf382c80cf0ef9d6716b0f8"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-121.jpg",
+                "sha256": "b221928af63015cad336f313e43e732a9bb6ebe5d61ad8efe3f5fac54c6bf3fa"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-124.jpg",
+                "sha256": "4941c80081880a9bb469b391785b6e6dfa7a298e53bd103eb2c9f78d6389b1c9"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-128.jpg",
+                "sha256": "d510aaf23e6be5fbceb238fa5b7d00fee6e17288bea80db76d2387026e13b484"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-132.jpg",
+                "sha256": "0540a4ab69f872f3d6d900d647fd4d160307168d28bebd00dcc6dc708a212b35"
+              },
+              {
+                "path": "evidence/BV11N4y137Zm/root56-143.jpg",
+                "sha256": "3a9277d2c21132144b58213e857cc648d67cef8cbc1f67c96f4bb57ab4c9c032"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV11N4y137Zm/source.json",
+            "sha256": "f14de77c4c9963d635c415decd48039e8b801d608b6076fceef659a62bffa86e"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/original-view-api.json",
+            "sha256": "a05b958cb24c7fdd96d6f162c847637d8026735370729f69a08feaaa96cae7d7"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/transcript-small.json",
+            "sha256": "8de8721a1afb6b317bfdc057fea22386216d53abdbeea758b46540f9ae4905d2"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-6.jpg",
+            "sha256": "6f857095637a3e00b2fef4d24cc518c0d8ea9968681e8cd83bc54cb3e9376a54"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-7.jpg",
+            "sha256": "98680f0439b502fccac72a597cf36a1141a1fd3aa73d7f3d087e64d1b7e1625c"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-8.jpg",
+            "sha256": "dc27347e3ed1a12db438c26d72f68a37661cf861f95bb9bb4e46431868552f9f"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-9.jpg",
+            "sha256": "586486208936c8b3b99eb0d81a11c3995c0f1aaf2d729c3cd1653c73fa7a859c"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-15.jpg",
+            "sha256": "ac4ac5a192405dfbc234341c7465b9e73af839d708240f220062ac8864fc029e"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-37.jpg",
+            "sha256": "a3c18d3ce15bb9d45b5c068de753ed67e9ef7fbc5e825b595e0db2afab7fea5d"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-64.jpg",
+            "sha256": "4116a03acf762fd5bcd49df5243be2d4300b6b2ec62edf522f9e42f53d5d8ba4"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-99.jpg",
+            "sha256": "0c2be9b17903384a0b012922110584013cb342d465ce327f26e5e7ccc3f961c7"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-116.jpg",
+            "sha256": "421906f497c07871b01cdd32e5bb5f748c71f9226c7a768d92174eaf20ef28e0"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-145.jpg",
+            "sha256": "87c6034f0f13dcbb42842cc5805c31466e11dda4988b567719a3a27d315140f4"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-146.jpg",
+            "sha256": "c2e70b06925801fc7d6181ff9ac5ab5c6e075768e7aa9dcd6050e86cc3b8973a"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-147.jpg",
+            "sha256": "9e8abc75ce3c2458918b66d301147a26801f61065379e22c9d5f1c1efd3a4a75"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-154.jpg",
+            "sha256": "c44caec37fa589b4c2250fc023d4ee6f1ebd16c671511259d59faba7f5bd505a"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-158.jpg",
+            "sha256": "ef00534d656564733e94d3618c4421f39f20b2246191938265130be4c6704b6c"
+          },
+          {
+            "path": "evidence/BV11N4y137Zm/root56-162.jpg",
+            "sha256": "bd8f29a3deacfbd0f66ecf09c1850be582d44e73ec22712b393931be3c79eb47"
+          }
+        ],
+        "totalCost": 397
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1KB4y1s7U5:original",
+    "name": "莆田餐厅",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "闽菜",
+    "sentiment": "mixed",
+    "dishes": [
+      "福建老酒焗海蛏",
+      "福建特色海蛎煎",
+      "福州红糟鸡",
+      "土笋冻",
+      "福建燕皮扁肉汤"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1KB4y1s7U5",
+        "url": "https://www.bilibili.com/video/BV1KB4y1s7U5/",
+        "title": "特厨隋卞 | 福建黑暗料理之首—土笋冻，特厨人生新体验！欢迎大家留言当地神奇美食~",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-16T04:00:00.000Z",
+        "summary": "门头为莆田PUTIEN，不能把福建菜类型当作本次所在城市。两人当时418，作者认为菜品正常水平，极其推荐肉燕；土笋冻是首次体验，并没有觉得难吃，标题所谓黑暗料理不等同于实际差评。按摩用品推广不属于餐厅资料，具体分店未知。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "福建老酒焗海蛏",
+            "sentiment": "recommended",
+            "comment": "蛏子煮熟仍白胖、口感不压身，品质不错；老酒上桌飘香，入口却没有盖住海蛏本来的鲜味，作者觉得做得还行。",
+            "price": 78,
+            "sourceTimestampSeconds": 12,
+            "evidence": [
+              {
+                "path": "evidence/BV1KB4y1s7U5/source.json",
+                "sha256": "a0bcdf2fc6d388948ada7094e59b644eeb7d5e6200f1edbe312a884a11117ae1"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/original-view-api.json",
+                "sha256": "09e9a5f6e94a5b95bc97c90ccd873fb243cc2a32f72743a26445090beea5f61e"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/transcript-small.json",
+                "sha256": "941617ea40c55481529369bb568baa61b34538e89c16739c17a878292947a269"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-11.jpg",
+                "sha256": "9ec178de9319442774b99ff23abb13461709543ed5d1841ed7c9ef74a6b7aefc"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-12.jpg",
+                "sha256": "ea4bf69920d06083d0ab2fecbc6d42851a2bcea43967c1116f6662993786e887"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-13.jpg",
+                "sha256": "2977d0d78f0aec14e4496c009be29bad7813fde683f7b7d695057f067b28a80b"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-14.jpg",
+                "sha256": "7b8d5bfe601d4c0eaf8355355efaa03663cda8895ed41bf7efc9299889622018"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-18.jpg",
+                "sha256": "6d66d59cce0cf36d48c01ab7d4c212b759185abaa65741a40a98a7656a0b1b9a"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-20.jpg",
+                "sha256": "ffd6908736179521e733839d964123ba1cd60ffa5fe0a43ae2e2733f0722d3b9"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-25.jpg",
+                "sha256": "ac9e47f9395836447ff6aba634768095fe93e939e335509361c5d83d463d32bc"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-29.jpg",
+                "sha256": "7111dd9da879012e8181a8fa074f8b28292d1784269b79eac001e667502697c6"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-33.jpg",
+                "sha256": "8c95b7d49af55280c9c6f3232c2e5f9a5bb7f98618d4859a6c8e7d5e7908ccf4"
+              }
+            ]
+          },
+          {
+            "name": "福建特色海蛎煎",
+            "sentiment": "recommended",
+            "comment": "海蛎新鲜、无腥味，表面煎出焦黄，咸鲜、葱香与锅气都足，作者觉得做得挺好；也提到餐厅环境下价格不算便宜。",
+            "price": 68,
+            "sourceTimestampSeconds": 35,
+            "evidence": [
+              {
+                "path": "evidence/BV1KB4y1s7U5/source.json",
+                "sha256": "a0bcdf2fc6d388948ada7094e59b644eeb7d5e6200f1edbe312a884a11117ae1"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/original-view-api.json",
+                "sha256": "09e9a5f6e94a5b95bc97c90ccd873fb243cc2a32f72743a26445090beea5f61e"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/transcript-small.json",
+                "sha256": "941617ea40c55481529369bb568baa61b34538e89c16739c17a878292947a269"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-35.jpg",
+                "sha256": "1f6c64870969b85d16354abcf24467f3b67932b66fa76adf9ba3b9bf7f4e0bfb"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-36.jpg",
+                "sha256": "99da0f65d26e4a1e206ad46b98eaf5f5f67d07d511090b7c5e8ac180053f79b6"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-37.jpg",
+                "sha256": "c3c902b28b158edf1cde53694445de3502369786a528fca7d01ef866d658615b"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-38.jpg",
+                "sha256": "15c3db3fdc6091b1c99a3f5e4a4b82f950b05ee7bb629d61096b1d89e12da81b"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-41.jpg",
+                "sha256": "d7dec424cb02ac8d784520ee20c1abe8d0c03c379c82fe9cb5018dc300e72477"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-45.jpg",
+                "sha256": "86699189a823285ac47fa198a70297ba46c24d2204c521890c2f20c51df4896d"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-49.jpg",
+                "sha256": "1b27ad0590c3daac2b722bb7a3d9cd4e3eabfbc07187e51aa2c69872337a8bb0"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-52.jpg",
+                "sha256": "1ad2f8ff19479805d7b6f05da78fd7841b6354eec32dc28b745c38617e087d6c"
+              }
+            ]
+          },
+          {
+            "name": "福州红糟鸡",
+            "sentiment": "mixed",
+            "comment": "鸡肉不老，咸甜度中和、整体味道还可以；花雕酒味浓，盖掉鸡肉本香，作者认为88元性价比一般。",
+            "price": 88,
+            "sourceTimestampSeconds": 53,
+            "evidence": [
+              {
+                "path": "evidence/BV1KB4y1s7U5/source.json",
+                "sha256": "a0bcdf2fc6d388948ada7094e59b644eeb7d5e6200f1edbe312a884a11117ae1"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/original-view-api.json",
+                "sha256": "09e9a5f6e94a5b95bc97c90ccd873fb243cc2a32f72743a26445090beea5f61e"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/transcript-small.json",
+                "sha256": "941617ea40c55481529369bb568baa61b34538e89c16739c17a878292947a269"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-52.jpg",
+                "sha256": "1ad2f8ff19479805d7b6f05da78fd7841b6354eec32dc28b745c38617e087d6c"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-53.jpg",
+                "sha256": "66fbb6ef3e55472165421677ce76eedf374a9349ded538d70f1ca5e23e9c76ea"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-54.jpg",
+                "sha256": "76f2c36f7aff9ec3af80faac647889f4acdb271f5379cc79657438455d9c473c"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-55.jpg",
+                "sha256": "7b6f78c0cecd19627e2d2991ae08e0d316e7adfeb8f064ca7315362f367a069c"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-60.jpg",
+                "sha256": "1385bbd835696b705705dc903091577aaeef601ce970b3d179faf0fa30bc9c7e"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-67.jpg",
+                "sha256": "98d14062bfa2d68c8cfe42a05b6df92095d533afd97de4f7debfe6177cbdf177"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-73.jpg",
+                "sha256": "743942b0c5c2e0ba25e5da8a21d183a36252416558e5fc7020cf0fb2a5b4d14c"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-79.jpg",
+                "sha256": "fc52030e5b589159ee6779705940915090477027c18e0e94446528d363b0c093"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-83.jpg",
+                "sha256": "914aaddd6ed7fc38005f842caaa9b6d19f733f3212032b4488dc91c2f8302a13"
+              }
+            ]
+          },
+          {
+            "name": "土笋冻",
+            "sentiment": "mixed",
+            "comment": "蒜汁、咸鲜味，没有腥味异味，冻本身味道较淡、像石花菜冻，作者觉得不应因原料是虫就称难吃；首次尝试、有趣的新体验。",
+            "price": 42,
+            "sourceTimestampSeconds": 140,
+            "evidence": [
+              {
+                "path": "evidence/BV1KB4y1s7U5/source.json",
+                "sha256": "a0bcdf2fc6d388948ada7094e59b644eeb7d5e6200f1edbe312a884a11117ae1"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/original-view-api.json",
+                "sha256": "09e9a5f6e94a5b95bc97c90ccd873fb243cc2a32f72743a26445090beea5f61e"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/transcript-small.json",
+                "sha256": "941617ea40c55481529369bb568baa61b34538e89c16739c17a878292947a269"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-139.jpg",
+                "sha256": "5d8577a5f453b5d39578eb9fbd8d84e68603ab278b1633577d95bf3d2eead8f8"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-140.jpg",
+                "sha256": "01e5705c3950152c600c79be7159ed1e88712ed77ed30acd100818a0e7df2b4f"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-141.jpg",
+                "sha256": "7909b983e7db49da24588373423156d6f0d0f16c58006f53a62410914784fb39"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-142.jpg",
+                "sha256": "5c6e527150bbf080d41d9cc42c00952322efe10152e5df345d6ab00774e7958a"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-143.jpg",
+                "sha256": "f78b4963aaca7a33d67d373f3ca2b3ad3ac48cf9534884bd0cf65523b4df4337"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-147.jpg",
+                "sha256": "a2de31e0ebb881870bac2e80de3580444684e146b4ae46347d7990e2e3e8cb8b"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-151.jpg",
+                "sha256": "fd01df23f845f56350ae91f639cd4d3af5e39d2c2324abf661152b24a9676dc6"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-156.jpg",
+                "sha256": "5d41b8eca6a0fab7bdcf536c2bafaef9d380fbfb7082a7360c018581f1e2215a"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-162.jpg",
+                "sha256": "a4b805fee1130cb1146577fa097fb7ce9d87e3494742c1ef6f1858dd67bcf940"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-166.jpg",
+                "sha256": "8b8ac5b9a2bae8e412d0ec45d4bceeb7f71065d3b55da7eca0d2f259c86743c9"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-172.jpg",
+                "sha256": "ddeb281a990290eb28fc960fc2508f15ef4d4259456847a09fe4619cf4cfd6bb"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-177.jpg",
+                "sha256": "ef1aa8cc4b2f63f95805c7f654c07864989a7674820364c521f11048dec7a283"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-183.jpg",
+                "sha256": "61a639f7947917f9107d0dcec0c213e28f54c13ccb348a95b6479ab762fcf914"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-188.jpg",
+                "sha256": "74274392c7edb9bc944ca91bcf013b496ca33123ad9b1f8c5c5c46363525e816"
+              }
+            ]
+          },
+          {
+            "name": "福建燕皮扁肉汤",
+            "sentiment": "recommended",
+            "comment": "汤微酸，虾皮、紫菜、香菜配醋，扁肉肉感比普通小馄饨强、馅有弹性；燕皮筋道且有肉香，作者极其推荐，只是份量少些。",
+            "price": 12,
+            "sourceTimestampSeconds": 189,
+            "evidence": [
+              {
+                "path": "evidence/BV1KB4y1s7U5/source.json",
+                "sha256": "a0bcdf2fc6d388948ada7094e59b644eeb7d5e6200f1edbe312a884a11117ae1"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/original-view-api.json",
+                "sha256": "09e9a5f6e94a5b95bc97c90ccd873fb243cc2a32f72743a26445090beea5f61e"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/transcript-small.json",
+                "sha256": "941617ea40c55481529369bb568baa61b34538e89c16739c17a878292947a269"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-188.jpg",
+                "sha256": "74274392c7edb9bc944ca91bcf013b496ca33123ad9b1f8c5c5c46363525e816"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-189.jpg",
+                "sha256": "1bc2b4c05412d442a889ceaa74ef850cf1fc74a4869c0f394bd08e1ce1306d33"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-190.jpg",
+                "sha256": "45238466b32039f087530885d8e1f9e14db3b4ca2d2cf01541bb2a41c709ed77"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-191.jpg",
+                "sha256": "5530a4b640d12692616ffafa6423dbab597b2a78f4fbfe11c99665550ec32ce4"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-194.jpg",
+                "sha256": "7269961e51e08b56634629b976fb77e42136606df3a22a956a3acb152f19cdb1"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-200.jpg",
+                "sha256": "202570f125339314c510a720e55c552d8918a2d87d3ffa0f64a1445f7fb83916"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-207.jpg",
+                "sha256": "6b0ac3ae60720931ca3a487fcba84c992520e68785a2b7c2a5a8e7e60f7314b8"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-213.jpg",
+                "sha256": "c82f67e6f64faf96670a33b354d0886374ee23f0a2972406c21d36b6aaba4e76"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-216.jpg",
+                "sha256": "ca369de9db5cabc89c0d3ab8d3dc6854b5add88bea2f51b4bd2f818c44aa841a"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-222.jpg",
+                "sha256": "926699d49f874ed1c08f13aac45f27e18079c7e1563f33469f09aa58204792df"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-227.jpg",
+                "sha256": "7f085af4a3148fa9f992ccaf9c2399167b02efccc8fddfd0fe4824c761228811"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-230.jpg",
+                "sha256": "854310bf66c63d2407a148da06bf060fbf3d690a3d68e31f0649b20a17840e91"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-231.jpg",
+                "sha256": "453ef18dff97edd18d3e3579a6180b9fce67e088509fec4b5e7f0dc4f3d5acb6"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-234.jpg",
+                "sha256": "36a95f9365545b0af1c41b43cf53483ce528316d603baf8a5b46c35af7330039"
+              },
+              {
+                "path": "evidence/BV1KB4y1s7U5/root56-236.jpg",
+                "sha256": "220589895ace24551050110311cc9bb2652ee94919a99616e36434dab76a616a"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1KB4y1s7U5/source.json",
+            "sha256": "a0bcdf2fc6d388948ada7094e59b644eeb7d5e6200f1edbe312a884a11117ae1"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/original-view-api.json",
+            "sha256": "09e9a5f6e94a5b95bc97c90ccd873fb243cc2a32f72743a26445090beea5f61e"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/transcript-small.json",
+            "sha256": "941617ea40c55481529369bb568baa61b34538e89c16739c17a878292947a269"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-5.jpg",
+            "sha256": "55114526245105dc43e575c486ba70c199b7b30efbf79f5316070d6154369c07"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-6.jpg",
+            "sha256": "3cb2b3d90542d6f7fde726e44c9e0c35dc06e253b8ab1e4c3b10f40f687e2f01"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-7.jpg",
+            "sha256": "2f99bf8b390507cb030a7bc94868b6e80596390e6de43b5eba0f6aba9a81302a"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-8.jpg",
+            "sha256": "c3f929bf457cb26d7c3c03acc762a8b28584871852f5c141566be0afd7ba03c3"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-9.jpg",
+            "sha256": "ac429a92d8ab1d0a9ef2b229383f910dacb5548f9ced0120eedb15aecba6c6d1"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-12.jpg",
+            "sha256": "ea4bf69920d06083d0ab2fecbc6d42851a2bcea43967c1116f6662993786e887"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-35.jpg",
+            "sha256": "1f6c64870969b85d16354abcf24467f3b67932b66fa76adf9ba3b9bf7f4e0bfb"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-53.jpg",
+            "sha256": "66fbb6ef3e55472165421677ce76eedf374a9349ded538d70f1ca5e23e9c76ea"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-83.jpg",
+            "sha256": "914aaddd6ed7fc38005f842caaa9b6d19f733f3212032b4488dc91c2f8302a13"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-87.jpg",
+            "sha256": "3868a99d5b82c421da4478a61538b071844a7678730464d04e5a402b98a0d084"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-100.jpg",
+            "sha256": "6dd7e1307db270a687cb9365a571e78444c6a2ce03c0bb8c8b1a74187796d4e6"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-120.jpg",
+            "sha256": "9db3cc0c958365df9699ccaa61cd7eebc2e6d1da063352c295afb9d7c2730cc3"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-135.jpg",
+            "sha256": "4ba52bdc3d07f826fbfe3c995aaa1327197cfbf37ac15be9aa7e0cce409f0768"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-140.jpg",
+            "sha256": "01e5705c3950152c600c79be7159ed1e88712ed77ed30acd100818a0e7df2b4f"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-189.jpg",
+            "sha256": "1bc2b4c05412d442a889ceaa74ef850cf1fc74a4869c0f394bd08e1ce1306d33"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-230.jpg",
+            "sha256": "854310bf66c63d2407a148da06bf060fbf3d690a3d68e31f0649b20a17840e91"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-231.jpg",
+            "sha256": "453ef18dff97edd18d3e3579a6180b9fce67e088509fec4b5e7f0dc4f3d5acb6"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-234.jpg",
+            "sha256": "36a95f9365545b0af1c41b43cf53483ce528316d603baf8a5b46c35af7330039"
+          },
+          {
+            "path": "evidence/BV1KB4y1s7U5/root56-236.jpg",
+            "sha256": "220589895ace24551050110311cc9bb2652ee94919a99616e36434dab76a616a"
+          }
+        ],
+        "totalCost": 418
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1NW4y1k7wM:original",
+    "name": "麦当劳（鸡肉堡外带盲测，分店未明确）",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "汉堡/快餐",
+    "sentiment": "mixed",
+    "dishes": [
+      "麦辣鸡腿堡"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1NW4y1k7wM",
+        "url": "https://www.bilibili.com/video/BV1NW4y1k7wM/",
+        "title": "华莱士、KFC、麦当劳、 shake shack、汉堡王真实测评第二期，哪家汉堡更好吃？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-14T04:00:00.000Z",
+        "summary": "本次拆包装盲测五家的炸鸡汉堡，购买城市和具体分店未明确，评价限这次外带后的状态。味道顺序是作者个人比较，不代表当前品牌全部菜单、卫生或客观全国排名。只收本店这次实际试吃的鸡肉堡，不把上期牛肉堡聊天扩成新菜。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "麦辣鸡腿堡",
+            "sentiment": "mixed",
+            "comment": "面包暄软，整体咸香、鸡肉有辣味，沙拉酱存在感不强，外层不很脆；可能与买回放置有关，作者也认为炸粉状态本就不会像脆皮鸡那样脆。个人味道排名本次第四。",
+            "price": 23,
+            "priceUnit": "个",
+            "sourceTimestampSeconds": 26,
+            "evidence": [
+              {
+                "path": "evidence/BV1NW4y1k7wM/source.json",
+                "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+                "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+                "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-22.jpg",
+                "sha256": "51f954ce69498c099d1cc4a72f0c1f1ddcd82033d615f64467879b36d47328dc"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-26.jpg",
+                "sha256": "ae629d2249d87c333396ecb7a44f34bc79963c8dd2d22ba715c66552b83024ae"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-31.jpg",
+                "sha256": "244d0e653c5ed4ded9d5a5103ccf06405d68914daea98e9af13dbceaf14f5676"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-37.jpg",
+                "sha256": "7be6dff8a17418213c4cbda818a3a425d63348eecd49dcc8cc85a18329cb0da8"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-43.jpg",
+                "sha256": "0c4f929d9acdb9496de2432563e7aa26e956ac78d9daa63503ed0dc6b4124990"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-51.jpg",
+                "sha256": "28d48bb56d2be2475f3e2b4084ef16407c5e5f38ef63eab5e4da1448bb9dacb9"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-55.jpg",
+                "sha256": "820122046d5cc40d9ed86c654bc7f9a0eae0a71aa5c366ced9831423cd98e733"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-57.jpg",
+                "sha256": "fa63567f32e3acb3faa9cce8ebd1e0a93d45ed3cb99ffdc72a0cc3a9eda70861"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-58.jpg",
+                "sha256": "32d03be0cad419f0beb50bc4754359097074e592a0f08a9804023499d9f2f003"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-59.jpg",
+                "sha256": "f430e6b2d1df03e46efec4b1a0c1bea1dae55e1919e9355518ab8f980f177d23"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-62.jpg",
+                "sha256": "66459feaed4463e4fca42871ddb318ecda443b31df012725499923fafd15fddc"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-66.jpg",
+                "sha256": "222962f0cc4114c59ebba6c40fb7acbb2be7ff5097b8d3f9624da30887c18273"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-67.jpg",
+                "sha256": "a6b76ccbdf763bac48db40585f7fa5d8f37ac36ade7058f609a7d3ace2d5ebea"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1NW4y1k7wM/source.json",
+            "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+            "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+            "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-5.jpg",
+            "sha256": "c651a03bc290c4ca25f088612be38f3f2b12a2e59c1db59f7fe15d3262fd72c8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-10.jpg",
+            "sha256": "6cb83adff2a892050b72f05b7a15c0b1079b43d0f2f5f0a6b47cb8363d96735f"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-16.jpg",
+            "sha256": "c26cb78274893f9f2c6507fd95db9c6225d0bd0baf1fccf97a7da86bb51fafdb"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-20.jpg",
+            "sha256": "e5beacfa3e003d925ba79c5af2b2b53dc70161a443eed40f5726c9554ae6f2a4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-22.jpg",
+            "sha256": "51f954ce69498c099d1cc4a72f0c1f1ddcd82033d615f64467879b36d47328dc"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-26.jpg",
+            "sha256": "ae629d2249d87c333396ecb7a44f34bc79963c8dd2d22ba715c66552b83024ae"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-31.jpg",
+            "sha256": "244d0e653c5ed4ded9d5a5103ccf06405d68914daea98e9af13dbceaf14f5676"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-37.jpg",
+            "sha256": "7be6dff8a17418213c4cbda818a3a425d63348eecd49dcc8cc85a18329cb0da8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-43.jpg",
+            "sha256": "0c4f929d9acdb9496de2432563e7aa26e956ac78d9daa63503ed0dc6b4124990"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-51.jpg",
+            "sha256": "28d48bb56d2be2475f3e2b4084ef16407c5e5f38ef63eab5e4da1448bb9dacb9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-55.jpg",
+            "sha256": "820122046d5cc40d9ed86c654bc7f9a0eae0a71aa5c366ced9831423cd98e733"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-57.jpg",
+            "sha256": "fa63567f32e3acb3faa9cce8ebd1e0a93d45ed3cb99ffdc72a0cc3a9eda70861"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-58.jpg",
+            "sha256": "32d03be0cad419f0beb50bc4754359097074e592a0f08a9804023499d9f2f003"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-59.jpg",
+            "sha256": "f430e6b2d1df03e46efec4b1a0c1bea1dae55e1919e9355518ab8f980f177d23"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-62.jpg",
+            "sha256": "66459feaed4463e4fca42871ddb318ecda443b31df012725499923fafd15fddc"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-66.jpg",
+            "sha256": "222962f0cc4114c59ebba6c40fb7acbb2be7ff5097b8d3f9624da30887c18273"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-67.jpg",
+            "sha256": "a6b76ccbdf763bac48db40585f7fa5d8f37ac36ade7058f609a7d3ace2d5ebea"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-268.jpg",
+            "sha256": "589aab2775ae5531bf7bb22dd6473280f0d0529b1d279c3f3f6e36a7b4388cc8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+            "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+            "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-271.jpg",
+            "sha256": "7bbb23eedadd85d29c8ac9f695a6454fa1f32666fa1223812e7f6ef59032564e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-272.jpg",
+            "sha256": "d3d3f434b22cbef2d4de86e4e6708778e25a3af53cf8d33fb5dfed3b765e8d64"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-273.jpg",
+            "sha256": "a988b2d65798f4b95d1b630e161a8e0ac6a14002c538bce557a75777667ce9db"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+            "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+            "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1NW4y1k7wM:wallace",
+    "name": "华莱士（鸡肉堡外带盲测，分店未明确）",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "汉堡/快餐",
+    "sentiment": "recommended",
+    "dishes": [
+      "香辣鸡腿堡"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1NW4y1k7wM",
+        "url": "https://www.bilibili.com/video/BV1NW4y1k7wM/",
+        "title": "华莱士、KFC、麦当劳、 shake shack、汉堡王真实测评第二期，哪家汉堡更好吃？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-14T04:00:00.000Z",
+        "summary": "本次拆包装盲测五家的炸鸡汉堡，购买城市和具体分店未明确，评价限这次外带后的状态。味道顺序是作者个人比较，不代表当前品牌全部菜单、卫生或客观全国排名。只收本店这次实际试吃的鸡肉堡，不把上期牛肉堡聊天扩成新菜。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "香辣鸡腿堡",
+            "sentiment": "recommended",
+            "comment": "与前一款做法接近，个头较小，但鸡肉厚、新鲜粉嫩、汁水更足。9元令作者觉得比麦当劳更值，味道本次第三、性价比最优；不将片尾身体感受玩笑当作卫生检测。",
+            "price": 9,
+            "priceUnit": "个",
+            "sourceTimestampSeconds": 95,
+            "evidence": [
+              {
+                "path": "evidence/BV1NW4y1k7wM/source.json",
+                "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+                "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+                "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-69.jpg",
+                "sha256": "f91611ef0484035ddce3f4f07c8b6cf7073b6979cb05d225478372dc708705c8"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-74.jpg",
+                "sha256": "f535d3dbee67d38a39d867e3710da52c4d587fe7fea685a15e81e92ee7a3165c"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-80.jpg",
+                "sha256": "0be1f4b2b2044e5c7e963f1721a910043ced63178e2a9d74c83fe64dfaffab8d"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-85.jpg",
+                "sha256": "d86718c5681bb1ba49d5b64ec8e2a6745c4a02aae6956f09a0b7e4f497abe5a3"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-89.jpg",
+                "sha256": "1af0cc3e3d30a44a608d1947450d4fcea3818fe8e5b2ffe7d0946869c875ec2b"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-91.jpg",
+                "sha256": "25565ff11f6be957f9e9ed1356e25701677a3da098c74e6e06bf75543d6e4319"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-92.jpg",
+                "sha256": "bef6a65ee953c85de7a033cd7a3c6b330a98eff7f446de8f9c8c8114c05f6304"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-93.jpg",
+                "sha256": "c27da785da322fd515a9ce894919180362d17c58ed22be685c5dfd1b3377f0d6"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-94.jpg",
+                "sha256": "66b273200f70039449a32b1ff44780555c133d1b68fd9bbabfab6495147f2656"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-95.jpg",
+                "sha256": "efde5fe7a092a7dcddfa648bc2c7715a475c09fde4868c115bf806cadcd3759b"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-96.jpg",
+                "sha256": "fd63ec559321e7ca52f7eabf5a27ed27a6d5d68a786f3fa7fea88f368606925a"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-99.jpg",
+                "sha256": "594619d42717e065da39948ba05a3b8a91ea76c661e9c496d33ab1b64c7f20a1"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+                "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-281.jpg",
+                "sha256": "07586ba8a6e7357ca40b587c5dc7b146765f5068a05956bdd69567a20a79f796"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-284.jpg",
+                "sha256": "820efcb20506bc74ddbb74fc9cf75e37f15c9aff0ca8b14d06cf1e2c2e9a7fcf"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1NW4y1k7wM/source.json",
+            "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+            "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+            "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-5.jpg",
+            "sha256": "c651a03bc290c4ca25f088612be38f3f2b12a2e59c1db59f7fe15d3262fd72c8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-10.jpg",
+            "sha256": "6cb83adff2a892050b72f05b7a15c0b1079b43d0f2f5f0a6b47cb8363d96735f"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-16.jpg",
+            "sha256": "c26cb78274893f9f2c6507fd95db9c6225d0bd0baf1fccf97a7da86bb51fafdb"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-20.jpg",
+            "sha256": "e5beacfa3e003d925ba79c5af2b2b53dc70161a443eed40f5726c9554ae6f2a4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-69.jpg",
+            "sha256": "f91611ef0484035ddce3f4f07c8b6cf7073b6979cb05d225478372dc708705c8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-74.jpg",
+            "sha256": "f535d3dbee67d38a39d867e3710da52c4d587fe7fea685a15e81e92ee7a3165c"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-80.jpg",
+            "sha256": "0be1f4b2b2044e5c7e963f1721a910043ced63178e2a9d74c83fe64dfaffab8d"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-85.jpg",
+            "sha256": "d86718c5681bb1ba49d5b64ec8e2a6745c4a02aae6956f09a0b7e4f497abe5a3"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-89.jpg",
+            "sha256": "1af0cc3e3d30a44a608d1947450d4fcea3818fe8e5b2ffe7d0946869c875ec2b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-91.jpg",
+            "sha256": "25565ff11f6be957f9e9ed1356e25701677a3da098c74e6e06bf75543d6e4319"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-92.jpg",
+            "sha256": "bef6a65ee953c85de7a033cd7a3c6b330a98eff7f446de8f9c8c8114c05f6304"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-93.jpg",
+            "sha256": "c27da785da322fd515a9ce894919180362d17c58ed22be685c5dfd1b3377f0d6"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-94.jpg",
+            "sha256": "66b273200f70039449a32b1ff44780555c133d1b68fd9bbabfab6495147f2656"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-95.jpg",
+            "sha256": "efde5fe7a092a7dcddfa648bc2c7715a475c09fde4868c115bf806cadcd3759b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-96.jpg",
+            "sha256": "fd63ec559321e7ca52f7eabf5a27ed27a6d5d68a786f3fa7fea88f368606925a"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-99.jpg",
+            "sha256": "594619d42717e065da39948ba05a3b8a91ea76c661e9c496d33ab1b64c7f20a1"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+            "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-281.jpg",
+            "sha256": "07586ba8a6e7357ca40b587c5dc7b146765f5068a05956bdd69567a20a79f796"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-284.jpg",
+            "sha256": "820efcb20506bc74ddbb74fc9cf75e37f15c9aff0ca8b14d06cf1e2c2e9a7fcf"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-268.jpg",
+            "sha256": "589aab2775ae5531bf7bb22dd6473280f0d0529b1d279c3f3f6e36a7b4388cc8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+            "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+            "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-271.jpg",
+            "sha256": "7bbb23eedadd85d29c8ac9f695a6454fa1f32666fa1223812e7f6ef59032564e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-272.jpg",
+            "sha256": "d3d3f434b22cbef2d4de86e4e6708778e25a3af53cf8d33fb5dfed3b765e8d64"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-273.jpg",
+            "sha256": "a988b2d65798f4b95d1b630e161a8e0ac6a14002c538bce557a75777667ce9db"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+            "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+            "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1NW4y1k7wM:burgerking",
+    "name": "汉堡王（鸡肉堡外带盲测，分店未明确）",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "汉堡/快餐",
+    "sentiment": "not_recommended",
+    "dishes": [
+      "咔咔脆鸡堡"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1NW4y1k7wM",
+        "url": "https://www.bilibili.com/video/BV1NW4y1k7wM/",
+        "title": "华莱士、KFC、麦当劳、 shake shack、汉堡王真实测评第二期，哪家汉堡更好吃？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-14T04:00:00.000Z",
+        "summary": "本次拆包装盲测五家的炸鸡汉堡，购买城市和具体分店未明确，评价限这次外带后的状态。味道顺序是作者个人比较，不代表当前品牌全部菜单、卫生或客观全国排名。只收本店这次实际试吃的鸡肉堡，不把上期牛肉堡聊天扩成新菜。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "咔咔脆鸡堡",
+            "sentiment": "not_recommended",
+            "comment": "炸鸡胸加干脆面，整体太干，满口干脆面味盖掉鸡肉，红色辣酱像火锅底料却不很辣，搭配不理想。本次味道个人排名最后。",
+            "price": 21,
+            "priceUnit": "个",
+            "sourceTimestampSeconds": 147,
+            "evidence": [
+              {
+                "path": "evidence/BV1NW4y1k7wM/source.json",
+                "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+                "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+                "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-102.jpg",
+                "sha256": "2c482f041c64bf2b412527d557bcff557130054ca9a2acbc498f2268351ddb8d"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-108.jpg",
+                "sha256": "5259d4876f7a1d6899a1def49ac7f2d216160678d712f16bdbe3866a947e7dbd"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-113.jpg",
+                "sha256": "785ef963dff5280f624b1ae3a2d9f9cfcb03d7b6d98968f5177e3a24afa1ba90"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-122.jpg",
+                "sha256": "68cfa4a1b26d09d382fde0047606431eecbe86451e04d42a77f1ea5ab170c2e8"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-128.jpg",
+                "sha256": "2de167087e85a90a530f149ac68145e5f8a9336fa5699c48105dda782db0a366"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-138.jpg",
+                "sha256": "eb6bb0c3c7581bb81f846366c083c6bf9f4eebc70768e8f25ead1c604e1c580c"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-143.jpg",
+                "sha256": "d198f6e97f12d713dc93f390c5993c05d1663179576134bc23b04acd88d936f1"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-144.jpg",
+                "sha256": "56234124bf854dcf668a9823e8426444892b53f689dc1831b9be2315997f4749"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-145.jpg",
+                "sha256": "d3e4e723a3b87dcbfd175dbba300ee65eec887c11c4334aafde78c3ce6f7dab1"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-146.jpg",
+                "sha256": "5bd2e02206babae114464ec7cc09e5f626c8cc2e4e87697c013c9c591e2cede7"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-147.jpg",
+                "sha256": "86618068c87f7b6acc5b70b1a906e08ad70a6746104e072211fd282d377af42a"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-148.jpg",
+                "sha256": "f8025e4c536dac3325374c08dc735ca04c4894385cdf83f6c3db61d3b2e17b77"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-149.jpg",
+                "sha256": "a9e77aefa2762f78618507137927f7a7180c0d6ec6edaa15ea4ff6859652a9f7"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+                "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1NW4y1k7wM/source.json",
+            "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+            "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+            "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-5.jpg",
+            "sha256": "c651a03bc290c4ca25f088612be38f3f2b12a2e59c1db59f7fe15d3262fd72c8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-10.jpg",
+            "sha256": "6cb83adff2a892050b72f05b7a15c0b1079b43d0f2f5f0a6b47cb8363d96735f"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-16.jpg",
+            "sha256": "c26cb78274893f9f2c6507fd95db9c6225d0bd0baf1fccf97a7da86bb51fafdb"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-20.jpg",
+            "sha256": "e5beacfa3e003d925ba79c5af2b2b53dc70161a443eed40f5726c9554ae6f2a4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-102.jpg",
+            "sha256": "2c482f041c64bf2b412527d557bcff557130054ca9a2acbc498f2268351ddb8d"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-108.jpg",
+            "sha256": "5259d4876f7a1d6899a1def49ac7f2d216160678d712f16bdbe3866a947e7dbd"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-113.jpg",
+            "sha256": "785ef963dff5280f624b1ae3a2d9f9cfcb03d7b6d98968f5177e3a24afa1ba90"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-122.jpg",
+            "sha256": "68cfa4a1b26d09d382fde0047606431eecbe86451e04d42a77f1ea5ab170c2e8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-128.jpg",
+            "sha256": "2de167087e85a90a530f149ac68145e5f8a9336fa5699c48105dda782db0a366"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-138.jpg",
+            "sha256": "eb6bb0c3c7581bb81f846366c083c6bf9f4eebc70768e8f25ead1c604e1c580c"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-143.jpg",
+            "sha256": "d198f6e97f12d713dc93f390c5993c05d1663179576134bc23b04acd88d936f1"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-144.jpg",
+            "sha256": "56234124bf854dcf668a9823e8426444892b53f689dc1831b9be2315997f4749"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-145.jpg",
+            "sha256": "d3e4e723a3b87dcbfd175dbba300ee65eec887c11c4334aafde78c3ce6f7dab1"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-146.jpg",
+            "sha256": "5bd2e02206babae114464ec7cc09e5f626c8cc2e4e87697c013c9c591e2cede7"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-147.jpg",
+            "sha256": "86618068c87f7b6acc5b70b1a906e08ad70a6746104e072211fd282d377af42a"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-148.jpg",
+            "sha256": "f8025e4c536dac3325374c08dc735ca04c4894385cdf83f6c3db61d3b2e17b77"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-149.jpg",
+            "sha256": "a9e77aefa2762f78618507137927f7a7180c0d6ec6edaa15ea4ff6859652a9f7"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+            "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-268.jpg",
+            "sha256": "589aab2775ae5531bf7bb22dd6473280f0d0529b1d279c3f3f6e36a7b4388cc8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+            "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+            "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-271.jpg",
+            "sha256": "7bbb23eedadd85d29c8ac9f695a6454fa1f32666fa1223812e7f6ef59032564e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-272.jpg",
+            "sha256": "d3d3f434b22cbef2d4de86e4e6708778e25a3af53cf8d33fb5dfed3b765e8d64"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-273.jpg",
+            "sha256": "a988b2d65798f4b95d1b630e161a8e0ac6a14002c538bce557a75777667ce9db"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+            "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+            "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1NW4y1k7wM:kfc",
+    "name": "肯德基（鸡肉堡外带盲测，分店未明确）",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "汉堡/快餐",
+    "sentiment": "recommended",
+    "dishes": [
+      "香辣鸡腿堡"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1NW4y1k7wM",
+        "url": "https://www.bilibili.com/video/BV1NW4y1k7wM/",
+        "title": "华莱士、KFC、麦当劳、 shake shack、汉堡王真实测评第二期，哪家汉堡更好吃？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-14T04:00:00.000Z",
+        "summary": "本次拆包装盲测五家的炸鸡汉堡，购买城市和具体分店未明确，评价限这次外带后的状态。味道顺序是作者个人比较，不代表当前品牌全部菜单、卫生或客观全国排名。只收本店这次实际试吃的鸡肉堡，不把上期牛肉堡聊天扩成新菜。",
+        "sentiment": "recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "香辣鸡腿堡",
+            "sentiment": "recommended",
+            "comment": "外裹炸粉更酥脆，鸡肉与炸粉香味足，调味比麦当劳重、回口香，配生菜和沙拉酱更好，面包也厚一些。本次味道排名第二。",
+            "price": 20,
+            "priceUnit": "个",
+            "sourceTimestampSeconds": 207,
+            "evidence": [
+              {
+                "path": "evidence/BV1NW4y1k7wM/source.json",
+                "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+                "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+                "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-152.jpg",
+                "sha256": "bde589cb35e177671d3235b87d68f4748fd3031f115a59c5a6b4167ee955bdea"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-156.jpg",
+                "sha256": "ac292668bcd737978bc6d08ea06de60cec68649cbf67c70a4c6fa511ee16b3c6"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-166.jpg",
+                "sha256": "c971df01f5f58a8d452fbf9711b2d3873ae34ae10397696cc04b1fa75fc93ac4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-172.jpg",
+                "sha256": "0093b4313db6b1ee679a181fa9ba5aa978d9ad4c877e05600cbc51ca2c1cf837"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-180.jpg",
+                "sha256": "7211501a23f3e6780102586a49950ac31f9c073922aadfb3650c5776a0977a31"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-188.jpg",
+                "sha256": "63f6a766dc782f963619b0c4b13f61390f4b9473379b9168523df0a51a19fb1e"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-193.jpg",
+                "sha256": "cd3e065956c7662bdd6e097851505c2d3e2b422ad3d3b08bb6ef85dab7f4c7a4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-198.jpg",
+                "sha256": "11ea7a94377719e6234be1e5a5d1a4a0f037b632a6bdd2088877e7b621fe2c33"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-204.jpg",
+                "sha256": "c03c3518dab5253ec0fd946d8ba87f37ef2e4c06a50c5446feb244d08b67aac9"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-205.jpg",
+                "sha256": "d8c49729f9fdac349595985c9ae0e517421c22f41b0dfb496336e326292c4c5e"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-206.jpg",
+                "sha256": "17e38d428f82c51807f14554f3b92fbd2d70c790a160bca144948313df34c13c"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-207.jpg",
+                "sha256": "9cc41d3dda8f7791f70b19b4ef63469521aa18e07d77e4673823b096b9c96665"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-208.jpg",
+                "sha256": "545ade93f773b496981b00b8ae39082bbd4e75abb9b9592e16ff2a0df77336d6"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-211.jpg",
+                "sha256": "ba5e94c3e40fe521ae6f152c155fe9581101d13fae3819ad1d0f0bb9c4caf26e"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+                "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1NW4y1k7wM/source.json",
+            "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+            "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+            "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-5.jpg",
+            "sha256": "c651a03bc290c4ca25f088612be38f3f2b12a2e59c1db59f7fe15d3262fd72c8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-10.jpg",
+            "sha256": "6cb83adff2a892050b72f05b7a15c0b1079b43d0f2f5f0a6b47cb8363d96735f"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-16.jpg",
+            "sha256": "c26cb78274893f9f2c6507fd95db9c6225d0bd0baf1fccf97a7da86bb51fafdb"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-20.jpg",
+            "sha256": "e5beacfa3e003d925ba79c5af2b2b53dc70161a443eed40f5726c9554ae6f2a4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-152.jpg",
+            "sha256": "bde589cb35e177671d3235b87d68f4748fd3031f115a59c5a6b4167ee955bdea"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-156.jpg",
+            "sha256": "ac292668bcd737978bc6d08ea06de60cec68649cbf67c70a4c6fa511ee16b3c6"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-166.jpg",
+            "sha256": "c971df01f5f58a8d452fbf9711b2d3873ae34ae10397696cc04b1fa75fc93ac4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-172.jpg",
+            "sha256": "0093b4313db6b1ee679a181fa9ba5aa978d9ad4c877e05600cbc51ca2c1cf837"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-180.jpg",
+            "sha256": "7211501a23f3e6780102586a49950ac31f9c073922aadfb3650c5776a0977a31"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-188.jpg",
+            "sha256": "63f6a766dc782f963619b0c4b13f61390f4b9473379b9168523df0a51a19fb1e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-193.jpg",
+            "sha256": "cd3e065956c7662bdd6e097851505c2d3e2b422ad3d3b08bb6ef85dab7f4c7a4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-198.jpg",
+            "sha256": "11ea7a94377719e6234be1e5a5d1a4a0f037b632a6bdd2088877e7b621fe2c33"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-204.jpg",
+            "sha256": "c03c3518dab5253ec0fd946d8ba87f37ef2e4c06a50c5446feb244d08b67aac9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-205.jpg",
+            "sha256": "d8c49729f9fdac349595985c9ae0e517421c22f41b0dfb496336e326292c4c5e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-206.jpg",
+            "sha256": "17e38d428f82c51807f14554f3b92fbd2d70c790a160bca144948313df34c13c"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-207.jpg",
+            "sha256": "9cc41d3dda8f7791f70b19b4ef63469521aa18e07d77e4673823b096b9c96665"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-208.jpg",
+            "sha256": "545ade93f773b496981b00b8ae39082bbd4e75abb9b9592e16ff2a0df77336d6"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-211.jpg",
+            "sha256": "ba5e94c3e40fe521ae6f152c155fe9581101d13fae3819ad1d0f0bb9c4caf26e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+            "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-268.jpg",
+            "sha256": "589aab2775ae5531bf7bb22dd6473280f0d0529b1d279c3f3f6e36a7b4388cc8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+            "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+            "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-271.jpg",
+            "sha256": "7bbb23eedadd85d29c8ac9f695a6454fa1f32666fa1223812e7f6ef59032564e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-272.jpg",
+            "sha256": "d3d3f434b22cbef2d4de86e4e6708778e25a3af53cf8d33fb5dfed3b765e8d64"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-273.jpg",
+            "sha256": "a988b2d65798f4b95d1b630e161a8e0ac6a14002c538bce557a75777667ce9db"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+            "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+            "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1NW4y1k7wM:shakeshack",
+    "name": "Shake Shack（鸡肉堡外带盲测，分店未明确）",
+    "branch": "",
+    "province": "",
+    "city": "",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "汉堡/快餐",
+    "sentiment": "mixed",
+    "dishes": [
+      "招牌鸡肉堡"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1NW4y1k7wM",
+        "url": "https://www.bilibili.com/video/BV1NW4y1k7wM/",
+        "title": "华莱士、KFC、麦当劳、 shake shack、汉堡王真实测评第二期，哪家汉堡更好吃？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-14T04:00:00.000Z",
+        "summary": "本次拆包装盲测五家的炸鸡汉堡，购买城市和具体分店未明确，评价限这次外带后的状态。味道顺序是作者个人比较，不代表当前品牌全部菜单、卫生或客观全国排名。只收本店这次实际试吃的鸡肉堡，不把上期牛肉堡聊天扩成新菜。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "招牌鸡肉堡",
+            "sentiment": "mixed",
+            "comment": "黑椒鸡胸调味咸香、新鲜，在这几款中作者觉得鸡肉最好吃；配酸黄瓜生菜，但奶香面包松散软塌、吸汁易粉掉。味道本次第一，47元性价比仍输。",
+            "price": 47,
+            "priceUnit": "个",
+            "sourceTimestampSeconds": 254,
+            "evidence": [
+              {
+                "path": "evidence/BV1NW4y1k7wM/source.json",
+                "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+                "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+                "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-215.jpg",
+                "sha256": "52a04f1663a2f30e0e40b5cbab5e2b68069ef6b305aa291d5a1d5ef27b28d7fd"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-219.jpg",
+                "sha256": "f721090e4e4b96074371e0613d5ffe098eaa7e8cc4ed8009df445fc762406979"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-222.jpg",
+                "sha256": "9121ab432e672b74a8ae4988e859c83e3261da1ac05a816994ed34a7e0643af3"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-228.jpg",
+                "sha256": "4adab8d82855d727381a557b65569770e35e45b63c2c4d94749659f76da65352"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-233.jpg",
+                "sha256": "4bc6066ec4a23abff5954e9b23278cf47a96c74e8c21c15d4249b17743924663"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-238.jpg",
+                "sha256": "95b34aa799aaf49c29c25115b6d73a603a46bdcf58946506084fd98356d7ac17"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-245.jpg",
+                "sha256": "18c38335bfdb8bd718bbbc82f4b2489b43ee4fdb2655710f3ca81a030b947809"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-249.jpg",
+                "sha256": "4042b1621312ec8e589120d0ce89c92fde5b970538c609974a4c9be9e843edee"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-250.jpg",
+                "sha256": "6cd6fc25558740818be226176d2fa843c172f599451a5d790af963b1a28396e0"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-251.jpg",
+                "sha256": "61e6804ce9dd3853d84077b059c9a381e56c7c533f51c1ffc9c338a6a35c5f30"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-252.jpg",
+                "sha256": "2e49a88152d5f78860803adb4f763050bef91beb80f0bcdcd88a622102533c40"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-253.jpg",
+                "sha256": "9483dd3af0d189c5c6f819c0cea033e47b194b851d8ef5f6993d3a175582e2f4"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-254.jpg",
+                "sha256": "1d9556ae916d52487e02535ddf91c609e4f8a71232c998733197e766578f6fce"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-255.jpg",
+                "sha256": "d8c94d095bd10baaea96a9b50b75dc384e3467d0fc007a66cea1a0940c4a6ad9"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-256.jpg",
+                "sha256": "72cb80813ef1030de7966ac0a18409ab58b63d5b6b2f94161743aea12a80d515"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-259.jpg",
+                "sha256": "023a94cc83f1e374965a88704ea9bc056450b6f93dd8de2596e2871d83890d47"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-264.jpg",
+                "sha256": "e5b2fb4bac5c07eba4e54ee411fdb637f0b37528c6f263f3a4bcb357e5e84a0d"
+              },
+              {
+                "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+                "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1NW4y1k7wM/source.json",
+            "sha256": "45cfdbdda6a6692f2dd1a5b8a7dfbe2f754f4f7c449b58de69b05dfe10f53972"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/original-view-api.json",
+            "sha256": "6ef0ba8e7b0e9677ec9da55b9a9df61caeed877d55ed0026dc458f354533fb54"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/transcript-small.json",
+            "sha256": "81d8052aa20b92d94a0bdbc75b05b47c8233af328aec2a1dd9c78a77ba12b5e4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-5.jpg",
+            "sha256": "c651a03bc290c4ca25f088612be38f3f2b12a2e59c1db59f7fe15d3262fd72c8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-10.jpg",
+            "sha256": "6cb83adff2a892050b72f05b7a15c0b1079b43d0f2f5f0a6b47cb8363d96735f"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-16.jpg",
+            "sha256": "c26cb78274893f9f2c6507fd95db9c6225d0bd0baf1fccf97a7da86bb51fafdb"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-20.jpg",
+            "sha256": "e5beacfa3e003d925ba79c5af2b2b53dc70161a443eed40f5726c9554ae6f2a4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-215.jpg",
+            "sha256": "52a04f1663a2f30e0e40b5cbab5e2b68069ef6b305aa291d5a1d5ef27b28d7fd"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-219.jpg",
+            "sha256": "f721090e4e4b96074371e0613d5ffe098eaa7e8cc4ed8009df445fc762406979"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-222.jpg",
+            "sha256": "9121ab432e672b74a8ae4988e859c83e3261da1ac05a816994ed34a7e0643af3"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-228.jpg",
+            "sha256": "4adab8d82855d727381a557b65569770e35e45b63c2c4d94749659f76da65352"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-233.jpg",
+            "sha256": "4bc6066ec4a23abff5954e9b23278cf47a96c74e8c21c15d4249b17743924663"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-238.jpg",
+            "sha256": "95b34aa799aaf49c29c25115b6d73a603a46bdcf58946506084fd98356d7ac17"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-245.jpg",
+            "sha256": "18c38335bfdb8bd718bbbc82f4b2489b43ee4fdb2655710f3ca81a030b947809"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-249.jpg",
+            "sha256": "4042b1621312ec8e589120d0ce89c92fde5b970538c609974a4c9be9e843edee"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-250.jpg",
+            "sha256": "6cd6fc25558740818be226176d2fa843c172f599451a5d790af963b1a28396e0"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-251.jpg",
+            "sha256": "61e6804ce9dd3853d84077b059c9a381e56c7c533f51c1ffc9c338a6a35c5f30"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-252.jpg",
+            "sha256": "2e49a88152d5f78860803adb4f763050bef91beb80f0bcdcd88a622102533c40"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-253.jpg",
+            "sha256": "9483dd3af0d189c5c6f819c0cea033e47b194b851d8ef5f6993d3a175582e2f4"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-254.jpg",
+            "sha256": "1d9556ae916d52487e02535ddf91c609e4f8a71232c998733197e766578f6fce"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-255.jpg",
+            "sha256": "d8c94d095bd10baaea96a9b50b75dc384e3467d0fc007a66cea1a0940c4a6ad9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-256.jpg",
+            "sha256": "72cb80813ef1030de7966ac0a18409ab58b63d5b6b2f94161743aea12a80d515"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-259.jpg",
+            "sha256": "023a94cc83f1e374965a88704ea9bc056450b6f93dd8de2596e2871d83890d47"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-264.jpg",
+            "sha256": "e5b2fb4bac5c07eba4e54ee411fdb637f0b37528c6f263f3a4bcb357e5e84a0d"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+            "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-268.jpg",
+            "sha256": "589aab2775ae5531bf7bb22dd6473280f0d0529b1d279c3f3f6e36a7b4388cc8"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-269.jpg",
+            "sha256": "262f73574e34c41459d6a44a8173bfbf4400857084a7d0341a83cac8f47345a9"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-270.jpg",
+            "sha256": "71c9c6e331c66a1b7979aad884da01235cb52fc648048b0da5a93c0bb1a8001e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-271.jpg",
+            "sha256": "7bbb23eedadd85d29c8ac9f695a6454fa1f32666fa1223812e7f6ef59032564e"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-272.jpg",
+            "sha256": "d3d3f434b22cbef2d4de86e4e6708778e25a3af53cf8d33fb5dfed3b765e8d64"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-273.jpg",
+            "sha256": "a988b2d65798f4b95d1b630e161a8e0ac6a14002c538bce557a75777667ce9db"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-274.jpg",
+            "sha256": "02c05b71de4f69152cddbc405024410bfb72d54152b916b267799cfd8783d06b"
+          },
+          {
+            "path": "evidence/BV1NW4y1k7wM/root56-278.jpg",
+            "sha256": "a42a6ad4985ce22d4767fcf3467da2522218806b72c365c4e88d2b59b7b33b6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suipo:BV1jS4y1i78s:original",
+    "name": "未具名东北菜外卖店（北京，低价对照组）",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "东北菜",
+    "sentiment": "mixed",
+    "dishes": [
+      "锅包肉小份",
+      "酸菜炖白肉和冻豆腐（原片食材描述）"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1jS4y1i78s",
+        "url": "https://www.bilibili.com/video/BV1jS4y1i78s/",
+        "title": "当米其林遇到街边小摊东北菜，真是测评！你会选择哪个？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-08T04:00:00.000Z",
+        "summary": "两家外卖对照，原视频没有给出可确认店名。低价组锅包肉26.8元、小份，作者仍不喜欢；酸菜白肉冻豆腐份量和味道却明显胜出，口述40余元未明确到小数，价格不补数。所谓最便宜只是片中比较语境，不是当前全北京价格调查。",
+        "sentiment": "mixed",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "锅包肉小份",
+            "sentiment": "not_recommended",
+            "comment": "白醋酸味重、甜咸不足，味飘；肉薄糊厚、汁太多，泡后像果脯，作者明确认为不好吃。",
+            "price": 26.8,
+            "priceUnit": "小份",
+            "sourceTimestampSeconds": 14,
+            "evidence": [
+              {
+                "path": "evidence/BV1jS4y1i78s/source.json",
+                "sha256": "e8d6361cee220805dadbd2aae52c585cbd3cd234f1eef099d05232ff377d6efc"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/original-view-api.json",
+                "sha256": "0e5826e3e1e89bf3e8dec7eff1ed08c43ddebdbd92c2f532104a4d182e091e8b"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/transcript-small.json",
+                "sha256": "d01a751561a7e98f45118a3aefc8c84c2eac5bbf7b1c1a197f421102ccc9a6ad"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-13.jpg",
+                "sha256": "77e8a6a5dab443a6487343bde387c1ebaea1377da8c754d47fd2d2339a3f71d2"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-14.jpg",
+                "sha256": "8888ca6499878a66e2d07ccca7cd764e6c4cbae6c2cd1a4e7d39faf3fafc8435"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-15.jpg",
+                "sha256": "9ac437431581dde406b718dc2ef4d77feeecc6c9d0efbeaadff90120302a5641"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-16.jpg",
+                "sha256": "efb7139b98835f46fa48c8ea3bc077ea70d03d9fb0e5ccdf20dad99f42103a4c"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-18.jpg",
+                "sha256": "6f0554afe2b0afee04739a38d17cc3efd9593fbb2adfcf2d00b1c0c48921e902"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-22.jpg",
+                "sha256": "8d06550dec67295153cf5f529c882c3db84c4b75bff89b1ba28ed848b1b5d013"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-29.jpg",
+                "sha256": "ddcb226a55e6dfec0948fb3c6ded962efcf25c9802205442acdf273bb62a2695"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-34.jpg",
+                "sha256": "03445b29eb8dea9809b85259387ef86d79087e42fa22896fc14e63e622407c19"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-67.jpg",
+                "sha256": "08676175196d6797be3f0fada7e7164814a8923761c582af7d46016b9d9152d9"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-73.jpg",
+                "sha256": "d033b9b323848d3a7a0e3faf30d14919a95d9414b083739b61805547ca56ccb5"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-77.jpg",
+                "sha256": "82ff820da575a3c32bf18c47b6c24a5b957c2416c62670d4a52aa3635cdfd7da"
+              }
+            ]
+          },
+          {
+            "name": "酸菜炖白肉和冻豆腐（原片食材描述）",
+            "sentiment": "recommended",
+            "comment": "五花肉肥瘦合适、不柴新鲜；酸菜有大油和八角等炒香，冻豆腐吸足柔和不呛的酸汤，份量大，作者觉得味道、份量、价格都胜过贵组。",
+            "sourceTimestampSeconds": 111,
+            "evidence": [
+              {
+                "path": "evidence/BV1jS4y1i78s/source.json",
+                "sha256": "e8d6361cee220805dadbd2aae52c585cbd3cd234f1eef099d05232ff377d6efc"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/original-view-api.json",
+                "sha256": "0e5826e3e1e89bf3e8dec7eff1ed08c43ddebdbd92c2f532104a4d182e091e8b"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/transcript-small.json",
+                "sha256": "d01a751561a7e98f45118a3aefc8c84c2eac5bbf7b1c1a197f421102ccc9a6ad"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-94.jpg",
+                "sha256": "111d6410a4992ed22dcd72204e1277d7a549127a2934383816c419e4a17d94cf"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-95.jpg",
+                "sha256": "381de9bd3b8649a1c738a028942e42fc394c220b39644069b5efebe386134fc5"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-96.jpg",
+                "sha256": "f8d8c08a7aa08b54a929a07ee81a21e121480f66427119c2e788270f515d3226"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-97.jpg",
+                "sha256": "40176140d3aaf953acbe20588e87c258b9ac13d27413e1c3e86ff3713f7fbca3"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-98.jpg",
+                "sha256": "19f31de80912d1dc623277eea312ac0609eedce1f4a51647695a736cbb0dc562"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-101.jpg",
+                "sha256": "e1f5217cc5d4ad0d7188bccae006698f206c310080b3874263bbb522871696b8"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-102.jpg",
+                "sha256": "dc13987d503017213fa66be50b9fa55d53e30a978a311dcb902194b45812876c"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-103.jpg",
+                "sha256": "6cb67dc9a3b890a259cd2bd7d8dc0c31454790a4d9f2ef64c1284621e086e810"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-107.jpg",
+                "sha256": "2b771abea64503442c05fd245d831eed7dfdb0de1b545b96031b4789af20401e"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-111.jpg",
+                "sha256": "aa8d1202b5dbcb119c651826ec7353c32a59daab9bee432daa1db0d2ed91f1ae"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-115.jpg",
+                "sha256": "abc648b5f1d39d3a3b9c93cccf3555546bdac22e3710694f4577ab8ff5a19b2a"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-119.jpg",
+                "sha256": "afab2032463ea64dba5551b3234fd0034dfbf209c40e03aa6daebd2ee165a630"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-123.jpg",
+                "sha256": "61a6aea143baad41e0bfa5964fd173168b87a131dd33eaea31134f9ee7051b7d"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-128.jpg",
+                "sha256": "92180a29fdcd8870942b42a3cedaa39b1810aacc34a4a908a65d4679ea30e83b"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-133.jpg",
+                "sha256": "b4bd74abde1a070af9502393e98a86459b4b0a8fb80046b5d56ffc44386b4f67"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-140.jpg",
+                "sha256": "9bd656adbb8c027ea84e9c2985a7b4cce49b24482d39b8572c298b973ab0b0bd"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-143.jpg",
+                "sha256": "14462351d9419747da4a586da6014543b58bb0c7a11f9b797a28ffbc40c43766"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-198.jpg",
+                "sha256": "1119e0e383f6caafad62a8f95308941dcfca5124c93c08c1d53735c973e99eb1"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-203.jpg",
+                "sha256": "d19036dcd38d74fcc37b472ee41db6b96179472c430b0718888c5876588a720d"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-214.jpg",
+                "sha256": "f2329a93f5d11685f681125d5abccf09b25ced14726d0961ce86f1c50a7902b6"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1jS4y1i78s/source.json",
+            "sha256": "e8d6361cee220805dadbd2aae52c585cbd3cd234f1eef099d05232ff377d6efc"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/original-view-api.json",
+            "sha256": "0e5826e3e1e89bf3e8dec7eff1ed08c43ddebdbd92c2f532104a4d182e091e8b"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/transcript-small.json",
+            "sha256": "d01a751561a7e98f45118a3aefc8c84c2eac5bbf7b1c1a197f421102ccc9a6ad"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-1.jpg",
+            "sha256": "be1dbe3412760422709c8cf275feb5c854db196078716bc5f6e4a24b88aad58a"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-3.jpg",
+            "sha256": "954b4c0167e5747ca6644775e7ecd6925f5c0693fb3ff52048938596cd80be1f"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-7.jpg",
+            "sha256": "447f6b1217459e34e9168c1de0aab56b4d221a7e5122fbc3412c7faa045719b9"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-8.jpg",
+            "sha256": "7771b07391fc2df5d90916e0d2b5765712fb6aa07ae87cab2405c0633d0926cb"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-9.jpg",
+            "sha256": "e879687305ffc1abc028eb4aeeed9c783382a48f91a83409b8546ade3ec2a0af"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-10.jpg",
+            "sha256": "ca3cc582392093f2c9926bea426e1299a135b9b271383177b129428b07c437a6"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-14.jpg",
+            "sha256": "8888ca6499878a66e2d07ccca7cd764e6c4cbae6c2cd1a4e7d39faf3fafc8435"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-34.jpg",
+            "sha256": "03445b29eb8dea9809b85259387ef86d79087e42fa22896fc14e63e622407c19"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-77.jpg",
+            "sha256": "82ff820da575a3c32bf18c47b6c24a5b957c2416c62670d4a52aa3635cdfd7da"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-97.jpg",
+            "sha256": "40176140d3aaf953acbe20588e87c258b9ac13d27413e1c3e86ff3713f7fbca3"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-111.jpg",
+            "sha256": "aa8d1202b5dbcb119c651826ec7353c32a59daab9bee432daa1db0d2ed91f1ae"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-140.jpg",
+            "sha256": "9bd656adbb8c027ea84e9c2985a7b4cce49b24482d39b8572c298b973ab0b0bd"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-143.jpg",
+            "sha256": "14462351d9419747da4a586da6014543b58bb0c7a11f9b797a28ffbc40c43766"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-198.jpg",
+            "sha256": "1119e0e383f6caafad62a8f95308941dcfca5124c93c08c1d53735c973e99eb1"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-203.jpg",
+            "sha256": "d19036dcd38d74fcc37b472ee41db6b96179472c430b0718888c5876588a720d"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-207.jpg",
+            "sha256": "7c29b16a25b291ff75aaca4d5ff7e71d0bb6c59a7727ecbdc391c3b4d12ff1e6"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-214.jpg",
+            "sha256": "f2329a93f5d11685f681125d5abccf09b25ced14726d0961ce86f1c50a7902b6"
+          }
+        ]
+      }
+    ],
+    "nameStatus": "unknown"
+  },
+  {
+    "id": "suipo:BV1jS4y1i78s:higher-price",
+    "name": "未具名东北菜外卖店（北京，高价对照组）",
+    "branch": "",
+    "province": "北京市",
+    "city": "北京市",
+    "district": "",
+    "address": "",
+    "addressVerified": false,
+    "addressVerifiedAt": "",
+    "locationSource": "",
+    "poiId": "",
+    "latitude": null,
+    "longitude": null,
+    "coordinateSystem": "",
+    "price": null,
+    "cuisine": "东北菜",
+    "sentiment": "not_recommended",
+    "dishes": [
+      "小馆老式锅包肉",
+      "砂锅炖酸菜"
+    ],
+    "pros": [],
+    "cons": [],
+    "sourceText": "",
+    "reviewedAt": "2026-12-04",
+    "visits": [
+      {
+        "bvid": "BV1jS4y1i78s",
+        "url": "https://www.bilibili.com/video/BV1jS4y1i78s/",
+        "title": "当米其林遇到街边小摊东北菜，真是测评！你会选择哪个？",
+        "authorMid": 1462401621,
+        "publishedAt": "2022-06-08T04:00:00.000Z",
+        "summary": "原片没有给出可确认店名，不以标题米其林或高价猜品牌/分店。作者认为贵组锅包肉只是在挂糊和份量上略好、味道仍差，砂锅酸菜不如低价组；原料存放日期是其尝到冰箱味后的推测，不作供应链事实。没有两店各自的整单总额。",
+        "sentiment": "not_recommended",
+        "reviewedAt": "2026-12-04",
+        "dishReviewComplete": true,
+        "reviewedDishes": [
+          {
+            "name": "小馆老式锅包肉",
+            "sentiment": "not_recommended",
+            "comment": "挂糊更薄、糊肉分离、份量多一些；但像橙汁加醋的芡过于黏稠又挂不上，盐少、味飘，作者觉得依旧不好吃、不值四倍多价格。",
+            "price": 119,
+            "sourceTimestampSeconds": 35,
+            "evidence": [
+              {
+                "path": "evidence/BV1jS4y1i78s/source.json",
+                "sha256": "e8d6361cee220805dadbd2aae52c585cbd3cd234f1eef099d05232ff377d6efc"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/original-view-api.json",
+                "sha256": "0e5826e3e1e89bf3e8dec7eff1ed08c43ddebdbd92c2f532104a4d182e091e8b"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/transcript-small.json",
+                "sha256": "d01a751561a7e98f45118a3aefc8c84c2eac5bbf7b1c1a197f421102ccc9a6ad"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-35.jpg",
+                "sha256": "f2ff3a033f5f41c0e7b6e7f91e2c8efc939853e48d3635580400e0e2a235b923"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-40.jpg",
+                "sha256": "34a3b952fbce5ee4a7bc98df69d8148adeeddde6942eb23ebf900d28fecc4cf9"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-42.jpg",
+                "sha256": "9d9cc4eb00bc5a870702a6e05182a1fc5e5bf6ba0e6b2dc42efdff58daea4289"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-50.jpg",
+                "sha256": "05a42b3181deab6b200add87f0ecaa591dea2773d1d08dbcabd44feafe51cb20"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-56.jpg",
+                "sha256": "efc6aa686205a0fe57a6ae71cc632266e60288ccd23124267815dd8b9a4b9df1"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-61.jpg",
+                "sha256": "4a825d6b0d1fd2a51e4cd8ae2fe27d8d6929f29071a349b48eb7583ebdda1c12"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-67.jpg",
+                "sha256": "08676175196d6797be3f0fada7e7164814a8923761c582af7d46016b9d9152d9"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-73.jpg",
+                "sha256": "d033b9b323848d3a7a0e3faf30d14919a95d9414b083739b61805547ca56ccb5"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-77.jpg",
+                "sha256": "82ff820da575a3c32bf18c47b6c24a5b957c2416c62670d4a52aa3635cdfd7da"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-83.jpg",
+                "sha256": "c5e5a5f4907d620c8131bca40d7332d32edfa2e78936874ca6ea8a49f5d06163"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-89.jpg",
+                "sha256": "1ffc3dd36ded2664629f3be9110b79b40e96ab1aba550ccc6b5bff64630caad8"
+              }
+            ]
+          },
+          {
+            "name": "砂锅炖酸菜",
+            "sentiment": "not_recommended",
+            "comment": "猪肚软而不脆、肉味弱，五花肉有冰箱味，肥肠处理不足有脏气味；酸菜更酸，少了葱姜八角等炒香，作者觉得份量、味道、价格及原料表现均不如低价组。",
+            "price": 159,
+            "sourceTimestampSeconds": 145,
+            "evidence": [
+              {
+                "path": "evidence/BV1jS4y1i78s/source.json",
+                "sha256": "e8d6361cee220805dadbd2aae52c585cbd3cd234f1eef099d05232ff377d6efc"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/original-view-api.json",
+                "sha256": "0e5826e3e1e89bf3e8dec7eff1ed08c43ddebdbd92c2f532104a4d182e091e8b"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/transcript-small.json",
+                "sha256": "d01a751561a7e98f45118a3aefc8c84c2eac5bbf7b1c1a197f421102ccc9a6ad"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-101.jpg",
+                "sha256": "e1f5217cc5d4ad0d7188bccae006698f206c310080b3874263bbb522871696b8"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-102.jpg",
+                "sha256": "dc13987d503017213fa66be50b9fa55d53e30a978a311dcb902194b45812876c"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-103.jpg",
+                "sha256": "6cb67dc9a3b890a259cd2bd7d8dc0c31454790a4d9f2ef64c1284621e086e810"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-107.jpg",
+                "sha256": "2b771abea64503442c05fd245d831eed7dfdb0de1b545b96031b4789af20401e"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-145.jpg",
+                "sha256": "7883e5c9e6ea004341c36feb52b6050c010037bce02a28f880d7e02e0002f3fc"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-149.jpg",
+                "sha256": "ac4948f33601f7c4a4d4543847ab7cb46981db8daf99c67620297e22d1d28830"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-155.jpg",
+                "sha256": "de8eb09ad141cb40af7cd040afd7c8d32d446b6e470dd0d2b7c32d635386e9ab"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-159.jpg",
+                "sha256": "41ccb01e84477b7bddeeffbb655131fbb472350e27dd1c598d5c85853367cdd4"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-162.jpg",
+                "sha256": "ae2b192f3a5ee73bcb3f05a1a9b6edd0076f497dd48a8beee08fd72cebe7d865"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-165.jpg",
+                "sha256": "c0ab22b7b7f672c400fae82b6631d1a67cbc7b3c5e3a29b60844d31bbaf7510e"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-169.jpg",
+                "sha256": "041aa50fe48d331dd337b07351b34191a40e4f541e4b6981cfd56023a16e3ec6"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-175.jpg",
+                "sha256": "1086dc14a94a3c1f9de13606b5b42a3daf73bb89b5cacc4068af3ab2a2ddaa80"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-179.jpg",
+                "sha256": "77c5eb6ef0de7cc0acec38b18d848e098374828a4b4736f049eef5bd37b53c22"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-184.jpg",
+                "sha256": "5ea9e23648c31c1f203c40a2331e794bd9e73d412c51f414b576b84a168f0e9f"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-187.jpg",
+                "sha256": "a97a6714b78b2a7b50940314dd6e72d2a0d71094b814daac05d693cf8eaf507e"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-193.jpg",
+                "sha256": "ba41ed90f3bcc97f47bb4aceac342abe5301d6fe3d30c79356c65df4040fcc15"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-198.jpg",
+                "sha256": "1119e0e383f6caafad62a8f95308941dcfca5124c93c08c1d53735c973e99eb1"
+              },
+              {
+                "path": "evidence/BV1jS4y1i78s/root56-203.jpg",
+                "sha256": "d19036dcd38d74fcc37b472ee41db6b96179472c430b0718888c5876588a720d"
+              }
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "path": "evidence/BV1jS4y1i78s/source.json",
+            "sha256": "e8d6361cee220805dadbd2aae52c585cbd3cd234f1eef099d05232ff377d6efc"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/original-view-api.json",
+            "sha256": "0e5826e3e1e89bf3e8dec7eff1ed08c43ddebdbd92c2f532104a4d182e091e8b"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/transcript-small.json",
+            "sha256": "d01a751561a7e98f45118a3aefc8c84c2eac5bbf7b1c1a197f421102ccc9a6ad"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-1.jpg",
+            "sha256": "be1dbe3412760422709c8cf275feb5c854db196078716bc5f6e4a24b88aad58a"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-3.jpg",
+            "sha256": "954b4c0167e5747ca6644775e7ecd6925f5c0693fb3ff52048938596cd80be1f"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-7.jpg",
+            "sha256": "447f6b1217459e34e9168c1de0aab56b4d221a7e5122fbc3412c7faa045719b9"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-8.jpg",
+            "sha256": "7771b07391fc2df5d90916e0d2b5765712fb6aa07ae87cab2405c0633d0926cb"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-9.jpg",
+            "sha256": "e879687305ffc1abc028eb4aeeed9c783382a48f91a83409b8546ade3ec2a0af"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-10.jpg",
+            "sha256": "ca3cc582392093f2c9926bea426e1299a135b9b271383177b129428b07c437a6"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-35.jpg",
+            "sha256": "f2ff3a033f5f41c0e7b6e7f91e2c8efc939853e48d3635580400e0e2a235b923"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-77.jpg",
+            "sha256": "82ff820da575a3c32bf18c47b6c24a5b957c2416c62670d4a52aa3635cdfd7da"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-102.jpg",
+            "sha256": "dc13987d503017213fa66be50b9fa55d53e30a978a311dcb902194b45812876c"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-145.jpg",
+            "sha256": "7883e5c9e6ea004341c36feb52b6050c010037bce02a28f880d7e02e0002f3fc"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-159.jpg",
+            "sha256": "41ccb01e84477b7bddeeffbb655131fbb472350e27dd1c598d5c85853367cdd4"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-184.jpg",
+            "sha256": "5ea9e23648c31c1f203c40a2331e794bd9e73d412c51f414b576b84a168f0e9f"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-187.jpg",
+            "sha256": "a97a6714b78b2a7b50940314dd6e72d2a0d71094b814daac05d693cf8eaf507e"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-198.jpg",
+            "sha256": "1119e0e383f6caafad62a8f95308941dcfca5124c93c08c1d53735c973e99eb1"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-203.jpg",
+            "sha256": "d19036dcd38d74fcc37b472ee41db6b96179472c430b0718888c5876588a720d"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-207.jpg",
+            "sha256": "7c29b16a25b291ff75aaca4d5ff7e71d0bb6c59a7727ecbdc391c3b4d12ff1e6"
+          },
+          {
+            "path": "evidence/BV1jS4y1i78s/root56-214.jpg",
+            "sha256": "f2329a93f5d11685f681125d5abccf09b25ced14726d0961ce86f1c50a7902b6"
+          }
+        ]
+      }
+    ],
+    "nameStatus": "unknown"
   }
 ];

@@ -8249,11 +8249,13 @@
       "title": "隋卞一探 |这个价格这个味道，淄博真让人惊喜！",
       "duration": 197,
       "catalogueIndex": 155,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1zM411G7jA:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1zM411G7jA/"
     },
@@ -8265,11 +8267,13 @@
       "title": "隋卞一探 |几千个人同时抢的龙虾有多好吃！？",
       "duration": 144,
       "catalogueIndex": 154,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV17s4y1w7n5:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV17s4y1w7n5/"
     },
@@ -8281,11 +8285,13 @@
       "title": "隋卞一探|蒸肉按照尺寸卖？！！来之前真没想过这么好吃！",
       "duration": 223,
       "catalogueIndex": 153,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Tm4y1C7Hb:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Tm4y1C7Hb/"
     },
@@ -8297,11 +8303,15 @@
       "title": "隋卞一探｜淄博烧烤大横评，特厨一条视频告诉你人气最高的三家店，到底哪家最好吃！",
       "duration": 295,
       "catalogueIndex": 152,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1kM4y187Va:original",
+        "suipo:BV1kM4y187Va:yumidi",
+        "suipo:BV1kM4y187Va:muyangcun"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1kM4y187Va/"
     },
@@ -8385,11 +8395,13 @@
       "title": "隋卞一探 |特厨出差！千湖之省湖北省！宜昌市——自己人饭店！原来湖北的鱼和别的地方真不一样！",
       "duration": 219,
       "catalogueIndex": 147,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Xg4y1M7xJ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Xg4y1M7xJ/"
     },
@@ -8401,11 +8413,13 @@
       "title": "隋卞一探 |看到这条视频的时候，我们又出差了。猜猜下一站是哪里！",
       "duration": 161,
       "catalogueIndex": 146,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1ts4y1N7mF:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1ts4y1N7mF/"
     },
@@ -8417,11 +8431,13 @@
       "title": "隋卞一探 |《关于面太好吃了，小李狂炫三盘，结果没按开机键，导致面没拍上被罚200的事》",
       "duration": 402,
       "catalogueIndex": 145,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV14c411W7DK:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV14c411W7DK/"
     },
@@ -8433,11 +8449,13 @@
       "title": "隋卞一探 |1k一位但是拒绝拍摄？？水平到底行不行？！味觉实验室！",
       "duration": 295,
       "catalogueIndex": 144,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Ys4y1E7XJ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Ys4y1E7XJ/"
     },
@@ -8449,11 +8467,13 @@
       "title": "隋卞一探 |排队400多号？湖南的小龙虾这么好吃？！长沙天宝兄弟！",
       "duration": 191,
       "catalogueIndex": 143,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1n84y1M7o6:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1n84y1M7o6/"
     },
@@ -8465,11 +8485,13 @@
       "title": "隋卞一探 |北京十几家店每家都排队？？西塔老太太烤肉,特厨来看看到底水平怎么样？",
       "duration": 315,
       "catalogueIndex": 142,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV14V4y1Q7Cy:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV14V4y1Q7Cy/"
     },
@@ -8481,11 +8503,13 @@
       "title": "隋卞一探 |湖南上海排队王——炊烟小炒黄牛肉！走进联合国的湘菜？",
       "duration": 240,
       "catalogueIndex": 141,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1sT411q7Jz:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1sT411q7Jz/"
     },
@@ -8497,11 +8521,13 @@
       "title": "隋卞一探 |一说来湖南就无数人给我安利笨萝卜！四个人吃了一百多还没吃完……",
       "duration": 209,
       "catalogueIndex": 140,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Qk4y1x7EC:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Qk4y1x7EC/"
     },
@@ -8513,11 +8539,13 @@
       "title": "隋卞一探 |湖南东风饮食店——特厨来了！",
       "duration": 201,
       "catalogueIndex": 139,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV15b411o7k3:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV15b411o7k3/"
     },
@@ -8529,11 +8557,13 @@
       "title": "隋卞一探 |有没有湖南人告诉我湖南到底有不好吃的饭店吗？鲁哥饭庄一湖南第四顿！",
       "duration": 230,
       "catalogueIndex": 138,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV12b411d7pQ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV12b411d7pQ/"
     },
@@ -8545,11 +8575,13 @@
       "title": "隋卞一探 |苍蝇馆的一道菜竟然让特厨惊呼太nb了？！长沙第三顿——秦娭毑皮蛋肉丸！",
       "duration": 212,
       "catalogueIndex": 137,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1dL411k7ra:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1dL411k7ra/"
     },
@@ -8561,11 +8593,13 @@
       "title": "隋卞一探 |长沙第二顿！广殿渔村！一道菜给小李都吃惊住了哈哈哈哈……",
       "duration": 191,
       "catalogueIndex": 136,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Ux4y1A7TL:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Ux4y1A7TL/"
     },
@@ -8577,11 +8611,13 @@
       "title": "隋卞一探 |特厨终于来长沙了！网红店——四方坪三十栋！看看怎么样！",
       "duration": 197,
       "catalogueIndex": 135,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1gP411Z7wd:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1gP411Z7wd/"
     },
@@ -8593,11 +8629,13 @@
       "title": "隋卞一探 |天津老字号登瀛楼！隋卞一探，真假立现！",
       "duration": 183,
       "catalogueIndex": 134,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1AX4y1S7tQ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1AX4y1S7tQ/"
     },
@@ -8609,11 +8647,13 @@
       "title": "隋卞一探 |探店以来从没见过十块钱一份的菜！！天津苍蝇馆——黄门脸！",
       "duration": 226,
       "catalogueIndex": 133,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1u84y1N7Mh:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1u84y1N7Mh/"
     },
@@ -8625,11 +8665,13 @@
       "title": "隋卞一探 |褒贬不一的天津名店——起士林？！！特厨来了！",
       "duration": 260,
       "catalogueIndex": 132,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1GX4y1S73d:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1GX4y1S73d/"
     },
@@ -8641,11 +8683,13 @@
       "title": "隋卞一探 | 这可能是探店以来最血亏的店了……",
       "duration": 379,
       "catalogueIndex": 131,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1hN411c7Wg:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1hN411c7Wg/"
     },
@@ -8657,11 +8701,13 @@
       "title": "隋卞一探 |据说是天津烤鸭的扛把子？味道到底怎么样？今天特厨带你探一探！",
       "duration": 279,
       "catalogueIndex": 130,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1dj411M78f:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1dj411M78f/"
     },
@@ -8673,11 +8719,13 @@
       "title": "隋卞一探 |米其林东北菜？止观小馆特厨测评！",
       "duration": 237,
       "catalogueIndex": 129,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1x24y137t8:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1x24y137t8/"
     },
@@ -8689,11 +8737,13 @@
       "title": "隋卞一探 |来天津必吃？天津老字号——同发号饭庄！这是2023年的物价？",
       "duration": 259,
       "catalogueIndex": 128,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV15M411w7QQ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV15M411w7QQ/"
     },
@@ -8721,11 +8771,13 @@
       "title": "隋卞一探|老北京八大堂--惠丰堂！双特厨联手检查作业！",
       "duration": 303,
       "catalogueIndex": 126,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1FT411D7an:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1FT411D7an/"
     },
@@ -8737,11 +8789,13 @@
       "title": "隋卞一探 |利苑酒家几十年，听说出来的名厨占据了粤菜江湖的半壁江山！所以才叫粤菜黄埔！",
       "duration": 232,
       "catalogueIndex": 125,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Kv4y1473R:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Kv4y1473R/"
     },
@@ -8753,11 +8807,13 @@
       "title": "隋卞一探|18xx年的老字号德兴馆！笑容不是开心，是吃的有点无语！",
       "duration": 203,
       "catalogueIndex": 124,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1AM411v7nV:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1AM411v7nV/"
     },
@@ -8769,11 +8825,13 @@
       "title": "隋卞一探|天津老字号——桂圆餐厅！特厨来了！（偷偷说一下！又一次羡慕天津的物价了）",
       "duration": 219,
       "catalogueIndex": 123,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1uR4y1Y7vS:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1uR4y1Y7vS/"
     },
@@ -8785,11 +8843,13 @@
       "title": "隋卞一探|大家一听说我来上海了，澜心餐厅被推荐了好多次！今天它来了！",
       "duration": 200,
       "catalogueIndex": 122,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1yM411t77u:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1yM411t77u/"
     },
@@ -8801,11 +8861,13 @@
       "title": "隋卞一探|隋卞一探|来天津必来？小老饭庄！到底好吃吗？真探来了！",
       "duration": 206,
       "catalogueIndex": 121,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1LT41127T5:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1LT41127T5/"
     },
@@ -8817,11 +8879,13 @@
       "title": "隋卞一探|顶流！国内唯一轮胎三星的素菜餐厅—京兆尹！中餐特厨来评鉴！",
       "duration": 349,
       "catalogueIndex": 120,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1MG4y1F7Fs:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1MG4y1F7Fs/"
     },
@@ -8833,11 +8897,13 @@
       "title": "隋卞一探|听说这里吃饭的流程和古代皇宫一样？特厨来看看到底怎么回事！",
       "duration": 203,
       "catalogueIndex": 119,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1BG4y1F77c:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1BG4y1F77c/"
     },
@@ -8913,11 +8979,13 @@
       "title": "隋卞一探|天时不如地利，地利不如人和。上海轮胎一星——人和馆！特厨来了！",
       "duration": 218,
       "catalogueIndex": 114,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Y24y1e7UK:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Y24y1e7UK/"
     },
@@ -8929,11 +8997,13 @@
       "title": "隋卞一探| 听说在老上海不管发生什么事，来这都能解决？！上海和平饭店味道到底怎么样？",
       "duration": 281,
       "catalogueIndex": 113,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1i3411S7FM:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1i3411S7FM/"
     },
@@ -8945,11 +9015,13 @@
       "title": "隋卞一探 |网上风评一直不好的天津老字号——狗不理！真实情况到底怎么样？特厨来了！",
       "duration": 162,
       "catalogueIndex": 112,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1ad4y177Uz:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1ad4y177Uz/"
     },
@@ -8961,11 +9033,13 @@
       "title": "隋卞一探 |北京价格天花板的宫廷菜，听说是正经宫廷传下来的。竟然做的这么敷衍？！",
       "duration": 382,
       "catalogueIndex": 111,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1xD4y157D4:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1xD4y157D4/"
     },
@@ -10134,11 +10208,13 @@
       "title": "特厨隋卞 |你们疯狂私信的百年老店-玉华台，这么难做的传统菜在这还有所保留真的很开心~",
       "duration": 164,
       "catalogueIndex": 41,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV11N4y137Zm:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV11N4y137Zm/"
     },
@@ -10169,11 +10245,13 @@
       "title": "特厨隋卞 | 福建黑暗料理之首—土笋冻，特厨人生新体验！欢迎大家留言当地神奇美食~",
       "duration": 237,
       "catalogueIndex": 39,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1KB4y1s7U5:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1KB4y1s7U5/"
     },
@@ -10185,11 +10263,17 @@
       "title": "华莱士、KFC、麦当劳、 shake shack、汉堡王真实测评第二期，哪家汉堡更好吃？",
       "duration": 286,
       "catalogueIndex": 38,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1NW4y1k7wM:original",
+        "suipo:BV1NW4y1k7wM:wallace",
+        "suipo:BV1NW4y1k7wM:burgerking",
+        "suipo:BV1NW4y1k7wM:kfc",
+        "suipo:BV1NW4y1k7wM:shakeshack"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1NW4y1k7wM/"
     },
@@ -10201,11 +10285,14 @@
       "title": "当米其林遇到街边小摊东北菜，真是测评！你会选择哪个？",
       "duration": 218,
       "catalogueIndex": 37,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1jS4y1i78s:original",
+        "suipo:BV1jS4y1i78s:higher-price"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1jS4y1i78s/"
     },
@@ -10217,11 +10304,13 @@
       "title": "当特厨遇到了海底捞的外卖，带你探一探到底怎么样？",
       "duration": 216,
       "catalogueIndex": 36,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV17v4y137VB:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV17v4y137VB/"
     },
@@ -10249,11 +10338,13 @@
       "title": "特厨隋卞 |这可能是我吃过最贵的宁波菜了—甬府尊鲜",
       "duration": 155,
       "catalogueIndex": 34,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV17B4y197Xa:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV17B4y197Xa/"
     },
@@ -10265,11 +10356,13 @@
       "title": "百年老字号—同庆楼. 真实水平到底怎么样！今天特厨（们）带你们真探！",
       "duration": 266,
       "catalogueIndex": 33,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1AY4y1k7NG:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1AY4y1k7NG/"
     },
@@ -10299,11 +10392,13 @@
       "title": "特厨隋卞 | 夏天到了 就得吃宵夜  特厨带你吃北京宵夜最著名的簋街“胡大”",
       "duration": 199,
       "catalogueIndex": 31,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1bY411c7YH:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1bY411c7YH/"
     },
@@ -10315,13 +10410,80 @@
       "title": "小牌子终于到啦～答应大家的读评论来啦～",
       "duration": 271,
       "catalogueIndex": 30,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "十万粉丝纪念牌与读评论问答，讲述厨师职业、口味、探店计划和老字号看法；提到店名和菜名属于答疑，并没有当次到店实际试吃或独立餐厅测评，按账号互动排除。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1FT4y1r7V9/"
+      "url": "https://www.bilibili.com/video/BV1FT4y1r7V9/",
+      "reviewedAt": "2026-12-04",
+      "evidence": [
+        {
+          "path": "evidence/BV1FT4y1r7V9/source.json",
+          "sha256": "d2e5fce996e88724f60593666c59c1a34fd97f20c0eeb4e84bad49e701223c5c"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/original-view-api.json",
+          "sha256": "f709fd844fbd545b18aac3cc43de57904b5bcef5808de5b83b57877ffc0b0839"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/transcript-small.json",
+          "sha256": "c16618bcaf6d05fb2a268022affbf2af44c94fb70733804d2a558dc45aa6988a"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-0.jpg",
+          "sha256": "21e3452a65fceb2bb41034755c0ad50d4ca7b1579e7fa01c13da2c6965e8b01a"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-3.jpg",
+          "sha256": "265b96d675e8052348017d8bcd72f407269039baa52b2013cde05dca9f6fa8dc"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-10.jpg",
+          "sha256": "c470441164e2ea58fa9bd2526551c34227be174fb3e7c2b45f39674a3aa8c639"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-40.jpg",
+          "sha256": "6ffe72e525562c4f8f4fcc983e5377053689e90ea30df0ed6f2d15b212c47723"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-70.jpg",
+          "sha256": "1c7a605b86723325b807d8ff4a2567db8b4b942aa9416331786e86a90c9a9f80"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-90.jpg",
+          "sha256": "7081bf24f37d7bd59c331d728a6e68363ae9d8fadc03c628b8bcc767dac27b31"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-105.jpg",
+          "sha256": "e2c1c75e308ec56ceb59639ac1a0ba5a6955e9f511a642690e5d77ed589a9173"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-140.jpg",
+          "sha256": "1357c790bc288e0f8a35006aab8bb4c0547e172699742b0cb960720da577946c"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-170.jpg",
+          "sha256": "07b77fdb3e81be0c58d7f1cbc4122dd191e4eb6f572696a45558927705489444"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-200.jpg",
+          "sha256": "e69c5a8c15a0c4c29bb12343ecf04e7304c0950b7d94b92434e1c1c0e47bc741"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-230.jpg",
+          "sha256": "9a59d8e5a0c71db741b46fbad64bbe20a1990aa0c63653d689dce9475942d31a"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-260.jpg",
+          "sha256": "4a8cc510ba7e9f7f778be235edfe1fe98ad014ffa22b4f0f0eb1ec0797f24220"
+        },
+        {
+          "path": "evidence/BV1FT4y1r7V9/root51-268.jpg",
+          "sha256": "f4066b925693c7e9f1af4b576e932ae2fbb57f5ed759277afef363da80532c11"
+        }
+      ]
     },
     {
       "bvid": "BV1k3411P7Xn",
@@ -10331,11 +10493,13 @@
       "title": "河豚在坊间一直被传的神乎其神，今天特厨带你看看到底有没有传说中的那种“鲜味”",
       "duration": 197,
       "catalogueIndex": 29,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1k3411P7Xn:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1k3411P7Xn/"
     },
@@ -10347,11 +10511,13 @@
       "title": "黑天鹅法餐，吃过后根本不敢回头看，会特别伤感",
       "duration": 165,
       "catalogueIndex": 28,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV17541127qV:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV17541127qV/"
     },
@@ -10363,11 +10529,13 @@
       "title": "特厨偷偷去八大楼之一的萃华楼暗探！一道菜竟然吃出了人生新体验？",
       "duration": 190,
       "catalogueIndex": 27,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1nA4y1Q7bc:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1nA4y1Q7bc/"
     },
@@ -10872,10 +11040,10 @@
       "sha256": "22cf4508772d44b27a38cb1cdb1639e018558572b387a6cbc8dc835661d833fa"
     }
   },
-  "includedVideos": 379,
-  "includedRestaurants": 398,
-  "reviewedVideos": 379,
-  "reviewedRestaurants": 398,
+  "includedVideos": 426,
+  "includedRestaurants": 452,
+  "reviewedVideos": 426,
+  "reviewedRestaurants": 452,
   "perDishReviewComplete": false,
   "publicationBlocked": true,
   "previousSelection": {
@@ -10884,9 +11052,9 @@
     "supersededBy": "all-public-uploads"
   },
   "reviewProgress": {
-    "reviewed": 379,
-    "excluded": 22,
-    "pending": 152,
+    "reviewed": 426,
+    "excluded": 23,
+    "pending": 104,
     "inaccessible": 0
   },
   "publicEnumerationComplete": true,
