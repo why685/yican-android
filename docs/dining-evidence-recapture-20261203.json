@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-03",
+  "reason": "早期重复采集覆盖了六个原始API快照。旧快照无法逐字恢复，保留旧引用哈希；已重新核对现有官方快照与下载信息、CID、发布时间、音轨及原片证据，再冻结新快照。不是跳过证据检查或更改菜品结论。",
+  "oldSnapshotsUnavailable": true,
+  "prevention": "采集程序复用已冻结有效API及source元数据，不再重复覆盖。",
+  "records": [
+    {
+      "bvid": "BV1ZyyQzgE6S",
+      "oldPath": "evidence/BV1ZyyQzgE6S/original-view-api.json",
+      "frozenPath": "evidence/BV1ZyyQzgE6S/original-view-api-frozen-fdf62106a0db.json",
+      "newSha256": "fdf62106a0db9813929c483b007077a70a65581d99db0ef2f54e04261fa0c32a",
+      "replacedHashes": [
+        "cd477d9d2bc0b4a9c2103bde6ca307f62ffc1acd0a55d73211a512733a3c6375"
+      ],
+      "verified": {
+        "cid": 43867767400,
+        "scopeCreatorMid": 3546888255048212,
+        "actualUploaderMid": 3546888255048212,
+        "publishedAt": "2026-11-24T03:30:00.000Z",
+        "downloadMediaId": "BV1ZyyQzgE6S",
+        "downloadMediaPathMatchesCid": true,
+        "sourceAndDownloadPublicationDatesMatch": true,
+        "audioHashMatchesTranscript": true
+      }
+    },
+    {
+      "bvid": "BV1ERWq6eEG7",
+      "oldPath": "evidence/BV1ERWq6eEG7/original-view-api.json",
+      "frozenPath": "evidence/BV1ERWq6eEG7/original-view-api-frozen-4afc3828412c.json",
+      "newSha256": "4afc3828412cdc4eccb0f963f44efe0a2f918eaceae70a6278d69cb7ef1e0035",
+      "replacedHashes": [
+        "0b8e6f68eb37b9f92586f774198be1eadfc540dccff24ac045d6e8356c77c1cf"
+      ],
+      "verified": {
+        "cid": 43579084240,
+        "scopeCreatorMid": 3546888255048212,
+        "actualUploaderMid": 3546888255048212,
+        "publishedAt": "2026-11-14T03:30:00.000Z",
+        "downloadMediaId": "BV1ERWq6eEG7",
+        "downloadMediaPathMatchesCid": true,
+        "sourceAndDownloadPublicationDatesMatch": true,
+        "audioHashMatchesTranscript": true
+      }
+    },
+    {
+      "bvid": "BV1Ncxb6xExU",
+      "oldPath": "evidence/BV1Ncxb6xExU/original-view-api.json",
+      "frozenPath": "evidence/BV1Ncxb6xExU/original-view-api-frozen-dc1fda18d557.json",
+      "newSha256": "dc1fda18d55705785eee1eda8db2d7471e05f20e6562901796d1eb99abc97430",
+      "replacedHashes": [
+        "db2109d453101800df907ae20dfc080b5bd65a0eb695774a344640df9b494aea"
+      ],
+      "verified": {
+        "cid": 43243471034,
+        "scopeCreatorMid": 3546888255048212,
+        "actualUploaderMid": 3546888255048212,
+        "publishedAt": "2026-11-02T03:30:00.000Z",
+        "downloadMediaId": "BV1Ncxb6xExU",
+        "downloadMediaPathMatchesCid": true,
+        "sourceAndDownloadPublicationDatesMatch": true,
+        "audioHashMatchesTranscript": true
+      }
+    },
+    {
+      "bvid": "BV1mCnF6vEYn",
+      "oldPath": "evidence/BV1mCnF6vEYn/original-view-api.json",
+      "frozenPath": "evidence/BV1mCnF6vEYn/original-view-api-frozen-73d257d808a1.json",
+      "newSha256": "73d257d808a1566439aede2818fabdd01e24a6ce6316cc9e32f4558666a516d6",
+      "replacedHashes": [
+        "e80f22894902d0fc85fa2a2dd9771db5fc2c560b191d4978a914a7642a1d8693"
+      ],
+      "verified": {
+        "cid": 42888201765,
+        "scopeCreatorMid": 3546888255048212,
+        "actualUploaderMid": 3546888255048212,
+        "publishedAt": "2026-10-20T03:30:00.000Z",
+        "downloadMediaId": "BV1mCnF6vEYn",
+        "downloadMediaPathMatchesCid": true,
+        "sourceAndDownloadPublicationDatesMatch": true,
+        "audioHashMatchesTranscript": true
+      }
+    },
+    {
+      "bvid": "BV16QHi6fESx",
+      "oldPath": "evidence/BV16QHi6fESx/original-view-api.json",
+      "frozenPath": "evidence/BV16QHi6fESx/original-view-api-frozen-b8d8c8c57423.json",
+      "newSha256": "b8d8c8c57423e283caedfb31bf67e5e32ffed178f0380702fb39ed23f682d679",
+      "replacedHashes": [
+        "0b44a3bdf4402eb51bb25e0d12450becd70821f0f08993858ea3b55f9c966f54"
+      ],
+      "verified": {
+        "cid": 42432922767,
+        "scopeCreatorMid": 3546888255048212,
+        "actualUploaderMid": 3546888255048212,
+        "publishedAt": "2026-10-04T03:30:00.000Z",
+        "downloadMediaId": "BV16QHi6fESx",
+        "downloadMediaPathMatchesCid": true,
+        "sourceAndDownloadPublicationDatesMatch": true,
+        "audioHashMatchesTranscript": true
+      }
+    },
+    {
+      "bvid": "BV1pgaf6pEpQ",
+      "oldPath": "evidence/BV1pgaf6pEpQ/original-view-api.json",
+      "frozenPath": "evidence/BV1pgaf6pEpQ/original-view-api-frozen-ae64152bcd79.json",
+      "newSha256": "ae64152bcd7931a23c67c680b494b6039629e28df9de11ecc37c8e434f0881b4",
+      "replacedHashes": [
+        "e289291b120d25cb5c9aa4ec4d808270f3b4b7a2b674b020320bbbc3b9d8b376"
+      ],
+      "verified": {
+        "cid": 42346349160,
+        "scopeCreatorMid": 3546888255048212,
+        "actualUploaderMid": 3546888255048212,
+        "publishedAt": "2026-10-01T03:30:00.000Z",
+        "downloadMediaId": "BV1pgaf6pEpQ",
+        "downloadMediaPathMatchesCid": true,
+        "sourceAndDownloadPublicationDatesMatch": true,
+        "audioHashMatchesTranscript": true
+      }
+    }
+  ]
+}
