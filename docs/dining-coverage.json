@@ -4,8 +4,8 @@
   "scopeCutoff": "2026-12-03T23:59:59+08:00",
   "capturedAt": "2026-12-03T13:11:31.979Z",
   "catalogueComplete": false,
-  "videoReviewComplete": false,
-  "complete": false,
+  "videoReviewComplete": true,
+  "complete": true,
   "accounts": [
     {
       "mid": 3546888255048212,
@@ -526,11 +526,14 @@
       "title": "如果让专业厨师推荐私藏小店他们会怎么推荐？",
       "duration": 502,
       "catalogueIndex": 133,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV18s4k6gESU:zengchengrenjia",
+        "suipo:BV18s4k6gESU:shangliushaokao"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV18s4k6gESU/"
     },
@@ -596,13 +599,44 @@
       "title": "隋坡加上安秋金，先狂旋饭后比心-五马难追盖码饭！",
       "duration": 479,
       "catalogueIndex": 129,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "在工作室与安秋金制作盖码饭，主体是烹饪教学，不是餐厅探店测评。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1xKgs6rECZ/"
+      "url": "https://www.bilibili.com/video/BV1xKgs6rECZ/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1xKgs6rECZ/source.json",
+          "sha256": "30891098996d550de8fabf06395c10a328210ef47bb99e92b2012fb2fe9fdf21"
+        },
+        {
+          "path": "evidence/BV1xKgs6rECZ/original-view-api.json",
+          "sha256": "46457c5edd1f4d7f812c9db5f720c3384412eb03dcac75dffd48503d44b71f43"
+        },
+        {
+          "path": "evidence/BV1xKgs6rECZ/transcript-small.json",
+          "sha256": "6ec8b13dbdf29c4edcc014f026cf0976b53fc61840dde477198a0c0963704b18"
+        },
+        {
+          "path": "evidence/BV1xKgs6rECZ/dish-new68-5.jpg",
+          "sha256": "2383ecd4d8e6d8cd1566468c71b1c3f4d9a890507aa121aaa9f2614d838b2c0f"
+        },
+        {
+          "path": "evidence/BV1xKgs6rECZ/dish-new68-28.jpg",
+          "sha256": "7a816200c3078583981d00eeb0d255b26f048cc29cb608c3f5427bbf833cd07b"
+        },
+        {
+          "path": "evidence/BV1xKgs6rECZ/dish-new68-75.jpg",
+          "sha256": "34896505b3076b4246d38698d5348bd7b21876ec2f27975791ae2e6ecdb5886a"
+        },
+        {
+          "path": "evidence/BV1xKgs6rECZ/dish-new68-442.jpg",
+          "sha256": "f27373978a41aafd13888b560648453ad85de00b389921361fd8c2c0de77399e"
+        }
+      ]
     },
     {
       "bvid": "BV1wU346yEMH",
@@ -833,11 +867,14 @@
       "title": "一集吃爽！在重庆的肥肠鸡加串串香到底有啥不一样？！！",
       "duration": 285,
       "catalogueIndex": 118,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1EB7G62EGE:xiaopeng",
+        "suipo:BV1EB7G62EGE:lijie"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1EB7G62EGE/"
     },
@@ -867,11 +904,13 @@
       "title": "1234步职业厨师教你如何自助餐吃回本！",
       "duration": 321,
       "catalogueIndex": 116,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Acjc6JEA3:unnamed-buffet"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Acjc6JEA3/"
     },
@@ -956,13 +995,44 @@
       "title": "三个菜下了七碗饭！超全猪肝下饭菜！",
       "duration": 548,
       "catalogueIndex": 111,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "三种猪肝做法的厨房教学，提及既往用餐不构成本片餐厅测评。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1vUVg64EJj/"
+      "url": "https://www.bilibili.com/video/BV1vUVg64EJj/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1vUVg64EJj/source.json",
+          "sha256": "7c7706b79574184c482a4ca8981884bc9a945b16f340d633e3607f47d1894ea3"
+        },
+        {
+          "path": "evidence/BV1vUVg64EJj/original-view-api.json",
+          "sha256": "21536f8be90eaeb37c7522a920ecc8262283e628c63c112348e08ecb3b7f35b1"
+        },
+        {
+          "path": "evidence/BV1vUVg64EJj/transcript-small.json",
+          "sha256": "8ccf081a6bd0dd30ad77ef8b7cf6044ec25d2b4fbc2abf30acf2c268d5fc48bb"
+        },
+        {
+          "path": "evidence/BV1vUVg64EJj/dish-new68-10.jpg",
+          "sha256": "06147039ac21f13cf74e51a9d84bda2ebbefa12196eea0318ac9f553badb824a"
+        },
+        {
+          "path": "evidence/BV1vUVg64EJj/dish-new68-150.jpg",
+          "sha256": "d43705baee94432a18cfc5da0980d7ad8007dc8afd757d4fde2e1a39478a4617"
+        },
+        {
+          "path": "evidence/BV1vUVg64EJj/dish-new68-320.jpg",
+          "sha256": "f2e7a9946fba7e67c67fb81ac6ba2e0bff2fb82c64331a890dbe9adc7c7d9755"
+        },
+        {
+          "path": "evidence/BV1vUVg64EJj/dish-new68-500.jpg",
+          "sha256": "2c319deaffb18b81c8cbc29ed7929828d961801492c4d8babe831147c9e3c2ad"
+        }
+      ]
     },
     {
       "bvid": "BV1RUGf6oE74",
@@ -1568,13 +1638,44 @@
       "title": "特厨最爱的菜？今天原版来啦！",
       "duration": 714,
       "catalogueIndex": 78,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "邀请厨艺小湖南老板到工作室教三下锅，主体为烹饪教学；开场回顾旧探店，不将工作室试菜当作餐厅菜单。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1FUzLBVE5z/"
+      "url": "https://www.bilibili.com/video/BV1FUzLBVE5z/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1FUzLBVE5z/source.json",
+          "sha256": "308456c8664dfc13f399518ec68047bae85e244d00cc9795141b97bf80924753"
+        },
+        {
+          "path": "evidence/BV1FUzLBVE5z/original-view-api.json",
+          "sha256": "1c3557ae097a77fa7fd0d74e32061f1ca23c13574d6d8bb0076825562457782c"
+        },
+        {
+          "path": "evidence/BV1FUzLBVE5z/transcript-small.json",
+          "sha256": "65b5542d01c167a1e372d12f2b473bd9e7ffbffe8c0391c01688efb28a2bae94"
+        },
+        {
+          "path": "evidence/BV1FUzLBVE5z/dish-new68-10.jpg",
+          "sha256": "6f3ce55fec5a6b28a0f48830b12d4269d50b1cc34d3d6d86f9a4f8269510ce64"
+        },
+        {
+          "path": "evidence/BV1FUzLBVE5z/dish-new68-200.jpg",
+          "sha256": "e844a553d7c7057974ff25f9cc0f8478978de503043dd75169c11790f534971c"
+        },
+        {
+          "path": "evidence/BV1FUzLBVE5z/dish-new68-430.jpg",
+          "sha256": "e775eb82c9536b87b80c0d10bf7e98eddcf04a0d17c1384a8c987860010e283b"
+        },
+        {
+          "path": "evidence/BV1FUzLBVE5z/dish-new68-690.jpg",
+          "sha256": "4f95a32bac5fa69e9febb9df48269587b6b89db3966777b2f42a54557ba8ad52"
+        }
+      ]
     },
     {
       "bvid": "BV1RirSBKED9",
@@ -1584,11 +1685,23 @@
       "title": "2025年度总结",
       "duration": 384,
       "catalogueIndex": 77,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1RirSBKED9:furonghuang",
+        "suipo:BV1RirSBKED9:sihua",
+        "suipo:BV1RirSBKED9:xinlaizi",
+        "suipo:BV1RirSBKED9:liuji",
+        "suipo:BV1RirSBKED9:fu1088",
+        "suipo:BV1RirSBKED9:wojia",
+        "suipo:BV1RirSBKED9:xuanxuan",
+        "suipo:BV1RirSBKED9:guofu",
+        "suipo:BV1RirSBKED9:xiaohunan",
+        "suipo:BV1RirSBKED9:huasong",
+        "suipo:BV1RirSBKED9:randian"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1RirSBKED9/"
     },
@@ -1654,13 +1767,44 @@
       "title": "全能！爆香！你们无数人催更的万能辣椒酱来了！",
       "duration": 386,
       "catalogueIndex": 73,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "厨房讲解和制作辣椒酱，非餐厅测评。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV15BvYBuEjq/"
+      "url": "https://www.bilibili.com/video/BV15BvYBuEjq/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV15BvYBuEjq/source.json",
+          "sha256": "4f1b14c8a5e40dcc6cd3310dd615177518e30b1687b38abdf886bc294b1ca0dd"
+        },
+        {
+          "path": "evidence/BV15BvYBuEjq/original-view-api.json",
+          "sha256": "d83ad423538e5f4c8b5be1807877bfb75b3e44c53428462a80b11646b95e3c0f"
+        },
+        {
+          "path": "evidence/BV15BvYBuEjq/transcript-small.json",
+          "sha256": "7b549c04ae2f459aa6880b72bd902c9bee90f427cbb5f12d4f1cfd790c25575f"
+        },
+        {
+          "path": "evidence/BV15BvYBuEjq/dish-new68-20.jpg",
+          "sha256": "8143ddf5dad47ad15d9cf7e8cdf7d0d46f6403086c3d8739ec4a8d03e13073f5"
+        },
+        {
+          "path": "evidence/BV15BvYBuEjq/dish-new68-100.jpg",
+          "sha256": "113de8ddc3849b877f43d93ee0d68dd98ad12173ee94090228e660d82c3591c8"
+        },
+        {
+          "path": "evidence/BV15BvYBuEjq/dish-new68-210.jpg",
+          "sha256": "5a96b53c5418c56993f2dc1c5a8f56c98d31ae3d415bbedaf5065abb56074eb2"
+        },
+        {
+          "path": "evidence/BV15BvYBuEjq/dish-new68-360.jpg",
+          "sha256": "42f8de8b7add593a39ba0d4a53fbd1f4617d4e53f6fde429c35f3d5818771fc2"
+        }
+      ]
     },
     {
       "bvid": "BV1bXBgB3E77",
@@ -2111,13 +2255,176 @@
       "title": "藏在祖国边边深山里的鸡是啥味？！",
       "duration": 222,
       "catalogueIndex": 51,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "原片为云南怒江泸水漆油和鸡的食材文化探访、作者亲自在村民厨房做鸡并与幼儿园儿童公益聚餐；没有餐厅经营/到店测评依据。实际吃的是本次自制漆油鸡，不能把村民厨房或幼儿园虚构成可推荐餐厅。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1dwxCzcEF5/"
+      "url": "https://www.bilibili.com/video/BV1dwxCzcEF5/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1dwxCzcEF5/source.json",
+          "sha256": "4d5a4d929585cd0c14aa81791f97317e4003c616cc318a6256a8aa59b068e59c"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/original-view-api.json",
+          "sha256": "93b823b81af3038f573fc1fe89cb466ea2d926bdfa70bc6562232deb615897dc"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/transcript-small.json",
+          "sha256": "603adebf5b3ee551dd01b3dc328d5f1a95609cdf77de1976a38610576f5b0829"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-0.jpg",
+          "sha256": "f45b39ce16bdad7d79299405ab00c284de2170e583a246e8e073a51aa1c715de"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-6.jpg",
+          "sha256": "34b7d9d5cf042f7966ad9520577b4f230da5f306ad08538d94a776fcf9d653a1"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-12.jpg",
+          "sha256": "837e440b19eee8a41ad6bdb5e71761c4b89356933864b04e82630e5d4ab169e5"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-18.jpg",
+          "sha256": "1c3ee46d0fd2c2c502290fee1e61b1cc68b18f30fab46ed2eaa6d251b0834166"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-24.jpg",
+          "sha256": "e5ecfcabbbcb8c05b8726e7342493eb247f5ac63edcd3cd014e97fef62ae6b1f"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-30.jpg",
+          "sha256": "13db2e287dea950f78a5e3fca0000f588c3d86e19ee97615387dda75eb9f04fa"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-36.jpg",
+          "sha256": "9ae708145ff7487d02033ea4706ebac4bf891ee47b5a02892164cf8160f3cfb4"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-42.jpg",
+          "sha256": "1a7aa942769b6b53ba2a63e728df9721eba6dad9138ff3785adbe83ebd2f25ed"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-48.jpg",
+          "sha256": "509448851e4505d8ada120fece1f7862aea6c987997fe27a2ab6e0295f8856f2"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-54.jpg",
+          "sha256": "5d9965604f6ff7c1e13f57b6ab297c33a4f846b1e352aaa7c7ddcb005eba5c0f"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-60.jpg",
+          "sha256": "6ecbfd55224768c136213c3bddc5d110f7e640cceb6717a810f211751ca745e2"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-66.jpg",
+          "sha256": "965fe0badb3a09416971e9dfee2f251a4d569b5407d9a4b4cd1e634a1c0ae221"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-72.jpg",
+          "sha256": "807fb88065b3608bd0d523baa4e5d33fa63a868b120cfe1bee666d4ccea722ad"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-78.jpg",
+          "sha256": "6c255b81204ad2bf715c8a2d3bc01cc92ef4d763978b0d0e0b96b3b4786d25a9"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-84.jpg",
+          "sha256": "f3baaff3571d56d71abe76d1bceb205ca463590a3e8942a2ea49a5930b3ce1fe"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-90.jpg",
+          "sha256": "7f7a45a4534036a8c7409d7b2bf2b4066a1c19c801d6687fb1a1f64c226d7df3"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-96.jpg",
+          "sha256": "d699b675c888a0891a3acd7c4ee45d5d834db966e998585cc32f408181ef1c21"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-102.jpg",
+          "sha256": "1eed2f96cb7467000016856f58cbdde204b4e4716d1646b8fac68b6a79ed95a9"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-108.jpg",
+          "sha256": "354f1e629530c4cb78f6bd93a2ed0d61558035931aa63071300d0ed7a2d4fa83"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-114.jpg",
+          "sha256": "1007669942ec0e1c809577354eed429beec6497d26120b3857112b136f06a9eb"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-120.jpg",
+          "sha256": "bad31ff38e7c7b2bee532f8d64783bcf200a9e04fefbd9bbb3a99ed819a1fb6d"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-126.jpg",
+          "sha256": "dd9b2938544e2736efdb1b65e3340d765c299538f3f93cbda4249611580946bb"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-132.jpg",
+          "sha256": "623cb349585670ce9e77c13facb8a1cf1b82657c358929ccd9dff6362e375220"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-138.jpg",
+          "sha256": "bc9672091724608aaa84fc410d30e1e7e1e14312371931a47ad320754aef3f07"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-144.jpg",
+          "sha256": "e888414794080c5688d7a32eb4dbc0af1e7ead97bd516df568304b70df84cb72"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-150.jpg",
+          "sha256": "733bff1ab1b0891fcae805bbd486fc763b4dca6aeb00df6181fc0689b1822631"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-156.jpg",
+          "sha256": "d100c2a71cf5f0b8208d61cecb8c8662fa3c114e51509f3e3b2a82df0746df6a"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-162.jpg",
+          "sha256": "c1ea5f697cdea685fe5a4c92831146571a66f6fcc4e3dcae8723c3f72a657a2a"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-168.jpg",
+          "sha256": "2b388b1481b21492de4f06dca6466c88d61c89aa7160c463ae94297911e2433a"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-174.jpg",
+          "sha256": "49cb1bbb61f30caa706ee4ad33e9eb04c710d6fbfa8706af7f7caad1a8487b61"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-180.jpg",
+          "sha256": "53c033a2a297ce777a33546c90a778d13bc0a5d4951e2dbaf092321cda60eb0e"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-186.jpg",
+          "sha256": "060841387abce68c686e1f97a2f923e0af85edeea4c3cde285e2e58852bfb3a0"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-192.jpg",
+          "sha256": "8869faee1c8cae858dfa59225f459051ddfe0ec8c3238c4e651aa468720f5423"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-198.jpg",
+          "sha256": "2ec1f4adf40a53d41a7cdd31cbc781fe48ca575ad6955ea7d01fff659a17b878"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-204.jpg",
+          "sha256": "e594b370120cfb1c97e5db440044c0dc619b2d41fd40fbd4f0536410a2f33ce3"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-210.jpg",
+          "sha256": "47e718708a4490d085c7ed431b7a55afe64cc4bdf176aa3bafe60623a3589e62"
+        },
+        {
+          "path": "evidence/BV1dwxCzcEF5/root69-216.jpg",
+          "sha256": "1c0a7a194cf0dd3fc1bb23362e7bc2414113ab2ce10f3faa7eba8ce7b7556c71"
+        }
+      ]
     },
     {
       "bvid": "BV1haHKz3EMG",
@@ -2366,13 +2673,176 @@
       "title": "回归?!下饭爆香的水煮鱼到底怎么做!",
       "duration": 510,
       "catalogueIndex": 39,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "原片为作者在厨房完整制作沸腾水煮鱼的烹饪教学和自制品试吃，中段游戏推广；开场提到此前徒弟店仅为菜式背景，非本片再次到店，不将教程成品归为新餐厅测评。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1Q7h2zLEGd/"
+      "url": "https://www.bilibili.com/video/BV1Q7h2zLEGd/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1Q7h2zLEGd/source.json",
+          "sha256": "40609fa6b607bf28ee2debd42bc8ab20405f7a1d7b3e4820d04eb54b2ed46f81"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/original-view-api.json",
+          "sha256": "b338ffeaf63d555b5d5ef88da067bf2c7427077027074a1a4e6cf8970d2dfff8"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/transcript-small.json",
+          "sha256": "80f032802b1ae0471cdbb1b3613501e04b926ecccc861dbd49910d2e06af9f9f"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-0.jpg",
+          "sha256": "fd12cd766566f0388b6324e1cbe39d2573c374a7b57439eb128652ea47530916"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-14.jpg",
+          "sha256": "39649b1c065418a76c6b76d19c0392239718bbc21a9c1a4622f772b56451aa56"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-28.jpg",
+          "sha256": "d0e632625ee24e2fbe2c9828b53ff30e8716f279c4063ea58d0c0986ad26b2c4"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-42.jpg",
+          "sha256": "710eb368a74897c80b4f1bcdcf217f59c6ef1d72ab6ef5c0d7c6edb35b951420"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-56.jpg",
+          "sha256": "a0124e6acb8e4c74b0e181bd5da56dc20a0a24b57e02a231d52cbdcd09f50646"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-70.jpg",
+          "sha256": "e374c6d17822b5128ff8c931ac93b8041c77601444fa6f2ddf7fcee35054592a"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-84.jpg",
+          "sha256": "4d88608a90e9c01825f2e4205300d857a6f64796c8c501f98307f23e323b0e8a"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-98.jpg",
+          "sha256": "65447ed8f5763a715c3d41b92822cb3e1efda7a10dbde53e85b99c2aa6aa9805"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-112.jpg",
+          "sha256": "c0bf595d9254e82e481eb9135225ff6255a50fdbe9d998fff421eb5ba09d5256"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-126.jpg",
+          "sha256": "371138967bf7a084895475574d12c76d203e6c3f5e273fe5de0e26c90bc2faf9"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-140.jpg",
+          "sha256": "2ec45c3d1739608cc728f6ab528d73ee60d6f350a05c6ac52cfb57f9fda65d10"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-154.jpg",
+          "sha256": "66d19b69b22bd2d7e36d702acb05700c1344bc3ad312786d88a78ab8ee0da39e"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-168.jpg",
+          "sha256": "93bbb8a0289e93320c2786865970c1d0dc71ce185131c653cf03aee1d1fffc0e"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-182.jpg",
+          "sha256": "09bf0170f54e207670ef4e290eaae4c58a5bf5233fe5a11b440a5cb5b772d7c6"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-196.jpg",
+          "sha256": "accee407197920437368eecd9d95075e5a5739a8aa051cc8b799de707ae64ae4"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-210.jpg",
+          "sha256": "d3fc587898a7e3b7500a3d273d872370c073a52e50e05405024f3d79887a52ff"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-224.jpg",
+          "sha256": "8724c92090c8f7e939aa8dee6f6e46cc7894dcec28050f39d62cafbbd39ea27e"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-238.jpg",
+          "sha256": "a4c2b7c8d5cf824733f9a662d7ccdb5d4f6e1b221b7393ae02a9a73d08a478f0"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-252.jpg",
+          "sha256": "06560713d1edde5a0c581d87932e66dd56633d8ab734d60a54174f4c13658435"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-266.jpg",
+          "sha256": "74f2c96794d57951bb4770cb6cc8ff6a62aa8e44d022f3425c7752b7226af632"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-280.jpg",
+          "sha256": "05949f325b2303d40ea1f086cc967db4ad8a2b27522ff4e425e2d3124d678b90"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-294.jpg",
+          "sha256": "1f590a4928ffb8dd36a5efa2fdb09dae49e9e7dc69d94f2bbd744967b1402631"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-308.jpg",
+          "sha256": "d274c8c0fea5700cd2d0e1346ec5dec3e182e149bb031228ef0ba96bf63f8297"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-322.jpg",
+          "sha256": "786219ac0b10280f69f368761b9ee326eb382ca920e33804d77034b9031d7285"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-336.jpg",
+          "sha256": "f94e391ed0339c602b60e6ca567c88af49ee070517fb7d100e9a26d52c0f6409"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-350.jpg",
+          "sha256": "4fb0152b4dbdb3bed457425b0018ac04876de87c87b81bc90517cf4c857d88cf"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-364.jpg",
+          "sha256": "c45fda487b348b124fd03f44caf4319d86b9318905d7bf546aed6e9a598bb926"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-378.jpg",
+          "sha256": "01640742dbee4406879c1b5e49f135b63da2071fc8dfe8eea97f8d6fe2da97b9"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-392.jpg",
+          "sha256": "c514a9d3d3c51b60aadb730ef74b87db159101ac934ecf6444ad705f90e2fca0"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-406.jpg",
+          "sha256": "ff966a52987e3963ad88506c117f21ff4d980be9cc59182561f6e8fd16f233e4"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-420.jpg",
+          "sha256": "f52ccb7b8c58a9baae4afc5e5fd9ea94a7520c9d7b78530b4a879e790c6fa3cd"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-434.jpg",
+          "sha256": "13e975f63c04b0e7e6e79e9edcacdb390e4865aef38e9a7168c8305052e52dee"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-448.jpg",
+          "sha256": "f8296f33d4db2c01a405ec91e8da5388e0a3369e0c63865d5184b64a6b9fd83c"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-462.jpg",
+          "sha256": "cb5b61384792f2e0d0773d1a6d3e4913d51459f234ac9e3295c6f9c5db5eceae"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-476.jpg",
+          "sha256": "751e677fb9866a5fbf088cdb8404a58b96e9dfa37d59cc5b09e2ab88075aea20"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-490.jpg",
+          "sha256": "378daeac94afeb3321641d942c92df5f85a962078671a8e80e7e72d68a398002"
+        },
+        {
+          "path": "evidence/BV1Q7h2zLEGd/root69-504.jpg",
+          "sha256": "5d948e2997fdab034fa97a3006cf5546a81087194e393b54755a3b3ccfe1264d"
+        }
+      ]
     },
     {
       "bvid": "BV1xCeDzREF4",
@@ -2624,11 +3094,13 @@
       "title": "特厨溯源｜吃“松茸”长大的猪是什么味道？—藏香猪",
       "duration": 232,
       "catalogueIndex": 32,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1K6tFzPEJ3:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1K6tFzPEJ3/"
     },
@@ -2946,11 +3418,17 @@
       "title": "特厨体验 |清华和北大谁的饭更好吃？",
       "duration": 214,
       "catalogueIndex": 14,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1xANUzVE4T:original",
+        "suipo:BV1xANUzVE4T:pku-unspecified",
+        "suipo:BV1xANUzVE4T:th-guanchou3",
+        "suipo:BV1xANUzVE4T:th-zijing3",
+        "suipo:BV1xANUzVE4T:pku-jiayuan3"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1xANUzVE4T/"
     },
@@ -3268,11 +3746,13 @@
       "title": "揭秘！吃一顿国宴是什么体验？",
       "duration": 275,
       "catalogueIndex": 1,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV114EezqEm2:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV114EezqEm2/"
     },
@@ -6876,11 +7356,17 @@
       "title": "特厨测评 |鸡肉汉堡大横评，谁家的鸡肉汉堡最好吃？",
       "duration": 224,
       "catalogueIndex": 230,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1jj411a7tZ:original",
+        "suipo:BV1jj411a7tZ:dicos",
+        "suipo:BV1jj411a7tZ:tastien",
+        "suipo:BV1jj411a7tZ:kfc",
+        "suipo:BV1jj411a7tZ:burgerking"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1jj411a7tZ/"
     },
@@ -7517,13 +8003,140 @@
       "title": "淮扬菜博物馆，看看最正宗的淮扬菜咋做？",
       "duration": 165,
       "catalogueIndex": 196,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "全片为中国淮扬菜博物馆参观，展示菜模、宴席陈列、书籍和技法，未实际试吃或评价餐厅成品；不把展品菜名当作当次测评菜品或博物馆菜单。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1794y1r76F/"
+      "url": "https://www.bilibili.com/video/BV1794y1r76F/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1794y1r76F/source.json",
+          "sha256": "37e4fadd0cdd355b901ffbdd1116f3b5e3eb85200305a969f0f6638dcb94801b"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/original-view-api.json",
+          "sha256": "9d2257ea9da1ec4751a07f0e422ff062b249e105ce3ef8ac4628b0aa79f662c1"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/transcript-small.json",
+          "sha256": "54d5386924f1935be6f49e9e07da793caae292cdacba1219a494620e156b8547"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-0.jpg",
+          "sha256": "a176059fbf09e2644c4ac394123f08c7233ca76871e1924a259111dcb5e7de1b"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-6.jpg",
+          "sha256": "fcd9beb77f303182d6dd5709204079e95524b66a2337e4952f6ddf27ce94066f"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-12.jpg",
+          "sha256": "7436b712ec2b4a5d2fe63ce1ba0ed73e41f2052adc4e54bbdd9c2cc89d91fd1b"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-18.jpg",
+          "sha256": "41f982065244d8a9ef759f361aecb0c4ee9ca540d4cde3f20e2fca66713292a8"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-24.jpg",
+          "sha256": "ef35fbf274786ec810eb166e4108935090c6af71180b4663e9c89286291c38ab"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-30.jpg",
+          "sha256": "83f5ab2862a0eb6bcd10b82354d9bc0afd72acea1a2b5f55c95045e7877358ed"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-36.jpg",
+          "sha256": "59f9c5f51fd511b06460dc1c1ec5e4166023466eb5267d9eb9c39e23c9eef406"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-42.jpg",
+          "sha256": "1f8d46f26226c624a61b98c7999d2e8cfccc885f9bcdef83e4956077da1ab5f9"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-48.jpg",
+          "sha256": "14b44181212e33d232416e3b3f6864e6f5f424f0ddcf3cbd91970f5faf180667"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-54.jpg",
+          "sha256": "0123c9c4cfee6a4eec94d47f9b98353138e725ade8d76a7b5c96228b5823892a"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-60.jpg",
+          "sha256": "65f53732168c6520469588ddb23ddec90359ffcb25381332d96967b828552ab1"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-66.jpg",
+          "sha256": "e3dfe34b6a267d8463b8a429808ee037916042f42c8d5e1a40bd2b8e5fdb04ed"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-72.jpg",
+          "sha256": "4512c5f4f3d3b05c337d1367e04cce21af38c8341b9b0555ea5afb05682b37cc"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-78.jpg",
+          "sha256": "1a2752d8921ac14e17552bb605b8daea29fb0b561086f87e0140decda51d07ef"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-84.jpg",
+          "sha256": "39e752433b00c8f7c9dff939f037bdd824b21fe1bf5e91be3b91b9d9f2d862c2"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-90.jpg",
+          "sha256": "2c36e032ef0829532e6965cc5c976a786869eedce4672b0a225b0edc356626a2"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-96.jpg",
+          "sha256": "1e524c3221cd34f0245803ea652da739c09791fbc1a9c60871c6954c0bd9dab9"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-102.jpg",
+          "sha256": "9ad0c4e7757cc3b76f2a88b3c0b591c4fa0493b5a6bbabca3d1f5cfa0ca79f7b"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-108.jpg",
+          "sha256": "a58ac3e2e62685a7daddb9951fd0c2ab2e79ae7b24a6533b637ee0d4a8148114"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-114.jpg",
+          "sha256": "a9c480a544a77fe1f8fc31cf9be6e679145b64ee6f1f652a9a5aaf52fd130c95"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-120.jpg",
+          "sha256": "3b092ca58db21bdd6f31f2c636750fce0d16a8cdc7943baca0a4fdd092eb53b5"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-126.jpg",
+          "sha256": "9180c56414eb13ad3965c5627702872a938a1fb6e1d3983788cef4508232e77b"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-132.jpg",
+          "sha256": "8db6c18b034a9078a0ece67a90c4711fd05382465259fed14ee3a82562330a9a"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-138.jpg",
+          "sha256": "4a1fb862c08c222afef13b899c3ae56b0ec7decdd42b3b13df4c6b4d5d76e809"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-144.jpg",
+          "sha256": "97c12b2e56c8fba44657e03b6185ef59b3a07a87793468754d518a0c2f6cf072"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-150.jpg",
+          "sha256": "ae85715de37a10533cc7ce4c16044a57a24710ea705aad5505f18396d6f1a926"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-156.jpg",
+          "sha256": "d11f9ba7e58b3be5bca8048df563cd738545c8e392fc11567f0abd322fcda54a"
+        },
+        {
+          "path": "evidence/BV1794y1r76F/root67-162.jpg",
+          "sha256": "363e7d727a10a0f06762ea9595086dd7b185cb5279baf6f7bf2d9dab224bde2d"
+        }
+      ]
     },
     {
       "bvid": "BV1LF411179L",
@@ -7623,13 +8236,128 @@
       "title": "特厨测评 |锅气香精？是个啥东西！",
       "duration": 199,
       "catalogueIndex": 190,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "原片为网购锅气香精及包装预制菜对照实验，展示包装、复热后加/不加香精并盲评；未有餐厅到店或现做外卖测评，不将两道实验预制菜虚构为店铺。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1Ku4y1B7cC/"
+      "url": "https://www.bilibili.com/video/BV1Ku4y1B7cC/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1Ku4y1B7cC/source.json",
+          "sha256": "0d568d1e02e39cdf1e71ef37239e36eb1fd3f9c1cfcd30f60b69e90c95205cb2"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/original-view-api.json",
+          "sha256": "922ba6483923bb6552b73589edc9303c0e77768878992a8dfe47f3fe8c092a26"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/transcript-small.json",
+          "sha256": "b1fe712dc4ac7b49a60251e89b33fd334a5cf5c0b37a2f1b44810299f05174dd"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-0.jpg",
+          "sha256": "c03e2a6a14e8bc1b2d2a1e33d31cbe30dbb214b858c939c62326156c9007527a"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-8.jpg",
+          "sha256": "e8d4d582cdd4d8ef173df2dcf905780a401eae2fc029f904ac10455686a90d30"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-16.jpg",
+          "sha256": "567899a78e5e976462945700dc2f8a13db1afcb4df4a24dfcb580a561a4d62bc"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-24.jpg",
+          "sha256": "94233056cf189c5d9114043b1ccb06186d65a6e4b0244c833852b0f8eb182234"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-32.jpg",
+          "sha256": "5dee6d94720df8dfd8239592e3fd44d3fa028fec94fb56c3a7c2987eb2b98af6"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-40.jpg",
+          "sha256": "be19c149016364992ea4c3a3ecd83f9f6e7996d4660968d26ea5d6dfffd1a9d6"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-48.jpg",
+          "sha256": "97207dbad8dc5d82ce98b4fa2961db8fc6a4b9cb1f2c040deff4708f55340e4b"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-56.jpg",
+          "sha256": "72945a5876f6cc86d9f617e52e2bacdc7f1c72c2249f347644da333d40a68dc5"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-64.jpg",
+          "sha256": "c331357eb73031c058eda9ab3472344deda903ba5dfe4ac7f2bf47eb552c11c3"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-72.jpg",
+          "sha256": "dc7675ad6f672359eb378dc029894a8950d4c3c5e254de3665b28417f9b94f2e"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-80.jpg",
+          "sha256": "94faa398f126b5d0ca3930d5281502dfa79127f81f93dde7da5f9dcae70e4d32"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-88.jpg",
+          "sha256": "6dcff0bf934862af32a234d96639147bded434042bafee6cc586062ee3549b99"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-96.jpg",
+          "sha256": "aec3186d70bfa7b0b92feddb3b14a1519c7f1264024bfe76940c626112761bb9"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-104.jpg",
+          "sha256": "807214455c4d47975ba1a406e26f92a8b4b6f936c11d2d74386bb40cbe0dcd91"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-112.jpg",
+          "sha256": "ca88e8f8eda0827ac79d2d766c92bd33535d2ebf903694577f1a756713d3e7da"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-120.jpg",
+          "sha256": "6febc37ef9dd420dc4ad443270b0c2173e7028a7555a59cfaf452dc091493424"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-128.jpg",
+          "sha256": "e452bd2864b6cd95449ce4a83b359d295241fd9202928653450beb482c30990d"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-136.jpg",
+          "sha256": "7823ea6f23ccb2437562033bd04949adb6b3f996a839f3db0966be8318606f67"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-144.jpg",
+          "sha256": "c1570a21a775cbd20dc4c06b26643840e2a57d863dfa5bc617bffebd704f6e51"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-152.jpg",
+          "sha256": "10752db033c83502ac71a9db048c02be8d9ca118e930005bbb5fcac0e2ee999f"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-160.jpg",
+          "sha256": "6ea9b6badf066623d1ba4291b5b3c560b7b2204b0621d39a2aef1d01720bef18"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-168.jpg",
+          "sha256": "a6823fb656546518000a1bb288203f3d95693b026e792906f708f11c93725ca2"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-176.jpg",
+          "sha256": "815eaea39a9a048645376843ae0775c9499658567d2909cdbae88b8e37df345c"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-184.jpg",
+          "sha256": "b93871d9a7b6ad4107d4c7a7e74a3410947cf381c293767cebf3ef6b578bb494"
+        },
+        {
+          "path": "evidence/BV1Ku4y1B7cC/root67-192.jpg",
+          "sha256": "ad29200c530288a0c0bfca2e31ea4e96fbfed472ed01c6b1e378106d50972216"
+        }
+      ]
     },
     {
       "bvid": "BV1BV411V7xY",
@@ -7891,13 +8619,288 @@
       "title": "粉丝一探，小隋立现。",
       "duration": 235,
       "catalogueIndex": 175,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "原片主体为借厨房给粉丝制作狮子头、粉丝聚餐唱歌和品尝粉丝自带菜/蛋糕，未对承办餐厅作独立逐菜测评；161秒后明确切入早期投稿回顾和节目花絮，不是再次到店。回顾中的北京老字号、狼大爷等原探店分别按原BV核对，不将粉丝自制菜或重复片段冒充该次餐厅测评。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1ea4y1w73P/"
+      "url": "https://www.bilibili.com/video/BV1ea4y1w73P/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1ea4y1w73P/source.json",
+          "sha256": "1065eddf2f94ad36e05d2df311d82e992dc9290ba83ffba1439beb6faec86e2a"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/original-view-api.json",
+          "sha256": "c6ce5af8c69bf2063b47f7a0498bdf9c9ea4ef84d9416c1d1c9ceb31179f23a0"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/transcript-small.json",
+          "sha256": "44aab62cfd42091abf9a9adf2a9e46bbdb8813d10c57b75c869680b28d5250fa"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-0.jpg",
+          "sha256": "835bd2aa813969a8465179f05de3cf7a6d9f6809aa80238ab952515ca0889b00"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-4.jpg",
+          "sha256": "c384c549347d6c4336744085a05e71a81090014d7ba94ccce287fcde9e9f99b8"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-7.jpg",
+          "sha256": "e4ab9fc5e75b6fa46d4b49e3a6ef70ea41f913e862191464aa553476f9439af9"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-8.jpg",
+          "sha256": "ff4d32fb95a125a7ec71b122a3d948bc481b590f0777fbd3f990ef731318d6b4"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-11.jpg",
+          "sha256": "3ff06f473771c2dc8a6a0dbc98870072efd0f5dc66a1198f94c4aecac3c88915"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-16.jpg",
+          "sha256": "406c98b4df86ce1e6b9f75c3ac4969a7f64b6aa31ee06dc391c16899a7ef89c1"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-24.jpg",
+          "sha256": "b846927da75a6156b0aa329a1def9819a3222d833b94dfbb97133536ef45aa46"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-32.jpg",
+          "sha256": "16c79b90c4c56ea81c0dc4778f172688200a8152113c1c043c7c174e25bfffa2"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-40.jpg",
+          "sha256": "63409cd8b06d5178718956d31695e9240c114fe36cf513caeac4e17a36801975"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-48.jpg",
+          "sha256": "c84a1bc397ed76c7754bb8b3f53517c4a133efebe62de19838607dff70e7a932"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-56.jpg",
+          "sha256": "3b1eb9570f290347365521501207558a36b3041a888ad350d97d8b5a3d9c8cd5"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-64.jpg",
+          "sha256": "0d94e975022fceecc7d513f5df8687ddcc858cec171987ff64c16715f04daf80"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-72.jpg",
+          "sha256": "ba84d2b8372e743e45b73dbb8155b2f747ba340497dd87414f8f12a5c6766d8a"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-75.jpg",
+          "sha256": "e1cc3b1782d86bc8eba119936ab53ae71975abcfb0b8296a61a64c8a62991006"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-80.jpg",
+          "sha256": "29eb531089e7cf1cea60b2c87184a36d1d8e630dff768bc66abdda12ef9b5601"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-86.jpg",
+          "sha256": "85cdcec24dff3f36cc2ee6cb3d5750b22265ce90fe1b87843f358b1e28e88398"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-88.jpg",
+          "sha256": "ced070d8a67627ffdfe292068666d5071b1209f2a8fb2cf0ed1e1742a14d9e03"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-96.jpg",
+          "sha256": "a475fa2dbc486bc68789f7d0acdc7b21d3f009822734698f7996d8f893c51a14"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-100.jpg",
+          "sha256": "2156eedee2de4a84b5f5285dd1197180f8e855af3defc0d1ccee2b2ca274b27c"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-104.jpg",
+          "sha256": "f4a34032e1500213b01433f2f56c629f896934fdea540cbfd1756bd70800d9d4"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-106.jpg",
+          "sha256": "677b2006dd7d95d1f6a392224d0f108f7d3711196a5b317a7c48e180ac1c79f5"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-112.jpg",
+          "sha256": "83b9635cccad4dea1a0e6799e44be61c59d9f741ddb4bc9de8cc6a8dd92f90b8"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-116.jpg",
+          "sha256": "6529c521ab5dee80ce644db4f6c2161aae6e6000f816eaef2fecb92c093b13de"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-120.jpg",
+          "sha256": "ab2b483eaa81accaf412fe470bec47a87335f521dd3bc1b6325760a0200c3438"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-125.jpg",
+          "sha256": "28dace7457b559a2e71c34ce15e840844e0b020d875ba30e46b8c994f6839a6f"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-128.jpg",
+          "sha256": "557b486dd8c48cc40f70440468ce37b5e29123385cc08bc4be3870635e40924c"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-133.jpg",
+          "sha256": "8869ff57aac448650878f0c9dc40675a0f2a8cd2f74997d82c152b263438fee5"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-136.jpg",
+          "sha256": "4f375816c6ab560c5cc00c695ee6d244d0399b0e17c19e994bd90081309d8274"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-144.jpg",
+          "sha256": "3da261076d2c3a5855e4fb82b67858b1683d14a2e270978d0f05abc212495b7e"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-152.jpg",
+          "sha256": "1927e97a62276ea24a7b790c341c9ad0291dee06cc351fecf5e5a795a09c2bf9"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-157.jpg",
+          "sha256": "1c7187125d896fdf52a6442163e0a5846464f2acd274a66cd7dcda89fac67b0e"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-160.jpg",
+          "sha256": "18813cfd9718dc8f24e3de7bc3e50ced072a7dfa82228f2ce5fa1d4d2a18b733"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-161.jpg",
+          "sha256": "82d85ce6612e7a137451eb849132127cb9c36e4a6933bed862d6d904da16c385"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-162.jpg",
+          "sha256": "702622b1ad982fdaa77306f761fb0671ea6fc0517cdcd71bd46f7e3ac4d23553"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-164.jpg",
+          "sha256": "b00a55a21e064982abbd43ef1f2233cc4379962bed4e7f3f99c69ff6b12eb443"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-166.jpg",
+          "sha256": "6015108525f8eb689e2d3686a0ac54cc3e8ce0df649b84d63b127868ef5ce643"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-168.jpg",
+          "sha256": "038566c049e9f06d7a32f8d71a53e6e52bbc2e0b5dc1d9aadf93784ee1c87595"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-169.jpg",
+          "sha256": "c65ec3801c28861d771485be0470c58c3ff56899838b798c30738bbd31e961d6"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-171.jpg",
+          "sha256": "2cceaeb63c27ced45b0d4b7c0a0a6437fbc1e743b54184df1d1a795e8e9c73e1"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-173.jpg",
+          "sha256": "20d05839468996cd1bbc5dc92df6cd9e75c1173f403e89a658ca8634a571474a"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-175.jpg",
+          "sha256": "72bee565fc8f742829c80a931a6f0ecae2b14531d51db99411f75559a8b7c267"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-176.jpg",
+          "sha256": "9a6d878aa84facb5a73281d7f00a82091898a9afa52756210094acf023661447"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-178.jpg",
+          "sha256": "52a2a92b7696bd335107080f32a9e5e5781c8e69dfc2582d4384c6ab39fa39aa"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-180.jpg",
+          "sha256": "c99964adb4184ade9f897f1272424e502d720d296ebf4d33b3ee343b6230d965"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-181.jpg",
+          "sha256": "6de35255c866f484aba64716d0fa6b945a35e6568f5e9134f4dbe0b12f68d1d1"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-183.jpg",
+          "sha256": "973f0b4b0518e485f13cd6b4730bde1be1f6967576c2c006b4cc8312f67e2368"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-184.jpg",
+          "sha256": "1d1b82a46f40cd465766028ccff8dca30dd5c87e8a49aa87429e86174346734f"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-185.jpg",
+          "sha256": "6cf75c73c8467fff12a5e95c8a95ebd65015c39df2123ce43f46d4e0541ed8eb"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-188.jpg",
+          "sha256": "0a0f2498dc72a863a795c543ccc00a0c60b655a35f01e7df70e8395e0b256dca"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-189.jpg",
+          "sha256": "af0ca713baea68ed38b68a7451e13265c88f18a8d986a9521cf8627beda9a539"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-191.jpg",
+          "sha256": "1f23947e15a7d8e88e1ebe11b3c4251f86d7c72199c825e8f894b37785c1c7f8"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-192.jpg",
+          "sha256": "72578a40496334d6f7e1f264dac40705a053f2c178cd58d2e032e84f3f8c0f41"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-194.jpg",
+          "sha256": "8904e5a5da8d14c21c28fef66be948436d9f971f8e45109d670b695658f2f2d6"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-199.jpg",
+          "sha256": "3f5a44a3c1a7c2d2b68190fb9db374eea33ca99496ba4f7435bc51530c152d8e"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-200.jpg",
+          "sha256": "7fdad7a01919330e8d1805fb7725a777171862978980011b8342bf10346403b2"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-203.jpg",
+          "sha256": "107885948dbcd6f5638fe3c986b5f0990d0603e7b77389ad499e662df7dba3eb"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-207.jpg",
+          "sha256": "3d7a97d57315017ebe7f15cf0ce9ca06b64ad6d54fb6f3dd292fe4d342b7b0dc"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-208.jpg",
+          "sha256": "dda8a17b4d23c77da9ac70c3e4a3a07de1bfdd20819630a48b475f68d0c9a63f"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-209.jpg",
+          "sha256": "685352716baf8b2655a5777974f78d6aa94183ff2060f421bd28c1e6942efb54"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-211.jpg",
+          "sha256": "d1383109ee6779b972eff594730ed76f682347cdc612e2d931b8f5483fb4de63"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-216.jpg",
+          "sha256": "824d8892e5e48ee930b59001002f0e5b3786d69e6f8c58a9612f1bcf251dc0be"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-224.jpg",
+          "sha256": "a187b08bae6fb0eecf0a3715eb21239b0a2ce48614fe4dcdd43893518760b3cb"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-226.jpg",
+          "sha256": "a4d169a2697db0701b6c7f36931b4a75e8a862865de115da2cb96d04d29b8a6b"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-232.jpg",
+          "sha256": "9ac4a5e45c3f742324a2091fc71994127ea63a66ce29bed32ebb6f116176ce48"
+        },
+        {
+          "path": "evidence/BV1ea4y1w73P/root64-233.jpg",
+          "sha256": "315def29665f2ce94f6edb1d5cfbca40a7166f226c9214080e9f44187a15796b"
+        }
+      ]
     },
     {
       "bvid": "BV1FW4y1D7e7",
@@ -8755,13 +9758,140 @@
       "title": "隋卞一测| 中餐特厨被速食惊艳到？？网红速食横向真实评测来了！",
       "duration": 331,
       "catalogueIndex": 127,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "全片为购买的五种包装速食拆包、煮食、配料表和味道横评，包含粉节子、半只鸡面、烩面等包装产品，没有餐厅到店或即时外卖测评。品牌即使另有线下门店，也不据此虚构本片测评的具体分店。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1LM411H7cd/"
+      "url": "https://www.bilibili.com/video/BV1LM411H7cd/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1LM411H7cd/source.json",
+          "sha256": "4c353291bf888ff6dc7b37bb9d351308f93b0b637cb052e4fc2b0da6935a2f31"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/original-view-api.json",
+          "sha256": "1a14aff386f9bc60fc265dfc9c9503dbda94e50c8c365fc312e24efcd1298462"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/transcript-small.json",
+          "sha256": "d931f1d97f316a01f5baee6e60d36840903a900cb15e5e929a926a562cb70de4"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-0.jpg",
+          "sha256": "0bf3482b6b8eaba3a2bd912a7ca8f746779a255c5ac57a6af72cae0d82e391ae"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-12.jpg",
+          "sha256": "4569622e01f6ff0d733ab7bd8e92446849e6a41285746989988af19d1c573d0d"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-24.jpg",
+          "sha256": "0a3fbafa808238670b367fec1ad1f45041750f0bcd957011df0109d54cdac246"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-36.jpg",
+          "sha256": "3af445c749ccd64083ac97a9e22d9dc3a082183f0d648ccc41f205dadc6cc1c5"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-48.jpg",
+          "sha256": "fb8288f94604f3fd4dcf7568e6b026a3b5f1d1cefbb0decb63b4174222ac963f"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-60.jpg",
+          "sha256": "a2f46b9b76a1e9649f47df6a1c2f468107632108b9108181c3c29d8ce5e708f8"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-72.jpg",
+          "sha256": "f1381ced5735f81893c77f86527b50012240934036ea308839ed32aae75981ed"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-84.jpg",
+          "sha256": "f7391c73881e11f626a8d21fc5b437adc79279e773a325571d004f8c4e2537d2"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-96.jpg",
+          "sha256": "b3ec865cacdd5e2424528324de8864d0b6ec22f7f68b4a55b3153f762c3fc8dd"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-108.jpg",
+          "sha256": "dec58f6625f032c080c96e7d5e86a336e26e8844c42d9f6fda276b06cc9afdd2"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-120.jpg",
+          "sha256": "599e115a67c729557a937cb3ce4d3c03e7ed41962501d1a4fb523b737743ce90"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-132.jpg",
+          "sha256": "fe88f738da72109acfbcead53c9c5942a9f93752a929f5e109aa3dc718e39328"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-144.jpg",
+          "sha256": "fe09bc2ff11183e0a69dee9b07f31517b2ea79406e16db97ad4819c9cf07d6e3"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-156.jpg",
+          "sha256": "bfc163bcdf86fff1c1df3ec6ccf843daa342c091f04476aaf7e4b125b2e5aef7"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-168.jpg",
+          "sha256": "247898b6728e8b594c3107646f5b193d83e10b3e4a284bffc11f571e0c1a17c1"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-180.jpg",
+          "sha256": "f1d48298c9b59d2c08ea16b7e3e8973d3225d5d91ee725bdce284496467d372d"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-192.jpg",
+          "sha256": "35f7441f75bbba389f5e6054eab1705e9840175de1f17c36fc0fb6b5a1a8fa59"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-204.jpg",
+          "sha256": "b2c7eb3141a39ee9b6bda78eb2f0013aff5e720e99a72a30e8245da01975077c"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-216.jpg",
+          "sha256": "dcf41907202bfbf1dfc47fe0e19ffd02d4c6c79855f54f73b229c2ca48f87fff"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-228.jpg",
+          "sha256": "d05adfe9cb6ee09b225f3febebc6537cb2c02c524c5bc1835d58b65ac9796152"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-240.jpg",
+          "sha256": "7e661bdf9941bcb97fd4eba3857a06f86f3ebc0ecedd356106e07b6e9e32eeec"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-252.jpg",
+          "sha256": "211fb950c79e72584a9a79fb464f35b2b25270664d9272ab9e80cc439191acf0"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-264.jpg",
+          "sha256": "b2ae0f200bf4363942f416fc9a5b42ba5a555b6eb93a81326dfe7dfef7d0ddfb"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-276.jpg",
+          "sha256": "fedce76841724529a840799c8627d874ae464ec6ff4524fcfd9eef1ea9ff8c9e"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-288.jpg",
+          "sha256": "7bedca729a409aee38204212b0ffc92ae63d3cb26790b2ddfa4dc1d1a0b20955"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-300.jpg",
+          "sha256": "22cd4db5038b5daad51810bacb7c3d27cb3e5c5d5cdbaa52b03b94e6f1d55b23"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-312.jpg",
+          "sha256": "a774cb1abe0f0d43ea72eb7a1b032eb7b2658cc84bb72835a9d8f170e779a707"
+        },
+        {
+          "path": "evidence/BV1LM411H7cd/root64-324.jpg",
+          "sha256": "5cb058cd3061bcc597a74c1e9cfc101f57c0aa93d5ace42415ba1417071ba53a"
+        }
+      ]
     },
     {
       "bvid": "BV1FT411D7an",
@@ -9131,13 +10261,176 @@
       "title": "隋卞一做| 特厨一个视频教会你四道夜宵小零食！希望拯救你每个无聊的夜晚！",
       "duration": 656,
       "catalogueIndex": 106,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "原片为家庭厨房四道夜宵菜的制作教学及自制成品试吃，中段含按摩产品推广，没有餐厅测评；不把烹饪教程、广告或自制鸡排等菜品归为餐厅。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1pK41197x3/"
+      "url": "https://www.bilibili.com/video/BV1pK41197x3/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1pK41197x3/source.json",
+          "sha256": "be9716854523d3b5d9b0df0687d7872953ff5d9cc5def28fc0c4ca77b9aedf60"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/original-view-api.json",
+          "sha256": "2d90062c63f07ed39a8825ce05367c18f38b8153f6fd9fcff1ec7a4109665311"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/transcript-small.json",
+          "sha256": "8e629f5a3fee49306342ec3ad2acb8648cc6187e9af660d96f6a255e589b9891"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-0.jpg",
+          "sha256": "859c8b711537bcf7fa275ce968b0ba5d6c88d2bbd36832d8d9b8e282ce339f4e"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-18.jpg",
+          "sha256": "c625783e1aac2b1f9767ea4cd935c22976bdc82459b28f74aeb2299c74342fa5"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-36.jpg",
+          "sha256": "dcbdd27d473f28688c18f71a82fca0f92d0717166d272c5613f7d97d9640745e"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-54.jpg",
+          "sha256": "6693bbaa609e75a6929fa2e8846198826ae41e9a2e259e0b27dbcfc7aff945d8"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-72.jpg",
+          "sha256": "3b423211a64fba806f793627d7133e399d1bf0dbfc1f1ef3fd5c756eb96eced5"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-90.jpg",
+          "sha256": "afcb3b76913fb586308a05deb268e28737b39377ed20d8f39c072fbe857493ec"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-108.jpg",
+          "sha256": "2e8c1075d6af96e1eac2102ef587b36e4e82aea45d616463c76ecfec7289a53c"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-126.jpg",
+          "sha256": "2ba3a23266f178bbda07d5a0ff0af0289c5d7571eceec30414d9eaa0cde6e053"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-144.jpg",
+          "sha256": "6e21625ce7784cbbb858d793b723801b152f800224f5a4c28a9369b21d8b8e13"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-162.jpg",
+          "sha256": "977c246400788877456766725a8ab71ba14f4c586808961da5dbefc691a28291"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-180.jpg",
+          "sha256": "16dcff02503a265b89d131a5bb29cc17c6b85c72ac0cb1dcdc017ca3d878e5cc"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-198.jpg",
+          "sha256": "4bf28f35191d2f34f9b52790f2db1d997c5c3c5576fdcd17106be78731e93661"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-216.jpg",
+          "sha256": "ecebba00ee0f317ffb990efd62ed71d291b911f2df411c8512f1001b380dac3b"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-234.jpg",
+          "sha256": "d2b1a95e3d990e20cfcb674c1232051571915fe5dc03dab000cf960965e41518"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-252.jpg",
+          "sha256": "200401a07719094a5755bfdcda0f72f20eaaeeaf1eda811c4bb2c42c726a90ff"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-270.jpg",
+          "sha256": "f086343b773de8f270885de79cef44fd94327b748b1d5d1170756cc00eccb4b9"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-288.jpg",
+          "sha256": "d67be04243d9d8c8804723fd7a6bdd1afb3fb9d0920ccae8c0824a765a16f6cc"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-306.jpg",
+          "sha256": "6b38a574209977a4ad9cf24f9aa4cec5e9bd273f8465f0296a8afb9b9280758c"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-324.jpg",
+          "sha256": "46cbb9af515de33485ed87ab7aab9dc1403348611f0415b71eb8de7d21f32681"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-342.jpg",
+          "sha256": "c96351e73f76152d14f146e5fd1492b9bf4a654c4ccbf695e55bac74b89eb04a"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-360.jpg",
+          "sha256": "63be7e769527dcb121600a00ee436b03194c8479d1329de829d06e7a7e4c32d8"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-378.jpg",
+          "sha256": "cbd8e162090bc516e299912e8b2459fb076fb5b574cdce40bac88f395d6be865"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-396.jpg",
+          "sha256": "fa3cb9c89a8df2b19c957504253098ab36255642caabe5012b63054b07dbd9e8"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-414.jpg",
+          "sha256": "cca51c0d031fde8776b57320e429371250fd8180bbb14d39c1c5976c3d368e3f"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-432.jpg",
+          "sha256": "74eefee9d469d0f8546789165d5bdd7a25cc67e0cf1afb2124d6e57621c280b9"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-450.jpg",
+          "sha256": "2c8d2ea697d674d3d657682528335a827217560c6b0808ec6b850876da50b86b"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-468.jpg",
+          "sha256": "cb2b7b791394bcb7667c304849d22c5daf4ce53346451f7bb0d4a5d03798fab0"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-486.jpg",
+          "sha256": "16d562c6600553fd6ccbcdc669b5b140336d72c9a2f2cae2576f84d24aa587d6"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-504.jpg",
+          "sha256": "d91f758a5e96cf89149ad202cd6e212ff189cb9a63721e82dfe2f01ae0bc34a2"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-522.jpg",
+          "sha256": "b4c357b67ad736fe6e359f78fc029fc8b78d95958ec6b8124cb454a7e1300964"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-540.jpg",
+          "sha256": "5a4c98779fda0eeb2397e594099c3e6a28fd131c491ecd6f1b9f983bd4c65cfc"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-558.jpg",
+          "sha256": "cb01183b9a036afc156d0565e0efc912a2c43a13e0f3c4e1cf4ecf41358d9e67"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-576.jpg",
+          "sha256": "670c445dac6081a51c69e3a8f306606b2221ae2d5e1f0a7e84da4172333b6d64"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-594.jpg",
+          "sha256": "eea9a63a406c2c617559f624137c26b106e85478f3f4a1c55e87cc83fa97a826"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-612.jpg",
+          "sha256": "96165246d40d5b8111a0790f8b6a2867fe5cdc3da6a2672c3d10a3ddb3372e90"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-630.jpg",
+          "sha256": "87546cc44fd676a9c9dbe612817fc5d9b09909334b54e7318f0dc4b319db48a3"
+        },
+        {
+          "path": "evidence/BV1pK41197x3/root64-648.jpg",
+          "sha256": "419cdcc676dc3bf8fe18b4db0707a669d96b934825aa41c032043462949ea866"
+        }
+      ]
     },
     {
       "bvid": "BV1nW4y1g7ie",
@@ -9147,13 +10440,160 @@
       "title": "隋卞一测 |海D捞、食Z人、麻L记、嗨C家酸辣粉大横评，到底谁更好吃？",
       "duration": 449,
       "catalogueIndex": 105,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "全片为四个品牌的包装酸辣粉拆包、配料、冲泡和口味比较，中段购物推广；没有实际餐厅或现做外卖测评，不将商品品牌名当作本片餐厅。",
       "candidateType": "needs-content-classification",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1nW4y1g7ie/"
+      "url": "https://www.bilibili.com/video/BV1nW4y1g7ie/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1nW4y1g7ie/source.json",
+          "sha256": "da53587968c788ec7ab9d62c8416a42f4510ce5a8d864888d0a69f3d106bf6ed"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/original-view-api.json",
+          "sha256": "53557ce77ba87b34d920c33d01ffa353cdedaa4112dfacdacef996839aa25c21"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/transcript-small.json",
+          "sha256": "e4574185bb4d65a64ff9c981ce7950d11380ff032b209de6d2b7136a31dbb2bc"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-0.jpg",
+          "sha256": "4dd30bc0e45776a5aa0900714cce53fd37f3cfaa9be2bbe026cb8600baa54184"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-14.jpg",
+          "sha256": "843577a0702221095d8e7985b74dbd8f4e4315931741fb39bcebec1c7a306d9b"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-28.jpg",
+          "sha256": "d062ff453dd6c50abb99e42ad14871d5ac9c17906a89900595270d8c0f82e56c"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-42.jpg",
+          "sha256": "659bd1bb853f8c787f996c9fa6cb7488f5da3e0f8bf8f70b8a9a6d9b24cb34fc"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-56.jpg",
+          "sha256": "16dcf34b4be50bcfdccf9e487fce100c03632b9c7a10bdce528a48fd4f1f2d21"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-70.jpg",
+          "sha256": "ddfd759d8a8d7c191d57d1b9d90b9b0be9973bbaf8e180c071a7597c9702fa33"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-84.jpg",
+          "sha256": "da7b8b97d5a4eab2ad2a636dd76d08a077a9b0bd542eb956208a1a367fc3fcaa"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-98.jpg",
+          "sha256": "bb36ea0e43fa36005fdc03f9c4b68256c11fed0976433180e8e8fbe2dc427ce2"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-112.jpg",
+          "sha256": "f2fecef51e350ca3db23a60936ad601b2c5ee0332e115a35a68639b34cd16ff9"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-126.jpg",
+          "sha256": "39e4ca2767d20c1c72beb7215b208f62577d388c3108d1ce329767b76e894607"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-140.jpg",
+          "sha256": "1fbd14ec642c56fa99359d25e96a53b5d2e42ea877f430be7e521bfee2c28d12"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-154.jpg",
+          "sha256": "c86111e8590804bf15913f2a3f19983c45cb190a986f4ac4382e80b9b887f8e5"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-168.jpg",
+          "sha256": "d6ec920e390930e6775243b75e251642a0cad71c42a51a7313f7f738672f1b8b"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-182.jpg",
+          "sha256": "9128154fbf3d0c38cb3cab9fefa2e6e60647f1f32c48ebf23ea7117f65c11dc1"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-196.jpg",
+          "sha256": "54ab8d59a06f343459b9cfd8233e94456221a7305d76c26efc27672891cb4f90"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-210.jpg",
+          "sha256": "09f0e8c44160d4c74499d492fc167c03f72689b49b350dc5a282d687f233cf51"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-224.jpg",
+          "sha256": "12f9b16bdd3c74d27f24b41e56ab45c49fb5486857f74377ec6cdaf5309d946e"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-238.jpg",
+          "sha256": "8e2edd1ea11df8b8777d0d1f948bf9a67a3f463efc1a15e9d601406c490919f6"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-252.jpg",
+          "sha256": "e9dbf83b9c741e8d451f66f996c878b321b29542ab82ab43c15add2c5aa018c5"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-266.jpg",
+          "sha256": "698edc3e810cd50b86952c6d2445c258c4aff66b24b2b92982fd6be0b2891d17"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-280.jpg",
+          "sha256": "b7fab93edccc6f44f9030e0b27f062536d84f09759861edd033480b44632df81"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-294.jpg",
+          "sha256": "aff01881895495e75e0f2373f2f7ec7ab6d7b405bfb56d88d20a9c4309d6f566"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-308.jpg",
+          "sha256": "62251dff6c82a97b58c06254c1f2026c290864150449b2d384e574f96ad614c8"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-322.jpg",
+          "sha256": "a3f7833b0dba6ab9b778620168a8d66e1f104ed693a95f895be589634c5a58f5"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-336.jpg",
+          "sha256": "119430f9f80bc7ebee7ef08a2b5117f9cc0fff5d5a21da949fba0eacff9f706d"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-350.jpg",
+          "sha256": "ffbe34403029d33555599a68abaebf71463cf989a17b9a2feaf1f96be28bb6c0"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-364.jpg",
+          "sha256": "45beb19097ae16157453f0d83ec1d0fa692c28ee0100b6acc7eb177e4e480639"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-378.jpg",
+          "sha256": "b5c96c836eb01a1e9e9a401ca0cb444438be3db01c0f8fd73bc0ed798bbec944"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-392.jpg",
+          "sha256": "9286c0c485524ff25b3eaa84f7283bd561a4a99583cbd3b7fb71d638be033f6a"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-406.jpg",
+          "sha256": "f278cb47ca44a3698f5b3e4e2d51fbb57edd315a5615e5f1fa4a5ac57a57d557"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-420.jpg",
+          "sha256": "0101b5e293b0b77f49065b55660c7ddd0dd279cac516f99f30b9644bbde6efde"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-434.jpg",
+          "sha256": "56a8c4fefdd96ca571c375b347c0afd1a683b0793cc9161b648f4b002263a0bb"
+        },
+        {
+          "path": "evidence/BV1nW4y1g7ie/root64-448.jpg",
+          "sha256": "e62aa94239091053ee75751e8aad700cbab5b912ad270d4029f3c9c69453ecbd"
+        }
+      ]
     },
     {
       "bvid": "BV1X84y1r7eJ",
@@ -9258,11 +10698,13 @@
       "title": "隋卞一探 |某东上排名第一的预制菜VS和它价格相近的外卖，到底谁更好吃？",
       "duration": 269,
       "catalogueIndex": 101,
-      "status": "excluded",
-      "reason": "室内预制菜与外卖产品对比，没有到店探访或可识别具体餐厅分店，不属于餐厅探店范围。",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1FD4y1x77u:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1FD4y1x77u/",
       "reviewedAt": "2026-12-04",
@@ -9455,11 +10897,13 @@
       "title": "隋卞一探 |口罩的原因哪也去不了，来看看海南驻京办-海南大厦的菜怎么样？",
       "duration": 159,
       "catalogueIndex": 95,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1fe4y147K8:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1fe4y147K8/"
     },
@@ -9471,11 +10915,13 @@
       "title": "隋卞一探 | 隐藏在巷子里的海南鸡饭—鸡坤茶室",
       "duration": 197,
       "catalogueIndex": 94,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1vd4y1c7so:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1vd4y1c7so/"
     },
@@ -9487,11 +10933,13 @@
       "title": "隋卞一探 |无印良品开餐厅了？日本餐厅吃羊蝎子？特厨带你一探究竟！",
       "duration": 281,
       "catalogueIndex": 93,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV17d4y1c7Px:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV17d4y1c7Px/"
     },
@@ -9503,11 +10951,13 @@
       "title": "隋卞一探 |必吃榜？性价比之王？绿茶餐厅到底怎么样？",
       "duration": 179,
       "catalogueIndex": 92,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1LP4y1S7fj:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1LP4y1S7fj/"
     },
@@ -9519,11 +10969,13 @@
       "title": "隋卞一探 |北京川菜老字号-峨眉酒家",
       "duration": 262,
       "catalogueIndex": 91,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1JW4y1E7U5:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1JW4y1E7U5/"
     },
@@ -9535,11 +10987,13 @@
       "title": "隋卞一探 |藏在胡同里的云南菜-八条一号",
       "duration": 198,
       "catalogueIndex": 90,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1v8411e7S9:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1v8411e7S9/"
     },
@@ -9551,11 +11005,13 @@
       "title": "隋卞一探 |新荣记是星星最多的米其林企业",
       "duration": 228,
       "catalogueIndex": 89,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Ke4y1e7zA:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Ke4y1e7zA/"
     },
@@ -9630,11 +11086,13 @@
       "title": "隋卞一探 |八大楼吃完了！现在你们又说来了一个京八大楼。不知道有没有人说一下他们到底什么关系？",
       "duration": 309,
       "catalogueIndex": 87,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1F8411s7jg:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1F8411s7jg/"
     },
@@ -9646,11 +11104,13 @@
       "title": "隋卞一探 |国内最早的连锁商务餐厅-俏江南",
       "duration": 265,
       "catalogueIndex": 86,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1nN4y1K7CE:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1nN4y1K7CE/"
     },
@@ -9662,13 +11122,44 @@
       "title": "隋卞一探 |香辣牛肉面横评第四期",
       "duration": 357,
       "catalogueIndex": 85,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "包装方便面香辣牛肉面品牌盲评，不是餐厅测评。",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1DP411n7yG/"
+      "url": "https://www.bilibili.com/video/BV1DP411n7yG/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1DP411n7yG/source.json",
+          "sha256": "11ca2743852fe0e480e0d36e8fdc9362324bff365aac66fb8fbe4a1b2b582e8c"
+        },
+        {
+          "path": "evidence/BV1DP411n7yG/original-view-api.json",
+          "sha256": "c784ce039d2d84112320f0b8fc7d16bee937e2bb5cae7802cc7049fed79aed2b"
+        },
+        {
+          "path": "evidence/BV1DP411n7yG/transcript-small.json",
+          "sha256": "e725bb858ef56e230bb21fad234677a20e4d9030268cafaa753e34ceb3e4878e"
+        },
+        {
+          "path": "evidence/BV1DP411n7yG/dish-new60-3.jpg",
+          "sha256": "f850ee091194e35525747a5a990819ba5afa1071914539cab4d47ffb6dc0ae09"
+        },
+        {
+          "path": "evidence/BV1DP411n7yG/dish-new60-15.jpg",
+          "sha256": "38fbe888146c28cf9b7760f1a10429151bdc526bdf39a1cfcba7f59e757aa808"
+        },
+        {
+          "path": "evidence/BV1DP411n7yG/dish-new60-75.jpg",
+          "sha256": "d38c65ff7fbef9c9bd61bebad77fc24d02f893bdbca3a5270c5a9691309d586c"
+        },
+        {
+          "path": "evidence/BV1DP411n7yG/dish-new60-295.jpg",
+          "sha256": "f94b5fe88e37622009616a1ea6d1a9b776f13fd23241c15ff373c66ac664d26e"
+        }
+      ]
     },
     {
       "bvid": "BV1ue4y1r7pX",
@@ -9678,11 +11169,13 @@
       "title": "隋卞一探  |一道菜竟然有300多年的历史-苏帮袁",
       "duration": 181,
       "catalogueIndex": 84,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1ue4y1r7pX:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1ue4y1r7pX/"
     },
@@ -9694,13 +11187,44 @@
       "title": "隋卞一探 | 必P阁、思N、理象G、三Q、湾仔码T猪肉白菜水饺大横评第一期",
       "duration": 329,
       "catalogueIndex": 83,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "预包装速冻猪肉白菜水饺品牌比较，不是餐厅测评。",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1ze4y1r75d/"
+      "url": "https://www.bilibili.com/video/BV1ze4y1r75d/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1ze4y1r75d/source.json",
+          "sha256": "d86b1305ea5867647c4258e3cf751cd78ff258152782ca6862f7ad7ea2830d58"
+        },
+        {
+          "path": "evidence/BV1ze4y1r75d/original-view-api.json",
+          "sha256": "53189f990e6c1abd3cb8c1dea3aadfc55e87013ed8e66962a3b5927ca3603e45"
+        },
+        {
+          "path": "evidence/BV1ze4y1r75d/transcript-small.json",
+          "sha256": "fe2976b7b63ee415918e7dd840255387fc4c55478b156a3560048529255a5f5c"
+        },
+        {
+          "path": "evidence/BV1ze4y1r75d/dish-new60-5.jpg",
+          "sha256": "8dd2843371ecd5ce6bd6838bd9779bca52ae01bfd1abe0f3725e312775753999"
+        },
+        {
+          "path": "evidence/BV1ze4y1r75d/dish-new60-17.jpg",
+          "sha256": "5bdfc34e66a125e714a6a552368217f3988d5272a50e2d1f9309185324f6ff06"
+        },
+        {
+          "path": "evidence/BV1ze4y1r75d/dish-new60-63.jpg",
+          "sha256": "9a50286a4a968d9a237b2c9071fc43d8dccfd60a076d94ecc18a25914e3718fb"
+        },
+        {
+          "path": "evidence/BV1ze4y1r75d/dish-new60-290.jpg",
+          "sha256": "98c55a5dc5442ec3b5bc998617477348d2f1d1b941a3cef36f42fa4c27371210"
+        }
+      ]
     },
     {
       "bvid": "BV1ve411K77N",
@@ -9710,11 +11234,13 @@
       "title": "隋卞一探 | 新京菜—秀儿餐厅",
       "duration": 227,
       "catalogueIndex": 82,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1ve411K77N:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1ve411K77N/"
     },
@@ -9726,11 +11252,13 @@
       "title": "隋卞一探 | 黑珍珠一钻餐厅—北京厨房",
       "duration": 224,
       "catalogueIndex": 81,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1c14y1a712:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1c14y1a712/"
     },
@@ -9742,11 +11270,13 @@
       "title": "隋卞一探  | 吉林驻京办——吉人缘餐厅",
       "duration": 228,
       "catalogueIndex": 80,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1mD4y1i7sP:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1mD4y1i7sP/"
     },
@@ -9758,11 +11288,13 @@
       "title": "隋卞一探 | 湖南驻京办-湘都宾馆",
       "duration": 202,
       "catalogueIndex": 79,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1H8411b7bx:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1H8411b7bx/"
     },
@@ -9774,13 +11306,44 @@
       "title": "隋卞一探 |方便面横评第三期：康师傅、白象、五谷道场、今麦郎、统一、koka谁才是最好吃的鸡汤面呢？",
       "duration": 412,
       "catalogueIndex": 78,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "鸡汤口味包装方便面品牌盲评，不是餐厅测评。",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1Ee411M7Q8/"
+      "url": "https://www.bilibili.com/video/BV1Ee411M7Q8/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1Ee411M7Q8/source.json",
+          "sha256": "b9c37916a0aeaf013376aca93d0c4a012c25b88c692c8b1fedc3a489cea0fdf8"
+        },
+        {
+          "path": "evidence/BV1Ee411M7Q8/original-view-api.json",
+          "sha256": "ef540448ca55ac40a899d5f94686001b4e7608041b03ba83d159e3b22828a84d"
+        },
+        {
+          "path": "evidence/BV1Ee411M7Q8/transcript-small.json",
+          "sha256": "d1fda4166ca1ef62e40cbabf65a3a9af5bf8059d67eac8f66a6c64816b07e564"
+        },
+        {
+          "path": "evidence/BV1Ee411M7Q8/dish-new60-4.jpg",
+          "sha256": "619e340e6bea2033bca91bfb4213b5c95f6519b34ff7f61d8039fdc4ec72f41e"
+        },
+        {
+          "path": "evidence/BV1Ee411M7Q8/dish-new60-18.jpg",
+          "sha256": "8c7f6d31db41427325418852de1c914543760a751673610526e4b6b98a70acd2"
+        },
+        {
+          "path": "evidence/BV1Ee411M7Q8/dish-new60-325.jpg",
+          "sha256": "3c028f77f990a6a5207cbc42c87faf4a916052e97fab6647bc7605e61ba73dde"
+        },
+        {
+          "path": "evidence/BV1Ee411M7Q8/dish-new60-375.jpg",
+          "sha256": "3900a7dd2c822debe144fbe049a4a2da5fcbb8280ac01d7f2ec672e25d9a151e"
+        }
+      ]
     },
     {
       "bvid": "BV1GV4y1M76d",
@@ -9808,11 +11371,13 @@
       "title": "隋卞一探 | 老北京家常菜—东四民芳",
       "duration": 228,
       "catalogueIndex": 76,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1kD4y1q7yZ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1kD4y1q7yZ/"
     },
@@ -9824,11 +11389,13 @@
       "title": "隋卞一探 | 丝绸之路上的美食——哈马尔罕",
       "duration": 258,
       "catalogueIndex": 75,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1yY4y1M7ta:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1yY4y1M7ta/"
     },
@@ -9840,11 +11407,13 @@
       "title": "隋卞一探 | 预制菜VS外卖",
       "duration": 394,
       "catalogueIndex": 74,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1pV4y1u76h:unnamed-delivery"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1pV4y1u76h/"
     },
@@ -9856,11 +11425,13 @@
       "title": "隋卞一探 |点评网必吃榜鲁菜餐厅-聚德楼",
       "duration": 296,
       "catalogueIndex": 73,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1wU4y167Tn:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1wU4y167Tn/"
     },
@@ -9872,11 +11443,13 @@
       "title": "隋卞一探 | 北京四川驻京办—阿斯牛牛",
       "duration": 200,
       "catalogueIndex": 72,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Ze4y1d78e:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Ze4y1d78e/"
     },
@@ -9888,11 +11461,13 @@
       "title": "隋卞一探 |北京八大春—同春园饭庄",
       "duration": 186,
       "catalogueIndex": 71,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1wK411f7tw:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1wK411f7tw/"
     },
@@ -9904,11 +11479,13 @@
       "title": "隋卞一探 | 大众点评必吃榜上的苍蝇馆—洪福亮餐厅",
       "duration": 176,
       "catalogueIndex": 70,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1NG4y167kR:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1NG4y167kR/"
     },
@@ -9920,13 +11497,56 @@
       "title": "隋卞一探｜方便面横评第二期：康师傅，统一，今麦郎，白象，合味道猪骨汤方便面真实测评。",
       "duration": 350,
       "catalogueIndex": 69,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "excluded",
+      "reason": "五品牌零售包装猪骨汤方便面拆包与盲评排名，没有餐厅外卖或到店实评。",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
       "restaurantIds": [],
       "priorVideoSummaryReviewed": false,
-      "url": "https://www.bilibili.com/video/BV1YU4y167YM/"
+      "url": "https://www.bilibili.com/video/BV1YU4y167YM/",
+      "reviewedAt": "2026-12-11",
+      "evidence": [
+        {
+          "path": "evidence/BV1YU4y167YM/source.json",
+          "sha256": "a70e1b16578753d3cea047ed455231f11c070f5ac0a908d7c8188eb50a826bf6"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/original-view-api.json",
+          "sha256": "aeaf68104388bf18e06eeff58ed4509d8ecf047f169ef600258ee37ca2c4a566"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/review-video.mp4",
+          "sha256": "2c82ab7ffc882d3251a740cebc9ad1d196f32bc955c08102c90813fc3745e7bc"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/audio.m4a",
+          "sha256": "0c4c7ff5cacd4e11447058e1bfc4652a7e23fae5851634c8724ee0d06d87cdbf"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/transcript-small.json",
+          "sha256": "7cc128eb5e4b19bc66629201e597fdf8841e2a18bbcfa63f2d844447416d6873"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/review-notes-batch65-exclusion.md",
+          "sha256": "ffc70e96b1c502fadafc3f95850aa833b60c0407afe98e774213df9059f9f51b"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/frame-5.0.jpg",
+          "sha256": "2bd68d37d7aa53cefe6f147a23de22cd5400eeceb107681663189af9f468fc5f"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/frame-31.0.jpg",
+          "sha256": "a96df2342ba91d4a58c903bbb356f9958d834fd49e12ac0ab55e098d5ed9ae52"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/frame-150.0.jpg",
+          "sha256": "4f5d13bf7071a1076bd8284a0eb0947085639f964e70085b08cc00e0eeecc52f"
+        },
+        {
+          "path": "evidence/BV1YU4y167YM/frame-320.0.jpg",
+          "sha256": "6d5a2a7307fa92e9a23641779ff6172fde4461085e8caf14a3a252257490701c"
+        }
+      ]
     },
     {
       "bvid": "BV14U4y1k7xU",
@@ -9936,11 +11556,13 @@
       "title": "隋卞一探 | 中式快餐全国榜首—老乡鸡",
       "duration": 185,
       "catalogueIndex": 68,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV14U4y1k7xU:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV14U4y1k7xU/"
     },
@@ -10179,11 +11801,13 @@
       "title": "朝鲜官方开的餐厅？！这是冷面最初的样子？四舍五入是不是也算去过朝鲜了？！",
       "duration": 211,
       "catalogueIndex": 62,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV18v4y1c7qT:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV18v4y1c7qT/"
     },
@@ -10344,11 +11968,13 @@
       "title": "北京第一湘菜馆，老字号马凯餐厅，特厨今天带你来探一探水平到底怎么样？",
       "duration": 158,
       "catalogueIndex": 53,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV15S4y1t7Ds:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV15S4y1t7Ds/"
     },
@@ -10360,11 +11986,13 @@
       "title": "无数北京人的回忆！莫斯科餐厅！菜品到底怎么样？中餐特厨带您一探究竟！",
       "duration": 213,
       "catalogueIndex": 52,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1jW4y1y78Z:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1jW4y1y78Z/"
     },
@@ -10525,11 +12153,13 @@
       "title": "你们心心念念疯狂私信的晋阳饭庄，今天特厨带你一探究竟！",
       "duration": 184,
       "catalogueIndex": 47,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1KN4y1T7Bn:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1KN4y1T7Bn/"
     },
@@ -10595,11 +12225,13 @@
       "title": "黑珍珠入围餐厅，据说是北京佛跳墙的天花板，今天特厨带你看看到底怎么样？",
       "duration": 165,
       "catalogueIndex": 43,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1va411W7ai:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1va411W7ai/"
     },
@@ -10743,11 +12375,13 @@
       "title": "特厨隋卞 |国贸排队王—网红店麻六记,特厨带你一探究竟。",
       "duration": 186,
       "catalogueIndex": 35,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1N54y1f7R9:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1N54y1f7R9/"
     },
@@ -10968,11 +12602,15 @@
       "title": "隋卞一探 | 牛肉汉堡测评",
       "duration": 263,
       "catalogueIndex": 26,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV19S4y1a7n4:original",
+        "suipo:BV19S4y1a7n4:kfc",
+        "suipo:BV19S4y1a7n4:burgerking"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV19S4y1a7n4/"
     },
@@ -10984,11 +12622,13 @@
       "title": "隋卞一探 | 米其林推荐餐厅-方砖厂炸酱面",
       "duration": 160,
       "catalogueIndex": 25,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1BR4y1K7R3:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1BR4y1K7R3/"
     },
@@ -11000,11 +12640,13 @@
       "title": "隋卞一探 | 北京新川菜 寂川",
       "duration": 176,
       "catalogueIndex": 24,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1ma411v7V1:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1ma411v7V1/"
     },
@@ -11016,11 +12658,13 @@
       "title": "隋卞一探 | 湘菜苍蝇馆 新新湘菜馆",
       "duration": 156,
       "catalogueIndex": 23,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1SB4y1277j:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1SB4y1277j/"
     },
@@ -11032,11 +12676,13 @@
       "title": "隋卞一探 | 老字号鲁菜馆 丰泽园",
       "duration": 205,
       "catalogueIndex": 22,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1Ri4y1U7nM:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1Ri4y1U7nM/"
     },
@@ -11048,11 +12694,13 @@
       "title": "隋卞一探 | 北京八大春 淮扬春",
       "duration": 188,
       "catalogueIndex": 21,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV15S4y1A7bK:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV15S4y1A7bK/"
     },
@@ -11064,11 +12712,13 @@
       "title": "隋卞一探 | 北京八大居 同和居",
       "duration": 185,
       "catalogueIndex": 20,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1234y1v7Zi:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1234y1v7Zi/"
     },
@@ -11080,11 +12730,13 @@
       "title": "隋卞一探 | 宫廷菜 听鹂馆",
       "duration": 193,
       "catalogueIndex": 19,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1QS4y1P7tU:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1QS4y1P7tU/"
     },
@@ -11096,11 +12748,13 @@
       "title": "隋卞一探 | 京味菜馆小吊梨汤",
       "duration": 166,
       "catalogueIndex": 18,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV11a411i7eR:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV11a411i7eR/"
     },
@@ -11112,11 +12766,13 @@
       "title": "隋卞一探 | 中国菜的天花板一定少不了北京饭店的名字",
       "duration": 215,
       "catalogueIndex": 17,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1iu411i7Fb:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1iu411i7Fb/"
     },
@@ -11128,11 +12784,13 @@
       "title": "隋卞一探 |米其林一星黑珍珠一钻餐厅淮扬府",
       "duration": 242,
       "catalogueIndex": 16,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1e34y1s7os:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1e34y1s7os/"
     },
@@ -11144,11 +12802,13 @@
       "title": "隋卞一探 | 清真第一楼-鸿宾楼",
       "duration": 201,
       "catalogueIndex": 15,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1uP4y1M7eZ:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1uP4y1M7eZ/"
     },
@@ -11160,11 +12820,13 @@
       "title": "隋卞一探 | 卖饺子卖到轮胎榜—宝源饺子屋",
       "duration": 152,
       "catalogueIndex": 14,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1344y1K7ue:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1344y1K7ue/"
     },
@@ -11176,11 +12838,13 @@
       "title": "隋卞一探 | 烤鸭系列的第三期—四季民福",
       "duration": 170,
       "catalogueIndex": 13,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1k3411n7do:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1k3411n7do/"
     },
@@ -11192,11 +12856,13 @@
       "title": "隋卞一探 | 北京江湖菜代表-三样菜！",
       "duration": 182,
       "catalogueIndex": 12,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV15T4y1i7Cg:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV15T4y1i7Cg/"
     },
@@ -11208,11 +12874,13 @@
       "title": "隋卞一探 | 坊间传闻北京最神秘的宫廷菜-厉家菜",
       "duration": 160,
       "catalogueIndex": 11,
-      "status": "pending",
-      "reason": "尚未进行本轮原片逐菜核对",
+      "status": "reviewed",
+      "reason": "完整转写底稿及原片菜名/关键点评画面核对；逐菜证据见数据记录",
       "candidateType": "likely_restaurant",
       "candidateClassificationBasis": "标题仅用于安排工作优先级，不能证明本人出镜或作为排除依据",
-      "restaurantIds": [],
+      "restaurantIds": [
+        "suipo:BV1o34y1x7Jc:original"
+      ],
       "priorVideoSummaryReviewed": false,
       "url": "https://www.bilibili.com/video/BV1o34y1x7Jc/"
     },
@@ -11461,21 +13129,21 @@
       "sha256": "22cf4508772d44b27a38cb1cdb1639e018558572b387a6cbc8dc835661d833fa"
     }
   },
-  "includedVideos": 457,
-  "includedRestaurants": 491,
-  "reviewedVideos": 457,
-  "reviewedRestaurants": 491,
-  "perDishReviewComplete": false,
-  "publicationBlocked": true,
+  "includedVideos": 510,
+  "includedRestaurants": 566,
+  "reviewedVideos": 510,
+  "reviewedRestaurants": 566,
+  "perDishReviewComplete": true,
+  "publicationBlocked": false,
   "previousSelection": {
     "videos": 40,
     "scope": "previous selected summary baseline, not full per-dish review",
     "supersededBy": "all-public-uploads"
   },
   "reviewProgress": {
-    "reviewed": 457,
-    "excluded": 28,
-    "pending": 68,
+    "reviewed": 510,
+    "excluded": 43,
+    "pending": 0,
     "inaccessible": 0
   },
   "publicEnumerationComplete": true,
@@ -11496,5 +13164,7 @@
       }
     ],
     "decision": "用户允许保留两个未知目录位置，在全部可枚举553条完成核对后发布；未具名但实际测评摊位按未知描述名独立收录。"
-  }
+  },
+  "reviewCompletedAt": "2026-12-11",
+  "reviewBasis": "553个冻结范围BV全部完成原片逐菜核对或有依据排除；两处目录身份未知依照用户显式授权保留。"
 }
