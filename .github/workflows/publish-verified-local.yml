@@ -1,0 +1,29 @@
+name: Publish verified YiCan artifacts
+on:
+  push:
+    branches: ['release-payload/v1.11.0']
+permissions:
+  contents: write
+concurrency:
+  group: yican-verified-v1.11.0
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'why685/yican-android'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Fetch the exact artifact commit
+        env:
+          REPOSITORY: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+        shell: python
+        run: |
+          import os, subprocess
+          subprocess.run(['git', 'init', '.'], check=True)
+          subprocess.run(['git', 'fetch', '--depth=1', 'https://github.com/' + os.environ['REPOSITORY'] + '.git', os.environ['COMMIT_SHA']], check=True)
+          subprocess.run(['git', 'checkout', '--detach', 'FETCH_HEAD'], check=True)
+      - name: Verify all assets and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/publish_verified_local.py
