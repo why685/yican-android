@@ -3,68 +3,56 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#b53a2d" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="用关键词快速查找菜名、食材、口味和做法，管理属于自己的离线菜谱库。" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
     <link rel="stylesheet" href="./dining.css" />
-    <title>一餐｜离线菜谱库</title>
+    <link rel="stylesheet" href="./weijue.css" />
+    <title>味决｜今天吃什么</title>
   </head>
   <body>
-    <header class="topbar">
-      <button class="brand" id="brand-home" type="button" aria-label="回到发现页">
-        <span class="brand-mark" aria-hidden="true">一</span>
-        <span>一餐</span>
-      </button>
-      <p class="top-note">好好吃饭，从手边的食材开始</p>
+
+    <header class="wj-top">
+      <h1 id="wj-title"><img src="./favicon.svg" alt="" />味决</h1>
+      <button data-go="search" aria-label="搜索菜谱和餐厅"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+      <button data-go="mine"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="5"/><path d="M2 22a10 10 0 0 1 20 0"/></svg>我的</button>
     </header>
-
     <main>
-      <section class="page-view active" id="view-discover" data-view="discover">
-        <section class="search-stage" aria-labelledby="page-title">
-          <div class="search-copy">
-            <p class="eyebrow">今天吃什么？</p>
-            <h1 id="page-title"><span class="desktop-title">把冰箱里的食材，<br />变成今晚的一餐。</span><span class="mobile-title">发现菜谱</span></h1>
-            <p class="intro">一个关键词，同时查找菜名、食材、口味和做法。</p>
-            <div class="source-note">
-              <span>菜谱来源</span>
-              <a href="https://space.bilibili.com/3546888255048212" target="_blank" rel="noopener">特厨隋坡</a>
-              <i>·</i>
-              <a href="https://space.bilibili.com/419872064" target="_blank" rel="noopener">老饭骨</a>
-            </div>
-            <div class="search-panel">
-              <form id="search-form" class="search-form" role="search">
-                <label class="sr-only" for="search-input">关键词搜索</label>
-                <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></span>
-                <input id="search-input" autocomplete="off" placeholder="搜索菜名、食材、口味或做法" />
-                <button class="search-clear" id="search-clear" type="button" aria-label="清除搜索" hidden>×</button>
-                <button type="submit">开始找菜</button>
-              </form>
-              <div id="quick-picks" class="quick-picks" aria-label="热门搜索"></div>
-            </div>
-          </div>
-          <figure class="hero-visual">
-            <img src="./assets/recipe-hero.png" alt="摆放整齐的新鲜食材和中式家常菜" />
-            <figcaption><span>今日灵感</span><strong>简单食材，也能认真生活</strong></figcaption>
-          </figure>
-        </section>
-
-        <section class="results-section" aria-labelledby="results-title">
-          <div class="results-head">
-            <div><p class="eyebrow" id="result-kicker">为你推荐</p><h2 id="results-title">家常好味道</h2></div>
-            <div class="result-tools"><span id="result-count" aria-live="polite"></span><select id="category-filter" aria-label="按荤素大类筛选"><option value="all">全部分类</option><option value="荤">荤</option><option value="素">素</option></select><select id="ingredient-filter" aria-label="按主要食材筛选"><option value="all">全部食材</option></select><select id="time-filter" aria-label="按烹饪时间筛选"><option value="all">全部时间</option><option value="15">15 分钟内</option><option value="30">30 分钟内</option><option value="60">60 分钟内</option></select></div>
-          </div>
-          <div id="ingredient-summary" class="ingredient-summary" hidden></div>
-          <p class="source-disclaimer">内置菜谱按公开教学视频及末尾配方卡整理；精确克数可点击来源视频复核，个人数据只保存在本机。</p>
-          <div id="recipe-grid" class="recipe-grid"></div>
-          <div id="discover-pagination" class="pagination" aria-label="发现分页"></div>
-          <div id="discover-empty" class="empty-state" hidden><span aria-hidden="true">🥣</span><h3>还没有找到合适的菜谱</h3><p>试试减少关键词，或换一种食材组合。</p><button id="reset-button" type="button">看看全部菜谱</button></div>
-        </section>
-      </section>
-
-      <section class="page-view library-view" id="view-library" data-view="library" hidden>
+      <section class="page-view wj-page" data-view="home" id="view-home">
         <div class="section-shell">
-          <div class="page-heading library-heading"><div><p class="eyebrow">都在这里</p><h1>食集</h1><p>收藏、最近、自建和临时收集集中管理。</p></div><button class="primary-action" data-open-collect type="button">＋ 快速收集</button></div>
+          <h1>今天吃什么</h1><h2>两菜一汤</h2>
+          <div id="wj-meal" aria-live="polite"></div>
+          <div class="wj-between"><h2>本地好店</h2><button id="wj-city" data-cities></button></div>
+          <div id="wj-spot" aria-live="polite"></div>
+        </div>
+      </section>
+      <section class="page-view wj-page" data-view="search" hidden>
+        <div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>搜索</h1></div>
+        <input id="wj-search" placeholder="搜索菜名、食材、餐厅或点评" aria-label="全局搜索" type="search">
+        <div class="section-shell" id="wj-matches"></div>
+      </section>
+      <section class="page-view wj-page" id="view-discover" data-view="discover" hidden>
+        <div class="wj-tools">
+          <button data-fast="all">全部</button><button data-fast="short">30 分钟内</button><button data-fast="saved">收藏</button>
+          <button data-directory>☷ 食材目录</button>
+        </div>
+        <div class="section-shell">
+          <details class="wj-filter"><summary>筛选与搜索 <span id="result-count"></span></summary>
+            <form id="search-form" role="search">
+              <input id="search-input" autocomplete="off" aria-label="搜索菜谱" placeholder="菜名、食材、口味或做法" />
+              <button id="search-clear" type="button" aria-label="清除搜索" hidden>×</button>
+            </form>
+            <div class="wj-selects"><select id="category-filter" aria-label="按荤素大类筛选"><option value="all">全部分类</option><option value="荤">荤</option><option value="素">素</option></select><select id="ingredient-filter" aria-label="按主要食材筛选"><option value="all">全部食材</option></select><select id="time-filter" aria-label="按烹饪时间筛选"><option value="all">全部时间</option><option value="15">15 分钟内</option><option value="30">30 分钟内</option><option value="60">60 分钟内</option></select></div>
+          </details>
+          <div id="recipe-grid"></div>
+          <div id="discover-empty" class="empty-state" hidden><h3>没有符合条件的菜谱</h3><button id="reset-button" type="button">查看全部</button></div>
+        </div>
+      </section>
+      <section class="page-view wj-page" id="view-library" data-view="library" hidden>
+        <div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>我的食集</h1></div>
+        <div class="section-shell">
+          <div class="wj-between"><button data-go="savedshops">收藏的餐厅 ›</button><button class="primary-action" data-open-collect type="button">＋ 快速收集</button></div>
           <div class="library-tabs" role="tablist" aria-label="菜谱库分类">
             <button class="active" type="button" data-library-tab="favorites">收藏</button>
             <button type="button" data-library-tab="recent">最近</button>
@@ -72,26 +60,30 @@
             <button type="button" data-library-tab="inbox">收集箱 <b id="inbox-count">0</b></button>
           </div>
           <section class="library-panel active" data-library-panel="favorites">
-            <div id="favorites-grid" class="recipe-grid"></div><div id="favorites-pagination" class="pagination" aria-label="收藏分页"></div>
+            <div id="favorites-grid" class="recipe-grid"></div>
             <div id="favorites-empty" class="empty-state" hidden><span aria-hidden="true">♡</span><h3>还没有收藏</h3><p>打开任意菜谱，点一下收藏即可。</p><button type="button" data-go="discover">去发现菜谱</button></div>
           </section>
           <section class="library-panel" data-library-panel="recent" hidden>
             <div class="library-panel-head"><span>最多保留 20 条</span><button class="text-button" id="clear-recent" type="button">清空</button></div>
-            <div id="recent-grid" class="recipe-grid compact-grid"></div><div id="recent-pagination" class="pagination"></div><p id="recent-empty" class="inline-empty" hidden>打开过的菜谱会出现在这里。</p>
+            <div id="recent-grid" class="recipe-grid compact-grid"></div><p id="recent-empty" class="inline-empty" hidden>打开过的菜谱会出现在这里。</p>
           </section>
           <section class="library-panel" data-library-panel="personal" hidden>
             <div class="library-panel-head"><span id="personal-count">0 份</span><button class="primary-action" id="new-recipe" type="button">＋ 新建菜谱</button></div>
-            <div id="personal-grid" class="recipe-grid"></div><div id="personal-pagination" class="pagination"></div><p id="personal-empty" class="inline-empty" hidden>还没有自建菜谱，可以新建或从收集箱完善。</p>
+            <div id="personal-grid" class="recipe-grid"></div><p id="personal-empty" class="inline-empty" hidden>还没有自建菜谱，可以新建或从收集箱完善。</p>
           </section>
           <section class="library-panel" data-library-panel="inbox" hidden>
             <div class="library-panel-head"><span>视频链接、文案和截图识别结果</span><button class="primary-action" data-open-collect type="button">＋ 快速收集</button></div>
-            <div id="inbox-grid" class="inbox-grid"></div><div id="inbox-pagination" class="pagination"></div><p id="inbox-empty" class="inline-empty" hidden>还没有待整理内容，可以从视频或相册分享至一餐。</p>
+            <div id="inbox-grid" class="inbox-grid"></div><p id="inbox-empty" class="inline-empty" hidden>还没有待整理内容，可以从视频或相册分享至味决。</p>
           </section>
         </div>
       </section>
 
-      <section class="page-view library-view dining-view" id="view-taste" data-view="taste" hidden>
-        <div class="section-shell"><div id="dining-home"></div></div>
+      <section class="page-view wj-page" id="view-taste" data-view="taste" hidden>
+        <div class="wj-tools">
+          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-fast="saved">收藏</button>
+          <button data-directory>☷ 城市目录</button>
+        </div>
+        <div id="dining-home" class="section-shell"></div>
       </section>
       <section class="page-view library-view secondary-view dining-view" id="view-restaurant" data-view="restaurant" hidden>
         <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>餐厅详情</h1><span></span></div><div id="dining-detail"></div></div>
@@ -100,27 +92,36 @@
         <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>收集探店</h1><span></span></div><div id="dining-editor"></div></div>
       </section>
 
-      <section class="page-view library-view" id="view-mine" data-view="mine" hidden>
+      <section class="page-view wj-page" id="view-mine" data-view="mine" hidden>
+        <div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>我的</h1></div>
+        <div class="section-shell" id="wj-mine"></div>
+      </section>
+      <section class="page-view wj-page" data-view="want" hidden><div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>想去的店</h1></div><div class="section-shell"></div></section>
+      <section class="page-view wj-page" data-view="visited" hidden><div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>去过的店</h1></div><div class="section-shell"></div></section>
+      <section class="page-view wj-page" data-view="savedshops" hidden><div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>收藏的餐厅</h1></div><div class="section-shell"></div></section>
+      <section class="page-view wj-page" data-view="avoid" hidden><div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>不吃的食材</h1></div><div class="section-shell"></div></section>
+
+      <section class="page-view wj-page" id="view-settings" data-view="settings" hidden>
+        <div class="wj-back"><button type="button" data-page-back>‹ 返回</button><h1>设置</h1></div>
         <div class="section-shell">
-          <div class="page-heading mine-heading"><div><p class="eyebrow">本机食谱与寻味记录</p><h1>我的</h1><p>备份数据、管理接口和查看应用信息。</p></div></div>
           <div id="mine-dashboard" class="mine-dashboard">
             <button type="button" data-mine-target="data"><span>⇅</span><strong>数据管理</strong><small>备份与恢复</small></button>
-            <button type="button" data-mine-target="update"><span>↻</span><strong>应用更新</strong><small id="update-badge">当前 <b id="current-version">1.11.0</b></small></button>
+            <button type="button" data-mine-target="update"><span>↻</span><strong>应用更新</strong><small id="update-badge">当前 <b id="current-version">1.12.0</b></small></button>
             <button type="button" data-open-ai-settings><span>✧</span><strong>AI设置</strong><small>自己的Key · 默认关闭</small></button>
-            <button type="button" data-mine-target="about"><span>一</span><strong>关于一餐</strong><small>离线与隐私说明</small></button>
+            <button type="button" data-mine-target="about"><span>i</span><strong>关于味决</strong><small>离线与隐私说明</small></button>
           </div>
 
         </div>
       </section>
 
       <section class="page-view library-view secondary-view" id="view-data" data-view="data" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>数据管理</h1><span></span></div><div class="data-actions"><button id="open-import" type="button"><strong>导入与恢复</strong><span>传统 JSON 或完整备份</span></button><button id="export-backup" type="button"><strong>导出完整备份</strong><span>菜谱、餐厅、个人记录和草稿</span></button></div><p id="data-status" class="global-status" role="status" aria-live="polite"></p></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>数据管理</h1><span></span></div><div class="data-actions"><button id="open-import" type="button"><strong>导入与恢复</strong><span>传统 JSON 或完整备份</span></button><button id="export-backup" type="button"><strong>导出完整备份</strong><span>菜谱、餐厅、个人记录和草稿</span></button></div><p id="data-status" class="global-status" role="status" aria-live="polite"></p></div>
       </section>
 
       <section class="page-view library-view secondary-view import-view" id="view-import" data-view="import" hidden>
         <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回数据管理</button><h1>导入与恢复</h1><span></span></div>
           <form id="import-form" class="import-form page-form">
-            <p class="import-intro">选择传统菜谱 JSON 或一餐完整备份。恢复采用合并去重，不会覆盖现有内容。</p>
+            <p class="import-intro">选择传统菜谱 JSON 或味决完整备份。恢复采用合并去重，不会覆盖现有内容。</p>
             <label class="file-picker" for="recipe-file"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-4 4 4-4 4 4M5 14v5h14v-5"/></svg><span><strong>选择 JSON 文件</strong><small>最大 5 MB</small></span></label>
             <input class="sr-only" id="recipe-file" type="file" accept="application/json,.json" />
             <div class="import-divider"><span>或者粘贴 JSON</span></div>
@@ -136,7 +137,7 @@
       <section class="page-view library-view secondary-view collect-view" id="view-collect" data-view="collect" hidden>
         <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>快速收集</h1><span></span></div>
           <form id="collect-form" class="page-form collect-form">
-            <p class="import-intro">从视频应用或相册分享至一餐，也可以粘贴资料；探店内容可选择“整理为探店”。</p>
+            <p class="import-intro">从视频应用或相册分享至味决，也可以粘贴资料；探店内容可选择“整理为探店”。</p>
             <div id="collect-share-state" class="collect-share-state" hidden><strong>已收到分享内容</strong><span id="collect-share-summary"></span></div>
             <label>资料标题<input id="collect-title" maxlength="120" placeholder="例如：红烧肘子" /></label>
             <label>视频链接<input id="collect-url" type="url" maxlength="1000" placeholder="https://www.bilibili.com/video/..." /></label>
@@ -149,17 +150,17 @@
       </section>
 
       <section class="page-view library-view secondary-view" id="view-help" data-view="help" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>使用说明</h1><span></span></div><div class="info-page"><h2>快速收集</h2><p>在视频或相册中点“分享”，选择“一餐”，即可接收链接、文案或最多 6 张配方截图。截图文字只在本机识别。</p><h2>食集与寻味</h2><p>食集管理收藏、最近、自建和收集箱；寻味按地区找餐厅。分享资料可选择“整理为探店”，先核对分店再保存。</p><h2>编辑与烹饪</h2><p>识别结果会先进入现有三步编辑器，确认食材和步骤后再保存为正式菜谱。</p></div></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>使用说明</h1><span></span></div><div class="info-page"><h2>今天吃什么</h2><p>点底部推荐换一组。长按菜名锁定，点锁解除。首页切换城市仅本次生效，常住城市和不吃的食材在我的里设置。</p><h2>快速收集</h2><p>在视频或相册中点“分享”，选择“味决”，即可接收链接、文案或最多 6 张配方截图。截图文字只在本机识别。</p><h2>食集与寻味</h2><p>食集管理收藏、最近、自建和收集箱；寻味按地区找餐厅。分享资料可选择“整理为探店”，先核对分店再保存。</p><h2>编辑与烹饪</h2><p>识别结果会先进入现有三步编辑器，确认食材和步骤后再保存为正式菜谱。</p></div></div>
       </section>
 
       <section class="page-view library-view secondary-view" id="view-about" data-view="about" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1>关于一餐</h1><span></span></div><div class="info-page"><h2>离线优先</h2><p>菜谱、收藏、历史和收集箱默认只保存在本机，不需要账号、云同步或统计服务。</p><h2>隐私</h2><p>分享的截图使用内置中文识别模型在设备上处理；一餐不会下载整段视频，也不会自动读取剪贴板。</p><h2>地图与个人AI</h2><p>地图或地点搜索由高德SDK提供，启用前可查看其隐私说明；当前位置只在主动使用附近时单次取得，不发送给AI。AI默认关闭，只有你确认后才向自己配置的服务发送本次来源文字和链接，不发送收藏、位置或个人备注。Key加密本机保存且不进入备份。</p><p><a href="https://developer.amap.com/pages/privacy/" target="_blank" rel="noopener">高德开放平台隐私政策</a></p><button type="button" data-go="help">使用说明</button><h2>开源仓库</h2><p><a href="https://github.com/why685/yican-android" target="_blank" rel="noopener">why685/yican-android</a></p></div></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1>关于味决</h1><span></span></div><div class="info-page"><h2>离线优先</h2><p>菜谱、收藏、历史和收集箱默认只保存在本机，不需要账号、云同步或统计服务。</p><h2>隐私</h2><p>分享的截图使用内置中文识别模型在设备上处理；味决不会下载整段视频，也不会自动读取剪贴板。</p><h2>个人 AI</h2><p>AI默认关闭，只有你确认后才向自己配置的服务发送本次来源文字和链接，不发送收藏、位置或个人备注。Key加密本机保存且不进入备份。</p><button type="button" data-go="help">使用说明</button><h2>开源仓库</h2><p><a href="https://github.com/why685/yican-android" target="_blank" rel="noopener">why685/yican-android</a></p></div></div>
       </section>
 
       <section class="page-view library-view secondary-view" id="view-update" data-view="update" hidden>
-        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回我的</button><h1 id="update-title">应用更新</h1><span></span></div>
+        <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1 id="update-title">应用更新</h1><span></span></div>
           <div class="update-page-card">
-            <div class="update-page-head"><div><p class="eyebrow">当前状态</p><h2 id="update-version">一餐 <span id="update-current-version">1.11.0</span></h2></div><button class="secondary-action" id="check-update" type="button">检查更新</button></div>
+            <div class="update-page-head"><div><p class="eyebrow">当前状态</p><h2 id="update-version">味决 <span id="update-current-version">1.12.0</span></h2></div><button class="secondary-action" id="check-update" type="button">检查更新</button></div>
             <p id="update-status" role="status">每天自动检查一次，也可以随时手动检查。</p>
             <p id="update-message" class="update-message"></p>
             <progress id="update-progress" max="100" value="0" hidden></progress>
@@ -170,7 +171,7 @@
       </section>
 
       <section class="page-view library-view detail-view" id="view-recipe" data-view="recipe" hidden>
-        <div class="section-shell"><div class="subhead recipe-page-head"><button class="text-button" data-page-back type="button">← 返回</button><span></span></div><div id="recipe-page-content"></div></div>
+        <div class="section-shell"><div class="subhead recipe-page-head"><button class="text-button" data-page-back type="button">← 返回</button><h1>菜谱详情</h1></div><div id="recipe-page-content"></div></div>
       </section>
 
       <section class="page-view library-view editor-view" id="view-editor" data-view="editor" hidden>
@@ -219,13 +220,13 @@
     </main>
 
     <nav class="bottom-nav" aria-label="主要页面">
-      <button class="active" type="button" data-view-target="discover" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v4a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6zm0 2H2m18 0h2M8 6V3m4 3V2m4 4V3"/></svg><b>下厨</b></button>
-      <button type="button" data-view-target="taste"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><b>寻味</b></button>
-      <button type="button" data-view-target="library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 3v8l3-2 3 2V3M8 16h8"/></svg><b>食集</b></button>
-      <button type="button" data-view-target="mine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></svg><b>我的</b></button>
+      <button type="button" data-view-target="discover"><b>下厨</b></button>
+      <button type="button" data-view-target="home" aria-label="推荐，再次点击更换未锁定的菜和餐厅"><svg viewBox="0 0 24 24"><path d="M3 10A9 9 0 0 1 20 8m0-5v5h-5M21 14A9 9 0 0 1 4 16m0 5v-5h5"/></svg><b>推荐</b></button>
+      <button type="button" data-view-target="taste"><b>寻味</b></button>
     </nav>
-    <button class="quick-collect-fab" data-open-collect type="button">＋ 快速收集</button>
-
+    <dialog id="wj-sheet" aria-labelledby="wj-sheet-title"></dialog>
+    <script src="./weijue-core.js"></script>
+    <script src="./weijue.js"></script>
     <script src="./restaurant-core.js"></script>
     <script src="./app-core.js"></script>
     <script src="./restaurants-suipo.js"></script>

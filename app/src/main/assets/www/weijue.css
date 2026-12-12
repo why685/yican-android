@@ -1,0 +1,165 @@
+:root{--ink:#1d2220;--muted:#626964;--paper:#fff;--surface:#fff;--soft:#f6f7f4;--red:#bc3923;--red-dark:#9e301d;--line:#e5e7e2;--pad:clamp(15px,5vw,26px);--top:calc(65px + env(safe-area-inset-top))}
+html{scroll-behavior:auto}
+body:not(.secondary-page){display:block;overflow:hidden;padding:0;height:100vh;height:100dvh}
+body:not(.secondary-page)>main{height:calc(100% - var(--top));padding:0;overflow:hidden}
+.wj-page.active,.wj-top,#wj-sheet{font-size:15px;line-height:1.5;color:var(--ink);background:#fff;overflow-wrap:anywhere}
+.wj-page.active{display:flex;flex-direction:column;margin:auto;width:min(100%,1080px);min-height:0;height:100%;overflow:hidden;padding:0}
+body.secondary-page .wj-page.active{position:fixed;inset:0;z-index:5;height:100vh;height:100dvh;padding-top:env(safe-area-inset-top);max-width:820px}
+.wj-page.active>.section-shell{flex:1;display:block;padding:0 var(--pad) calc(100px + env(safe-area-inset-bottom));width:100%;max-width:none;min-height:0;height:auto;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+body.secondary-page .wj-page.active>.section-shell{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+.wj-page [hidden],.secondary-page>.wj-top,.secondary-page .bottom-nav{display:none!important}
+.wj-top,.wj-between,.wj-top button,.wj-top h1,.wj-back,.wj-row,.wj-tools,#wj-city,#wj-meal>div,[data-unlock]{display:flex;align-items:center}
+.wj-top,.wj-tools{width:min(100%,1080px);margin:auto;padding:0 var(--pad);gap:6px}
+.wj-top{height:var(--top);padding-top:env(safe-area-inset-top)}
+.wj-top h1{margin:0 auto 0 0;font-size:23px;line-height:1.2;letter-spacing:-.02em;font-weight:800}
+.wj-top .wj-brand{font:700 27px STKaiti,KaiTi,serif;letter-spacing:1px;gap:9px}
+.wj-brand img{width:32px;height:32px}
+:where(.wj-page,.wj-top,#wj-sheet,.wj-reading) button:not(:where(.primary-action,.import-submit,.mine-dashboard button,.library-tabs button,.inbox-card button)){background:transparent;color:inherit;border:0;padding:0;min-height:42px;min-width:0;box-shadow:none}
+.wj-top svg,.wj-page svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}
+.wj-top button{justify-content:center;width:42px}
+.wj-top button[data-go=mine]{width:74px;border-radius:24px;background:var(--soft);font-size:14px;gap:5px}
+.wj-top button[data-go=mine] svg{width:16px}
+.wj-back{position:relative;flex:none;height:56px;padding:0 var(--pad)}
+.wj-page .wj-back h1{position:absolute;left:50%;transform:translateX(-50%);font-size:18px;margin:0;letter-spacing:0}
+.wj-back button{color:var(--red)!important}
+.wj-between{justify-content:space-between;gap:6px}
+.wj-page h2,#wj-sheet h2{font-size:17px;line-height:1.4;margin:12px 0}
+.wj-page small{font-size:13px;color:var(--muted)}
+#view-home.active,.wj-top:has(.wj-brand){max-width:660px}
+#view-home h1{font-size:29px;line-height:1.25;margin:10px 0 16px;letter-spacing:-1px}
+#wj-meal,#wj-spot{background:var(--soft);border-radius:16px}
+#wj-meal{padding:0 13px;margin-bottom:5px}
+#wj-meal>div{min-height:clamp(49px,7.35vh,64px);gap:10px}
+#wj-meal>div+div{border-top:1px solid var(--line)}
+#wj-meal span{color:#905f47;font-size:12px;flex-shrink:0}
+#wj-meal [data-course]{font-size:16px;font-weight:700;text-align:left;flex:1;user-select:none;-webkit-user-select:none;touch-action:pan-y;overflow-wrap:anywhere;padding:7px 0}
+#wj-meal .locked{background:#ffeddf;margin:0 -12px;padding:0 12px;border-radius:10px}
+#wj-meal [data-unlock],#wj-city svg{color:var(--red);font-size:12px}
+#wj-meal [data-unlock] svg,#wj-city svg{width:16px}
+#wj-meal small{font-size:12px;white-space:nowrap}
+.wj-page .wj-book{width:37px;flex:none;display:grid;place-items:center;color:#757c77!important;margin-right:-9px}
+.wj-page .wj-book svg{width:19px}
+.wj-page .wj-book[aria-pressed=true] svg{color:var(--red);fill:currentColor}
+#wj-city{color:var(--muted);gap:4px;font-size:14px;max-width:62%}
+#wj-spot{padding:8px 16px 15px;background:#fcf5ef}
+#wj-spot button{text-align:left}
+#wj-spot .wj-between button:first-child{font-size:19px;font-weight:750;overflow-wrap:anywhere}
+#wj-spot .wj-review{display:block;width:100%;border-top:1px solid #e9ded5;padding:11px 0 0;margin-top:11px}
+.wj-review strong:after{content:'›';float:right;font-size:20px;line-height:1}
+.wj-review p{font-size:14px;margin:6px 0 0;line-height:1.65;color:#525752;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+body .bottom-nav{width:min(292px,calc(100vw - 44px));height:48px;padding:0 5px;bottom:calc(20px + env(safe-area-inset-bottom));border:1px solid #d6d9d3;background:#f7f8f5;border-radius:28px;grid-template-columns:1fr 72px 1fr;align-items:center;box-shadow:0 3px 12px #00000008;backdrop-filter:none}
+body .bottom-nav button{padding:0;color:var(--ink);min-height:48px;height:48px;gap:0;line-height:1.2;border-radius:30px}
+body .bottom-nav button b{font-size:16px;font-weight:700}
+body .bottom-nav button.active{background:transparent;color:var(--red)}
+body .bottom-nav button[data-view-target=home]{align-content:center;border-radius:50%;width:72px;height:72px;margin:-13px 0;background:white;border:1px solid #b8c1b8;box-shadow:0 4px 12px #42140712}
+body .bottom-nav button[data-view-target=home].active{background:var(--red);border-color:var(--red);color:white}
+.bottom-nav button[data-view-target=home]:not(.active) svg{display:none}
+.bottom-nav button[data-view-target=home] svg{width:18px;height:18px;margin-bottom:3px}
+button:active{opacity:.76}
+.wj-page .wj-tools{margin:0 auto 6px;flex:none;gap:5px}
+.wj-page .wj-tools button[data-fast],.wj-page .wj-tools button[data-directory],#wj-sheet button[data-city],.wj-page button[data-remove]{border-radius:24px;background:var(--soft);font-size:13px;padding:0 11px;min-height:37px;white-space:nowrap}
+.wj-page .wj-tools button[aria-pressed=true],#wj-sheet button[aria-pressed=true]{color:white;background:var(--ink)}
+.wj-page .wj-tools button[data-directory]{margin-left:auto;color:var(--red)}
+.wj-filter summary{color:var(--muted);font-size:13px;cursor:pointer;padding:7px 0}
+.wj-filter summary span{float:right}
+.wj-selects,#wj-add,#search-form{display:flex;gap:6px;align-items:center;margin:6px 0}
+.wj-page :is(select,input){min-width:0;width:100%;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);padding:9px;font-size:14px}
+#wj-search{width:calc(100% - var(--pad)*2);margin:0 auto 10px}
+#wj-add input{flex:1}
+.wj-page button[data-remove]{margin:5px}
+.wj-group>h2{position:sticky;top:-1px;z-index:2;background:white;color:var(--red);padding:9px 0;margin:0;font-size:14px}
+.wj-grid,.wj-page .recipe-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 8px;align-items:stretch}
+.wj-food{position:relative;cursor:pointer;background:var(--soft);padding:13px 10px;border-radius:14px;min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.wj-food h3{font-size:16px;line-height:1.4;margin:0 22px 5px 0;font-weight:700}
+.wj-food small{font-size:12px}
+.wj-food .wj-book{position:absolute;top:3px;right:10px}
+.wj-shop{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line)}
+.wj-shop button[data-dining-open]{text-align:left;flex:1;overflow-wrap:anywhere;padding:13px 0}
+.wj-shop strong,.wj-shop small{display:block}
+.wj-shop strong{font-size:17px;margin-bottom:4px}
+.wj-shop .recommended{color:#267357}
+.wj-shop .not_recommended{color:var(--red)}
+#dining-home{display:block}
+#dining-home .dining-status:empty{display:none}
+#dining-home .dining-tools{display:grid;grid-template-columns:1fr}
+#dining-home .wj-between{font-size:13px;flex-wrap:wrap}
+#view-library .library-tabs{margin:10px 0;position:static}
+#view-library .library-panel{display:block;overflow:visible}
+.wj-page .wj-row,#wj-sheet .wj-row{width:100%;justify-content:space-between;border-bottom:1px solid var(--line);text-align:left;min-height:49px;padding:7px 0}
+.wj-row small{color:var(--muted)}
+#wj-sheet{color:var(--ink);width:min(100%,560px);max-width:none;max-height:73vh;margin:auto auto 0;padding:0 20px calc(24px + env(safe-area-inset-bottom));border:0;border-radius:22px 22px 0 0;overscroll-behavior:contain}
+#wj-sheet::backdrop{background:#1f201f55}
+#wj-sheet .wj-between,.wj-reading{position:sticky;top:0;z-index:3;background:white;color:var(--red)}
+#wj-sheet h2{color:var(--ink)}
+#view-recipe .dialog-hero.compact{background:white;color:var(--ink);min-height:0;padding:4px 12px 10px}
+#view-recipe .dialog-hero.compact :is(h2,p){color:inherit;overflow-wrap:anywhere}
+#view-recipe .dish-emoji,.steps li:before{display:none}
+#view-recipe .detail-panel{max-height:none}
+#view-recipe .steps>li,.dining-reviewed-dishes>li{display:block;list-style:none;background:var(--soft);padding:13px;border:0;border-radius:13px;margin-bottom:9px}
+.wj-block{scroll-margin-top:48px;overflow-wrap:anywhere}
+.wj-block summary{font-size:16px;font-weight:700;cursor:pointer}
+.wj-block p{line-height:1.8;font-size:15px;white-space:pre-wrap}
+.wj-block button,.wj-block a{border:0;background:none;color:var(--red);padding:5px 0}
+.wj-block .step-heading{margin-top:5px}
+#view-restaurant .dining-detail-head,#view-restaurant .dining-review{background:white;box-shadow:none}
+@media(min-width:900px){.wj-grid,.wj-page .recipe-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.wj-food{padding:16px}.wj-food h3{font-size:18px}}
+@media(max-width:374px){.wj-page .wj-tools button[data-fast],.wj-page .wj-tools button[data-directory]{padding:0 8px;font-size:12px}}
+@media(max-height:700px){:root{--top:calc(56px + env(safe-area-inset-top))}#view-home h1{margin:4px 0 9px;font-size:26px}#view-home h2{margin:8px 0}#wj-meal>div{min-height:45px}.wj-page .wj-row{min-height:44px}}
+
+.wj-page .wj-shop button[data-dining-open]{padding:13px 0}
+
+#view-recipe .dialog-hero.compact .dish-emoji{display:none}
+#view-recipe .detail-tabs{display:flex;background:var(--soft);border-radius:16px}
+#view-recipe .detail-tabs button{flex:1;min-width:0}
+#view-recipe .dialog-hero.compact{justify-content:flex-start}
+#view-recipe .detail-panel{padding-bottom:12px}
+#view-recipe.active,#view-editor.active{height:100vh;height:100dvh;padding-bottom:env(safe-area-inset-bottom)}
+#view-recipe .recipe-page-head h1{margin:0;position:absolute;left:50%;transform:translateX(-50%);font-size:17px;font-weight:bold}
+.wj-top h1,#view-home h1{font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+.wj-top .wj-brand{font-family:STKaiti,KaiTi,serif}
+.wj-top button[data-go=mine]{background:var(--soft)}
+.wj-page .wj-tools button[data-fast],.wj-page .wj-tools button[data-directory]{min-height:38px}
+#view-restaurant .dining-detail-body{overflow:auto;overscroll-behavior:contain;min-height:0}
+#view-restaurant .dining-review{padding:0}
+#view-restaurant .dining-review h3{font-size:15px}
+#view-restaurant .dining-reviewed-dishes{padding:0}
+#view-restaurant .dining-review .dining-reviewed-dishes li{margin-bottom:10px}
+#view-restaurant .dining-detail-head h2{max-height:16vh;overflow:auto;overflow-wrap:anywhere}
+#view-recipe .dialog-hero.compact h2{max-height:14vh;overflow:auto}
+#view-recipe .dialog-hero.compact h2,#view-restaurant .dining-detail-head h2{font-size:20px;line-height:1.4}
+.wj-page #wj-meal .wj-book{min-width:32px}
+.wj-tools button{touch-action:manipulation}
+.wj-page #wj-spot button[data-dining-open]{color:var(--ink)}
+
+.wj-page .wj-tools button[data-fast][aria-pressed=true]{background:var(--ink);color:white}
+.wj-page .wj-tools button[data-directory]{color:var(--red)}
+#view-recipe .dialog-hero.compact{gap:0}
+#view-recipe .dialog-hero.compact>div{width:100%}
+#view-recipe .dialog-hero.compact h2{font-family:"Microsoft YaHei",sans-serif;font-weight:700}
+#view-recipe .detail-panel .steps{gap:0}
+#view-recipe .wj-block p{color:#343936}
+.wj-page .wj-shop button[data-dining-open]{padding:14px 0}
+.wj-page .wj-group h2{border-bottom:1px solid white}
+#view-library .wj-between{margin-bottom:10px}
+#view-library .library-tabs button{font-size:14px}
+#view-library .library-tabs{background:var(--soft);border:none}
+#view-library .library-tabs button.active{background:var(--ink);color:white}
+#view-library .wj-between .primary-action{padding:7px 12px;font-size:14px}
+#view-library .library-panel-head{margin:8px 0}
+#view-library .wj-between button[data-go]{color:var(--red)}
+.dining-detail-body .wj-reading{margin-bottom:6px}
+#view-restaurant .dining-detail-body .dining-reviewed-dishes{padding:0}
+#view-restaurant .dining-review .wj-block p{white-space:pre-wrap;line-height:1.8;font-size:15px}
+
+.wj-shop .wj-book{margin:0}
+.wj-page .wj-tools button,.wj-page .wj-group h2,.wj-page .wj-back h1,#view-recipe .recipe-page-head h1{font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+.wj-page .wj-tools button[data-fast],.wj-page .wj-tools button[data-directory]{font-size:13px}
+
+.has-update .wj-top [data-go=mine]::after,.has-update [data-go=settings] small::before{content:"";width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--red)}
+#view-restaurant .wj-reading{top:-4px;padding:4px 0;background:white}
+#view-restaurant .wj-reading button{background:none;color:var(--red);border:0;font-size:14px}
+#view-restaurant .wj-block{scroll-margin-top:60px}
+#view-restaurant .dining-review h4{margin:10px 0}
+.wj-page .wj-filter button.primary-action{font-size:13px;padding:6px 9px}
+.wj-page .wj-food,.wj-page .wj-shop{scroll-margin-bottom:95px}
+#view-settings .mine-dashboard{max-width:100%}

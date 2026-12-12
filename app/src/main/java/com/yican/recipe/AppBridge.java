@@ -284,7 +284,7 @@ final class AppBridge {
                 String filename = "YiCan-" + info.versionName + "-" + System.currentTimeMillis() + ".apk";
                 pendingDownloadFile = new File(directory, filename);
                 DownloadManager.Request request = new DownloadManager.Request(Uri.parse(downloadUrl));
-                request.setTitle("一餐 " + info.versionName);
+                request.setTitle("味决 " + info.versionName);
                 request.setDescription("正在通过" + downloadSourceLabel(downloadUrl) + "下载安全更新");
                 request.setMimeType("application/vnd.android.package-archive");
                 request.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED);
@@ -704,7 +704,7 @@ final class AppBridge {
 
     private void requestInstallPermissionOrInstall() {
         if (Build.VERSION.SDK_INT >= 26 && !activity.getPackageManager().canRequestPackageInstalls()) {
-            updateState("permission", "请允许一餐安装更新，然后返回应用", true);
+            updateState("permission", "请允许味决安装更新，然后返回应用", true);
             Intent intent = new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
                     Uri.parse("package:" + activity.getPackageName()));
             activity.startActivityForResult(intent, INSTALL_PERMISSION_REQUEST);

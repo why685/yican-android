@@ -29,20 +29,19 @@ const builtInRefs = new Set(builtInRecipes.map(Core.recipeRef));
 let favorites = Core.parseStoredArray(localStorage, Core.FAVORITES_STORAGE_KEY);
 let recent = Core.parseStoredArray(localStorage, Core.RECENT_STORAGE_KEY);
 let inbox = Core.parseStoredArray(localStorage, Core.INBOX_STORAGE_KEY).map(Core.normalizeInboxItem).filter(Boolean).slice(0,200);
-const ROOT_VIEWS = ["discover","taste","library","mine"];
-const VALID_VIEWS = [...ROOT_VIEWS,"data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor"];
-const state = {view:"discover", returnView:"discover", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["discover"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"overview", targetServings:1, pages:{discover:1,favorites:1,recent:1,personal:1,inbox:1}, cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
+const ROOT_VIEWS = ["discover","home","taste"];
+const VALID_VIEWS = [...ROOT_VIEWS,"search","library","mine","settings","avoid","want","visited","savedshops","data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor"];
+const state = {view:"home", fast:"all", returnView:"home", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["home"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"overview", targetServings:1,  cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
 
 const els = {
   views:[...document.querySelectorAll(".page-view")], nav:[...document.querySelectorAll("[data-view-target]")],
   form:document.querySelector("#search-form"), input:document.querySelector("#search-input"), searchClear:document.querySelector("#search-clear"), grid:document.querySelector("#recipe-grid"),
-  count:document.querySelector("#result-count"), empty:document.querySelector("#discover-empty"), summary:document.querySelector("#ingredient-summary"),
-  title:document.querySelector("#results-title"), kicker:document.querySelector("#result-kicker"), time:document.querySelector("#time-filter"), category:document.querySelector("#category-filter"), ingredient:document.querySelector("#ingredient-filter"), quick:document.querySelector("#quick-picks"),
+  count:document.querySelector("#result-count"), empty:document.querySelector("#discover-empty"),
+  time:document.querySelector("#time-filter"), category:document.querySelector("#category-filter"), ingredient:document.querySelector("#ingredient-filter"),
   favoritesGrid:document.querySelector("#favorites-grid"), favoritesEmpty:document.querySelector("#favorites-empty"),
   recentGrid:document.querySelector("#recent-grid"), recentEmpty:document.querySelector("#recent-empty"),
   personalGrid:document.querySelector("#personal-grid"), personalEmpty:document.querySelector("#personal-empty"), personalCount:document.querySelector("#personal-count"),
   inboxGrid:document.querySelector("#inbox-grid"), inboxEmpty:document.querySelector("#inbox-empty"), inboxCount:document.querySelector("#inbox-count"),
-  pagers:{discover:document.querySelector("#discover-pagination"),favorites:document.querySelector("#favorites-pagination"),recent:document.querySelector("#recent-pagination"),personal:document.querySelector("#personal-pagination"),inbox:document.querySelector("#inbox-pagination")},
   recipeContent:document.querySelector("#recipe-page-content"),
   editorForm:document.querySelector("#editor-form"), editorStatus:document.querySelector("#editor-status"), editorDraftStatus:document.querySelector("#editor-draft-status"), editorDraftBanner:document.querySelector("#editor-draft-banner"),
   importForm:document.querySelector("#import-form"), importFile:document.querySelector("#recipe-file"), importJson:document.querySelector("#recipe-json"), importStatus:document.querySelector("#import-status"),
@@ -52,13 +51,6 @@ const els = {
   collectForm:document.querySelector("#collect-form"), collectTitle:document.querySelector("#collect-title"), collectUrl:document.querySelector("#collect-url"), collectText:document.querySelector("#collect-text"), collectStatus:document.querySelector("#collect-status"), collectImages:document.querySelector("#collect-images"), collectShareState:document.querySelector("#collect-share-state"), collectShareSummary:document.querySelector("#collect-share-summary")
 };
 els.cookingContent=document.querySelector("#cooking-content");
-
-function pageSize() { return matchMedia("(min-width: 900px)").matches ? 12 : 6; }
-function renderPagination(container, pageData, scope) {
-  if (!container) return;
-  container.hidden = pageData.totalPages <= 1;
-  container.innerHTML = pageData.totalPages <= 1 ? "" : `<button type="button" data-page-scope="${scope}" data-page="${pageData.page - 1}" ${pageData.page <= 1 ? "disabled" : ""}>上一页</button><span>${pageData.page} / ${pageData.totalPages}</span><button type="button" data-page-scope="${scope}" data-page="${pageData.page + 1}" ${pageData.page >= pageData.totalPages ? "disabled" : ""}>下一页</button>`;
-}
 
 function loadCustomRecipes() {
   const raw = Core.parseStoredArray(localStorage, Core.CUSTOM_STORAGE_KEY);
@@ -116,18 +108,12 @@ function getDiscoverResults() {
   return list;
 }
 
-function cardHtml(recipe, context = "default", match = null) {
-  const ref = Core.recipeRef(recipe);
-  const isFavorite = favorites.includes(ref);
-  const badge = match && state.query && match.matches?.length
-    ? `<span class="match-badge">${escapeHtml(match.matches.slice(0,2).join(" · "))}</span>`
-    : `<span class="match-badge">${escapeHtml(recipe.category)}</span>`;
-  const tags = [...new Set(recipe.mainIngredients || [])].slice(0,2).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
-  return `<article class="recipe-card" data-action="open" data-ref="${ref}" role="button" tabindex="0" aria-label="查看${escapeHtml(recipe.name)}的做法">
-    <div class="card-top" style="--card-a:${escapeHtml(recipe.colors[0])};--card-b:${escapeHtml(recipe.colors[1])}">
-      <span class="dish-emoji" aria-hidden="true">${escapeHtml(recipe.emoji)}</span><div class="card-top-actions">${badge}<button class="heart-button ${isFavorite ? "active" : ""}" data-action="favorite" data-ref="${ref}" aria-label="${isFavorite ? "取消收藏" : "收藏"}">${isFavorite ? "♥" : "♡"}</button></div>
-    </div>
-    <div class="card-body"><div class="card-meta"><span>⏱ ${recipe.timeEstimated ? "预计 " : ""}${Core.formatRecipeTime(recipe.time)}</span><span>● ${escapeHtml(recipe.difficulty)}</span></div><h3>${escapeHtml(recipe.name)}</h3><div class="creator-line">${recipe.custom ? "本机保存" : "来自"} ${escapeHtml(recipe.source)}</div><p>${escapeHtml(recipe.description)}</p><div class="tag-row">${tags}</div></div>
+function cardHtml(recipe) {
+  const ref=Core.recipeRef(recipe);
+  return `<article class="wj-food" data-action="open" data-ref="${ref}" role="button" tabindex="0" aria-label="查看${escapeHtml(recipe.name)}的做法">
+    <h3>${escapeHtml(recipe.name)}</h3>
+    <small>${recipe.timeEstimated?"预计":"约"} ${Core.formatRecipeTime(recipe.time)} · ${escapeHtml(recipe.difficulty)}</small>
+    ${WJ.bookmark(ref,favorites.includes(ref),false,recipe.name)}
   </article>`;
 }
 
@@ -137,21 +123,14 @@ function inboxCardHtml(item) {
   return `<article class="inbox-card"><div><span class="inbox-status ${item.status}">${status}</span><h3>${escapeHtml(item.title||parsed.name||"待整理菜谱")}</h3><p>${escapeHtml(preview)}</p>${item.sourceUrl?`<small>${escapeHtml(parsed.source)} · 已保存来源链接</small>`:"<small>本机收集</small>"}</div><div class="inbox-actions">${item.recipeRef?`<button type="button" data-action="open" data-ref="${escapeHtml(item.recipeRef)}">打开菜谱</button>`:`<button class="primary-action" type="button" data-action="collect-edit" data-ref="${escapeHtml(item.id)}">完善菜谱</button>`}<button class="text-button danger" type="button" data-action="collect-delete" data-ref="${escapeHtml(item.id)}">删除</button></div></article>`;
 }
 
-function renderDiscover() {
+function renderDiscover(){
   renderCategoryFilters();
-  const results = getDiscoverResults();
-  const pageData = Core.paginate(results, state.pages.discover, pageSize());
-  state.pages.discover = pageData.page;
-  const searching = Boolean(state.query.trim());
-  els.count.textContent = `${results.length} 道菜谱`;
-  els.grid.hidden = results.length === 0;
-  els.empty.hidden = results.length !== 0;
-  els.kicker.textContent = searching ? "搜索结果" : "为你推荐";
-  els.title.textContent = searching ? `与“${state.query}”有关` : "家常好味道";
-  els.summary.hidden = !(searching && results.length);
-  if (!els.summary.hidden) els.summary.textContent = "关键词会同时匹配菜名、食材、口味、介绍和做法，结果已按相关度排序。";
-  els.grid.innerHTML = pageData.items.map(item => cardHtml(item.recipe, "default", item)).join("");
-  renderPagination(els.pagers.discover, pageData, "discover");
+  const results=getDiscoverResults().filter(({recipe})=>state.fast!=="saved"||favorites.includes(Core.recipeRef(recipe)));
+  els.count.textContent=`${results.length} 道菜谱`;
+  els.grid.hidden=!results.length;
+  els.empty.hidden=!!results.length;
+  els.grid.innerHTML=WJ.grouped(results,x=>state.query?"搜索结果":x.recipe.mainIngredients[0],x=>cardHtml(x.recipe),true);
+  WJ.fast("discover",state.fast);
 }
 
 function renderCategoryFilters() {
@@ -166,30 +145,22 @@ function renderCategoryFilters() {
 
 function renderLibrary() {
   const favoriteRecipes = favorites.map(findRecipe).filter(Boolean);
-  const favoritePage = Core.paginate(favoriteRecipes, state.pages.favorites, pageSize()); state.pages.favorites=favoritePage.page;
-  els.favoritesGrid.innerHTML = favoritePage.items.map(recipe => cardHtml(recipe)).join("");
-  renderPagination(els.pagers.favorites, favoritePage, "favorites");
+  els.favoritesGrid.innerHTML = favoriteRecipes.map(recipe => cardHtml(recipe)).join("");
   els.favoritesGrid.hidden = favoriteRecipes.length === 0;
   els.favoritesEmpty.hidden = favoriteRecipes.length !== 0;
 
   const recentRecipes = recent.map(findRecipe).filter(Boolean);
-  const recentPage = Core.paginate(recentRecipes, state.pages.recent, pageSize()); state.pages.recent=recentPage.page;
-  els.recentGrid.innerHTML = recentPage.items.map(recipe => cardHtml(recipe, "compact")).join("");
-  renderPagination(els.pagers.recent, recentPage, "recent");
+  els.recentGrid.innerHTML = recentRecipes.map(recipe => cardHtml(recipe, "compact")).join("");
   els.recentGrid.hidden = recentRecipes.length === 0;
   els.recentEmpty.hidden = recentRecipes.length !== 0;
   document.querySelector("#clear-recent").hidden = recentRecipes.length === 0;
 
-  const personalPage = Core.paginate(customRecipes, state.pages.personal, pageSize()); state.pages.personal=personalPage.page;
-  els.personalGrid.innerHTML = personalPage.items.map(recipe => cardHtml(recipe, "personal")).join("");
-  renderPagination(els.pagers.personal, personalPage, "personal");
+  els.personalGrid.innerHTML = customRecipes.map(recipe => cardHtml(recipe, "personal")).join("");
   els.personalGrid.hidden = customRecipes.length === 0;
   els.personalEmpty.hidden = customRecipes.length !== 0;
   els.personalCount.textContent = `${customRecipes.length} 份`;
 
-  const inboxPage=Core.paginate(inbox,state.pages.inbox,pageSize());state.pages.inbox=inboxPage.page;
-  els.inboxGrid.innerHTML=inboxPage.items.map(inboxCardHtml).join("");
-  renderPagination(els.pagers.inbox,inboxPage,"inbox");
+  els.inboxGrid.innerHTML=inbox.map(inboxCardHtml).join("");
   els.inboxGrid.hidden=inbox.length===0;
   els.inboxEmpty.hidden=inbox.length!==0;
   els.inboxCount.textContent=String(inbox.filter(item=>item.status!=="completed").length);
@@ -197,11 +168,11 @@ function renderLibrary() {
   document.querySelectorAll("[data-library-panel]").forEach(panel=>{const active=panel.dataset.libraryPanel===state.libraryTab;panel.hidden=!active;panel.classList.toggle("active",active);});
 }
 
-function renderAll() { renderDiscover(); renderLibrary(); window.DiningApp?.render(); }
-
-function renderQuickPicks() {
-  const picks = ["番茄","鸡蛋","下饭","快手","汤"];
-  els.quick.innerHTML = picks.map(item => `<button type="button" data-query="${item}">${item}</button>`).join("");
+function renderAll(){
+  if(state.view==="discover")renderDiscover();
+  if(state.view==="library")renderLibrary();
+  if(state.view==="taste")window.DiningApp?.render();
+  WJ.refreshView(state.view);
 }
 
 function setCollectStatus(message="",type="") {
@@ -248,13 +219,13 @@ function saveCollection(improve=false) {
   if(!item||(!item.sourceUrl&&!item.sharedText&&!item.ocrText)){setCollectStatus("请先粘贴链接、文案，或从视频/相册分享截图","error");return;}
   const duplicateIndex=inbox.findIndex(value=>(item.sourceUrl&&value.sourceUrl===item.sourceUrl)||value.id===item.id);
   if(duplicateIndex>=0){item.id=inbox[duplicateIndex].id;item.createdAt=inbox[duplicateIndex].createdAt;inbox.splice(duplicateIndex,1,item);}else inbox.unshift(item);
-  state.pages.inbox=1;
+
   sanitizeAndPersist();
   renderLibrary();
   state.pendingCollection=null;
   if(improve){openCollectedEditor(item.id);return;}
   state.libraryTab="inbox";
-  navigateRoot("library");
+  if(state.navStack[state.navStack.length-2]==="library")goBackPage();else replaceCurrentView("library");
   renderLibrary();
 }
 
@@ -274,7 +245,7 @@ function deleteCollection(id) {
 
 function viewScrollContainer(view = state.view) {
   const page=document.querySelector(`[data-view="${view}"]`);
-  return page?.querySelector(".section-shell") || document.scrollingElement;
+  return page?.querySelector(".detail-panel:not([hidden]),.dining-detail-body") || page?.querySelector(".section-shell") || document.scrollingElement;
 }
 
 function captureViewScroll() {
@@ -292,12 +263,15 @@ function applyView(view) {
   document.body.classList.toggle("editing", view === "editor");
   document.body.classList.toggle("secondary-page", !ROOT_VIEWS.includes(view));
   document.body.classList.toggle("cooking-page-open", view === "cooking");
-  document.body.classList.toggle("dining-page-open", ['taste','restaurant','dining-editor'].includes(view));
+  document.body.classList.toggle("dining-page-open", ['restaurant','dining-editor'].includes(view));
   els.views.forEach(element => { const active = element.dataset.view === view; element.hidden = !active; element.classList.toggle("active", active); });
-  const rootView=state.navStack.find(item=>ROOT_VIEWS.includes(item)) || "discover";
+  const rootView=state.navStack.find(item=>ROOT_VIEWS.includes(item)) || "home";
   els.nav.forEach(button => { const active = button.dataset.viewTarget === rootView; button.classList.toggle("active", active); if (active) button.setAttribute("aria-current", "page"); else button.removeAttribute("aria-current"); });
-  renderLibrary();
+  if(view==="library")renderLibrary();
+  if(view==="discover")renderDiscover();
   window.DiningApp?.onView(view);
+  WJ.refreshView(view);
+
   restoreViewScroll(view);
 }
 
@@ -312,9 +286,11 @@ function navigateRoot(view) {
 function navigateTo(view) {
   if(!VALID_VIEWS.includes(view)||view===state.view)return;
   captureViewScroll();
+  if(view==="search")document.querySelector("#wj-search").value="";
   state.navStack.push(view);
   history.pushState({view}, "", `#${view}`);
   applyView(view);
+  if(view==="search")document.querySelector("#wj-search").focus({preventScroll:true});
 }
 
 function replaceCurrentView(view) {
@@ -338,14 +314,14 @@ function goBackPage() {
     applyView(target);
     return;
   }
-  if(state.view!=="discover")navigateRoot("discover");
+  if(state.view!=="home")navigateRoot("home");
 }
 
 window.addEventListener("popstate",event=>{
   if(state.ignorePopCount>0){state.ignorePopCount-=1;return;}
   captureViewScroll();
   if(state.navStack.length>1)state.navStack.pop();
-  const target=event.state?.view || state.navStack[state.navStack.length-1] || "discover";
+  const target=event.state?.view || state.navStack[state.navStack.length-1] || "home";
   if(!VALID_VIEWS.includes(target))return;
   if(!state.navStack.length)state.navStack=[target];
   else state.navStack[state.navStack.length-1]=target;
@@ -365,11 +341,11 @@ function openRecipe(ref) {
   if (!recipe) return;
   state.returnView = state.view === "recipe" ? state.returnView : state.view;
   state.activeRecipe = Core.recipeRef(recipe);
-  state.detailPanel = "overview";
+  state.detailPanel = "steps";
+  state.viewScroll.recipe=0;
   state.targetServings = Core.normalizeBaseServings(recipe.baseServings);
   recent = Core.addRecent(recent, state.activeRecipe, validRefs());
   sanitizeAndPersist();
-  renderLibrary();
   renderRecipePage(recipe);
   switchView("recipe");
 }
@@ -379,6 +355,7 @@ function renderRecipePage(recipe) {
   const isFavorite = favorites.includes(ref);
   const sourceUrl = recipe.video || (!recipe.custom ? `https://search.bilibili.com/all?keyword=${encodeURIComponent(`${recipe.source} ${recipe.name}`)}` : "");
   const seekableVideo = /bilibili\.com\/video\//i.test(sourceUrl);
+  if(state.detailPanel==="tips"&&!recipe.tips?.length)state.detailPanel="steps";
   const panel = state.detailPanel;
   const baseServings = Core.normalizeBaseServings(recipe.baseServings);
   const targetServings = Math.max(.5, Math.min(50, Number(state.targetServings) || baseServings));
@@ -394,10 +371,11 @@ function renderRecipePage(recipe) {
   const hasReferenceAmounts = recipe.ingredients.some(item => String(item.amount || "").includes("老菜谱参考"));
   els.recipeContent.innerHTML = `<article class="recipe-page"><div class="dialog-hero compact" style="--dialog-a:${escapeHtml(recipe.colors[0])};--dialog-b:${escapeHtml(recipe.colors[1])}"><span class="dish-emoji" aria-hidden="true">${escapeHtml(recipe.emoji)}</span><div><p>${escapeHtml(recipe.source)}</p><h2>${escapeHtml(recipe.name)}</h2></div></div>
     <div class="dialog-body"><div class="detail-actions"><button class="favorite-action ${isFavorite ? "active" : ""}" data-action="favorite" data-ref="${ref}">${isFavorite ? "♥ 已收藏" : "♡ 收藏"}</button><button class="primary-action" data-action="cook" data-ref="${ref}">开始烹饪</button><button data-action="edit" data-ref="${ref}">修改</button>${recipe.override || recipe.custom ? `<details class="detail-more"><summary>更多</summary><div>${recipe.override?`<button data-action="restore" data-ref="${ref}">恢复原版</button>`:""}${recipe.custom ? `<button class="danger" data-action="delete" data-ref="${ref}">删除</button>` : ""}</div></details>` : ""}</div>
-    <div class="detail-tabs" role="tablist">${[["overview","概览"],["ingredients","食材"],["steps","步骤"]].map(([key,label])=>`<button type="button" data-detail-panel="${key}" class="${panel===key?"active":""}">${label}</button>`).join("")}</div>
+    <div class="detail-tabs" role="tablist">${[["steps","做法"],["ingredients","食材"],...(recipe.tips?.length?[["tips","贴士"]]:[]),["overview","来源"]].map(([key,label])=>`<button type="button" data-detail-panel="${key}" class="${panel===key?"active":""}">${label}</button>`).join("")}</div>
     <section class="detail-panel" ${panel!=="overview"?"hidden":""}><p>${escapeHtml(recipe.description)}</p><div class="detail-facts"><span>${recipe.timeEstimated ? "预计" : "约"} ${Core.formatRecipeTime(recipe.time)}</span><span>${escapeHtml(recipe.difficulty)}</span><span>${escapeHtml(recipe.category)}</span><span>原配方 ${baseServings} 份</span>${recipe.mainIngredients.map(value => `<span>${escapeHtml(value)}</span>`).join("")}${recipe.flavors.map(value => `<span>${escapeHtml(value)}</span>`).join("")}</div>${sourceMarkup}${recipe.provenance ? `<p class="reference-note">${recipe.provenance.kind === "video-reviewed" && recipe.override ? "原版已对照视频核对；当前内容包含你的本机修改。" : escapeHtml(recipe.provenance.note)} <a href="${escapeHtml(recipe.provenance.url)}" target="_blank" rel="noopener">${recipe.provenance.kind === "video-reviewed" ? `查看核对视频 · ${escapeHtml(recipe.provenance.reviewedAt)}` : "查看文字整理来源"}</a></p>` : ""}</section>
     <section class="detail-panel" ${panel!=="ingredients"?"hidden":""}><div class="serving-control"><div><strong>${displayServings} 份</strong><small>原配方 ${baseServings} 份 · 当前 ${Number(ratio.toFixed(2))} 倍</small></div><div class="serving-presets">${[[.5,"半份"],[1,"原配方"],[1.5,"1.5 倍"],[2,"双份"]].map(([value,label])=>`<button type="button" data-serving-ratio="${value}" class="${Math.abs(ratio-value)<.001?"active":""}">${label}</button>`).join("")}</div><div class="serving-stepper"><button type="button" data-serving-action="minus" aria-label="减少半份">−</button><span>${displayServings} 份</span><button type="button" data-serving-action="plus" aria-label="增加半份">＋</button></div></div><ul class="ingredient-list">${recipe.ingredients.map(item => `<li><span class="ingredient-description">${escapeHtml(item.name)}${item.optional ? "（可选）" : ""}${item.note ? `<small>${escapeHtml(item.note)}</small>` : ""}</span>${item.amount?`<b>${escapeHtml(Core.scaleAmount(item.amount,ratio))}</b>`:""}</li>`).join("")}</ul>${hasReferenceAmounts?'<p class="reference-note">标有“老菜谱参考”的用量来自同名传统菜谱，仅供与来源视频对照。</p>':""}</section>
-    <section class="detail-panel" ${panel!=="steps"?"hidden":""}><ol class="steps">${recipe.steps.map((step,index) => `<li><div class="step-heading"><strong>${escapeHtml(step[0])}</strong><span class="step-meta">${step[3]!=null?(seekableVideo?`<a href="${escapeHtml(videoAt(sourceUrl,step[3]))}" target="_blank" rel="noopener">视频 ${formatTimestamp(step[3])}</a>`:`<span>视频 ${formatTimestamp(step[3])}</span>`):""}${step[2]?`<small>建议 ${formatDuration(step[2])}</small>`:""}</span></div><p>${escapeHtml(step[1])}</p><button type="button" data-action="cook-step" data-ref="${ref}" data-step-index="${index}">从这一步开始</button></li>`).join("")}</ol>${recipe.tips?.length?`<aside class="recipe-tips"><strong>Tips</strong><ul>${recipe.tips.map(tip=>`<li>${escapeHtml(tip)}</li>`).join("")}</ul></aside>`:""}</section></div></article>`;
+    <section class="detail-panel" ${panel!=="steps"?"hidden":""}><ol class="steps">${recipe.steps.map((step,index) => `<li><div class="step-heading"><strong>${escapeHtml(step[0])}</strong><span class="step-meta">${step[3]!=null?(seekableVideo?`<a href="${escapeHtml(videoAt(sourceUrl,step[3]))}" target="_blank" rel="noopener">视频 ${formatTimestamp(step[3])}</a>`:`<span>视频 ${formatTimestamp(step[3])}</span>`):""}${step[2]?`<small>建议 ${formatDuration(step[2])}</small>`:""}</span></div><p>${escapeHtml(step[1])}</p><button type="button" data-action="cook-step" data-ref="${ref}" data-step-index="${index}">从这一步开始</button></li>`).join("")}</ol></section><section class="detail-panel" ${panel!=="tips"?"hidden":""}>${recipe.tips?.length?`<aside class="recipe-tips"><strong>贴士</strong><ul>${recipe.tips.map(tip=>`<li>${escapeHtml(tip)}</li>`).join("")}</ul></aside>`:""}</section></div></article>`;
+  WJ.reading(els.recipeContent,".steps","步");
 }
 
 function formatTimestamp(seconds) {
@@ -612,6 +590,7 @@ function finishEditorSave(ref) {
   recent=Core.addRecent(recent,ref,validRefs());
   sanitizeAndPersist();
   renderAll();
+  if(state.editorReturnView!=="recipe"){state.detailPanel="steps";state.viewScroll.recipe=0;}
   renderRecipePage(findRecipe(ref));
   if(state.editorReturnView==="recipe")goBackPage();
   else replaceCurrentView("recipe");
@@ -788,7 +767,7 @@ window.YiCanNative = {
   onUpdateResult(result) {
     els.updateStatus.textContent = result.message || "";
     if (result.versionName) {
-      els.updateVersion.textContent = `一餐 ${result.versionName}`;
+      els.updateVersion.textContent = `味决 ${result.versionName}`;
       els.updateMessage.textContent = result.message;
       els.releaseNotes.textContent = result.releaseNotes || "包含功能改进和问题修复。";
       els.releaseNotes.hidden = false;
@@ -801,6 +780,7 @@ window.YiCanNative = {
     els.retryUpdate.hidden = !canRetry;
     els.installUpdate.hidden = !["verified","permission","installing"].includes(result.status);
     els.downloadUpdate.hidden = result.status !== "available";
+    if(["available","latest","up-to-date"].includes(result.status))document.body.classList.toggle("has-update",result.status==="available");
     if(result.status==="available"&&result.versionName)els.updateBadge.innerHTML=`有新版本 <b>${escapeHtml(result.versionName)}</b>`;
     else if(["latest","up-to-date"].includes(result.status))els.updateBadge.innerHTML=`当前 <b>${escapeHtml(state.appVersion)}</b>`;
     if (downloading && !state.updatePoll) state.updatePoll = setInterval(pollUpdateState, 1000);
@@ -830,8 +810,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.11.0";
-    els.updateCurrentVersion.textContent = info.versionName || "1.11.0";
+    els.currentVersion.textContent = info.versionName || "1.12.0";
+    els.updateCurrentVersion.textContent = info.versionName || "1.12.0";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}
@@ -841,7 +821,7 @@ function registerRecipeTools() {
   const context = document.modelContext;
   if (!context?.registerTool) return;
   const register = tool => { try { Promise.resolve(context.registerTool(tool)).catch(() => {}); } catch (_) {} };
-  register({name:"search_recipes",title:"关键词搜索菜谱",description:"在一餐中同时搜索菜名、食材、口味、介绍和做法。",inputSchema:{type:"object",properties:{query:{type:"string",minLength:1}},required:["query"],additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:false},execute(input){ if(!input?.query?.trim()) throw new Error("query 必须是非空字符串");state.query=input.query.trim();els.input.value=state.query;state.pages.discover=1;switchView("discover");renderDiscover();return {count:getDiscoverResults().length,recipes:getDiscoverResults().map(item=>({name:item.recipe.name,matches:item.matches}))}; }});
+  register({name:"search_recipes",title:"关键词搜索菜谱",description:"在味决中同时搜索菜名、食材、口味、介绍和做法。",inputSchema:{type:"object",properties:{query:{type:"string",minLength:1}},required:["query"],additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:false},execute(input){ if(!input?.query?.trim()) throw new Error("query 必须是非空字符串");state.fast="all";state.query=input.query.trim();els.input.value=state.query;switchView("discover");renderDiscover();return {count:getDiscoverResults().length,recipes:getDiscoverResults().map(item=>({name:item.recipe.name,matches:item.matches}))}; }});
 }
 
 document.addEventListener("click", event => {
@@ -857,28 +837,24 @@ document.addEventListener("click", event => {
   const libraryTab=event.target.closest("[data-library-tab]");if(libraryTab){state.libraryTab=libraryTab.dataset.libraryTab;renderLibrary();viewScrollContainer("library")?.scrollTo({top:0,behavior:"smooth"});}
   if(event.target.closest("[data-open-collect]")){if(state.view==='taste')window.DiningApp?.openEditor();else openCollect();}
   if(event.target.closest("[data-page-back]"))goBackPage();
-  const pageButton=event.target.closest("[data-page-scope]");if(pageButton&&!pageButton.disabled){state.pages[pageButton.dataset.pageScope]=Number(pageButton.dataset.page);renderAll();const grid=document.querySelector(`#${pageButton.dataset.pageScope==='discover'?'recipe':pageButton.dataset.pageScope}-grid`);grid?.scrollIntoView({block:"start",behavior:"smooth"});}
   const cookButton=event.target.closest("[data-cook-action]");if(cookButton)handleCookingAction(cookButton.dataset.cookAction);
   const viewButton = event.target.closest("[data-view-target], [data-go]");
-  if (viewButton) switchView(viewButton.dataset.viewTarget || viewButton.dataset.go);
+  if(viewButton?.dataset.viewTarget==="home"&&state.view==="home")WJ.roll();
+  else if (viewButton) switchView(viewButton.dataset.viewTarget || viewButton.dataset.go);
   const closeButton = event.target.closest("[data-close]");
   if (closeButton) document.querySelector(`#${closeButton.dataset.close}`)?.close();
-  const queryButton = event.target.closest("[data-query]");
-  if (queryButton) { els.input.value=queryButton.dataset.query; state.query=queryButton.dataset.query; state.pages.discover=1; renderDiscover(); document.querySelector("#results-title").scrollIntoView({behavior:"smooth"}); }
   const rowAction=event.target.closest("[data-row-action]");if(rowAction)handleEditorRowAction(rowAction);
   const editorStep=event.target.closest("[data-editor-step]");if(editorStep){const target=Number(editorStep.dataset.editorStep);if(target<=state.editorStep)setEditorStep(target);else while(state.editorStep<target){const before=state.editorStep;advanceEditor(1);if(state.editorStep===before)break;}}
 });
 
-document.querySelector("#brand-home").addEventListener("click", () => switchView("discover"));
-function applySearchInput(scroll=false){clearTimeout(state.searchTimer);state.query=els.input.value.trim();state.pages.discover=1;els.searchClear.hidden=!state.query;renderDiscover();if(scroll)document.querySelector("#results-title").scrollIntoView({behavior:"smooth"});}
+function applySearchInput(scroll=false){clearTimeout(state.searchTimer);state.query=els.input.value.trim();els.searchClear.hidden=!state.query;renderDiscover();if(scroll)els.input.blur();}
 els.input.addEventListener("input",()=>{els.searchClear.hidden=!els.input.value;clearTimeout(state.searchTimer);state.searchTimer=setTimeout(()=>applySearchInput(false),250);});
 els.searchClear.addEventListener("click",()=>{els.input.value="";applySearchInput(false);els.input.focus();});
 els.form.addEventListener("submit", event => {event.preventDefault();applySearchInput(true);});
-els.time.addEventListener("change",()=>{state.time=els.time.value;state.pages.discover=1;renderDiscover();});
-els.category.addEventListener("change",()=>{state.category=els.category.value;state.ingredient="all";state.pages.discover=1;renderDiscover();});
-els.ingredient.addEventListener("change",()=>{state.ingredient=els.ingredient.value;state.pages.discover=1;renderDiscover();});
-window.addEventListener("resize",()=>{clearTimeout(state.resizeTimer);state.resizeTimer=setTimeout(renderAll,120);});
-document.querySelector("#reset-button").addEventListener("click",()=>{state.query="";state.time="all";state.category="all";state.ingredient="all";state.pages.discover=1;els.input.value="";els.time.value="all";els.category.value="all";renderDiscover();});
+els.time.addEventListener("change",()=>{state.time=els.time.value;if(state.fast==="short"&&state.time!=="30")state.fast="all";renderDiscover();});
+els.category.addEventListener("change",()=>{state.category=els.category.value;state.ingredient="all";renderDiscover();});
+els.ingredient.addEventListener("change",()=>{state.ingredient=els.ingredient.value;renderDiscover();});
+document.querySelector("#reset-button").addEventListener("click",()=>{state.fast="all";state.query="";state.time="all";state.category="all";state.ingredient="all";els.input.value="";els.time.value="all";els.category.value="all";renderDiscover();});
 document.querySelector("#new-recipe").addEventListener("click",()=>{state.activeInboxId=null;openEditor(null);});
 document.querySelector("#add-ingredient").addEventListener("click",()=>{addIngredientRow();markEditorDirty();});
 document.querySelector("#add-step").addEventListener("click",()=>{addStepRow();markEditorDirty();});
@@ -890,7 +866,7 @@ document.querySelector("#discard-draft").addEventListener("click",discardEditorD
 els.editorForm.addEventListener("input",markEditorDirty);
 els.editorForm.addEventListener("change",markEditorDirty);
 els.editorForm.addEventListener("submit",event=>{event.preventDefault();try{saveEditor();}catch(error){els.editorStatus.textContent=error.message||"无法保存菜谱";els.editorStatus.className="import-status error";}});
-document.querySelector("#clear-recent").addEventListener("click",()=>{if(!recent.length||!window.confirm("确定清空最近浏览吗？"))return;recent=[];state.pages.recent=1;sanitizeAndPersist();renderLibrary();});
+document.querySelector("#clear-recent").addEventListener("click",()=>{if(!recent.length||!window.confirm("确定清空最近浏览吗？"))return;recent=[];sanitizeAndPersist();renderLibrary();});
 document.querySelector("#collect-save").addEventListener("click",()=>saveCollection(false));
 els.collectForm.addEventListener("submit",event=>{event.preventDefault();saveCollection(true);});
 document.querySelector("#open-import").addEventListener("click",()=>{els.importForm.reset();setImportStatus("");navigateTo("import");});
@@ -902,26 +878,26 @@ els.downloadUpdate.addEventListener("click",()=>{if(window.YiCanAndroid?.downloa
 els.cancelUpdate.addEventListener("click",()=>{if(window.YiCanAndroid?.cancelUpdate)window.YiCanAndroid.cancelUpdate();});
 els.retryUpdate.addEventListener("click",()=>{if(window.YiCanAndroid?.retryUpdate)window.YiCanAndroid.retryUpdate();});
 els.installUpdate.addEventListener("click",()=>{if(window.YiCanAndroid?.resumeInstall)window.YiCanAndroid.resumeInstall();});
-document.addEventListener("keydown",event=>{const card=event.target.closest?.(".recipe-card[data-action='open']"),interactive=event.target.closest?.("button,a,input,select,textarea");if(card&&!interactive&&(event.key==="Enter"||event.key===" ")){event.preventDefault();openRecipe(card.dataset.ref);}});
+document.addEventListener("keydown",event=>{const card=event.target.closest?.(".wj-food[data-action='open']"),interactive=event.target.closest?.("button,a,input,select,textarea");if(card&&!interactive&&(event.key==="Enter"||event.key===" ")){event.preventDefault();openRecipe(card.dataset.ref);}});
 
 window.recipeApp = {
-  search(query){state.query=query||"";state.pages.discover=1;switchView("discover");renderDiscover();return getDiscoverResults().map(item=>({name:item.recipe.name,matches:item.matches}));},
+  search(query){state.fast="all";state.query=query||"";els.input.value=state.query;switchView("discover");renderDiscover();return getDiscoverResults().map(item=>({name:item.recipe.name,matches:item.matches}));},
   searchDish(query){return this.search(query).map(item=>item.name);},
   searchByIngredients(ingredients){return this.search(Array.isArray(ingredients)?ingredients.join(" "):ingredients||"");},
   openRecipe,
   importRecipes(data){return importFromText(typeof data==="string"?data:JSON.stringify(data));},
   collect(data){if(['taste','restaurant','dining-editor'].includes(state.view)&&window.DiningApp)window.DiningApp.openEditor(null,data||{});else openCollect(data||null);return "handled";},
-  handleBack(){if(state.navStack.length>1){goBackPage();return "handled";}if(state.view!=="discover"){navigateRoot("discover");return "handled";}return "none";}
+  handleBack(){if(WJ.closeSheet())return "handled";if(state.navStack.length>1){goBackPage();return "handled";}if(state.view!=="home"){navigateRoot("home");return "handled";}return "none";}
 };
 
 sanitizeAndPersist();
-renderQuickPicks();
-renderAll();
+WJ.init();
 initializeAppInfo();
 registerRecipeTools();
-const requestedInitialView=location.hash.slice(1)==="favorites"?"library":location.hash.slice(1);
-const initialView=ROOT_VIEWS.includes(requestedInitialView)?requestedInitialView:"discover";
+const requestedInitialView=location.hash.slice(1);
+const initialView=ROOT_VIEWS.includes(requestedInitialView)?requestedInitialView:"home";
 state.navStack=[initialView];
 history.replaceState({view:initialView},"",`#${initialView}`);
 applyView(initialView);
+if(["favorites","library","mine"].includes(requestedInitialView))navigateTo(requestedInitialView==="mine"?"mine":"library");
 setTimeout(()=>checkForUpdate(false),1200);

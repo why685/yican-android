@@ -24,7 +24,7 @@ import java.util.concurrent.TimeUnit;
 
 /** Private, native settings page. The actual credential never returns to the WebView. */
 public final class AiSettingsActivity extends Activity {
-    private static final int PAPER = Color.rgb(251, 247, 240), RED = Color.rgb(171, 55, 39), INK = Color.rgb(50, 39, 31);
+    private static final int PAPER = Color.WHITE, RED = Color.rgb(188, 57, 35), INK = Color.rgb(29, 34, 32);
     private AiSecureStore store;
     private AiPolicy.Config saved = AiPolicy.Config.empty();
     private Switch enabled;

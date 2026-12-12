@@ -35,11 +35,11 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         Window window = getWindow();
-        window.setStatusBarColor(Color.rgb(251, 247, 240));
-        window.setNavigationBarColor(Color.rgb(251, 247, 240));
+        window.setStatusBarColor(Color.WHITE);
+        window.setNavigationBarColor(Color.WHITE);
 
         webView = new WebView(this);
-        webView.setBackgroundColor(Color.rgb(251, 247, 240));
+        webView.setBackgroundColor(Color.WHITE);
         setContentView(webView);
 
         WebSettings settings = webView.getSettings();

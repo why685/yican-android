@@ -17,11 +17,11 @@ test("import and cooking are independent pages instead of dialogs", () => {
   assert.match(script, /"import","collect","help","about","update","recipe","editor","cooking"/);
 });
 
-test("four roots retain recipe references and use compact consistent labels", () => {
-  assert.match(script, /const ROOT_VIEWS = \["discover","taste","library","mine"\]/);
+test("three roots, profile and collection keep existing references", () => {
+  assert.match(script, /const ROOT_VIEWS = \["discover","home","taste"\]/);
   assert.match(html, /id="view-library"[^>]+data-view="library"/);
-  assert.match(html, /data-view-target="library"[\s\S]{0,300}食集/);
-  for(const label of ['下厨','寻味','食集','我的'])assert.ok(html.includes(`<b>${label}</b>`));
+  assert.match(html, /data-go="mine"/);
+  for(const label of ['下厨','推荐','寻味'])assert.ok(html.includes(`<b>${label}</b>`));
   assert.match(html,/data-view-target="taste"/);
   assert.doesNotMatch(html, /data-view-target="favorites"/);
   for (const tab of ["favorites", "recent", "personal", "inbox"]) {
@@ -54,7 +54,7 @@ test("secondary pages hide the bottom navigation", () => {
 });
 
 test("mobile recipe grids remain two columns", () => {
-  const finalOverride = styles.slice(styles.lastIndexOf("Final mobile overrides"));
+  const finalOverride = fs.readFileSync(path.join(root,"weijue.css"),"utf8").split("@media(min-width:900px)")[0];
   assert.match(finalOverride, /repeat\(2,minmax\(0,1fr\)\)/);
   assert.doesNotMatch(finalOverride, /repeat\(3,minmax\(0,1fr\)\)/);
 });
@@ -65,8 +65,8 @@ test("keyword input uses a 250 millisecond debounce", () => {
 });
 
 test("recipe cards open as a whole and keep favorite separate", () => {
-  assert.match(script, /<article class="recipe-card" data-action="open"/);
-  assert.match(script, /class="heart-button[^`]+data-action="favorite"/);
+  assert.match(script, /<article class="wj-food" data-action="open"/);
+  assert.match(script, /WJ.bookmark\(ref,favorites.includes\(ref\)/);
   assert.doesNotMatch(script, /class="card-open"/);
 });
 
