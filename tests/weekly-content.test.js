@@ -1,0 +1,100 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const core = require('../app/src/main/assets/www/app-core.js');
+const dining = require('../app/src/main/assets/www/restaurant-core.js');
+const model = require('../app/src/main/assets/www/weijue-core.js');
+const {loadBuiltins, validate} = require('../tools/check-weekly-content.cjs');
+const ledger = require('../docs/weekly-20261215.json');
+const data = loadBuiltins();
+const {recipes,restaurants} = data.batch;
+const byName = name => recipes.find(x=>x.name===name);
+
+test('weekly sources resolve to the actual built-in lists and preserve frozen counts',()=>{
+  validate(data);
+  assert.equal(ledger.entries.length,21);
+  assert.equal(recipes.length,13);
+  assert.equal(restaurants.length,1);
+  assert.equal(data.recipes.length,513+recipes.length);
+  assert.equal(data.restaurants.length,566+restaurants.length);
+  assert.equal(data.restaurants.flatMap(x=>x.visits).flatMap(x=>x.reviewedDishes).length,2734+6);
+  assert.equal(new Set(data.recipes.map(core.recipeRef)).size,data.recipes.length);
+  for (const e of ledger.entries) {
+    const rows=data.recipes.filter(x=>x.video===e.url);
+    const visits=data.restaurants.flatMap(r=>r.visits.filter(v=>v.bvid===e.bvid));
+    assert.equal(rows.length+visits.length,e.items.length,e.bvid);
+  }
+});
+
+test('weekly review fails closed on duplicate IDs, missing loads or changed content',()=>{
+  const duplicate=structuredClone(data);
+  duplicate.recipes.push(recipes[0]);
+  assert.throws(()=>validate(duplicate),/ID/);
+  const missing=structuredClone(data);
+  missing.restaurants.pop();
+  assert.throws(()=>validate(missing));
+  const changed=structuredClone(data);
+  changed.batch.recipes[0].steps[0][2]=999;
+  assert.throws(()=>validate(changed),/BV1XMCXzfESZ/);
+});
+
+test('partial videos retain only completed dishes and leave the rest pending',()=>{
+  const e=ledger.entries.find(x=>x.bvid==='BV1eRCsz9EoK');
+  assert.equal(e.status,'pending');
+  assert.deepEqual(recipes.filter(x=>x.video===e.url).map(x=>x.name),['大盘鸡（不炒糖色）']);
+  assert.ok(data.recipes.some(x=>x.video?.includes('BV1kn4y1X72E')));
+  assert.equal(ledger.entries.find(x=>x.bvid==='BV1h9yfzjESf').items.length,0);
+  assert.equal(ledger.entries.filter(x=>x.status==='excluded').length,6);
+});
+
+test('card amounts, allocations and cooking timers remain distinct from seek positions',()=>{
+  const amount=(name,item)=>byName(name).ingredients.find(x=>x.name===item).amount;
+  assert.equal(amount('猪蹄冻','清水（炖煮）'),'10斤');
+  assert.ok(byName('猪蹄冻').tips.some(x=>x.includes('薄盐20克')));
+  assert.equal(amount('虾仁三鲜汤','清水（熬汤）'),'900克');
+  assert.equal(amount('青椒虾滑酿肉','蚝油（馅）'),'8克');
+  assert.equal(amount('青椒虾滑酿肉','蚝油（汁）'),'15克');
+  assert.equal(amount('胡椒猪肚鸡','粗盐（搓洗）'),'80克');
+  assert.equal(amount('胡椒猪肚鸡','盐（出锅）'),'2克');
+  assert.equal(amount('砂锅芋头煲','清水'),'700克');
+  assert.equal(amount('河蟹豆腐','味精'),'8克');
+  assert.equal(amount('锅包牛肉','玉米淀粉'),'2勺');
+  assert.deepEqual(byName('胡椒猪肚鸡').steps.find(s=>s[0]==='煲汤').slice(2),[5400,298]);
+  assert.deepEqual(byName('照烧鸡肉麦多馅饼').steps.slice(-3).map(s=>s[2]),[600,600,600]);
+  assert.equal(model.course(byName('虾仁三鲜汤')),2);
+});
+
+test('Tianjin historical prices, unknown branch and per-visit evidence survive normalization',()=>{
+  const r=data.restaurants.find(x=>x.id===restaurants[0].id);
+  assert.deepEqual([r.name,r.city,r.branch,r.price,r.addressVerified,r.latitude,r.longitude],
+    ['惠宾餐厅','天津市','',null,false,null,null]);
+  const [v]=r.visits;
+  assert.equal(v.totalCost,550);
+  assert.deepEqual(v.reviewedDishes.map(d=>[d.name,d.price,d.sourceTimestampSeconds]),[
+    ['招牌爆腰花',78,14],['烧扒大肠',158,42],['清炒手剥虾仁',118,91],
+    ['蒸羊羔',48,113],['鸡油冬瓜',58,150],['黄焖两样',68,219]]);
+  assert.equal(v.reviewedDishes.reduce((n,d)=>n+d.price,0),528);
+  assert.equal(v.reviewedDishes[1].sentiment,'mixed');
+  assert.equal(model.localSpot([r],'天津市',[]).visit.url,v.url);
+  assert.deepEqual(dining.filterRestaurants([r],{query:'惠宾 冬瓜'}),[r]);
+});
+
+test('weekly and legacy favorites, history, overrides, steps and visit evidence round-trip',()=>{
+  const refs=new Set(data.recipes.map(core.recipeRef));
+  const favorites=[data.recipes[0],...recipes].map(core.recipeRef);
+  const recent=favorites.slice(-3);
+  const [shop]=restaurants;
+  const backup=core.createBackup([],favorites,recent,undefined,undefined,recipes,[],
+    {overrides:[shop],personal:{[shop.id]:{favorite:true}}});
+  const restored=core.mergeBackup({},JSON.parse(JSON.stringify(backup)),refs);
+  assert.deepEqual(restored.favorites,favorites);
+  assert.deepEqual(restored.recent,recent);
+  assert.equal(restored.recipeOverrides.length,recipes.length);
+  for(const r of recipes){
+    const saved=restored.recipeOverrides.find(x=>x.id===r.id);
+    assert.deepEqual(saved.steps,r.steps);
+    assert.deepEqual(saved.provenance,r.provenance);
+    assert.equal(saved.video,r.video);
+  }
+  assert.ok(restored.dining.personal[shop.id].favorite);
+  assert.deepEqual(restored.dining.overrides[0].visits[0].reviewedDishes,shop.visits[0].reviewedDishes);
+});

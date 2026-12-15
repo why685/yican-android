@@ -18,7 +18,8 @@ const detailedRecipeIds = new Set(detailedRecipes.map(recipe => recipe.id));
 const builtInRecipes = [
   ...legacyBuiltInRecipes.filter(recipe => !detailedRecipeIds.has(recipe.id)),
   ...detailedRecipes,
-  ...(window.CUNLV_RECIPES || [])
+  ...(window.CUNLV_RECIPES || []),
+  ...(window.WEEKLY_20261215?.recipes || [])
 ];
 
 for (const recipe of builtInRecipes) Object.assign(recipe, Core.classifyRecipe(recipe));
