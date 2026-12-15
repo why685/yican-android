@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "versionCode": 20,
+  "versionName": "1.12.1",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk",
+  "apkUrls": [
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk"
+  ],
+  "sha256": "45354ce25c2ac34681bfd64bc29c9cba0d0ceb9ced9e89ce60bb1672e3b72810",
+  "releaseNotes": "新增14道菜谱，包括大盘鸡、手工扯面、锅包牛肉和猪蹄冻。寻味新增天津惠宾餐厅及6条逐菜点评。可直接覆盖安装。"
+}
