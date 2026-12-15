@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 19,
-  "versionName": "1.12.0",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.0/YiCan-1.12.0.apk",
+  "versionCode": 20,
+  "versionName": "1.12.1",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.0/YiCan-1.12.0.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.12.0/YiCan-1.12.0.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk"
   ],
-  "sha256": "095c4bf51d0cc46f767f905fcab0fe3255d220e361e9420dba64977514516be6",
-  "releaseNotes": "一餐更名为味决。新增两菜一汤、本地好店和长按锁菜，再点推荐可换一组。下厨与寻味支持连续浏览、分类目录和全局搜索，做法与逐菜点评分块阅读。食集和设置移至右上角我的，支持常住城市和不吃的食材。可直接覆盖安装。"
+  "sha256": "45354ce25c2ac34681bfd64bc29c9cba0d0ceb9ced9e89ce60bb1672e3b72810",
+  "releaseNotes": "新增14道菜谱，包括大盘鸡、手工扯面、锅包牛肉和猪蹄冻。寻味新增天津惠宾餐厅及6条逐菜点评。可直接覆盖安装。"
 }

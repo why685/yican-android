@@ -18,7 +18,8 @@ const detailedRecipeIds = new Set(detailedRecipes.map(recipe => recipe.id));
 const builtInRecipes = [
   ...legacyBuiltInRecipes.filter(recipe => !detailedRecipeIds.has(recipe.id)),
   ...detailedRecipes,
-  ...(window.CUNLV_RECIPES || [])
+  ...(window.CUNLV_RECIPES || []),
+  ...(window.WEEKLY_20261215?.recipes || [])
 ];
 
 for (const recipe of builtInRecipes) Object.assign(recipe, Core.classifyRecipe(recipe));
@@ -810,8 +811,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.12.0";
-    els.updateCurrentVersion.textContent = info.versionName || "1.12.0";
+    els.currentVersion.textContent = info.versionName || "1.12.1";
+    els.updateCurrentVersion.textContent = info.versionName || "1.12.1";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}

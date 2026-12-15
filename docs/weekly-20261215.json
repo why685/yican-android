@@ -1,0 +1,1414 @@
+{
+  "run": "20261215-154851",
+  "sources": [
+    {
+      "source": "特厨隋坡",
+      "mid": 3546888255048212,
+      "since": "2026-12-04T00:00:00+08:00",
+      "latest": "2026-12-12T11:30:00+08:00",
+      "seen": 1
+    },
+    {
+      "source": "特厨隋卞",
+      "mid": 1462401621,
+      "since": "2026-12-04T00:00:00+08:00",
+      "latest": "2025-05-22T23:05:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "特厨做饭_",
+      "mid": 3493079591946694,
+      "since": "2026-12-04T00:00:00+08:00",
+      "latest": "2025-10-19T17:30:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "老饭骨",
+      "mid": 419872064,
+      "since": "2026-12-04T00:00:00+08:00",
+      "latest": "2026-12-12T18:00:00+08:00",
+      "seen": 5
+    },
+    {
+      "source": "村驴",
+      "mid": 417298480,
+      "since": "2026-11-17T00:00:00+08:00",
+      "latest": "2026-12-15T09:30:00+08:00",
+      "seen": 15
+    }
+  ],
+  "entries": [
+    {
+      "bvid": "BV1XMCXzfESZ",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-15T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1XMCXzfESZ/",
+      "cid": 44445992060,
+      "duration": 284,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1XMCXzfESZ/source.json",
+          "sha256": "87aef37cb6adb6cc59cf7fd0ea8702e9dce557d88d7d7fb5c1d311039e96ff93"
+        },
+        {
+          "path": "evidence/BV1XMCXzfESZ/original-view-api.json",
+          "sha256": "5ad19e12cd37eded40aa7108eea4f82bf75a57bdd465ef5f617cc9a8ec531a5e"
+        },
+        {
+          "path": "evidence/BV1XMCXzfESZ/transcript-small.json",
+          "sha256": "5144c5a76d365daf4c8cbafb6d62a905df68af52fab892b05d14b5f261158885"
+        },
+        {
+          "path": "evidence/BV1XMCXzfESZ/review-video.mp4",
+          "sha256": "1c365b1b05b4cbe1782bed1ccf45098852f342096f057c6963862f2f2d350ce2"
+        },
+        {
+          "path": "evidence/BV1XMCXzfESZ/audio.m4a",
+          "sha256": "aed245133d6d2ab153c931d9ff363f4e4728b1f347394618550806f9933e4cf0"
+        }
+      ],
+      "items": [
+        {
+          "id": 5249293831,
+          "name": "猪蹄冻",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "a6bf8b92736b800e577739649915df5097a0871d4c65f2fc5e00e7fcdb015e8d",
+          "sha256": "23fc115fdfc8f0ecd5dc027dd648c77c0414cc8ef1336f5e6b74627b7b48d962",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        13,
+        43,
+        70,
+        86,
+        125,
+        141,
+        155,
+        177,
+        215,
+        244
+      ],
+      "reason": "猪蹄冻核对主料、香料和卤汁卡，三小时分段撇油后另收汁。244秒蘸料卡原字“薄盐20g”未明品类，保留说明，按口播可只蘸蒜泥。"
+    },
+    {
+      "bvid": "BV1gpCfzyEzN",
+      "authorMid": 3546888255048212,
+      "authorName": "特厨隋坡",
+      "uploaderMid": 3546888255048212,
+      "publishedAt": "2026-12-12T11:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1gpCfzyEzN/",
+      "cid": 44375607923,
+      "duration": 271,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1gpCfzyEzN/source.json",
+          "sha256": "a103c1f14cc646af1a41bdb9984f02fe741e868d14ca22958a07ec9b6eb00794"
+        },
+        {
+          "path": "evidence/BV1gpCfzyEzN/original-view-api.json",
+          "sha256": "2b6b86650cccd3704980d79c29759d950d1992654ab330254aa7c8cda1a43f05"
+        },
+        {
+          "path": "evidence/BV1gpCfzyEzN/transcript-small.json",
+          "sha256": "e6e6aa692b0e622a2cd29017c387e6c9357a53c0456a55e3b4aab3ab0191323e"
+        },
+        {
+          "path": "evidence/BV1gpCfzyEzN/review-video.mp4",
+          "sha256": "b9af8a09c47d5286cbbe8c173e6044307f0843936f11a19560758cec27b9e96f"
+        },
+        {
+          "path": "evidence/BV1gpCfzyEzN/audio.m4a",
+          "sha256": "c22c490b18cb8510d61d838e98fb88590c9d7983430a367ddb707847bb03ffc6"
+        }
+      ],
+      "items": [
+        {
+          "id": "suipo:BV1gpCfzyEzN:original",
+          "name": "惠宾餐厅",
+          "kind": "restaurant",
+          "status": "reviewed-included",
+          "sha256": "74b3179c1d13de3759e118c691c2d7bf6e9f4e72945008e107d6d47f2a368af9"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "隋坡本人出镜试吃",
+      "times": [
+        5,
+        14,
+        35,
+        42,
+        89,
+        91,
+        101,
+        113,
+        145,
+        150,
+        185,
+        195,
+        219,
+        238,
+        255,
+        267,
+        269
+      ],
+      "reason": "天津惠宾餐厅，5秒地名店名，六道实测菜价格卡合计528元，267秒整桌550元。分店、人均及差额原因均未确认。"
+    },
+    {
+      "bvid": "BV1BiywzaEjV",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-12T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1BiywzaEjV/",
+      "cid": 44382030609,
+      "duration": 423,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1BiywzaEjV/source.json",
+          "sha256": "208fc5d38c322aa9dfbbdafc2fdf5d2d37aa0359b3c3a5e889abe74812d3caa2"
+        },
+        {
+          "path": "evidence/BV1BiywzaEjV/original-view-api.json",
+          "sha256": "4d27e28aec41fe7e61a5fd69d235d23facb16ab928c0584aa015f8ff7cdcce85"
+        },
+        {
+          "path": "evidence/BV1BiywzaEjV/transcript-small.json",
+          "sha256": "70a9b526842a41b4bfbbf67435757ccb0d4098574657c1b69709038de355fc2a"
+        },
+        {
+          "path": "evidence/BV1BiywzaEjV/review-video.mp4",
+          "sha256": "efa8e820b584eac136d96056890f709bb504be8aa127087c5c0dc9f3658bc14d"
+        },
+        {
+          "path": "evidence/BV1BiywzaEjV/audio.m4a",
+          "sha256": "88fdcaa211edfbc571227a125d4a8e8093e64255862bfdfcfcbe15d9e1670721"
+        }
+      ],
+      "items": [
+        {
+          "id": 7134855845,
+          "name": "水炒鲜贝鸡蛋",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "27049d98a96ca9a838cdda8e77c82f3848624c6bb85fb8dd921252e7a8c603f0",
+          "sha256": "183656f3dc857e57afb8bf3090217c7cbed13dfb00bf5ded45815915a91a8a23",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨厨房，程师傅（老程本味）主讲，范师叔等同台",
+      "times": [
+        15,
+        17,
+        19,
+        36,
+        48,
+        84,
+        138,
+        174,
+        179,
+        208,
+        220,
+        238,
+        247,
+        252,
+        262,
+        266,
+        287,
+        307
+      ],
+      "reason": "水炒鲜贝鸡蛋，核清鲜贝先汆、水蛋约等量、配丝入锅顺序与香油收尾，未把备料盘数量当实耗。"
+    },
+    {
+      "bvid": "BV18aC7z4EEo",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-10T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV18aC7z4EEo/",
+      "cid": 44331172848,
+      "duration": 254,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV18aC7z4EEo/source.json",
+          "sha256": "faa6e7bb0c47d647da66505893a7d06ff3bf03aeb831c60f3ac69ffa1f13db8e"
+        },
+        {
+          "path": "evidence/BV18aC7z4EEo/original-view-api.json",
+          "sha256": "cfcac5308b6a723cc197527c4fca9b425c96999591cc190b5a5fb992e3f0bd06"
+        },
+        {
+          "path": "evidence/BV18aC7z4EEo/transcript-small.json",
+          "sha256": "9653727ec32aa3aa40bfff823e0e9e8506cfaf8513ad8eb6a134b34c026de541"
+        },
+        {
+          "path": "evidence/BV18aC7z4EEo/review-video.mp4",
+          "sha256": "f9fc1c1ec8c583121f283e5faed4055289ae30c0e5bf3f7365a37e55b9fb6b50"
+        },
+        {
+          "path": "evidence/BV18aC7z4EEo/audio.m4a",
+          "sha256": "f2810712221e593238b37adc45c8985bb04d886dd273ba3c5401dc8fde4551db"
+        }
+      ],
+      "items": [
+        {
+          "id": 11156406330,
+          "name": "香辣猪蹄",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "35dcf524939a3baa18519791fca67e6a49aa814e8d6e492f8842aa1d2738efe7",
+          "sha256": "4c613cdcbeacb58f468a9928657f25abc9e8b76154e4ebefb1b76337d6c2fdb0",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨杜广贝等现场烹制",
+      "times": [
+        16,
+        24,
+        35,
+        48,
+        54,
+        62,
+        68,
+        84,
+        95,
+        101,
+        106,
+        134,
+        140,
+        160,
+        162,
+        177,
+        205
+      ],
+      "reason": "香辣猪蹄，核对两次焯水、糖色和老抽、明示香料与另加料包、压制及收汁。删除商品推广，保留实际用料。"
+    },
+    {
+      "bvid": "BV1VakfzyEFk",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-08T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1VakfzyEFk/",
+      "cid": 44272518926,
+      "duration": 318,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1VakfzyEFk/source.json",
+          "sha256": "fa173bd52d4a03925a0e877112fa5832be0eac382bba93e6e3ec9b4488bffc0f"
+        },
+        {
+          "path": "evidence/BV1VakfzyEFk/original-view-api.json",
+          "sha256": "46b2103c624212e20f1e5cbfd4bb7eb384bceb564084c33f281c8e0b029c7a65"
+        },
+        {
+          "path": "evidence/BV1VakfzyEFk/transcript-small.json",
+          "sha256": "9cc9e189aab5b34fba259925ebfa0e58f56812d5607c55fc9b5dd340ec464d43"
+        },
+        {
+          "path": "evidence/BV1VakfzyEFk/review-video.mp4",
+          "sha256": "a6a8a354e38d6398f16dd9b61d25558f6836ed5e104db233b6693d5f46dbccfe"
+        },
+        {
+          "path": "evidence/BV1VakfzyEFk/audio.m4a",
+          "sha256": "2ad9dc7e5f478b1d81802eb1e02f13d163eb14f6ccc863e60c3b7c055ad24388"
+        }
+      ],
+      "items": [
+        {
+          "id": 10676570006,
+          "name": "锅包牛肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "90d1f7d3321e3fc65e18bffe4e66f5a4fca5db792adbf3146d93e7aff7c7f8b1",
+          "sha256": "86176e04f0536c0d12e642e2b5ea01893b7a966e4686f8e908ee290c4545ee0a",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨民族厨房，马志和、白云峰、阳阳同场",
+      "times": [
+        17,
+        30,
+        34,
+        38,
+        72,
+        92,
+        102,
+        122,
+        142,
+        153,
+        164,
+        184,
+        196,
+        210,
+        225,
+        228,
+        237
+      ],
+      "reason": "锅包牛肉，挂糊实用淀粉，汁不另勾芡。183秒五成油温过渡，189–197秒另起高温复炸。"
+    },
+    {
+      "bvid": "BV1XjkDzQEjE",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-07T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1XjkDzQEjE/",
+      "cid": 44244664405,
+      "duration": 913,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1XjkDzQEjE/source.json",
+          "sha256": "6f69d68d80fbf6bd9d783b4926ad7f9afb8b9fba70e3fd0dbef805a231cd00a9"
+        },
+        {
+          "path": "evidence/BV1XjkDzQEjE/original-view-api.json",
+          "sha256": "97708b60726ac40b4bb4f08be4d51ef67cdc120d034aaaed1bb900ab9e7a46bf"
+        },
+        {
+          "path": "evidence/BV1XjkDzQEjE/transcript-small.json",
+          "sha256": "9fcf863f3e0eaf6fb098d743958d583de471eeaf402319dc3fd708fd9281217b"
+        },
+        {
+          "path": "evidence/BV1XjkDzQEjE/review-video.mp4",
+          "sha256": "cfc3e1df11b85c4bd44a8114780a77256bfdfc34adc0e0ec4af65d397c7def7e"
+        },
+        {
+          "path": "evidence/BV1XjkDzQEjE/audio.m4a",
+          "sha256": "5bde3e38bb99402debda39c414f6921e34123c537c4ab20c182c3b7b0e316e0f"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "老饭骨主持人与马志和问答",
+      "times": [
+        14,
+        64,
+        409,
+        618,
+        680,
+        748,
+        826,
+        895
+      ],
+      "reason": "逐题讨论牛羊肉浸泡、上浆、炸制油温和炖肉发柴等问题，穿插示例，没有从备料到成菜的独立完整教程。"
+    },
+    {
+      "bvid": "BV11okhzXEP2",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-05T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV11okhzXEP2/",
+      "cid": 44187780012,
+      "duration": 203,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV11okhzXEP2/source.json",
+          "sha256": "dce0b2cbe0de2eb8549a712558c73919cfe2f782e1bb1f1d38bb430465d49f20"
+        },
+        {
+          "path": "evidence/BV11okhzXEP2/original-view-api.json",
+          "sha256": "1e8bd0a9e03204c9dd7b9d25b1f4c1ab45046d826ae069b34986cab9bbf2d6a4"
+        },
+        {
+          "path": "evidence/BV11okhzXEP2/transcript-small.json",
+          "sha256": "bda80e5ab73a731dadc0e06263b02b4d64138dd8ce88db725d29fbc41d8f5e7c"
+        },
+        {
+          "path": "evidence/BV11okhzXEP2/review-video.mp4",
+          "sha256": "2a95a112e2c9a7c52ed6bc421f90c786756e5b2168b0ea9bede561eafcf47586"
+        },
+        {
+          "path": "evidence/BV11okhzXEP2/audio.m4a",
+          "sha256": "6881d1d99a809f62a0278feab818f30a80f2103f32e0812a5041de62b2a2944a"
+        }
+      ],
+      "items": [
+        {
+          "id": 8228955431,
+          "name": "河蟹豆腐",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "a5165241709cc1608855ff18dbf8563692c656a52e75632e630698ef2f4da40c",
+          "sha256": "b636b1ac4fddcfd259e8882870cbdba9986dccfc2aa3b9328e3424f4b54c6708",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨厨房，石立民与杜师傅等同台",
+      "times": [
+        13,
+        18,
+        26,
+        31,
+        37,
+        58,
+        68,
+        80,
+        84,
+        87,
+        89,
+        92,
+        98,
+        115,
+        121,
+        134,
+        166
+      ],
+      "reason": "河蟹豆腐，核对取黄、滤浆、两个蛋黄和83–94秒调味口播，豆花状来自蟹浆，无另加豆腐。"
+    },
+    {
+      "bvid": "BV1zYCtziEKc",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-13T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1zYCtziEKc/",
+      "cid": 44362698632,
+      "duration": 178,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1zYCtziEKc/source.json",
+          "sha256": "7c27a4b442f5dbda26519456240dd0ad4b0ed1b8c6f3449097460ca12748b0b1"
+        },
+        {
+          "path": "evidence/BV1zYCtziEKc/original-view-api.json",
+          "sha256": "e763e7df01fe701b8e52474ed8a1d3d8310e7bd51d4c550aad4afc4b39265f5e"
+        },
+        {
+          "path": "evidence/BV1zYCtziEKc/transcript-small.json",
+          "sha256": "9aad0e556b57431b9cb06ab24ed9e17e21c9dcd4ed926e3fc66d8a816f155e59"
+        },
+        {
+          "path": "evidence/BV1zYCtziEKc/review-video.mp4",
+          "sha256": "3516d7139f6f6946a50f2ba3b1bf9b621842812772b94142305e4b0fdb59cfcf"
+        },
+        {
+          "path": "evidence/BV1zYCtziEKc/audio.m4a",
+          "sha256": "f7c32c075efc55e9e36f2eb59d47ef483b074734e44c55958112dcd500ae71c0"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "村驴商品演示",
+      "times": [
+        18,
+        25,
+        78,
+        111,
+        135
+      ],
+      "reason": "展示仓储、拆包和用沸水冲开自带辣椒油等料包后煮拌冷面和宽粉，未公开麻辣烫底料做法，也无独立配菜教程。"
+    },
+    {
+      "bvid": "BV1eRCsz9EoK",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-12T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1eRCsz9EoK/",
+      "cid": 44361581254,
+      "duration": 372,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1eRCsz9EoK/source.json",
+          "sha256": "df98d5960e9a43b253cd0d800a4ccf8b043846e270d51c70f9c59eb7cf7e18ca"
+        },
+        {
+          "path": "evidence/BV1eRCsz9EoK/original-view-api.json",
+          "sha256": "769a16f95354dc6b00494f3de4bd03ac78d74066951a301a957d573ba19da19a"
+        },
+        {
+          "path": "evidence/BV1eRCsz9EoK/transcript-small.json",
+          "sha256": "61f28bd806507f3f7eb4c8523d432b3da31781e18723124dcb00f8f992b9faa2"
+        },
+        {
+          "path": "evidence/BV1eRCsz9EoK/review-video.mp4",
+          "sha256": "11419e551ae84a4224f44d9796651fcc0ccc21cf7f3f05cf28e39f08637b628a"
+        },
+        {
+          "path": "evidence/BV1eRCsz9EoK/audio.m4a",
+          "sha256": "d1bad115ee4ec044a5d739f8b6eabb5b06633f313776e05b8d9dcd9d8d4b7900"
+        }
+      ],
+      "items": [
+        {
+          "id": 5034680223,
+          "name": "大盘鸡（不炒糖色）",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "f1268e483a649e23ed7c2ce977b26ef8fd032b05f716cdea7fdaea9a9f2d5414",
+          "sha256": "e60f8e54b849d0e63075a9c96e3e50241cb7239ffa93845528894c5f91b6815d",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        },
+        {
+          "id": 5869062845,
+          "name": "手工扯面",
+          "variant": "noodles",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "69e01a7aa2d99fc44b7fe250a7e39d62f1bcb6f7cdaca8ccb1cd11527157734a",
+          "sha256": "b0c655fd7eeab301f681ebf77d570ded9afc8d9fae17fde813f818da314a9837",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        12,
+        16,
+        18,
+        35,
+        50,
+        60,
+        66,
+        80,
+        85,
+        96,
+        104,
+        138,
+        159,
+        181,
+        196,
+        208,
+        218,
+        246,
+        273,
+        283,
+        288,
+        302,
+        322,
+        331,
+        335
+      ],
+      "reason": "大盘鸡与手工扯面分别收录。16秒上方配方卡盐7克，按口播和同步字幕记6克并标注差异。"
+    },
+    {
+      "bvid": "BV1fWCczoEBw",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-09T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1fWCczoEBw/",
+      "cid": 44277499298,
+      "duration": 195,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1fWCczoEBw/source.json",
+          "sha256": "94084945b514ff11fbceb1e5c2275aa856a33e726fdc3f97349149aa825f2ebd"
+        },
+        {
+          "path": "evidence/BV1fWCczoEBw/original-view-api.json",
+          "sha256": "27bb9bd7fb34b301d2bbd8d5213dee04dfd7e43b60ed08d59a5f5f63c4d1458e"
+        },
+        {
+          "path": "evidence/BV1fWCczoEBw/transcript-small.json",
+          "sha256": "b1aa9aaec22d579ecf13f0fd91f729599e3f9b78bdab2f21aa8415541bafba90"
+        },
+        {
+          "path": "evidence/BV1fWCczoEBw/review-video.mp4",
+          "sha256": "99f2ddf230ddfdcfac04d02f78d2435f8b36c9db537d9fec5fef5c003b22b6c0"
+        },
+        {
+          "path": "evidence/BV1fWCczoEBw/audio.m4a",
+          "sha256": "892b9a21baae7a30d3c2c7a09e32c1eb67a7dd094a77059df570b76e7f5ba24e"
+        }
+      ],
+      "items": [
+        {
+          "id": 4616508743,
+          "name": "虾仁三鲜汤",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "d21200262e9be182dd88b6866ba9a60cc87186a33cc8d225e7be11f441ec869f",
+          "sha256": "df549a641624a5bc40d89c63bfc599b6de8203b1b531f389a33dd32482a935dc",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴示范",
+      "times": [
+        13,
+        28,
+        37,
+        47,
+        65,
+        105,
+        120,
+        149,
+        156,
+        160
+      ],
+      "reason": "虾仁三鲜汤，卡示花生酱20克、熬汤水900克，核清虾头与虾仁分用、煎蛋和最后下虾顺序。"
+    },
+    {
+      "bvid": "BV1oLkaz6EJ9",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-06T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1oLkaz6EJ9/",
+      "cid": 44184897560,
+      "duration": 191,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1oLkaz6EJ9/source.json",
+          "sha256": "ef1b6c4e6eed733e21e4d7e947f655bb54e049340a0103a962f4e396aa8b3b3b"
+        },
+        {
+          "path": "evidence/BV1oLkaz6EJ9/original-view-api.json",
+          "sha256": "876c3b2b0ecf8ba8c5a4117ca6c50b5e270c2b961a7cd59b77c56f491906c5df"
+        },
+        {
+          "path": "evidence/BV1oLkaz6EJ9/transcript-small.json",
+          "sha256": "1054e42f3dcf4fa6794ff6084f10fe571fd8eb94d4a27cfe18056203a54fbdd6"
+        },
+        {
+          "path": "evidence/BV1oLkaz6EJ9/review-video.mp4",
+          "sha256": "e7fa0bedee56b0f1db17126a9c2babaadce40268615733cd4d532972c3e47684"
+        },
+        {
+          "path": "evidence/BV1oLkaz6EJ9/audio.m4a",
+          "sha256": "aca320d16129d5226239e9329e649714db1f37d41b0e1c2fdcebe152d5dcd23e"
+        }
+      ],
+      "items": [
+        {
+          "id": 4473241732,
+          "name": "青椒虾滑酿肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "4c0534211afe2ba44595c62e0701fe3499b7c92dd85fc1c04b02f380779c6c01",
+          "sha256": "c9c279ded7cfd23ed1a4f21a1370d0779f498b723ef534b177273c8f034a9298",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴示范",
+      "times": [
+        11,
+        22,
+        30,
+        44,
+        56,
+        77,
+        83,
+        99,
+        118,
+        149
+      ],
+      "reason": "青椒虾滑酿肉，分开核对拌馅和碗汁两组调料。250毫升水另加，盖焖5分钟。"
+    },
+    {
+      "bvid": "BV1b2k6zHEqq",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-04T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1b2k6zHEqq/",
+      "cid": 44121129569,
+      "duration": 95,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1b2k6zHEqq/source.json",
+          "sha256": "96d2fdc2d933884d97e9d37912dded5bfef5a9006c49e3c19e44d5d5eb52289b"
+        },
+        {
+          "path": "evidence/BV1b2k6zHEqq/original-view-api.json",
+          "sha256": "d2844324ffedfeb495ace1ea2235f0f1f12708e2de628b89547aeaad107c8157"
+        },
+        {
+          "path": "evidence/BV1b2k6zHEqq/transcript-small.json",
+          "sha256": "a107da121260690c2d40414201bdbb1857e4a1838ddecbe312a10264e06edd8b"
+        },
+        {
+          "path": "evidence/BV1b2k6zHEqq/review-video.mp4",
+          "sha256": "74a59d1789f0a354e4d18920561151f9df0c8a344df4fd7bc46995143f13fffe"
+        },
+        {
+          "path": "evidence/BV1b2k6zHEqq/audio.m4a",
+          "sha256": "f09ecdcc241a21a0a363c53337129418b3b43947a2a74ac6630184e19e8b9caa"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "村驴出镜演示",
+      "times": [
+        8,
+        21,
+        48,
+        62
+      ],
+      "reason": "冷面汤为现成浓缩包，演示按包装水位稀释、煮面加配菜，未展示汤底制作，无独立教程。"
+    },
+    {
+      "bvid": "BV18okvzgE9s",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-03T15:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV18okvzgE9s/",
+      "cid": 44107629020,
+      "duration": 470,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV18okvzgE9s/source.json",
+          "sha256": "d34eb1b51159ebabcf24ca66aef266d941c5ad3c741b320e56780b9cbb3ca16c"
+        },
+        {
+          "path": "evidence/BV18okvzgE9s/original-view-api.json",
+          "sha256": "98f893ee7321484618336ffa6840d21bf75c20b9ea6194b601adcd01052b06dc"
+        },
+        {
+          "path": "evidence/BV18okvzgE9s/transcript-small.json",
+          "sha256": "2ec871b487dc296794efb42f107f5818bb3d9a6d1bf06d5bc65da6562bb96449"
+        },
+        {
+          "path": "evidence/BV18okvzgE9s/review-video.mp4",
+          "sha256": "5c2fb8b7c794392b8d9447c68d2ee46094477ada80931d927352a379b6238d25"
+        },
+        {
+          "path": "evidence/BV18okvzgE9s/audio.m4a",
+          "sha256": "b48bb217247d6a13b214fe13c763e946aa66287e4caae52332ecc001ca16f237"
+        }
+      ],
+      "items": [
+        {
+          "id": 4089046448,
+          "name": "照烧鸡肉麦多馅饼",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "e3f2908441b8e8694629d84b2bc4bb64d0d5d6482415d68ca63213f8404d87cb",
+          "sha256": "ca4e0b41998f90bb7749fbb68d74e21d5dc6b1316f00ab487c7f421d422f1090",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        14,
+        32,
+        55,
+        75,
+        96,
+        135,
+        159,
+        215,
+        324,
+        424,
+        431,
+        437,
+        461
+      ],
+      "reason": "麦多馅饼，32秒口播确认青红椒各40克。核清拌馅、面团、油酥分量和上下火210℃两段各10分钟。"
+    },
+    {
+      "bvid": "BV1s9k6z2Eds",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-03T09:19:12+08:00",
+      "url": "https://www.bilibili.com/video/BV1s9k6z2Eds/",
+      "cid": 44120999946,
+      "duration": 229,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1s9k6z2Eds/source.json",
+          "sha256": "161606dd25bf99ecb30e4ab21782fff94399c7d8616ea1d506516e5d4327e82e"
+        },
+        {
+          "path": "evidence/BV1s9k6z2Eds/original-view-api.json",
+          "sha256": "57942d484e9d7fecc9793fa5023b889f7044e12c877e77ab68e6a47a9eafd77b"
+        },
+        {
+          "path": "evidence/BV1s9k6z2Eds/transcript-small.json",
+          "sha256": "832ca4a79823c3dd5ff5263a365e47499fadec18189ce6224ef0906971e3d782"
+        },
+        {
+          "path": "evidence/BV1s9k6z2Eds/review-video.mp4",
+          "sha256": "df05e4c8282084dada1ff20c12863b8d153461ea859bf5471e850e244beda849"
+        },
+        {
+          "path": "evidence/BV1s9k6z2Eds/audio.m4a",
+          "sha256": "343429ee27c2a85f6ab1ff6c5695ce951fc968a30761a001e67be52afe1efe11"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "村驴商品演示",
+      "times": [
+        7,
+        49,
+        102,
+        165,
+        185
+      ],
+      "reason": "展示十四包商品配料及用开水冲料、煮粉面的操作，辣椒油和芝麻酱均为成品包，未展示完整底料配方。"
+    },
+    {
+      "bvid": "BV1a71xzdEr6",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-30T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1a71xzdEr6/",
+      "cid": 43969544869,
+      "duration": 226,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1a71xzdEr6/source.json",
+          "sha256": "48337d68e58f74345237baf3a558c338db4b2701f47d4011a5edc0c94dd2eeed"
+        },
+        {
+          "path": "evidence/BV1a71xzdEr6/original-view-api.json",
+          "sha256": "1fc61e7586f36a8c270256e52dc4ffeb2e27d3ee714f786ee147fddb0b150b34"
+        },
+        {
+          "path": "evidence/BV1a71xzdEr6/transcript-small.json",
+          "sha256": "b63455e3835f48627d1067e365309944346d917b0dfb5695a91e813315f6339e"
+        },
+        {
+          "path": "evidence/BV1a71xzdEr6/review-video.mp4",
+          "sha256": "e119508486a9cb1ede7de9fafc26dba7111c17a78f33034dc10429606a424a88"
+        },
+        {
+          "path": "evidence/BV1a71xzdEr6/audio.m4a",
+          "sha256": "ca0c088e8c8d9bfac4cdad680d46c53e0243d2df844fba72768553381609f2b9"
+        }
+      ],
+      "items": [
+        {
+          "id": 3493280171,
+          "name": "鸡腿土豆炖粉条",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "fd8448f7cd360931cbc9ed70ee9df53e369ee42fee4bab260f569be475587cb4",
+          "sha256": "c5534ce884f723f76b2227554344cd2674ab23c0cee0fa99dd92c0fe76e9cbeb",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴示范",
+      "times": [
+        13,
+        32,
+        47,
+        55,
+        63,
+        104,
+        123,
+        129,
+        145,
+        151,
+        158,
+        171
+      ],
+      "reason": "鸡腿土豆炖粉条，核清土豆去皮前重量、干粉条不泡、1800毫升水、先炖10分钟再加粉条15分钟及收汁调味。"
+    },
+    {
+      "bvid": "BV1h9yfzjESf",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-27T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1h9yfzjESf/",
+      "cid": 43881662264,
+      "duration": 201,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1h9yfzjESf/source.json",
+          "sha256": "ee27953fdc98d1ac9d899454a38b755390bcac7088f1d599edf781c273c9d760"
+        },
+        {
+          "path": "evidence/BV1h9yfzjESf/original-view-api.json",
+          "sha256": "7071756862f84abeee1f42640a3573140e3cebc57bfb2d15e7ecf2f31c3fe2d7"
+        },
+        {
+          "path": "evidence/BV1h9yfzjESf/transcript-small.json",
+          "sha256": "aaac29abf7c0aa0d8f5353f67c9c50a63ae196491ef48407d931d3bc6623f12a"
+        },
+        {
+          "path": "evidence/BV1h9yfzjESf/review-video.mp4",
+          "sha256": "7317860c4c49edf701a9f0f55368a1e2a5c5c1bb0b8f0c0b81f691658bd3e5b9"
+        },
+        {
+          "path": "evidence/BV1h9yfzjESf/audio.m4a",
+          "sha256": "62c802d40ed7392cd2eea46651afcf7b0c460b327737cc10c767591804237640"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "村驴出镜示范",
+      "times": [
+        11,
+        16,
+        24,
+        54,
+        64,
+        122,
+        160,
+        178
+      ],
+      "reason": "茄汁溏心金钱蛋：54秒可见带壳冷冻后裂壳，122秒保留溏心，因食品安全风险排除，不纳入菜谱。"
+    },
+    {
+      "bvid": "BV11DyDzjEej",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-24T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV11DyDzjEej/",
+      "cid": 43855315605,
+      "duration": 256,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV11DyDzjEej/source.json",
+          "sha256": "14407c2dabcb9c6bda147eca433c85e0bcfe8bd35b358de874be8109fd0a0e2e"
+        },
+        {
+          "path": "evidence/BV11DyDzjEej/original-view-api.json",
+          "sha256": "4eb1cafcb10f3ec9223b8bec51f6b8e329c6daab03873dd20dfb2836d1a43934"
+        },
+        {
+          "path": "evidence/BV11DyDzjEej/transcript-small.json",
+          "sha256": "41083e60e6231f94741c9c6fcc9ea63380dc694fdd0262824cb61224483d9fad"
+        },
+        {
+          "path": "evidence/BV11DyDzjEej/review-video.mp4",
+          "sha256": "95aa09a16674310352f37838f310d0435bbf2ee48c6946a423f341dbbbd24da3"
+        },
+        {
+          "path": "evidence/BV11DyDzjEej/audio.m4a",
+          "sha256": "7eccc7b0b7d0c6e7040758fe6fa25ee751c2480fe10825714711cedc7bc93720"
+        }
+      ],
+      "items": [
+        {
+          "id": 2982196707,
+          "name": "辣皮子炖牛排骨",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "ffea78c6f560f8a5992744532c9261793e1209b9e56215300a4b5844ad54006e",
+          "sha256": "5fa11093fb66d06163de43f5abb4b71aa0c5718e37d7a7cccc3f33f2f8640874",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴示范",
+      "times": [
+        19,
+        22,
+        68,
+        78,
+        92,
+        97,
+        103,
+        127,
+        150,
+        180,
+        204,
+        216
+      ],
+      "reason": "辣皮子炖牛排骨，净排骨3斤、辣皮子200克，花生酱单放，核实2400毫升水及最小火100分钟。"
+    },
+    {
+      "bvid": "BV17ksv6ZEoX",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-21T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV17ksv6ZEoX/",
+      "cid": 43753605765,
+      "duration": 223,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV17ksv6ZEoX/source.json",
+          "sha256": "4aacc0c463ee55773ec02344e97ab4cf46058324e6f6fc2ed49e0be5cefda258"
+        },
+        {
+          "path": "evidence/BV17ksv6ZEoX/original-view-api.json",
+          "sha256": "c5ca8971932eef4e91ab7b0f63436f02ece9cafccd79c8eaa891343c9158b816"
+        },
+        {
+          "path": "evidence/BV17ksv6ZEoX/transcript-small.json",
+          "sha256": "081a2c339498740ecb436d1c3f30323ae5bae47756a5e3b6ca6b19e66657640a"
+        },
+        {
+          "path": "evidence/BV17ksv6ZEoX/review-video.mp4",
+          "sha256": "95c2302afd063455485c93c845125c879a6316063d1903feb61df9fe3c047728"
+        },
+        {
+          "path": "evidence/BV17ksv6ZEoX/audio.m4a",
+          "sha256": "33777b2625b274667d738255016c1ac64d907ea46f6ee8eb6909c28a3cfe055a"
+        }
+      ],
+      "items": [
+        {
+          "id": 4891258966,
+          "name": "砂锅芋头煲",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "eb0a8f38de013b764ccd6ee6d1cf5f20c2117e70e908a676f78c5631415c296c",
+          "sha256": "26c5e714824675094ce3da553c24f6f77b2567067f9688b0f9e3298b43cf0cce",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴示范",
+      "times": [
+        0,
+        25,
+        34,
+        50,
+        59,
+        70,
+        85,
+        116,
+        145,
+        161,
+        170
+      ],
+      "reason": "原片开头及备料确认砂锅芋头煲。700克为含涮碗水总量，肉汁5分钟、砂锅25分钟。"
+    },
+    {
+      "bvid": "BV1ctsh6QEA9",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-20T10:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1ctsh6QEA9/",
+      "cid": 43740038073,
+      "duration": 72,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1ctsh6QEA9/source.json",
+          "sha256": "a45da5a5d939b3fe2fe62d627527c07b4f4af190182840415ccf50360cd24232"
+        },
+        {
+          "path": "evidence/BV1ctsh6QEA9/original-view-api.json",
+          "sha256": "7a5ecfe7184a0dba319e6b1e53e3c40dd598c883763f815ffef2bb56c0170012"
+        },
+        {
+          "path": "evidence/BV1ctsh6QEA9/transcript-small.json",
+          "sha256": "8be70a00421277d6ef721acda79644030b9683fd70b8d0ddca430bd4e9e48599"
+        },
+        {
+          "path": "evidence/BV1ctsh6QEA9/review-video.mp4",
+          "sha256": "a054c7c01f619eda1b51246b67cbda4a4c3082e37344c2fcf8ca7dd91508b366"
+        },
+        {
+          "path": "evidence/BV1ctsh6QEA9/audio.m4a",
+          "sha256": "96f0efc82e015dbcd315f886d3041614d1b41b207ec866b9d11cb9e599f4429b"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "村驴出镜试吃",
+      "times": [
+        2,
+        24,
+        39,
+        59
+      ],
+      "reason": "24秒加入成品底料，关火后再加随袋调料，只有商品米线煮制与配菜建议，没有独立汤底或成菜教程。"
+    },
+    {
+      "bvid": "BV1r4sh6pEmG",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-19T19:19:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1r4sh6pEmG/",
+      "cid": 43740368500,
+      "duration": 293,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1r4sh6pEmG/source.json",
+          "sha256": "5ffc270cd9c38ad57641aca3bd83b9de72e71a49eeddded628c757d9845ea238"
+        },
+        {
+          "path": "evidence/BV1r4sh6pEmG/original-view-api.json",
+          "sha256": "dca14e675e8b5ba72ddd9afa7e3398345f1de9a0eabc0163a8217c016d42272d"
+        },
+        {
+          "path": "evidence/BV1r4sh6pEmG/transcript-small.json",
+          "sha256": "68300bd34758a88bb77ff4f7558b9dc7b25a0946f7617ae0d379e2d7897d4846"
+        },
+        {
+          "path": "evidence/BV1r4sh6pEmG/review-video.mp4",
+          "sha256": "a0fa9094a79b3e225b4d5e5ea781a7dd74d8dd16e8093caf037eafb189ec9f0e"
+        },
+        {
+          "path": "evidence/BV1r4sh6pEmG/audio.m4a",
+          "sha256": "8787980b8e8db57b6a822bd7bc2faebce221e2c7ff888f6076b9277a2496861a"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "村驴出镜讲解",
+      "times": [
+        12,
+        81,
+        175,
+        201,
+        221
+      ],
+      "reason": "大米包装、品种检测与口感推介，后段仅讲包装建议和米水比例，没有独立演示完整烹饪过程。"
+    },
+    {
+      "bvid": "BV1gzsm6EEGu",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-11-18T15:35:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1gzsm6EEGu/",
+      "cid": 43705699166,
+      "duration": 429,
+      "reviewedAt": "2026-12-15",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1gzsm6EEGu/source.json",
+          "sha256": "6ec61a162a531ad984c40b1c4d076fafd7074e85f0b7ae8145128a0f8a6b024b"
+        },
+        {
+          "path": "evidence/BV1gzsm6EEGu/original-view-api.json",
+          "sha256": "c907a08726a84bc62bdf2b032013b774d867df5b91db9d01326cac60a6e779f8"
+        },
+        {
+          "path": "evidence/BV1gzsm6EEGu/transcript-small.json",
+          "sha256": "75a26f342a50326a6bfcf3efcc8645f8623901dd2b7b7527a9f813ce9dc7861b"
+        },
+        {
+          "path": "evidence/BV1gzsm6EEGu/review-video.mp4",
+          "sha256": "82ee481a8bbd16c21587974ebc7eb131095d2253c5a00732eb2beae5d5468f93"
+        },
+        {
+          "path": "evidence/BV1gzsm6EEGu/audio.m4a",
+          "sha256": "297bd6f3591e56dc983873d5be2403adda5f3ed24ee82a8b198962d18c0e9af7"
+        }
+      ],
+      "items": [
+        {
+          "id": 4430409565,
+          "name": "胡椒猪肚鸡",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "contentSha256": "9cbb65098a0675e77fd63ab5b733c7fa0f1a6d7706641b870c1e5c0adb5f02a8",
+          "sha256": "cb6185874532f2d6e250ea7c4988ccc10e66c35f145136d530854b3160268fa2",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          }
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        18,
+        43,
+        63,
+        85,
+        164,
+        189,
+        199,
+        212,
+        222,
+        244,
+        303,
+        310,
+        336,
+        345,
+        355,
+        379
+      ],
+      "reason": "胡椒猪肚鸡，核清洗肚与腌鸡及出锅盐分别计，336秒火锅配菜仅为建议，另核蘸料卡和90分钟火候。"
+    }
+  ]
+}

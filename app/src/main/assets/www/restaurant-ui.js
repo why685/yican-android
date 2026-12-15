@@ -2,7 +2,10 @@
   'use strict';
   const D=window.YiCanDining,$=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const labels={recommended:'推荐',mixed:'褒贬不一',not_recommended:'不推荐',unknown:'未明确'};
-  const builtin=(window.SUIPO_RESTAURANTS||[]).map(D.normalizeRestaurant).filter(Boolean);
+  const builtin=[
+    ...(window.SUIPO_RESTAURANTS || []),
+    ...(window.WEEKLY_20261215?.restaurants || [])
+  ].map(D.normalizeRestaurant).filter(Boolean);
   let store;try{store=D.normalizeStore(JSON.parse(localStorage.getItem(D.STORAGE_KEY)||'{}'));}catch(_){store=D.normalizeStore();}
   let filters={province:'',city:'',district:'',cuisine:'',query:'',budget:'all',sentiment:'all',nearby:false,saved:false};
   let location=null,activeId=null,panel='overview',message='',picks=[],editor={},editorPanel=0,draftTimer,searchTimer,aiRequest='',aiResults=[],places=[],placeRequest='',lastView=state.view,draftStorageKey=D.DRAFT_KEY+':new';
