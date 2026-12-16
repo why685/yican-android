@@ -33,7 +33,7 @@ let recent = Core.parseStoredArray(localStorage, Core.RECENT_STORAGE_KEY);
 let inbox = Core.parseStoredArray(localStorage, Core.INBOX_STORAGE_KEY).map(Core.normalizeInboxItem).filter(Boolean).slice(0,200);
 const ROOT_VIEWS = ["discover","home","taste"];
 const VALID_VIEWS = [...ROOT_VIEWS,"search","library","mine","settings","avoid","want","visited","savedshops","data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor"];
-const state = {cuisine:"all",view:"home", fast:"all", returnView:"home", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["home"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"overview", targetServings:1,  cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
+const state = {cuisines:[],view:"home", fast:"all", returnView:"home", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["home"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"overview", targetServings:1,  cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
 
 const els = {
   views:[...document.querySelectorAll(".page-view")], nav:[...document.querySelectorAll("[data-view-target]")],
@@ -102,9 +102,9 @@ function sanitizeAndPersist() {
   localStorage.setItem(Core.INBOX_STORAGE_KEY,JSON.stringify(inbox));
 }
 
-function getDiscoverResults() {
+function getDiscoverResults(selected=state.cuisines) {
   let list = Core.searchRecipesByKeyword(allRecipes(), state.query);
-  if(state.cuisine!=="all") list=list.filter(({recipe})=>matchesCuisine(recipe));
+  if(selected.length) list=list.filter(({recipe})=>WeijueCore.matchesTags(recipe,selected));
   if (state.category !== "all") list = list.filter(({recipe}) => recipe.category === state.category);
   if (state.ingredient !== "all") list = list.filter(({recipe}) => recipe.mainIngredients.includes(state.ingredient));
   if (state.time !== "all") list = list.filter(({recipe}) => recipe.time <= Number(state.time));
@@ -112,7 +112,31 @@ function getDiscoverResults() {
 }
 
 function matchesCuisine(recipe){
-  return WeijueCore.inCuisine(recipe,state.cuisine);
+  return WeijueCore.matchesTags(recipe,state.cuisines);
+}
+function cuisineCaption(recipe){
+  const own=WeijueCore.canonicalCuisine(WeijueCore.cuisine(recipe));
+  if(state.view!=='discover'||!state.cuisines.length||state.cuisines.includes(own))return own;
+  const match=WeijueCore.cuisineTags(recipe).find(n=>state.cuisines.includes(n));
+  return match && match!=='未确定'?'老菜谱 · '+match:own;
+}
+function chooseCuisines(){
+  const rows=getDiscoverResults([]).map(x=>x.recipe)
+    .filter(r=>state.fast!=='saved'||favorites.includes(Core.recipeRef(r)));
+  const count=selected=>WeijueCore.dishes(rows.filter(r=>WeijueCore.matchesTags(r,selected))).length;
+  const key='yican_cuisine_usage_v1';
+  let usage={};
+  try{const old=JSON.parse(localStorage.getItem(key));if(old&&typeof old==='object')usage=old;}catch{}
+  const options=WeijueCore.cuisineOptions(allRecipes(),rows,usage);
+  options.unshift({value:'',label:'全部',count:count([])});
+  WJPicker.open({title:'选择菜系',options,selected:state.cuisines,count,
+    apply(selected){
+      state.cuisines=selected;
+      for(const name of selected)usage[name]=(Number(usage[name])||0)+1;
+      try{localStorage.setItem(key,JSON.stringify(usage));}catch{}
+      renderDiscover();
+      viewScrollContainer('discover').scrollTop=0;
+    }});
 }
 function recipeGroups(rows){
   const totals=new Map(WeijueCore.dishes(allRecipes()).map(group=>[WeijueCore.dishKey(group[0]),group.length]));
@@ -124,9 +148,7 @@ function cardHtml(recipe,size=1) {
   return `<article class="wj-food" data-action="open" data-ref="${ref}" role="button" tabindex="0" aria-label="查看${escapeHtml(recipe.name)}的做法">
     <h3>${escapeHtml(recipe.name)}</h3>
     ${size>1?'<span class="versions">'+size+' 种做法 · 对比</span>':''}
-    ${state.view==='discover' && state.cuisine.startsWith('book:') && matchesCuisine(recipe)
-      ? `<small>老菜谱 · ${escapeHtml(state.cuisine.slice(5))}</small>`
-      : WeijueCore.cuisine(recipe)?'<small>'+escapeHtml(WeijueCore.cuisine(recipe))+'</small>':''}
+    ${cuisineCaption(recipe)?'<small>'+escapeHtml(cuisineCaption(recipe))+'</small>':''}
     <small>${recipe.timeEstimated?"预计":"约"} ${Core.formatRecipeTime(recipe.time)} · ${escapeHtml(recipe.difficulty)}</small>
     ${WJ.bookmark(ref,favorites.includes(ref),false,recipe.name)}
   </article>`;
@@ -152,22 +174,19 @@ function renderDiscover(){
 function renderCategoryFilters() {
   if (!els.category || !els.ingredient) return;
   const region=document.querySelector('#cuisine-filter');
-  const rows=allRecipes();
-  const sorted=arr=>[...new Set(arr.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
-  const names=sorted(rows.map(WeijueCore.cuisine));
-  const books=sorted(rows.flatMap(r=>WeijueCore.bookEntries(r).map(x=>x.region)));
-  if(!['all','unknown',...names,...books.map(n=>'book:'+n)].includes(state.cuisine))state.cuisine='all';
-  region.innerHTML='<option value="all">菜系</option>'+
-    '<optgroup label="老菜谱 · 按同名菜收录">'+books.map(n=>`<option value="book:${escapeHtml(n)}">${escapeHtml(n)}</option>`).join('')+'</optgroup>'+
-    '<optgroup label="当前配方 · 按做法">'+names.map(n=>`<option>${escapeHtml(n)}</option>`).join('')+'<option value="unknown">未确定</option></optgroup>';
-  region.value=state.cuisine;
-  region.classList.toggle('selected',state.cuisine!=='all');
+  const available=new Set(allRecipes().flatMap(r=>WeijueCore.cuisineTags(r)));
+  state.cuisines=state.cuisines.filter(n=>available.has(n));
+  const chosen=state.cuisines;
+  region.textContent=chosen.length>1?'菜系 '+chosen.length:chosen[0]||'菜系';
+  region.setAttribute('aria-label',chosen.length?'菜系，已选'+chosen.join('、'):'选择菜系');
+  region.classList.toggle('selected',!!chosen.length);
   els.category.value = state.category;
   const source = allRecipes().filter(matchesCuisine).filter(recipe => state.category === "all" || recipe.category === state.category);
   const options = [...new Set(source.flatMap(recipe => recipe.mainIngredients || []))].sort((a,b)=>a.localeCompare(b,"zh-CN"));
   if (state.ingredient !== "all" && !options.includes(state.ingredient)) state.ingredient = "all";
   els.ingredient.innerHTML = `<option value="all">全部食材</option>${options.map(value=>`<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join("")}`;
   els.ingredient.value = state.ingredient;
+  WJPicker.sync(document.querySelector("#view-discover"));
 }
 
 function renderLibrary() {
@@ -501,6 +520,7 @@ function applyEditorSnapshot(snapshot) {
   document.querySelector("#step-rows").innerHTML="";
   (Array.isArray(snapshot.ingredients)&&snapshot.ingredients.length?snapshot.ingredients:[{}]).forEach(addIngredientRow);
   (Array.isArray(snapshot.steps)&&snapshot.steps.length?snapshot.steps:[["",""]]).forEach(addStepRow);
+  WJPicker.sync(document.querySelector('#view-editor'));
   setEditorStep(Number(snapshot.editorStep)||0);
 }
 
@@ -536,6 +556,7 @@ function populateEditor(recipe) {
   document.querySelector("#editor-difficulty").value = recipe?.difficulty || "简单";
   document.querySelector("#editor-source").value = recipe?.source || "我的菜谱";
   document.querySelector("#editor-category").value = recipe?.category || "素";
+  WJPicker.sync(document.querySelector('#view-editor'));
   document.querySelector("#editor-base-servings").value = Core.normalizeBaseServings(recipe?.baseServings);
   document.querySelector("#editor-video").value = recipe?.video || "";
   document.querySelector("#editor-main-ingredients").value = recipe?.mainIngredients?.join("，") || "";
@@ -894,10 +915,10 @@ els.time.addEventListener("change",()=>{state.time=els.time.value;if(state.fast=
 els.recipeContent.addEventListener('change',event=>{
   if(event.target.matches('.version-picker'))openRecipe(event.target.value,state.detailPanel==='compare'?'steps':state.detailPanel);
 });
-document.querySelector('#cuisine-filter').addEventListener('change',event=>{state.cuisine=event.target.value;state.ingredient='all';renderDiscover()});
+document.querySelector('#cuisine-filter').addEventListener('click',chooseCuisines);
 els.category.addEventListener("change",()=>{state.category=els.category.value;state.ingredient="all";renderDiscover();});
 els.ingredient.addEventListener("change",()=>{state.ingredient=els.ingredient.value;renderDiscover();});
-document.querySelector("#reset-button").addEventListener("click",()=>{state.fast="all";state.query="";state.time="all";state.cuisine="all";state.category="all";state.ingredient="all";els.input.value="";els.time.value="all";els.category.value="all";renderDiscover();});
+document.querySelector("#reset-button").addEventListener("click",()=>{state.fast="all";state.query="";state.time="all";state.cuisines=[];state.category="all";state.ingredient="all";els.input.value="";els.time.value="all";els.category.value="all";renderDiscover();});
 document.querySelector("#new-recipe").addEventListener("click",()=>{state.activeInboxId=null;openEditor(null);});
 document.querySelector("#add-ingredient").addEventListener("click",()=>{addIngredientRow();markEditorDirty();});
 document.querySelector("#add-step").addEventListener("click",()=>{addStepRow();markEditorDirty();});
@@ -934,6 +955,7 @@ window.recipeApp = {
 };
 
 sanitizeAndPersist();
+WJPicker.init();
 WJ.init();
 initializeAppInfo();
 registerRecipeTools();

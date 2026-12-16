@@ -89,6 +89,28 @@
     }
     return filter===(cuisine(recipe)||'unknown');
   }
+  const canonicalCuisine=name=>name==='陕菜'?'陕西菜':name;
+  function cuisineTags(recipe,index){
+    const tags=new Set(bookEntries(recipe,index).map(x=>canonicalCuisine(x.region)));
+    const own=cuisine(recipe);
+    if(own)tags.add(canonicalCuisine(own));
+    return tags.size?[...tags]:['未确定'];
+  }
+  function matchesTags(recipe,selected,index){
+    return !selected.length || cuisineTags(recipe,index).some(n=>selected.includes(n));
+  }
+  // Count visible cards, including a dish just once even when several versions match.
+  function cuisineOptions(all,visible,usage={},index){
+    const counts=new Map();
+    for(const r of all)for(const name of cuisineTags(r,index)){
+      if(!counts.has(name))counts.set(name,new Set());
+    }
+    for(const r of visible)for(const name of cuisineTags(r,index))counts.get(name).add(dishKey(r));
+    return [...counts].map(([name,keys])=>({value:name,label:name,count:keys.size})).sort((a,b)=>
+      Number(a.value==='未确定')-Number(b.value==='未确定') ||
+      (Number(usage[b.value])||0)-(Number(usage[a.value])||0) ||
+      b.count-a.count || a.label.localeCompare(b.label,'zh-CN'));
+  }
   function dishes(rows){
     const map=new Map();
     for(const r of rows){
@@ -98,7 +120,7 @@
     }
     return [...map.values()];
   }
-  const api={meal,course,localSpot,groups,dishes,dishKey,cuisine,bookEntries,inCuisine};
+  const api={meal,course,localSpot,groups,dishes,dishKey,cuisine,bookEntries,inCuisine,cuisineTags,matchesTags,cuisineOptions,canonicalCuisine};
   if(typeof module!=='undefined')module.exports=api;
   else root.WeijueCore=api;
 })(globalThis);

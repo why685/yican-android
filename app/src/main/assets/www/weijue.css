@@ -185,3 +185,41 @@ button:active{opacity:.76}
 .cookbook-refs a{display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 0;border-top:1px solid var(--line);color:var(--ink);font-size:14px;text-decoration:none}
 .cookbook-refs b{flex:none;color:var(--red)}
 .cookbook-refs span{overflow-wrap:anywhere}
+
+/* Bottom pickers share the source form controls and Android back stack. */
+select[hidden]{display:none!important}
+body .pk-trigger,#view-discover #cuisine-filter{display:flex;align-items:center;justify-content:space-between;gap:5px;border-radius:12px;min-width:0;border:1px solid var(--line);background:var(--soft);color:var(--ink);min-height:42px;font-size:14px;line-height:1.35;padding:7px 10px;text-align:left;overflow-wrap:anywhere}
+body .pk-trigger{width:100%;font-weight:400}
+body .pk-trigger::after,#cuisine-filter::after{content:'';width:6px;height:6px;transform:translateY(-2px) rotate(45deg);border:solid currentColor;border-width:0 1.6px 1.6px 0;flex:none}
+#view-discover #cuisine-filter{justify-content:center;min-height:38px;white-space:nowrap;padding:0 5px;border-radius:24px;border:0;font-size:13px}
+#view-discover #cuisine-filter.selected{background:var(--red);color:white}
+#view-recipe .pk-version{display:inline-flex;width:auto;max-width:100%;background:#fff7ee;color:var(--red-dark);border-color:#ebd4c9}
+#wj-picker{box-sizing:border-box;color:var(--ink);width:min(100%,560px);max-width:none;max-height:87vh;max-height:87dvh;margin:auto auto 0;padding:0 15px calc(16px + env(safe-area-inset-bottom));overflow:hidden;border-radius:24px 24px 0 0;border:0;background:white;font:15px/1.45 "Microsoft YaHei","PingFang SC",sans-serif}
+#wj-picker[open]{display:flex;flex-direction:column}
+#wj-picker::backdrop{background:#1e231e60}
+#wj-picker [hidden]{display:none!important}
+.pk-handle{width:36px;height:4px;background:#dfdfd9;border-radius:4px;margin:10px auto 0;flex:none}
+#wj-picker button{cursor:pointer;min-width:0;min-height:44px;border:0;background:none;border-radius:12px;color:var(--red);font-size:14px;line-height:1.35}
+#wj-picker button:disabled{opacity:.48;cursor:default}
+.pk-head,.pk-foot{display:grid;align-items:center;gap:8px;flex:none}
+.pk-head{grid-template-columns:56px 1fr 56px;margin:4px 0 10px}
+.pk-head h2{text-align:center;font-size:18px;margin:0}
+#wj-picker .pk-head button:first-child{color:var(--muted)}
+#wj-picker input{background:var(--soft);border-radius:12px;border:1px solid var(--line);padding:10px 12px;min-height:42px;flex:none;margin-bottom:12px}
+.pk-grid{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:8px;overflow-y:auto;min-height:0;overscroll-behavior:contain;padding:2px;scrollbar-width:thin}
+.pk-grid p{grid-column:1/-1;text-align:center;color:var(--muted)}
+#wj-picker .pk-grid button{padding:8px 3px;background:var(--soft);color:var(--ink);overflow-wrap:anywhere}
+#wj-picker small{display:block;font-size:11px;margin-top:2px;color:var(--muted)}
+#wj-picker .pk-grid button[aria-pressed=true]{color:var(--red-dark);background:#fcece6;box-shadow:inset 0 0 0 1px #dc8974;font-weight:bold}
+#wj-picker [aria-pressed=true] small{color:inherit}
+.pk-foot{grid-template-columns:1fr 2.6fr;padding-top:12px}
+#wj-picker .pk-foot button{background:var(--soft);color:var(--ink)}
+#wj-picker .pk-foot button:last-child{background:var(--red);color:white;font-weight:700}
+@media(max-width:480px){body .dining-tools .pk-trigger,#view-discover #cuisine-filter{font-size:12px;padding-inline:6px}}
+@media(max-height:700px){
+  #wj-picker{max-height:90vh;max-height:90dvh}
+  .pk-grid{gap:5px}
+  #wj-picker .pk-grid button{padding:3px 2px}
+}
+@media(max-height:460px){#wj-picker{max-height:96vh}.pk-handle{display:none}.pk-head{margin:0}}
+@media(prefers-reduced-motion:no-preference){#wj-picker[open]{animation:picker-up .18s ease-out}@keyframes picker-up{from{transform:translateY(35%);opacity:0}}}

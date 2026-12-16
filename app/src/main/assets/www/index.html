@@ -35,7 +35,7 @@
       <section class="page-view wj-page" id="view-discover" data-view="discover" hidden>
         <div class="wj-tools">
           <button data-fast="all">全部</button><button data-fast="short">30 分钟内</button><button data-fast="saved">收藏</button>
-          <select id="cuisine-filter" aria-label="按菜系筛选"><option value="all">菜系</option></select><button data-directory>☷ 食材</button>
+          <button type="button" id="cuisine-filter" aria-haspopup="dialog">菜系</button><button data-directory>☷ 食材</button>
         </div>
         <div class="section-shell">
           <details class="wj-filter"><summary>筛选与搜索 <span id="result-count"></span></summary>
@@ -227,6 +227,7 @@
     <dialog id="wj-sheet" aria-labelledby="wj-sheet-title"></dialog>
     <script src="./cookbook-index.js"></script>
     <script src="./weijue-core.js"></script>
+    <script src="./pickers.js"></script>
     <script src="./weijue.js"></script>
     <script src="./restaurant-core.js"></script>
     <script src="./app-core.js"></script>
