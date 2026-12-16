@@ -1,0 +1,103 @@
+{
+  "repository": "why685/yican-android",
+  "tag": "v1.12.3",
+  "versionCode": 22,
+  "targetCommit": "af09753aaa589b3c3ca0b3e560548bad3895008a",
+  "apkCertificateSha256": "a4113a108bd9e88d31a6ce7974584a4e3448896817dc021aff4fe15f331d7714",
+  "assets": {
+    "YiCan-1.12.3.apk": {
+      "sha256": "64b6df83140f807297d095201ee20e426c8b3f301a7829a76e53f122f2faf2cd",
+      "size": 62298517,
+      "parts": [
+        {
+          "path": "apk.part000",
+          "sha256": "112ca34007474c4d9b3632a48c0dc667f5f66c1ff8afaf63859868c7b096776b"
+        },
+        {
+          "path": "apk.part001",
+          "sha256": "37907746a3bbe6efe1ffcdfaf1b2dfe7abbaa3ddee7c1ac5c55e7a7c48249164"
+        },
+        {
+          "path": "apk.part002",
+          "sha256": "330e2a866c2f0f71ce9ed3c428b67c96eef8cfaa839af4c64ab22e60b927f07e"
+        },
+        {
+          "path": "apk.part003",
+          "sha256": "42eb639e7acde227ac57df19afd6628d945943678b717f307aa6ac6fcbb530ef"
+        },
+        {
+          "path": "apk.part004",
+          "sha256": "c8e8538575493f1f8ac087eea4d746166e0821588fbbba3cecd72bcd6748bc93"
+        },
+        {
+          "path": "apk.part005",
+          "sha256": "d1be7d5f7527f2a19f15eed00366485001f21d54c8cec9a0b65e5700cae9d065"
+        },
+        {
+          "path": "apk.part006",
+          "sha256": "a9bc8e3b7439fd4e0dddd310fc2396a34717a8075c97279960e44f3f5ce64ae8"
+        },
+        {
+          "path": "apk.part007",
+          "sha256": "cecee817345b17a11706e4ed027434c93f4d0a319aa6d9f707a33d59aa2a28f0"
+        },
+        {
+          "path": "apk.part008",
+          "sha256": "e4204c87babc2f042a4ede96ed516d00fafa497bc2cd6234361509da6ff081b4"
+        },
+        {
+          "path": "apk.part009",
+          "sha256": "aa9542f0424972e8bfb937925dced3a19801bc4934b80858a54b785d53f394f0"
+        },
+        {
+          "path": "apk.part010",
+          "sha256": "eac06f506f3f3605123153f31df80434c18596d5e993994b6a90dec7f8bdb5cf"
+        },
+        {
+          "path": "apk.part011",
+          "sha256": "5eaf693d5152bac875a0cb4e5e69c3954999504e37bad99d07f264b18951edb1"
+        },
+        {
+          "path": "apk.part012",
+          "sha256": "6d445f36900d79d57eb5bd7baa81275aac23a220920d9a0f633f17ef82bbf11b"
+        },
+        {
+          "path": "apk.part013",
+          "sha256": "d38d0f3295cfd410bb68b7a8876ed4788402eb101dfce1fd62e1194e56f5b117"
+        },
+        {
+          "path": "apk.part014",
+          "sha256": "c9d6e8ff474a4be8453ef39999b06be904cb7bff966b92febe2e942a85cc3019"
+        }
+      ]
+    },
+    "YiCan-1.12.3.apk.sha256": {
+      "sha256": "1faebe09237be452c0ab748f165fc3f850e9e410ea10f5c7f3b3d4dd292a061b",
+      "size": 84,
+      "path": "YiCan-1.12.3.apk.sha256"
+    },
+    "YiCan-Android-Source-1.12.3.zip": {
+      "sha256": "d316cc4d70215db7e51e6448845419e05c89b82f2d811f2ad9c49a539a1dc23c",
+      "size": 7070545,
+      "parts": [
+        {
+          "path": "source.part000",
+          "sha256": "dc427581d074270f6feb3bf3d2cc3645e2ef7fee734e0dc04881f6e3958a00f2"
+        },
+        {
+          "path": "source.part001",
+          "sha256": "8804320f0e46600ea23efdee6d17a4a6d05e682de1c270ae297b90134dfb2193"
+        }
+      ]
+    },
+    "update.json": {
+      "sha256": "e10c78a50e7a95c35a608809af759137bfa161951eb7ee66c23075c4a48aacd4",
+      "size": 669,
+      "path": "update.json"
+    }
+  },
+  "notes": {
+    "path": "RELEASE_NOTES.md",
+    "sha256": "92712fbe92586f092dc25d9b20fdfd00086de618f403d96a9c20f05e47544c83"
+  }
+}

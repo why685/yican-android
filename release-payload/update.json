@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "versionCode": 22,
+  "versionName": "1.12.3",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.3/YiCan-1.12.3.apk",
+  "apkUrls": [
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.3/YiCan-1.12.3.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.12.3/YiCan-1.12.3.apk"
+  ],
+  "sha256": "64b6df83140f807297d095201ee20e426c8b3f301a7829a76e53f122f2faf2cd",
+  "releaseNotes": "下厨新增老菜谱菜系分类，覆盖 72 个菜名和 29 个菜系。详情来源页可查看书名、分类和网站链接。保留原配方和个人数据。"
+}
