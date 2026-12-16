@@ -139,6 +139,7 @@ const WJ=(function WJUI(){
     box.scrollTop=0;
   }
   function closeSheet(){
+    if(WJPicker.close())return true;
     const box=$('#wj-sheet');
     if(!box.open)return false;
     box.close();return true;
@@ -187,7 +188,7 @@ const WJ=(function WJUI(){
       if(state.view==='taste')DiningApp.quick(d.fast);
       else{
         state.fast=d.fast;state.time=d.fast==='short'?'30':'all';
-        state.cuisine=state.category=state.ingredient='all';els.time.value=state.time;
+        state.cuisines=[];state.category=state.ingredient='all';els.time.value=state.time;
         state.query=els.input.value='';els.searchClear.hidden=true;
         clearTimeout(state.searchTimer);renderDiscover();viewScrollContainer('discover').scrollTop=0;
       }
@@ -195,14 +196,15 @@ const WJ=(function WJUI(){
     if(d.result)$('#'+d.result).scrollIntoView({block:'start'});
     if('dismiss' in d)closeSheet();
     if('cities' in d){
-      sheet(state.view==='mine'?'设置常住城市':'切换城市',
-        (state.view==='home'&&baseCity!==city?`<button data-pin>将${e(city)}设为常住城市</button>`:'')+
-        `<div class="wj-grid">${cities().map(x=>`<button data-city="${e(x)}" aria-pressed="${x===(state.view==='mine'?baseCity:city)}">${e(x)}</button>`).join('')}</div>`);
-    }
-    if(d.city||'pin' in d){
-      if(d.city)city=d.city;
-      if(state.view==='mine'||'pin' in d){baseCity=city;savePreferences();}
-      closeSheet();if(state.view==='mine')mine();else home(false,true);
+      const mineView=state.view==='mine';
+      const options=cities().map(x=>({label:x,value:x}));
+      WJPicker.open({title:mineView?'设置常住城市':'切换城市',options,selected:[mineView?baseCity:city],
+        pin:!mineView&&city&&city!==baseCity?'将'+city+'设为常住城市':'',
+        apply([value],pin){
+          city=value;
+          if(mineView||pin){baseCity=city;savePreferences();}
+          if(mineView)mine();else home(false,true);
+        }});
     }
     if('fold' in d){
       const open=!targets().some(el=>el.open);
