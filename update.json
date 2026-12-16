@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 20,
-  "versionName": "1.12.1",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk",
+  "versionCode": 21,
+  "versionName": "1.12.2",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.12.1/YiCan-1.12.1.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk"
   ],
-  "sha256": "45354ce25c2ac34681bfd64bc29c9cba0d0ceb9ced9e89ce60bb1672e3b72810",
-  "releaseNotes": "新增14道菜谱，包括大盘鸡、手工扯面、锅包牛肉和猪蹄冻。寻味新增天津惠宾餐厅及6条逐菜点评。可直接覆盖安装。"
+  "sha256": "475b9a2f00ccfaed74b257f4521e85cf194e5d753c959d05c9ce246ddc429261",
+  "releaseNotes": "相同菜品合并展示，详情可切换和对比做法。下厨支持菜系筛选。新增老饭骨红烧肉、干贝海鲜葱油拌面，校正三份家常配方来源。可直接覆盖安装。"
 }

@@ -53,7 +53,41 @@
     }
     return Array.from(map);
   }
-  const api={meal,course,localSpot,groups};
+
+  // Only explicit aliases: matching ingredients or partial names do not imply the same dish.
+  const aliases=new Map(Object.entries({
+    '干贝海鲜葱油拌面':'葱油拌面','不腻红烧肉':'红烧肉','西红柿炒鸡蛋':'番茄炒蛋','番茄炒鸡蛋':'番茄炒蛋',
+    '北方版鱼香肉丝':'鱼香肉丝','青蒜回锅肉':'回锅肉','东北地三鲜':'地三鲜',
+    '新疆大盘鸡':'大盘鸡','大盘鸡（不炒糖色）':'大盘鸡','东北老式溜肉段':'东北溜肉段'
+  }));
+  const dishKey=r=>{const n=r.name.normalize('NFKC').replace(/\s+/g,'').replace(/\(/g,'（').replace(/\)/g,'）');return aliases.get(n)||n};
+  // Exact names only. See docs/recipe-comparison.md for references and exceptions.
+  const regions={
+    '川菜':['水煮牛肉','水煮肉片','家庭版口水鸡','鱼香茄子','蚂蚁上树','麻婆豆腐','四川回锅肉','鱼香肉丝','夫妻肺片','开水白菜','鸡豆花','回锅肉'],
+    '鲁菜':['爆炒腰花','九转大肠','葱烧海参','糖醋里脊','滑炒里脊丝'],
+    '苏菜':['清炖狮子头','红烧狮子头','松鼠鳜鱼','大煮干丝','无锡酱排骨','金陵盐水鸭','水晶肴肉'],
+    '粤菜':['豉汁排骨','家庭版蜜汁叉烧肉','白切鸡','客家酿豆腐','客家手撕盐焗鸡','潮汕卤鹅'],
+    '湘菜':['剁椒鱼头','毛氏红烧肉','腊味合蒸'],'闽菜':['佛跳墙','海蛎煎'],
+    '浙菜':['西湖醋鱼','龙井虾仁'],'新疆菜':['新疆大盘鸡'],
+    '黔菜':['贵州酸汤火锅'],'陕菜':['陕西凉皮辣椒油'],'东北菜':['锅包肉','手擀面配东北鸡蛋酱']
+  };
+  const regionByName=new Map(Object.entries(regions).flatMap(([region,names])=>names.map(name=>[name,region])));
+  function cuisine(r){
+    if(r.cuisine)return r.cuisine;
+    if(r.custom||r.override)return '';
+    if(r.name.startsWith('东北')||r.name==='老式东北烧茄子')return '东北菜';
+    return regionByName.get(r.name)||'';
+  }
+  function dishes(rows){
+    const map=new Map();
+    for(const r of rows){
+      const k=dishKey(r);
+      if(!map.has(k))map.set(k,[]);
+      map.get(k).push(r);
+    }
+    return [...map.values()];
+  }
+  const api={meal,course,localSpot,groups,dishes,dishKey,cuisine};
   if(typeof module!=='undefined')module.exports=api;
   else root.WeijueCore=api;
 })(globalThis);

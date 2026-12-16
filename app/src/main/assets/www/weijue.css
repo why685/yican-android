@@ -163,3 +163,18 @@ button:active{opacity:.76}
 .wj-page .wj-filter button.primary-action{font-size:13px;padding:6px 9px}
 .wj-page .wj-food,.wj-page .wj-shop{scroll-margin-bottom:95px}
 #view-settings .mine-dashboard{max-width:100%}
+.wj-food .versions{color:#943520;font-size:12px;font-weight:650;margin:0 0 4px}
+#view-recipe .version-picker{font:inherit;color:#8e3527;border:1px solid #ebd4c9;background:#fff7ee;border-radius:12px;max-width:100%;height:40px;padding:0 10px}
+#view-recipe .detail-tabs button{padding-inline:2px;white-space:nowrap}
+.variant-comparison>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:8px;margin-top:10px}
+.variant-comparison article{background:var(--soft);padding:10px;border-radius:14px;min-width:0;overflow-wrap:anywhere}
+.variant-comparison :is(button,summary){cursor:pointer;color:#893120;min-height:42px;font-weight:bold}
+.variant-comparison button{background:transparent;border:0;text-align:left;padding:0}
+.variant-comparison p{font-size:14px;line-height:1.65;margin:5px 0 12px}
+#view-discover #cuisine-filter{flex:0 1 80px;padding:0 5px;min-height:38px;border-radius:24px;font-size:13px;border:0}
+#view-discover #cuisine-filter.selected{color:white;background:var(--ink)}
+@media(max-width:480px){
+ #view-discover .wj-tools{gap:4px}
+ #view-discover .wj-tools button{padding:0 7px;font-size:12px;white-space:nowrap}
+ #view-discover #cuisine-filter{font-size:12px;flex-basis:72px}
+}
