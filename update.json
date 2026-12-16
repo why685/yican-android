@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 21,
-  "versionName": "1.12.2",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk",
+  "versionCode": 22,
+  "versionName": "1.12.3",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.3/YiCan-1.12.3.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.3/YiCan-1.12.3.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.12.3/YiCan-1.12.3.apk"
   ],
-  "sha256": "475b9a2f00ccfaed74b257f4521e85cf194e5d753c959d05c9ce246ddc429261",
-  "releaseNotes": "相同菜品合并展示，详情可切换和对比做法。下厨支持菜系筛选。新增老饭骨红烧肉、干贝海鲜葱油拌面，校正三份家常配方来源。可直接覆盖安装。"
+  "sha256": "64b6df83140f807297d095201ee20e426c8b3f301a7829a76e53f122f2faf2cd",
+  "releaseNotes": "下厨新增老菜谱菜系分类，覆盖 72 个菜名和 29 个菜系。详情来源页可查看书名、分类和网站链接。保留原配方和个人数据。"
 }

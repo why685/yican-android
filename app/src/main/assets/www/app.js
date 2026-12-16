@@ -112,7 +112,7 @@ function getDiscoverResults() {
 }
 
 function matchesCuisine(recipe){
-  return state.cuisine==="all" || (WeijueCore.cuisine(recipe)||"unknown")===state.cuisine;
+  return WeijueCore.inCuisine(recipe,state.cuisine);
 }
 function recipeGroups(rows){
   const totals=new Map(WeijueCore.dishes(allRecipes()).map(group=>[WeijueCore.dishKey(group[0]),group.length]));
@@ -124,7 +124,9 @@ function cardHtml(recipe,size=1) {
   return `<article class="wj-food" data-action="open" data-ref="${ref}" role="button" tabindex="0" aria-label="查看${escapeHtml(recipe.name)}的做法">
     <h3>${escapeHtml(recipe.name)}</h3>
     ${size>1?'<span class="versions">'+size+' 种做法 · 对比</span>':''}
-    ${WeijueCore.cuisine(recipe)?'<small>'+escapeHtml(WeijueCore.cuisine(recipe))+'</small>':''}
+    ${state.view==='discover' && state.cuisine.startsWith('book:') && matchesCuisine(recipe)
+      ? `<small>老菜谱 · ${escapeHtml(state.cuisine.slice(5))}</small>`
+      : WeijueCore.cuisine(recipe)?'<small>'+escapeHtml(WeijueCore.cuisine(recipe))+'</small>':''}
     <small>${recipe.timeEstimated?"预计":"约"} ${Core.formatRecipeTime(recipe.time)} · ${escapeHtml(recipe.difficulty)}</small>
     ${WJ.bookmark(ref,favorites.includes(ref),false,recipe.name)}
   </article>`;
@@ -150,9 +152,14 @@ function renderDiscover(){
 function renderCategoryFilters() {
   if (!els.category || !els.ingredient) return;
   const region=document.querySelector('#cuisine-filter');
-  const names=[...new Set(allRecipes().map(WeijueCore.cuisine).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
-  if(!['all','unknown',...names].includes(state.cuisine))state.cuisine='all';
-  region.innerHTML='<option value="all">菜系</option>'+names.map(n=>`<option>${escapeHtml(n)}</option>`).join('')+'<option value="unknown">未确定</option>';
+  const rows=allRecipes();
+  const sorted=arr=>[...new Set(arr.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+  const names=sorted(rows.map(WeijueCore.cuisine));
+  const books=sorted(rows.flatMap(r=>WeijueCore.bookEntries(r).map(x=>x.region)));
+  if(!['all','unknown',...names,...books.map(n=>'book:'+n)].includes(state.cuisine))state.cuisine='all';
+  region.innerHTML='<option value="all">菜系</option>'+
+    '<optgroup label="老菜谱 · 按同名菜收录">'+books.map(n=>`<option value="book:${escapeHtml(n)}">${escapeHtml(n)}</option>`).join('')+'</optgroup>'+
+    '<optgroup label="当前配方 · 按做法">'+names.map(n=>`<option>${escapeHtml(n)}</option>`).join('')+'<option value="unknown">未确定</option></optgroup>';
   region.value=state.cuisine;
   region.classList.toggle('selected',state.cuisine!=='all');
   els.category.value = state.category;
@@ -388,6 +395,10 @@ function renderRecipePage(recipe) {
   state.targetServings = targetServings;
   const ratio = targetServings / baseServings;
   const displayServings = Number.isInteger(targetServings) ? targetServings : Number(targetServings.toFixed(1));
+  const books=WeijueCore.bookEntries(recipe);
+  const archive=books.length?`<details class="cookbook-refs"><summary>老菜谱收录 · ${books.length} 个菜系</summary>
+    <p>以下为同名菜的书籍分类，具体配料和做法可能不同。</p>
+    ${books.map(row=>`<a href="https://laocp.tech/?recipe=${row.id}" target="_blank" rel="noopener"><b>${escapeHtml(row.region)}</b><span>《${escapeHtml(row.title)}》${row.category?' · '+escapeHtml(row.category):''}</span></a>`).join('')}</details>`:'';
   const sourceLinks = [];
   if (sourceUrl) sourceLinks.push('<a class="original-link" href="' + escapeHtml(sourceUrl) + '" target="_blank" rel="noopener">查看 ' + escapeHtml(recipe.source) + ' 的来源视频</a>');
   if (recipe.reference) sourceLinks.push('<a class="reference-link" href="' + escapeHtml(recipe.reference.url) + '" target="_blank" rel="noopener">查看 ' + escapeHtml(recipe.reference.title) + ' 的老菜谱参考</a>');
@@ -398,7 +409,7 @@ function renderRecipePage(recipe) {
   els.recipeContent.innerHTML = `<article class="recipe-page"><div class="dialog-hero compact" style="--dialog-a:${escapeHtml(recipe.colors[0])};--dialog-b:${escapeHtml(recipe.colors[1])}"><span class="dish-emoji" aria-hidden="true">${escapeHtml(recipe.emoji)}</span><div><p>${picker}</p><h2>${escapeHtml(recipe.name)}</h2></div></div>
     <div class="dialog-body"><div class="detail-actions"><button class="favorite-action ${isFavorite ? "active" : ""}" data-action="favorite" data-ref="${ref}">${isFavorite ? "♥ 已收藏" : "♡ 收藏"}</button><button class="primary-action" data-action="cook" data-ref="${ref}">开始烹饪</button><button data-action="edit" data-ref="${ref}">修改</button>${recipe.override || recipe.custom ? `<details class="detail-more"><summary>更多</summary><div>${recipe.override?`<button data-action="restore" data-ref="${ref}">恢复原版</button>`:""}${recipe.custom ? `<button class="danger" data-action="delete" data-ref="${ref}">删除</button>` : ""}</div></details>` : ""}</div>
     <div class="detail-tabs" role="tablist">${[["steps","做法"],["ingredients","食材"],...(multiple?[["compare","对比"]]:[]),...(recipe.tips?.length?[["tips","贴士"]]:[]),["overview","来源"]].map(([key,label])=>`<button type="button" data-detail-panel="${key}" class="${panel===key?"active":""}">${label}</button>`).join("")}</div>
-    ${compare}<section class="detail-panel" ${panel!=="overview"?"hidden":""}><p>${escapeHtml(recipe.description)}</p><div class="detail-facts"><span>${recipe.timeEstimated ? "预计" : "约"} ${Core.formatRecipeTime(recipe.time)}</span><span>${escapeHtml(recipe.difficulty)}</span><span>${escapeHtml(recipe.category)}</span><span>原配方 ${baseServings} 份</span>${recipe.mainIngredients.map(value => `<span>${escapeHtml(value)}</span>`).join("")}${recipe.flavors.map(value => `<span>${escapeHtml(value)}</span>`).join("")}</div>${sourceMarkup}${recipe.provenance ? `<p class="reference-note">${recipe.provenance.kind === "video-reviewed" && recipe.override ? "原版已对照视频核对；当前内容包含你的本机修改。" : escapeHtml(recipe.provenance.note)} <a href="${escapeHtml(recipe.provenance.url)}" target="_blank" rel="noopener">${recipe.provenance.kind === "video-reviewed" ? `查看核对视频 · ${escapeHtml(recipe.provenance.reviewedAt)}` : "查看文字整理来源"}</a></p>` : ""}</section>
+    ${compare}<section class="detail-panel" ${panel!=="overview"?"hidden":""}><p>${escapeHtml(recipe.description)}</p><div class="detail-facts"><span>${recipe.timeEstimated ? "预计" : "约"} ${Core.formatRecipeTime(recipe.time)}</span><span>${escapeHtml(recipe.difficulty)}</span><span>${escapeHtml(recipe.category)}</span><span>原配方 ${baseServings} 份</span>${recipe.mainIngredients.map(value => `<span>${escapeHtml(value)}</span>`).join("")}${recipe.flavors.map(value => `<span>${escapeHtml(value)}</span>`).join("")}</div>${archive}${sourceMarkup}${recipe.provenance ? `<p class="reference-note">${recipe.provenance.kind === "video-reviewed" && recipe.override ? "原版已对照视频核对；当前内容包含你的本机修改。" : escapeHtml(recipe.provenance.note)} <a href="${escapeHtml(recipe.provenance.url)}" target="_blank" rel="noopener">${recipe.provenance.kind === "video-reviewed" ? `查看核对视频 · ${escapeHtml(recipe.provenance.reviewedAt)}` : "查看文字整理来源"}</a></p>` : ""}</section>
     <section class="detail-panel" ${panel!=="ingredients"?"hidden":""}><div class="serving-control"><div><strong>${displayServings} 份</strong><small>原配方 ${baseServings} 份 · 当前 ${Number(ratio.toFixed(2))} 倍</small></div><div class="serving-presets">${[[.5,"半份"],[1,"原配方"],[1.5,"1.5 倍"],[2,"双份"]].map(([value,label])=>`<button type="button" data-serving-ratio="${value}" class="${Math.abs(ratio-value)<.001?"active":""}">${label}</button>`).join("")}</div><div class="serving-stepper"><button type="button" data-serving-action="minus" aria-label="减少半份">−</button><span>${displayServings} 份</span><button type="button" data-serving-action="plus" aria-label="增加半份">＋</button></div></div><ul class="ingredient-list">${recipe.ingredients.map(item => `<li><span class="ingredient-description">${escapeHtml(item.name)}${item.optional ? "（可选）" : ""}${item.note ? `<small>${escapeHtml(item.note)}</small>` : ""}</span>${item.amount?`<b>${escapeHtml(Core.scaleAmount(item.amount,ratio))}</b>`:""}</li>`).join("")}</ul>${hasReferenceAmounts?'<p class="reference-note">标有“老菜谱参考”的用量来自同名传统菜谱，仅供与来源视频对照。</p>':""}</section>
     <section class="detail-panel" ${panel!=="steps"?"hidden":""}><ol class="steps">${recipe.steps.map((step,index) => `<li><div class="step-heading"><strong>${escapeHtml(step[0])}</strong><span class="step-meta">${step[3]!=null?(seekableVideo?`<a href="${escapeHtml(videoAt(sourceUrl,step[3]))}" target="_blank" rel="noopener">视频 ${formatTimestamp(step[3])}</a>`:`<span>视频 ${formatTimestamp(step[3])}</span>`):""}${step[2]?`<small>建议 ${formatDuration(step[2])}</small>`:""}</span></div><p>${escapeHtml(step[1])}</p><button type="button" data-action="cook-step" data-ref="${ref}" data-step-index="${index}">从这一步开始</button></li>`).join("")}</ol></section><section class="detail-panel" ${panel!=="tips"?"hidden":""}>${recipe.tips?.length?`<aside class="recipe-tips"><strong>贴士</strong><ul>${recipe.tips.map(tip=>`<li>${escapeHtml(tip)}</li>`).join("")}</ul></aside>`:""}</section></div></article>`;
   WJ.reading(els.recipeContent,".steps","步");
@@ -836,8 +847,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.12.2";
-    els.updateCurrentVersion.textContent = info.versionName || "1.12.2";
+    els.currentVersion.textContent = info.versionName || "1.12.3";
+    els.updateCurrentVersion.textContent = info.versionName || "1.12.3";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}

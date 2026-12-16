@@ -178,3 +178,10 @@ button:active{opacity:.76}
  #view-discover .wj-tools button{padding:0 7px;font-size:12px;white-space:nowrap}
  #view-discover #cuisine-filter{font-size:12px;flex-basis:72px}
 }
+
+.cookbook-refs{margin:12px 0;background:var(--soft);border-radius:14px;padding:0 12px}
+.cookbook-refs summary{cursor:pointer;color:var(--red);font-weight:600;padding:14px 0}
+#view-recipe .cookbook-refs p{font-size:13px;line-height:1.6;margin:0 0 8px}
+.cookbook-refs a{display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 0;border-top:1px solid var(--line);color:var(--ink);font-size:14px;text-decoration:none}
+.cookbook-refs b{flex:none;color:var(--red)}
+.cookbook-refs span{overflow-wrap:anywhere}

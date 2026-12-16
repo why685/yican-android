@@ -78,6 +78,17 @@
     if(r.name.startsWith('东北')||r.name==='老式东北烧茄子')return '东北菜';
     return regionByName.get(r.name)||'';
   }
+  function bookEntries(recipe,index=root.WJ_COOKBOOK){
+    if(recipe.custom || !index || !Object.hasOwnProperty.call(index,recipe.name))return [];
+    return index[recipe.name];
+  }
+  function inCuisine(recipe,filter,index){
+    if(filter==='all')return true;
+    if(filter.startsWith('book:')){
+      return bookEntries(recipe,index).some(row=>row.region===filter.slice(5));
+    }
+    return filter===(cuisine(recipe)||'unknown');
+  }
   function dishes(rows){
     const map=new Map();
     for(const r of rows){
@@ -87,7 +98,7 @@
     }
     return [...map.values()];
   }
-  const api={meal,course,localSpot,groups,dishes,dishKey,cuisine};
+  const api={meal,course,localSpot,groups,dishes,dishKey,cuisine,bookEntries,inCuisine};
   if(typeof module!=='undefined')module.exports=api;
   else root.WeijueCore=api;
 })(globalThis);
