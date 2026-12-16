@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "versionCode": 21,
+  "versionName": "1.12.2",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk",
+  "apkUrls": [
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.12.2/YiCan-1.12.2.apk"
+  ],
+  "sha256": "475b9a2f00ccfaed74b257f4521e85cf194e5d753c959d05c9ce246ddc429261",
+  "releaseNotes": "相同菜品合并展示，详情可切换和对比做法。下厨支持菜系筛选。新增老饭骨红烧肉、干贝海鲜葱油拌面，校正三份家常配方来源。可直接覆盖安装。"
+}
