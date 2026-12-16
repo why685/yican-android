@@ -98,11 +98,12 @@ const WJ=(function WJUI(){
   function search(){
     const q=$('#wj-search').value.trim();
     const recipes=q?Core.searchRecipesByKeyword(allRecipes(),q).map(x=>x.recipe):favorites.map(findRecipe).filter(Boolean);
+    const cards=recipeGroups(recipes);
     const shops=q?YiCanDining.filterRestaurants(DiningApp.all(),{query:q}):DiningApp.all().filter(r=>DiningApp.personal(r.id).favorite);
     const out=$('#wj-matches');
-    out.innerHTML=`<div class="wj-between"><button data-result="foods">${q?'菜谱':'收藏的菜谱'} ${recipes.length}</button>
+    out.innerHTML=`<div class="wj-between"><button data-result="foods">${q?'菜谱':'收藏的菜谱'} ${cards.length}</button>
       <button data-result="shops">${q?'餐厅':'收藏的餐厅'} ${shops.length}</button></div>
-      <div class="wj-grid" id="foods">${recipes.map(cardHtml).join('')}</div>
+      <div class="wj-grid" id="foods">${cards.map(groupCard).join('')}</div>
       <div id="shops">${shops.map(r=>DiningApp.card(r)).join('')}</div>`+
       (recipes.length+shops.length?'':`<p>${q?'没有匹配结果':'输入关键词开始搜索'}</p>`);
   }
@@ -186,7 +187,7 @@ const WJ=(function WJUI(){
       if(state.view==='taste')DiningApp.quick(d.fast);
       else{
         state.fast=d.fast;state.time=d.fast==='short'?'30':'all';
-        state.category=state.ingredient='all';els.time.value=state.time;
+        state.cuisine=state.category=state.ingredient='all';els.time.value=state.time;
         state.query=els.input.value='';els.searchClear.hidden=true;
         clearTimeout(state.searchTimer);renderDiscover();viewScrollContainer('discover').scrollTop=0;
       }

@@ -1,0 +1,39 @@
+[
+  {
+    "bvid": "BV1XCUPzuEmN",
+    "title": "这碗红烧肉，味儿对了！",
+    "authorMid": 419872064,
+    "authorName": "老饭骨",
+    "uploaderMid": 419872064,
+    "publishedAt": "2026-12-15T18:00:00+08:00",
+    "url": "https://www.bilibili.com/video/BV1XCUPzuEmN/",
+    "id": 9686730701,
+    "reviewedAt": "2026-12-16",
+    "cid": 44465916292,
+    "frames": [
+      53,
+      86,
+      93,
+      96,
+      103,
+      110,
+      169,
+      205,
+      230,
+      249,
+      254,
+      278,
+      297,
+      366,
+      414,
+      505
+    ],
+    "hashes": {
+      "source.json": "560a22881b0e8aabc2267265234e723d7a344bc801e37cfb6f47d4f6a7ca4833",
+      "original-view-api.json": "60e5bfd0fbfbfad8e12a6cfe6c0688c6ff395bd4e198aa59d049376e0d2b392c",
+      "audio.m4a": "991b1a7be33437e27f06413ba982d85ec1372ebd9300fb9c8070008fd70c0abc",
+      "review-video.mp4": "256771fd8e3d2ce12e1c328308fcc486d279424a819240db941073f9a87291bb",
+      "transcript-small.json": "caf3d4c35e871fb0090f2d461e2082023ea3fcb0b459abc8d95ca226aa4be7fe"
+    }
+  }
+]
