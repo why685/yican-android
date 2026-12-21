@@ -9,6 +9,17 @@
     return {id,name,branch,city,province,district,address,...(verified(r)?{poiId,
       latitude:r.latitude,longitude:r.longitude,coordinateSystem:'GCJ02',addressVerified:true}:{})};
   }
+  // One pin per coordinate. Reviews, overrides and favorites always keep their own IDs.
+  function pins(rows){
+    const groups=new Map();
+    for(const r of rows){
+      if(!verified(r))continue;
+      const key=r.latitude+','+r.longitude;
+      if(!groups.has(key))groups.set(key,[]);
+      groups.get(key).push(r);
+    }
+    return [...groups.values()];
+  }
   function group(rows){
     const map=new Map();
     for(const r of rows){
@@ -46,7 +57,7 @@
     const query=[r.city||r.province,r.name,r.branch,r.address].filter(v=>v&&!/原片|待确认|线索|未明确/.test(v)).join(' ');
     return host+'search?keyword='+enc(query||r.name)+'&view=map&src=YiCan';
   }
-  const api={authors,verified,compact,webUrl,group,byAuthor,gcj,wgs};
+  const api={authors,verified,compact,pins,webUrl,group,byAuthor,gcj,wgs};
   if(typeof module!=='undefined')module.exports=api;
   else root.AtlasCore=api;
 })(globalThis);

@@ -88,3 +88,24 @@ test('AMap web fallback passes GCJ02 longitude first and cannot route to an unve
   assert.ok(!u.href.includes('121.710042')&&!u.href.includes('B0H17S7JPZ'));
  }
 });
+
+test('same location groups two visits without losing individual records or mixing branches',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const visits=restaurants.filter(x=>x.poiId==='B0IA59F7CM');
+ assert.equal(visits.length,2);
+ assert.notEqual(visits[0].id,visits[1].id);
+ assert.notEqual(visits[0].visits[0].bvid,visits[1].visits[0].bvid);
+ const branch={...visits[0],id:'custom:other',longitude:119.5};
+ const pending={...visits[0],addressVerified:false};
+ const grouped=C.pins([...visits,branch,pending]);
+ assert.deepEqual(grouped,[visits,[branch]]);
+ assert.equal(P.evidence(branch),null);
+ assert.equal(P.evidence(pending),null);
+ assert.equal(P.evidence({...visits[0],address:'新地址'}),null);
+ for(const p of P.points.filter(x=>x.videoSecond!=null)){
+  const r=restaurants.find(x=>x.id===p.id);
+  assert.equal(P.evidence(r),p);
+  assert.ok(Number.isInteger(p.videoSecond)&&p.videoSecond>=0);
+  assert.match(p.reference,/^https:\/\//);
+ }
+});

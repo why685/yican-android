@@ -23,7 +23,7 @@ const DiningAtlas=(()=>{
     const total=cityRows().length,groups=C.group(subset);
     return `<div class="am-row">${button('scope','全部',!mid&&!mode)}
       ${button('scope',C.authors[mid]||'博主探店',!!mid,'blog')}${button('scope','我的收藏',mode==='saved','saved')}
-      <small>${total} / ${subset.length} 家</small></div>
+      <small>${total} / ${subset.length} 条</small></div>
       <div class="am-row am-cities">${button('near',busy?'定位中':'附近',near)}
       ${button('city','全部城市',!city&&!near)}${city?button('city',city,true,city):''}
       ${groups.filter(([n])=>n!==city).map(([n,a])=>button('city',n+' '+a.length,false,n)).join('')}</div>
@@ -49,21 +49,23 @@ const DiningAtlas=(()=>{
   function status(){
     if(notice)return notice;
     const a=cityRows(),n=a.filter(C.verified).length;
-    if(near)return '附近 10 公里 · '+a.length+' 家已定位店铺';
+    if(near)return '附近 10 公里 · '+a.length+' 条已定位记录';
     if(!a.length)return mode==='saved'?'暂无收藏，试试切换到全部':'当前条件下没有店铺';
-    return (city||'全国')+' · '+a.length+' 家，'+n+' 家已定位'+(city?' · 其余可搜店':' · 点击城市数字看店');
+    return (city||'全国')+' · '+a.length+' 条，'+n+' 条已定位'+(city?' · 其余可搜店':' · 点击城市数字看店');
   }
-  function row(r){
+  function row(r,showDate=false){
     const km=distance(r),exact=C.verified(r);
     return `<article class="am-card">
       <button data-dining-open="${e(r.id)}"><strong>${e(label(r))}</strong>
-      <small>${e([km!==null?km.toFixed(1)+' km':'',r.city,DiningPoints.building(r)?'建筑定位':r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
+      <small>${e([km!==null?km.toFixed(1)+' km':'',showDate?r.visits[0]?.publishedAt?.slice(0,10):r.city,DiningPoints.building(r)?'建筑定位':r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
       <span>查看详情 ›</span></button>${button('nav',exact?(DiningPoints.building(r)?'导航至建筑':'高德导航'):'高德搜店',false,r.id)}</article>`;
   }
   function tray(){
     const a=cityRows().sort((x,y)=>near?0:Number(C.verified(y))-Number(C.verified(x))),r=a.find(x=>x.id===selected);
     if(pinId)return `<div class="am-pin"><b>${e(label(get(pinId)))}</b><p>移动地图，将十字对准具体分店。请放大到街道级再确认。</p>${button('cancelpin','取消')}${button('savepin','确认店址')}</div>`;
-    return (r?row(r):'')+(!r&&a.length?'<div class="am-results">'+a.map(row).join('')+'</div>':'')+(r?button('unselect','查看本组全部 '+a.length+' 家'):'');
+    const shown=r?(C.pins(a).find(group=>group.includes(r))||[r]):a;
+    const cards=shown.map(item=>row(item,!!r&&shown.length>1)).join('');
+    return (shown.length>1?'<div class="am-results">'+cards+'</div>':cards)+(r?button('unselect','查看本组全部 '+a.length+' 条'):'');
   }
   function full(){
     const root=$('#view-food-map');
@@ -72,11 +74,17 @@ const DiningAtlas=(()=>{
       ${box()}<div class="am-tray">${tray()}</div>`;
     mount(root);
   }
+  function evidence(r){
+    const p=DiningPoints.evidence(r);
+    if(!p)return '';
+    const clip=Number.isInteger(p.videoSecond)?'<a href="https://www.bilibili.com/video/'+e(p.bv)+'/?t='+p.videoSecond+'" target="_blank" rel="noopener">查看视频片段</a>':'';
+    return '<details><summary>店址核对依据</summary><p>'+e(p.reason)+'</p>'+clip+'</details>';
+  }
   function detail(r){
     return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+' · 店址待确认'}</strong>${button('shopmap','查看地图',false,r.id)}</div>
       ${C.verified(r)?'<small>'+e(r.address)+(DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':''}
       ${box()}<div class="am-row">${button('nav',C.verified(r)?'高德导航':'高德搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
-      ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div></section>`;
+      ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div>${evidence(r)}</section>`;
   }
   function unmount(){
     if(map){
@@ -95,14 +103,16 @@ const DiningAtlas=(()=>{
       if(occupied.some(pt=>pt.distanceTo(p)<36))continue;
       occupied.push(p);
       const icon=L.divIcon({className:'am-dot',html:String(a.length),iconSize:[33,33]});
-      const m=L.marker(point.slice(0,2),{icon,title:name+' · '+a.length+' 家'}).addTo(markerGroup);
+      const m=L.marker(point.slice(0,2),{icon,title:name+' · '+a.length+' 条'}).addTo(markerGroup);
       const nameEl=document.createElement('span');nameEl.textContent=name;m.bindTooltip(nameEl,{direction:'top'});
       m.on('click',()=>chooseCity(name));
     }
-    if(!pinId&&(detailId||city||near||map.getZoom()>=9))for(const r of rows.filter(C.verified)){
+    if(!pinId&&(detailId||city||near||map.getZoom()>=9))for(const group of C.pins(rows)){
+      const r=group.find(item=>item.id===selected)||group[0];
+      const caption=label(r)+(group.length>1?' · '+group.length+' 条探店':'');
       const icon=L.divIcon({className:'am-marker',html:'<i></i>',iconSize:[32,38],iconAnchor:[16,37]});
-      const m=L.marker(C.wgs(r),{icon,title:label(r),zIndexOffset:500}).addTo(markerGroup);
-      const title=document.createElement('b');title.textContent=label(r);
+      const m=L.marker(C.wgs(r),{icon,title:caption,zIndexOffset:500}).addTo(markerGroup);
+      const title=document.createElement('b');title.textContent=caption;
       m.bindTooltip(title,{permanent:detailId===r.id||selected===r.id,direction:'top',offset:[0,-36]});
       m.on('click',()=>{if(detailId&&state.navStack[state.navStack.length-2]==='food-map')goBackPage();else shop(r.id);});
     }
