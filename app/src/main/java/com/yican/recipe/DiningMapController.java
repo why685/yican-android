@@ -19,7 +19,7 @@ import org.json.JSONObject;
 /** Entry point for the packaged offline page. No arbitrary URLs are executed. */
 final class DiningMapController {
     static final int MAP_REQUEST = 1031;
-    static final boolean MAPS_ENABLED = false; // Paused for the full dining-content release.
+    static final boolean MAPS_ENABLED = true;
     private static final String PRIVACY_PREFS = "yican_map_privacy_v1";
     private final MainActivity activity;
     private final WebView webView;

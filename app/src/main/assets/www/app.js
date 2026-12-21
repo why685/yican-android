@@ -32,7 +32,7 @@ let favorites = Core.parseStoredArray(localStorage, Core.FAVORITES_STORAGE_KEY);
 let recent = Core.parseStoredArray(localStorage, Core.RECENT_STORAGE_KEY);
 let inbox = Core.parseStoredArray(localStorage, Core.INBOX_STORAGE_KEY).map(Core.normalizeInboxItem).filter(Boolean).slice(0,200);
 const ROOT_VIEWS = ["discover","home","taste"];
-const VALID_VIEWS = [...ROOT_VIEWS,"search","library","mine","settings","avoid","want","visited","savedshops","data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor"];
+const VALID_VIEWS = [...ROOT_VIEWS,"search","library","mine","settings","avoid","want","visited","savedshops","data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor","food-map"];
 const state = {cuisines:[],view:"home", fast:"all", returnView:"home", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["home"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"overview", targetServings:1,  cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
 
 const els = {

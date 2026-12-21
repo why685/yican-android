@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="./styles.css" />
     <link rel="stylesheet" href="./dining.css" />
     <link rel="stylesheet" href="./weijue.css" />
+    <link rel="stylesheet" href="./leaflet/leaflet.css" />
+    <link rel="stylesheet" href="./dining-map.css" />
     <title>味决｜今天吃什么</title>
   </head>
   <body>
@@ -78,9 +80,10 @@
         </div>
       </section>
 
+      <section class="page-view wj-page am" id="view-food-map" data-view="food-map" hidden></section>
       <section class="page-view wj-page" id="view-taste" data-view="taste" hidden>
         <div class="wj-tools">
-          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-fast="saved">收藏</button>
+          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-dining-pick>帮我选一家</button>
           <button data-directory>☷ 城市目录</button>
         </div>
         <div id="dining-home" class="section-shell"></div>
@@ -238,6 +241,10 @@
     <script src="./weekly-20261215.js"></script>
     <script src="./recipes-laofangu.js"></script>
     <script src="./app.js"></script>
+    <script src="./leaflet/leaflet.js"></script>
+    <script src="./dining-cities.js"></script>
+    <script src="./dining-map-core.js"></script>
+    <script src="./dining-map.js"></script>
     <script src="./restaurant-ui.js"></script>
   </body>
 </html>

@@ -1,0 +1,250 @@
+// Map state stays in memory. Only consent and explicitly confirmed shop edits persist.
+const DiningAtlas=(()=>{
+  'use strict';
+  const C=AtlasCore,D=YiCanDining,$=s=>document.querySelector(s);
+  const e=v=>escapeHtml(String(v??'')),label=r=>[r.name,r.branch].filter(Boolean).join(' · ');
+  const key='yican_osm_consent_v1';
+  let mode='',city='',mid='',selected='',origin=null,near=false,busy=false,notice='',pinId='';
+  let map,layer,camera=null,lastRoot,allowed=false,all=[],subset=[],personal={},markerGroup,filteredIds=null;
+  try{allowed=localStorage.getItem(key)==='yes'}catch{}
+  const saved=r=>personal[r.id]?.favorite;
+  const get=id=>all.find(r=>r.id===id);
+  const cityRows=()=>city?subset.filter(r=>(r.city||'地区待确认')===city):subset;
+  const distance=r=>origin&&C.verified(r)?D.distanceKm(origin,r):null;
+  function update(rows,records){
+    all=rows;personal=records;
+    subset=C.byAuthor(all,mid).filter(r=>mode!=='saved'||saved(r));
+    if(near)subset=subset.filter(r=>distance(r)!==null&&distance(r)<=10).sort((a,b)=>distance(a)-distance(b));
+  }
+  function button(action,text,pressed=false,value=''){
+    return '<button type="button" data-atlas="'+action+'" data-val="'+e(value)+'" aria-pressed="'+pressed+'">'+e(text)+'</button>';
+  }
+  function controls(full){
+    const total=cityRows().length,groups=C.group(subset);
+    return `<div class="am-row">${button('scope','全部',!mid&&!mode)}
+      ${button('scope',C.authors[mid]||'博主探店',!!mid,'blog')}${button('scope','我的收藏',mode==='saved','saved')}
+      <small>${total} / ${subset.length} 家</small></div>
+      <div class="am-row am-cities">${button('near',busy?'定位中':'附近',near)}
+      ${button('city','全部城市',!city&&!near)}${city?button('city',city,true,city):''}
+      ${groups.filter(([n])=>n!==city).map(([n,a])=>button('city',n+' '+a.length,false,n)).join('')}</div>
+      ${full&&mid?'<div class="am-row">'+Object.entries(C.authors).map(([id,n])=>button('author',n,mid===id,id)).join('')+'</div>':''}`;
+  }
+  function box(){
+    return `<div class="am-frame"><div class="am-canvas" aria-label="探店地图"></div>
+      <div class="am-error" role="status" hidden>底图暂时不可用 · ${button('retry','重试')}</div>
+      ${allowed?'':`<div class="am-gate"><b>查看美食地图</b><span>在线底图由 OpenStreetMap 提供。加载时会发送 IP 和所看区域的图块请求。定位仅在点「附近」时申请。</span>${button('consent','启用在线地图')}</div>`}
+      ${pinId?'<div class="am-cross">＋</div>':''}</div>`;
+  }
+  function preview(rows,records){
+    filteredIds=new Set(rows.map(r=>r.id));
+    update(rows,records);
+    const featured=cityRows().find(r=>r.visits.length);
+    return `<section class="am am-preview">
+      <div class="am-heading"><strong>美食地图</strong>${button('expand','展开地图 ↗')}</div>
+      ${controls(false)}${box()}<div class="am-info">${e(status())}</div>
+      <div class="am-row am-authors"><b>探店博主</b>${Object.entries(C.authors).map(([id,n])=>button('author',n+' · '+C.byAuthor(rows,id).length,mid===id,id)).join('')}</div>
+      ${featured?'<button class="am-feature" data-dining-open="'+e(featured.id)+'"><b>'+e(label(featured))+'</b> · '+e(featured.city)+'<span>'+e((featured.visits.find(v=>v.authorMid===mid)||featured.visits[0]).title)+' ›</span></button>':''}
+      </section>`;
+  }
+  function status(){
+    if(notice)return notice;
+    const a=cityRows(),n=a.filter(C.verified).length;
+    if(near)return '附近 10 公里 · '+a.length+' 家已定位店铺';
+    if(!a.length)return mode==='saved'?'暂无收藏，试试切换到全部':'当前条件下没有店铺';
+    return (city||'全国')+' · '+a.length+' 家，'+n+' 家已定位'+(city?' · 其余可搜店':' · 点击城市数字看店');
+  }
+  function row(r){
+    const km=distance(r),exact=C.verified(r);
+    return `<article class="am-card">
+      <button data-dining-open="${e(r.id)}"><strong>${e(label(r))}</strong>
+      <small>${e([km!==null?km.toFixed(1)+' km':'',r.city,r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
+      <span>查看详情 ›</span></button>${button('nav',exact?'导航':'地图搜店',false,r.id)}</article>`;
+  }
+  function tray(){
+    const a=cityRows().sort((x,y)=>near?0:Number(C.verified(y))-Number(C.verified(x))),r=a.find(x=>x.id===selected);
+    if(pinId)return `<div class="am-pin"><b>${e(label(get(pinId)))}</b><p>移动地图，将十字对准具体分店。请放大到街道级再确认。</p>${button('cancelpin','取消')}${button('savepin','确认店址')}</div>`;
+    return (r?row(r):'')+(!r&&a.length?'<div class="am-results">'+a.map(row).join('')+'</div>':'')+(r?button('unselect','查看本组全部 '+a.length+' 家'):'');
+  }
+  function full(){
+    const root=$('#view-food-map');
+    root.innerHTML=`<div class="wj-back"><button data-page-back>‹ 返回</button><h1>美食地图</h1>${button('privacy',allowed?'关闭底图':'启用底图')}</div>
+      ${pinId?'':controls(true)}<div class="am-info" role="status">${e(status())}</div>
+      ${box()}<div class="am-tray">${tray()}</div>`;
+    mount(root);
+  }
+  function detail(r){
+    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?'分店位置':e(r.city||'地区待确认')+' · 店址待确认'}</strong>${button('shopmap','查看地图',false,r.id)}</div>
+      ${box()}<div class="am-row">${button('nav',C.verified(r)?'导航':'地图搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
+      ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div></section>`;
+  }
+  function unmount(){
+    if(map){
+      if(lastRoot?.id==='view-food-map'&&!pinId&&allowed)camera=[map.getCenter(),map.getZoom()];
+      map.remove();map=null;
+    }
+    lastRoot=null;
+  }
+  function markers(rows,detailId){
+    markerGroup.clearLayers();
+    const groupRows=C.group(rows),occupied=[];
+    for(const [name,a] of groupRows){
+      const point=DiningCities[name];
+      if(!point||detailId||near||pinId||city||map.getZoom()>=11)continue;
+      const p=map.latLngToContainerPoint(point.slice(0,2));
+      if(occupied.some(pt=>pt.distanceTo(p)<36))continue;
+      occupied.push(p);
+      const icon=L.divIcon({className:'am-dot',html:String(a.length),iconSize:[33,33]});
+      const m=L.marker(point.slice(0,2),{icon,title:name+' · '+a.length+' 家'}).addTo(markerGroup);
+      const nameEl=document.createElement('span');nameEl.textContent=name;m.bindTooltip(nameEl,{direction:'top'});
+      m.on('click',()=>chooseCity(name));
+    }
+    if(!pinId&&(detailId||city||near||map.getZoom()>=9))for(const r of rows.filter(C.verified)){
+      const icon=L.divIcon({className:'am-marker',html:'<i></i>',iconSize:[32,38],iconAnchor:[16,37]});
+      const m=L.marker(C.wgs(r),{icon,title:label(r),zIndexOffset:500}).addTo(markerGroup);
+      const title=document.createElement('b');title.textContent=label(r);
+      m.bindTooltip(title,{permanent:detailId===r.id||selected===r.id,direction:'top',offset:[0,-36]});
+      m.on('click',()=>{if(detailId&&state.navStack[state.navStack.length-2]==='food-map')goBackPage();else shop(r.id);});
+    }
+    if(origin&&!pinId)L.circleMarker(C.wgs(origin),{radius:6,color:'#fff',weight:2,fillColor:'#16865b',fillOpacity:1}).addTo(markerGroup);
+  }
+  function mount(root,detailId=''){
+    const canvas=root?.querySelector('.am-canvas');
+    if(!canvas||!allowed||!root.isConnected||root.closest('[hidden]'))return;
+    if(map)unmount();
+    lastRoot=root;
+    const rows=detailId?[get(detailId)]:cityRows();
+    const item=get(detailId||pinId||selected);
+    const point=item&&C.verified(item)?C.wgs(item):null;
+    const center=DiningCities[item?.city||city]?.slice(0,2);
+    map=L.map(canvas,{zoomControl:false,attributionControl:false,minZoom:3,maxZoom:19,worldCopyJump:true,scrollWheelZoom:root.id==='view-food-map'});
+    const fullMode=root.id==='view-food-map';
+    if(camera&&fullMode&&!pinId)map.setView(...camera);
+    else if(point)map.setView(point,16);
+    else if(near&&origin)map.setView(C.wgs(origin),12);
+    else if(center&&city&&!item&&rows.some(C.verified)){
+      map.fitBounds([center,...rows.filter(C.verified).map(C.wgs)],{maxZoom:12,padding:[40,50]});
+    }
+    else if(center)map.setView(center,item&&!pinId?10:12);
+    else map.setView([34.5,109],fullMode?4:3);
+    const active=map;
+    L.control.attribution({prefix:false}).addTo(map);
+    layer=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,keepBuffer:1,updateWhenIdle:true,
+      attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'}).addTo(map);
+    const err=root.querySelector('.am-error');
+    layer.on('tileerror',()=>{if(map===active)err.hidden=false});
+    layer.on('tileload',()=>{if(map===active){layer._loadedOnce=true;err.hidden=true}});
+    if(fullMode)L.control.zoom({position:'topright'}).addTo(map);
+    markerGroup=L.layerGroup().addTo(map);
+    function redraw(){if(map===active)markers(rows,detailId);}
+    map.on('moveend',redraw);redraw();
+    requestAnimationFrame(()=>{if(active===map)map.invalidateSize()});
+  }
+  function refresh(reset=true){
+    unmount();
+    if(reset)camera=null;
+    update(all,personal);
+    if(state.view==='food-map')full();
+    else if(state.view==='taste')DiningApp.render();
+    else if(state.view==='restaurant')DiningApp.refreshShop();
+  }
+  function expand(){
+    if(state.view==='food-map')return refresh();
+    camera=null;state.viewScroll['food-map']=0;navigateTo('food-map');
+  }
+  function chooseCity(name){
+    city=name;near=false;busy=false;selected='';notice='';
+    if(state.view==='taste')expand();else refresh();
+  }
+  function shop(id){
+    const r=get(id);if(!r)return;
+    if(!subset.some(x=>x.id===id)){mode='';mid='';}
+    if(state.view==='restaurant')filteredIds=null;
+    selected=id;city=r.city||'地区待确认';near=false;notice='';
+    expand();
+  }
+  function navigate(r){
+    if(window.YiCanAndroid?.openRestaurantNavigation)
+      window.YiCanAndroid.openRestaurantNavigation(JSON.stringify(C.compact(r)),'choose');
+    else window.open('https://uri.amap.com/search?keyword='+encodeURIComponent([r.city,r.name,r.branch,r.address].filter(Boolean).join(' '))+'&view=map','_blank','noopener');
+  }
+  function share(r){
+    const value=[label(r),r.city,r.address,r.visits[0]?.url].filter(Boolean).join('\n');
+    if(window.YiCanAndroid?.shareDiningText)window.YiCanAndroid.shareDiningText(value);
+    else if(navigator.share)navigator.share({text:value}).catch(()=>{});
+    else prompt('复制店铺信息',value);
+  }
+  function locate(){
+    if(busy)return;
+    if(near)return chooseCity('');
+    if(!window.YiCanAndroid?.locateDiningOnce){notice='定位不可用，请手动选择城市';refresh(false);return;}
+    busy=true;notice='正在获取本次位置…';refresh(false);
+    window.YiCanAndroid.locateDiningOnce();
+  }
+  function located(data){
+    if(!busy)return;
+    busy=false;
+    if(data?.status!=='success'||!Number.isFinite(data.latitude)||!Number.isFinite(data.longitude)||data.coordinateSystem!=='GCJ02'){
+      notice=data?.message||'定位失败，请手动选择城市';
+    }else{
+      origin=data;near=true;city='';selected='';notice='';
+    }
+    if(['taste','food-map'].includes(state.view))refresh();
+  }
+  function savePin(){
+    if(!map||!layer._loadedOnce||layer.isLoading()||map.getZoom()<16||lastRoot.querySelector('.am-error:not([hidden])')){
+      alert('请加载底图并放大到街道级，再核对分店位置');return;
+    }
+    const r=get(pinId),point=map.getCenter().wrap();
+    const address=prompt('确认「'+label(r)+'」所在分店的具体地址。仅保存到本机。',r.address||'')?.trim();
+    if(!address)return;
+    if(address.length>300){alert('地址请控制在 300 字内');return;}
+    const [latitude,longitude]=C.gcj(point.lat,point.lng);
+    try{DiningApp.pin({...r,latitude,longitude,coordinateSystem:'GCJ02',address,addressVerified:true,
+      addressVerifiedAt:new Date().toISOString(),poiId:'',locationSource:''});}catch{alert('未能保存，请检查本机存储空间');return;}
+    pinId='';goBackPage();
+  }
+  document.addEventListener('click',ev=>{
+    const b=ev.target.closest('[data-atlas]');if(!b)return;
+    const {atlas:a,val:v}=b.dataset;
+    if(a==='nav')return navigate(get(v));
+    if(a==='share')return share(get(v));
+    if(a==='near')return locate();
+    if(a==='shopmap'){
+      if(state.navStack[state.navStack.length-2]==='food-map'){goBackPage();return;}
+      return shop(v);
+    }
+    if(a==='expand')return expand();
+    if(a==='city')return chooseCity(v);
+    if(a==='retry'){if(layer)layer.redraw();return;}
+    if(a==='cancelpin'){goBackPage();return;}
+    if(a==='savepin')return savePin();
+    if(a==='pin'){
+      pinId=v;notice='标注仅影响本机，原始资料不变';expand();return;
+    }
+    if(a==='consent'||a==='privacy'){
+      if(a==='privacy'&&!allowed){alert('请在地图区域阅读说明后启用');return;}
+      allowed=a==='consent';
+      try{localStorage.setItem(key,allowed?'yes':'no')}catch{}
+      if(!allowed){near=false;origin=null;busy=false;notice='';camera=null;}
+      refresh(false);return;
+    }
+    selected='';notice='';
+    if(a==='scope'){mode=v==='saved'?'saved':'';mid=v==='blog'?'blog':'';}
+    if(a==='author'){mode='';mid=mid===v?'':v;}
+    if(a==='scope'||a==='author'){city='';near=false;busy=false;}
+    refresh(a!=='unselect');
+  });
+  function onView(view,rows,records){
+    unmount();update(view==='food-map'&&filteredIds&&!pinId?rows.filter(r=>filteredIds.has(r.id)):rows,records);
+    if(view!=='food-map'&&pinId){pinId='';notice='';camera=null;}
+    if(view==='restaurant'&&notice.startsWith('标注'))notice='';
+    if(!['food-map','taste','restaurant'].includes(view)){
+      busy=false;near=false;origin=null;notice='';camera=null;
+    }
+    if(view==='food-map')full();
+  }
+  return {onView,preview,detail,mount,located,unmount,update,
+    matching:rows=>{const ids=new Set(cityRows().map(r=>r.id));return rows.filter(r=>ids.has(r.id));},
+    reset(){mode=mid=city=selected=notice='';busy=near=false;origin=null;camera=null;},
+    };
+})();
