@@ -139,7 +139,7 @@ public class DiningMapActivity extends Activity {
         if(restaurant==null)return;
         new AlertDialog.Builder(this).setTitle(restaurant.optString("name")).setMessage(restaurant.optString("address"))
                 .setPositiveButton("查看详情",(dialog,which)->finishMap(restaurant.optString("id")))
-                .setNeutralButton("去这里",(dialog,which)->new DiningNavigation(this).open(restaurant,"choose"))
+                .setNeutralButton("打开高德",(dialog,which)->new DiningNavigation(this).open(restaurant,"amap"))
                 .setNegativeButton("返回地图",null).show();
     }
     private void unavailable(String message) {
@@ -148,7 +148,7 @@ public class DiningMapActivity extends Activity {
         if (mapView != null) { try { mapView.onDestroy(); } catch (RuntimeException | LinkageError ignored) {} mapView = null; }
         content.removeAllViews();LinearLayout fallback=new LinearLayout(this);fallback.setOrientation(LinearLayout.VERTICAL);fallback.setPadding(dp(24),dp(30),dp(24),dp(20));
         TextView text=new TextView(this);text.setText(message);text.setTextSize(16);text.setTextColor(Color.rgb(80,61,47));fallback.addView(text);
-        if(restaurants.length()>0){Button button=new Button(this);button.setText("在外部地图中查看");button.setOnClickListener(v->new DiningNavigation(this).open(restaurants.optJSONObject(0),"choose"));fallback.addView(button);}
+        if(restaurants.length()>0){Button button=new Button(this);button.setText("在高德地图中查看");button.setOnClickListener(v->new DiningNavigation(this).open(restaurants.optJSONObject(0),"amap"));fallback.addView(button);}
         content.addView(fallback);
     }
     private void finishMap(String restaurantId) {

@@ -20,14 +20,20 @@ final class DiningNavigationPolicy {
 
     static String url(JSONObject restaurant, String provider, String tencentKey) {
         String name = encode(restaurant.optString("name"));
-        String query = encode(restaurant.optString("city") + " " + restaurant.optString("name") + " " + restaurant.optString("branch") + " " + restaurant.optString("address"));
+        String city = restaurant.optString("city");
+        String branch = restaurant.optString("branch");
+        if (branch.matches(".*(原片|待确认|线索|未明确).*")) branch = "";
+        String query = encode(((city.isEmpty() ? restaurant.optString("province") : city) + " " +
+                restaurant.optString("name") + " " + branch + " " + restaurant.optString("address")).trim());
+        String poi = restaurant.optString("poiId");
+        String destinationId = poi.matches("B[0-9A-Z]{9,15}") ? "&did=" + poi : "";
         boolean exact = DiningMapPolicy.hasVerifiedPoint(restaurant);
         String lat = exact ? number(restaurant.optDouble("latitude")) : "";
         String lng = exact ? number(restaurant.optDouble("longitude")) : "";
         switch (provider) {
             case "amap":
-                return exact ? "amapuri://route/plan/?sourceApplication=YiCan&dlat=" + lat + "&dlon=" + lng + "&dname=" + name + "&dev=0&t=0"
-                        : "androidamap://poi?sourceApplication=YiCan&keywords=" + query;
+                return exact ? "amapuri://route/plan/?sourceApplication=YiCan&dlat=" + lat + "&dlon=" + lng + "&dname=" + name + destinationId + "&dev=0&t=0"
+                        : "androidamap://poi?sourceApplication=YiCan&keywords=" + query + "&dev=0";
             case "baidu":
                 // URI explicitly accepts GCJ02; do not convert to BD09 then label as GCJ02.
                 return exact ? "baidumap://map/direction?destination=latlng:" + lat + "," + lng + "|name:" + name + "&coord_type=gcj02&mode=driving&src=andr.YiCan"
@@ -39,7 +45,7 @@ final class DiningNavigationPolicy {
                 return exact ? "qqmap://map/routeplan?type=drive&to=" + name + "&tocoord=" + lat + "," + lng + "&referer=" + encode(tencentKey)
                         : "qqmap://map/search?keyword=" + query + "&region=" + encode(restaurant.optString("city")) + "&referer=" + encode(tencentKey);
             case "web":
-                return exact ? "https://uri.amap.com/marker?position=" + lng + "," + lat + "&name=" + name + "&coordinate=gaode&src=YiCan&callnative=0"
+                return exact ? "https://uri.amap.com/navigation?to=" + lng + "," + lat + "," + name + "&mode=car&coordinate=gaode&src=YiCan&callnative=0"
                         : "https://uri.amap.com/search?keyword=" + query + "&city=" + encode(restaurant.optString("city")) + "&view=map&src=YiCan";
             default: throw new IllegalArgumentException("不支持的地图类型");
         }

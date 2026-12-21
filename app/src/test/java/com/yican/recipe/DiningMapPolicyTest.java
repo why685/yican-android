@@ -26,6 +26,15 @@ public class DiningMapPolicyTest {
         JSONArray result=DiningMapPolicy.payload(data).getJSONArray("restaurants");assertEquals(1,result.length());
         assertEquals("store:1",result.getJSONObject(0).getString("id"));
     }
+    @Test public void amapPoiIsUsedOnlyForAnExactDestination() throws Exception {
+        JSONObject item=restaurant().put("poiId","B0H17S7JPZ");
+        assertTrue(DiningNavigationPolicy.url(item,"amap").contains("&did=B0H17S7JPZ&dev=0"));
+        assertFalse(DiningNavigationPolicy.url(item.put("poiId","B0H17S7JPZ&dev=1"),"amap").contains("&did="));
+        item.put("poiId","B0H17S7JPZ").put("addressVerified",false);
+        String search=DiningNavigationPolicy.url(item,"amap");
+        assertTrue(search.startsWith("androidamap://poi?"));
+        assertFalse(search.contains("&did="));assertFalse(search.contains("&dlon="));
+    }
     @Test public void injectedUrlsAndOtherFieldsAreNotForwarded() throws Exception {
         JSONObject unsafe=restaurant().put("url","intent://malicious").put("apiKey","secret");
         JSONObject safe=DiningMapPolicy.restaurant(unsafe.toString());
@@ -56,7 +65,7 @@ public class DiningMapPolicyTest {
     }
     @Test public void externalQueriesAreEncodedAndOnlyKnownProvidersAccepted() throws Exception {
         JSONObject place=restaurant().put("name","A & dlat=1#坏店");
-        String url=DiningNavigationPolicy.url(place,"web");assertTrue(url.startsWith("https://uri.amap.com/marker?"));assertFalse(url.contains("&dlat=1"));
+        String url=DiningNavigationPolicy.url(place,"web");assertTrue(url.startsWith("https://uri.amap.com/navigation?to=116.4000000,39.9100000,"));assertFalse(url.contains("&dlat=1"));
         try{DiningNavigationPolicy.url(place,"https://evil.invalid");fail();}catch(IllegalArgumentException expected){}
     }
     @Test public void wgsLocationConvertedOnceAndOutsideChinaRemainsUnshifted() {

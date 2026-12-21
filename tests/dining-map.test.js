@@ -48,3 +48,43 @@ test('personal point override survives backup with its original review and favor
  assert.ok(C.verified(out));assert.equal(out.visits[0].url,r.visits[0].url);
  assert.equal(s.personal[r.id].note,'我的备注');assert.equal(s.personal[r.id].favorite,true);
 });
+
+const P=require('../app/src/main/assets/www/dining-points.js');
+test('every linked destination resolves to its original restaurant and video without overwriting manual addresses',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const map=new Map(restaurants.map(raw=>[raw.id,raw]));
+ assert.equal(new Set(P.points.map(p=>p.id)).size,P.points.length);
+ for(const p of P.points){
+  const live=map.get(p.id);
+  assert.ok(C.verified(live),p.id);
+  const original={...live,addressVerified:false,address:'',latitude:null,longitude:null,poiId:''};
+  assert.ok(original,p.id);
+  assert.ok(original.visits.some(v=>v.bvid===p.bv&&v.url.includes(p.bv)),p.id);
+  assert.match(p.poiId,/^B[0-9A-Z]{9,15}$/);
+  const record=D.normalizeRestaurant(P.enrich(original));
+  assert.ok(C.verified(record),p.id);
+  assert.equal(record.locationSource,'https://'+new URL(p.locationSource).hostname+'/place/'+p.poiId);
+  assert.equal(record.longitude,p.longitude);assert.equal(record.latitude,p.latitude);
+  assert.equal(P.enrich(record),record);
+  for(const patch of [{name:'同名另一家'},{branch:'其他分店'},{city:'其他城市'},{visits:[]},{address:'我的地址'}, {addressVerified:true}]){
+   const changed={...original,...patch};assert.equal(P.enrich(changed),changed);
+  }
+ }
+ const all=restaurants.map(P.enrich).map(D.normalizeRestaurant);
+ assert.equal(all.filter(C.verified).length,restaurants.filter(x=>C.verified(x)&&!P.points.some(p=>p.id===x.id)).length+P.points.length);
+ assert.deepEqual(all.map(x=>x.id),restaurants.map(x=>x.id));
+ const manual={...all.find(x=>P.points.some(p=>p.id===x.id)),address:'用户修订',latitude:30.21,longitude:108.2,poiId:''};
+ assert.equal(D.records(all,{overrides:[manual]}).find(x=>x.id===manual.id).address,'用户修订');
+});
+test('AMap web fallback passes GCJ02 longitude first and cannot route to an unverified point',()=>{
+ const url=new URL(C.webUrl({...r,name:'一号店 & mode=坏参数'}));
+ assert.equal(url.origin,'https://uri.amap.com');
+ assert.equal(url.pathname,'/navigation');
+ assert.equal(url.searchParams.get('mode'),'car');
+ assert.equal(url.searchParams.get('to'),'121.710042,31.196165,一号店 & mode=坏参数');
+ for(const change of [{latitude:null},{coordinateSystem:'WGS84'},{addressVerified:false}]){
+  const u=new URL(C.webUrl({...r,...change,branch:'原片位置线索',poiId:'B0H17S7JPZ'}));
+  assert.equal(u.pathname,'/search');assert.equal(u.searchParams.get('keyword'),'上海市 某店 示范路');
+  assert.ok(!u.href.includes('121.710042')&&!u.href.includes('B0H17S7JPZ'));
+ }
+});

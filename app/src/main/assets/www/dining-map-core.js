@@ -6,7 +6,7 @@
     Math.abs(r.longitude)<=180&&(r.latitude||r.longitude));
   function compact(r){
     const {id,name,branch,city,province,district,address,poiId}=r;
-    return {id,name,branch,city,province,district,address,poiId,...(verified(r)?{
+    return {id,name,branch,city,province,district,address,...(verified(r)?{poiId,
       latitude:r.latitude,longitude:r.longitude,coordinateSystem:'GCJ02',addressVerified:true}:{})};
   }
   function group(rows){
@@ -40,7 +40,13 @@
     }
     return [lat,lng];
   }
-  const api={authors,verified,compact,group,byAuthor,gcj,wgs};
+  function webUrl(r){
+    const host='https://uri.amap.com/',enc=encodeURIComponent;
+    if(verified(r))return host+'navigation?to='+r.longitude+','+r.latitude+','+enc(r.name)+'&mode=car&coordinate=gaode&src=YiCan&callnative=0';
+    const query=[r.city||r.province,r.name,r.branch,r.address].filter(v=>v&&!/原片|待确认|线索|未明确/.test(v)).join(' ');
+    return host+'search?keyword='+enc(query||r.name)+'&view=map&src=YiCan';
+  }
+  const api={authors,verified,compact,webUrl,group,byAuthor,gcj,wgs};
   if(typeof module!=='undefined')module.exports=api;
   else root.AtlasCore=api;
 })(globalThis);

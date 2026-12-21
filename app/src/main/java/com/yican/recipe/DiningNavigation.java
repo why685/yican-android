@@ -18,7 +18,10 @@ final class DiningNavigation {
 
     void open(JSONObject restaurant, String provider) {
         if ("copy".equals(provider)) { copy(restaurant); return; }
-        if ("amap".equals(provider) && start(restaurant, "amap")) return;
+        if ("amap".equals(provider)) {
+            if (!start(restaurant, "amap")) startWeb(restaurant);
+            return;
+        }
         if (("baidu".equals(provider) || "tencent".equals(provider)) && start(restaurant, provider)) return;
         if ("web".equals(provider)) { startWeb(restaurant); return; }
         List<String> names = new ArrayList<>(), providers = new ArrayList<>();

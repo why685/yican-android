@@ -57,8 +57,8 @@ const DiningAtlas=(()=>{
     const km=distance(r),exact=C.verified(r);
     return `<article class="am-card">
       <button data-dining-open="${e(r.id)}"><strong>${e(label(r))}</strong>
-      <small>${e([km!==null?km.toFixed(1)+' km':'',r.city,r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
-      <span>查看详情 ›</span></button>${button('nav',exact?'导航':'地图搜店',false,r.id)}</article>`;
+      <small>${e([km!==null?km.toFixed(1)+' km':'',r.city,DiningPoints.building(r)?'建筑定位':r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
+      <span>查看详情 ›</span></button>${button('nav',exact?(DiningPoints.building(r)?'导航至建筑':'高德导航'):'高德搜店',false,r.id)}</article>`;
   }
   function tray(){
     const a=cityRows().sort((x,y)=>near?0:Number(C.verified(y))-Number(C.verified(x))),r=a.find(x=>x.id===selected);
@@ -73,8 +73,9 @@ const DiningAtlas=(()=>{
     mount(root);
   }
   function detail(r){
-    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?'分店位置':e(r.city||'地区待确认')+' · 店址待确认'}</strong>${button('shopmap','查看地图',false,r.id)}</div>
-      ${box()}<div class="am-row">${button('nav',C.verified(r)?'导航':'地图搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
+    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+' · 店址待确认'}</strong>${button('shopmap','查看地图',false,r.id)}</div>
+      ${C.verified(r)?'<small>'+e(r.address)+(DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':''}
+      ${box()}<div class="am-row">${button('nav',C.verified(r)?'高德导航':'高德搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
       ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div></section>`;
   }
   function unmount(){
@@ -164,8 +165,8 @@ const DiningAtlas=(()=>{
   }
   function navigate(r){
     if(window.YiCanAndroid?.openRestaurantNavigation)
-      window.YiCanAndroid.openRestaurantNavigation(JSON.stringify(C.compact(r)),'choose');
-    else window.open('https://uri.amap.com/search?keyword='+encodeURIComponent([r.city,r.name,r.branch,r.address].filter(Boolean).join(' '))+'&view=map','_blank','noopener');
+      window.YiCanAndroid.openRestaurantNavigation(JSON.stringify(C.compact(r)),'amap');
+    else window.open(C.webUrl(r),'_blank','noopener');
   }
   function share(r){
     const value=[label(r),r.city,r.address,r.visits[0]?.url].filter(Boolean).join('\n');
