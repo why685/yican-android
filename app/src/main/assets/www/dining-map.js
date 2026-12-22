@@ -75,14 +75,15 @@ const DiningAtlas=(()=>{
     mount(root);
   }
   function evidence(r){
-    const p=DiningPoints.evidence(r);
+    const p=DiningPoints.evidence(r)||DiningPoints.candidate(r);
     if(!p)return '';
     const clip=Number.isInteger(p.videoSecond)?'<a href="https://www.bilibili.com/video/'+e(p.bv)+'/?t='+p.videoSecond+'" target="_blank" rel="noopener">查看视频片段</a>':'';
     return '<details><summary>店址核对依据</summary><p>'+e(p.reason)+'</p>'+clip+'</details>';
   }
   function detail(r){
     return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+' · 店址待确认'}</strong>${button('shopmap','查看地图',false,r.id)}</div>
-      ${C.verified(r)?'<small>'+e(r.address)+(DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':''}
+      ${C.verified(r)?'<small>'+e(r.address)+(DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':
+        DiningPoints.candidate(r)?'<small>踩踩GO 参考地址 · 分店待核对<br>'+e(r.address)+'</small>':''}
       ${box()}<div class="am-row">${button('nav',C.verified(r)?'高德导航':'高德搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
       ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div>${evidence(r)}</section>`;
   }
@@ -174,12 +175,15 @@ const DiningAtlas=(()=>{
     expand();
   }
   function navigate(r){
+    const clue=DiningPoints.candidate(r);
+    // Keep uncertain street directions out of the map query. The full clue stays in the detail panel.
+    if(clue)r={...r,name:clue.place,branch:'',address:clue.district};
     if(window.YiCanAndroid?.openRestaurantNavigation)
       window.YiCanAndroid.openRestaurantNavigation(JSON.stringify(C.compact(r)),'amap');
     else window.open(C.webUrl(r),'_blank','noopener');
   }
   function share(r){
-    const value=[label(r),r.city,r.address,r.visits[0]?.url].filter(Boolean).join('\n');
+    const value=[label(r),r.address||r.city,DiningPoints.candidate(r)?'踩踩GO 参考地址，分店待核对':'',r.visits[0]?.url].filter(Boolean).join('\n');
     if(window.YiCanAndroid?.shareDiningText)window.YiCanAndroid.shareDiningText(value);
     else if(navigator.share)navigator.share({text:value}).catch(()=>{});
     else prompt('复制店铺信息',value);

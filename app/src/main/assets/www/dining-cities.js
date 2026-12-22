@@ -1,5 +1,8 @@
 // GeoNames cities15000 + cities1000, CC BY 4.0. [lat, lng, geonameId] for city groups only.
-window.DiningCities={"上海市": [31.22222, 121.45806, 1796236],
+// Ulanqab group uses Jining District, the area covered by the review.
+window.DiningCities={"沧州市": [38.31124, 116.85334, 1816080],
+"乌兰察布市": [41.03504, 113.10700, 2036457],
+"上海市": [31.22222, 121.45806, 1796236],
 "北京市": [39.9075, 116.39723, 1816670],
 "太原市": [37.86944, 112.56028, 1793511],
 "常德市": [29.03205, 111.69844, 1791121],

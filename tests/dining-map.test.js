@@ -109,3 +109,40 @@ test('same location groups two visits without losing individual records or mixin
   assert.match(p.reference,/^https:\/\//);
  }
 });
+
+test('reference addresses are searchable but cannot create a pin or overwrite personal data',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const ids=[...P.candidates,...P.points].map(x=>x.id);
+ assert.equal(new Set(ids).size,ids.length);
+ assert.ok(P.candidates.some(p=>p.name==='晓彭肥肠鸡'));
+ for(const p of P.candidates){
+  const r=restaurants.find(x=>x.id===p.id);
+  assert.equal(P.candidate(r),p,p.id);
+  assert.equal(C.verified(r),false);
+  assert.equal(C.compact(r).longitude,undefined);
+  assert.equal(new URL(C.webUrl(r)).pathname,'/search');
+  assert.equal(P.evidence(r),null);
+  assert.equal(P.enrich(r),r);
+  for(const patch of [{address:'我的地址'},{name:'另一家'},{city:'外市'},{visits:[]},{branch:'其他分店'},{poiId:'local'}]){
+   const changed={...r,...patch};
+   assert.equal(P.candidate(changed),null);
+   assert.equal(P.enrich(changed),changed);
+  }
+ }
+ const x=restaurants.find(r=>r.name==='晓彭肥肠鸡');
+ assert.equal(D.filterRestaurants([x],{query:'西来寺'}).length,1);
+ assert.equal(D.filterRestaurants([x],{query:'不存在的地址'}).length,0);
+ assert.equal(D.records([x],{overrides:[{...x,address:'本机位置'}]})[0].address,'本机位置');
+});
+test('review and original use one POI, conflicting addresses stay distinct',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const pair=restaurants.filter(x=>x.poiId==='B001C7UCNH');
+ assert.equal(pair.length,2);
+ assert.equal(C.pins(pair).length,1);
+ assert.notEqual(pair[0].id,pair[1].id);
+ const old=restaurants.find(x=>x.poiId==='B0FFJ090C0');
+ assert.match(old.address,/大坪正街2号/);
+ assert.equal(P.candidate(old),null);
+ assert.equal(restaurants.filter(x=>x.poiId==='B0HU7KVHDE').length,1);
+ assert.equal(restaurants.find(x=>x.poiId==='B015F0I6EF').addressVerifiedAt,'2026-12-22');
+});
