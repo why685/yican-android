@@ -214,3 +214,33 @@ test('street numbers are separate destinations, never verified branches',()=>{
   assert.equal(C.doorDestination({...p,door:{...p.door,latitude:null}}),null);
  }
 });
+
+test('unconfirmed branch and nearby landmarks never become verified destinations',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const area=restaurants.filter(r=>P.candidate(r)?.areaOnly);
+ assert.ok(area.some(r=>r.name.includes('亚明市场')));
+ for(const r of restaurants.filter(r=>P.candidate(r)?.reviewOnly)){
+   const p=P.candidate(r);
+   assert.ok(p.reason&&p.lookupPoiId);
+   assert.equal(C.verified(r),false);
+   assert.equal(p.door,undefined);
+   assert.equal(C.pins([r]).length,0);
+   assert.equal(new URL(C.webUrl(C.destination(r,p))).pathname,'/poidetail');
+   assert.equal(P.candidate({...r,address:'自己的门牌'}),null);
+ }
+});
+test('storefront evidence resolves Pu Xian, preserves old reviews and keeps Jiangxi separate',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const byVideo=bv=>restaurants.find(r=>r.visits.some(v=>v.bvid===bv));
+ const pu=byVideo('BV1KToHB7Est');
+ assert.ok(C.verified(pu));assert.match(pu.address,/西长南街/);
+ const jiangxi=byVideo('BV1uHANzsEEk');
+ assert.equal(C.verified(jiangxi),false);
+ const mia=byVideo('BV1ZyyQzgE6S');
+ assert.ok(P.evidence(mia).branchHint);
+ const fish=restaurants.filter(r=>r.name==='水一方鱼馆');
+ assert.equal(fish.length,2);assert.equal(C.pins(fish).length,1);
+ assert.notEqual(fish[0].id,fish[1].id);
+ assert.equal(fish[0].poiId,fish[1].poiId);
+ assert.match(P.evidence(fish[0]).place,/兆军/);
+});

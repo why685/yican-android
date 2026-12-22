@@ -59,6 +59,7 @@ const DiningAtlas=(()=>{
     if(evidence?.branchHint)return '参考点路线';
     if(C.verified(r))return DiningPoints.building(r)?'导航至建筑':'高德导航';
     const clue=DiningPoints.candidate(r);
+    if(clue?.areaOnly)return '高德查地标';
     if(clue?.door)return '导航至门牌';
     return clue?.lookupPending?'核对门店':clue?.lookupPoiId?'高德门店':'高德搜店';
   }
@@ -100,15 +101,15 @@ const DiningAtlas=(()=>{
   function detail(r){
     const clue=DiningPoints.candidate(r);
     const point=DiningPoints.evidence(r);
-    const location=clue?.door?'仅导航至门牌，店铺未核准':clue?.lookupPending?'高德候选 · 地址描述有出入，请先核对':clue?.lookupPoiId?'高德门店 · 打开后点路线':clue?'参考地址 · 分店待核对':'';
-    const matchedName=(clue||point)?.place;
+    const location=clue?.areaOnly?'仅为附近地标，摊位位置未知':clue?.reviewOnly?'高德候选 · 尚未核准该分店':clue?.door?'仅导航至门牌，店铺未核准':clue?.lookupPending?'高德候选 · 地址描述有出入，请先核对':clue?.lookupPoiId?'高德门店 · 打开后点路线':clue?'参考地址 · 分店待核对':'';
+    const matchedName=clue?.areaOnly?'':(clue||point)?.place;
     const displayName=matchedName&&matchedName!==r.name?'<b>'+e(matchedName)+'</b><br>':'';
-    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(point?.branchHint?'推定分店 · 请核对':point?.merchantOnly?'门牌参考位置':DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+(clue?.lookupPending?' · 候选门店':clue?.lookupPoiId?' · 已关联高德':' · 店址待确认')}</strong>${button('shopmap','查看地图',false,r.id)}</div>
+    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(point?.branchHint?'推定分店 · 请核对':point?.merchantOnly?'门牌参考位置':DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+(clue?.areaOnly?' · 地标线索':clue?.lookupPending?' · 候选门店':clue?.lookupPoiId?' · 已关联高德':' · 店址待确认')}</strong>${button('shopmap','查看地图',false,r.id)}</div>
       ${C.verified(r)?'<small>'+displayName+e(r.address)+(point?.merchantOnly?' · 门牌参考点，请在高德核对入口':DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':
         r.address?'<small>'+displayName+e(r.address)+'<br>'+e(location||'仅供按地址查询')+'</small>':''}
       ${box()}<div class="am-row">${button('nav',navLabel(r),false,r.id)}
       ${point?.lookupPoiId?button('place','高德门店',false,r.id):''}
-      ${r.address&&!C.verified(r)?button('address','高德查地址',false,r.id):''}${button('pin','标注店址',false,r.id)}
+      ${r.address&&!C.verified(r)&&!clue?.areaOnly?button('address','高德查地址',false,r.id):''}${button('pin','标注店址',false,r.id)}
       ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div>${evidence(r)}</section>`;
   }
   function unmount(){
@@ -211,7 +212,7 @@ const DiningAtlas=(()=>{
     openDestination(target);
   }
   function share(r){
-    const value=[label(r),r.address||r.city,DiningPoints.evidence(r)?.merchantOnly?'商户参考位置，请核对入口':DiningPoints.candidate(r)?'参考地址，请核对分店':'',r.visits[0]?.url].filter(Boolean).join('\n');
+    const value=[label(r),r.address||r.city,DiningPoints.evidence(r)?.branchHint?'推定分店，出发前请核对':'',DiningPoints.evidence(r)?.merchantOnly?'商户参考位置，请核对入口':DiningPoints.candidate(r)?'参考地址，请核对分店':'',r.visits[0]?.url].filter(Boolean).join('\n');
     if(window.YiCanAndroid?.shareDiningText)window.YiCanAndroid.shareDiningText(value);
     else if(navigator.share)navigator.share({text:value}).catch(()=>{});
     else prompt('复制店铺信息',value);
