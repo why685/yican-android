@@ -244,3 +244,31 @@ test('storefront evidence resolves Pu Xian, preserves old reviews and keeps Jian
  assert.equal(fish[0].poiId,fish[1].poiId);
  assert.match(P.evidence(fish[0]).place,/兆军/);
 });
+
+test('storefront and street evidence select the right branch even when search order differs',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ for(const [bv,place,second] of [
+   ['BV12Q4y1L7Et','临江街119号',8],
+   ['BV1km4y1G7zZ','名辉豪庭',3],
+   ['BV1qN411H7Vk','望花路西里',5],
+   ['BV1Ew4m1v7jc','花园路2号',8],
+   ['BV1vr421T7fM','运河码头3号',4],
+   ['BV13z421m7K5','顺源街5号',7],
+ ]){
+   const r=restaurants.find(x=>x.visits.some(v=>v.bvid===bv));
+   assert.ok(C.verified(r)&&!P.building(r),bv);
+   assert.ok(r.address.includes(place),bv);
+   assert.equal(P.evidence(r).videoSecond,second);
+   assert.equal(P.candidate(r),null);
+   assert.equal(C.destination(r,P.candidate(r)).poiId,r.poiId);
+ }
+});
+test('a conflicting house number cannot route, and a building remains a building',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const visit=bv=>restaurants.find(x=>x.visits.some(v=>v.bvid===bv));
+ const conflict=visit('BV1mj411Y7Wx');
+ assert.match(P.candidate(conflict).reason,/242号.*244号/);
+ assert.equal(C.verified(conflict),false);
+ assert.equal(C.pins([conflict]).length,0);
+ assert.ok(P.building(visit('BV13t421L7rf')));
+});
