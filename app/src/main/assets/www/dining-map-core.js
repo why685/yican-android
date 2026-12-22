@@ -51,13 +51,35 @@
     }
     return [lat,lng];
   }
+  // POI-only references have no coordinates. AMap resolves them on the official place page.
+  // Address-only routes never become restaurant markers, even after backup.
+  function doorDestination(clue){
+    const d=clue?.door;
+    if(!d?.address||!clue.city||!d.address.includes(clue.city)||
+       (clue.district&&!d.address.includes(clue.district))||
+       !Number.isFinite(d.latitude)||!Number.isFinite(d.longitude)||
+       d.latitude<=0||d.latitude>=56||d.longitude<=72||d.longitude>=136)return null;
+    return {name:d.address+'（仅门牌）',city:clue.city,address:d.address,latitude:d.latitude,
+      longitude:d.longitude,coordinateSystem:'GCJ02',addressVerified:true};
+  }
+  function destination(r,clue,byAddress=false){
+    if(!byAddress&&verified(r))return compact(r);
+    if(!clue&&!byAddress)return compact(r);
+    const city=r.city||r.province||'';
+    const address=(r.address||'').replace(/[（(].*$/,'').trim();
+    if(byAddress)return {name:address||r.name,city:address.includes(city)?'':city};
+    const target={city,name:clue.place,address:clue.district||''};
+    if(/^B[0-9A-Z]{9,15}$/.test(clue.lookupPoiId||''))target.lookupPoiId=clue.lookupPoiId;
+    return target;
+  }
   function webUrl(r){
     const host='https://uri.amap.com/',enc=encodeURIComponent;
     if(verified(r))return host+'navigation?to='+r.longitude+','+r.latitude+','+enc(r.name)+'&mode=car&coordinate=gaode&src=YiCan&callnative=0';
+    if(/^B[0-9A-Z]{9,15}$/.test(r.lookupPoiId||''))return host+'poidetail?poiid='+r.lookupPoiId+'&src=YiCan&callnative=1';
     const query=[r.city||r.province,r.name,r.branch,r.address].filter(v=>v&&!/原片|待确认|线索|未明确/.test(v)).join(' ');
     return host+'search?keyword='+enc(query||r.name)+'&view=map&src=YiCan';
   }
-  const api={authors,verified,compact,pins,webUrl,group,byAuthor,gcj,wgs};
+  const api={authors,verified,compact,doorDestination,destination,pins,webUrl,group,byAuthor,gcj,wgs};
   if(typeof module!=='undefined')module.exports=api;
   else root.AtlasCore=api;
 })(globalThis);

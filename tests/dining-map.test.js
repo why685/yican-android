@@ -112,9 +112,9 @@ test('same location groups two visits without losing individual records or mixin
 
 test('reference addresses are searchable but cannot create a pin or overwrite personal data',()=>{
  const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
- const ids=[...P.candidates,...P.points].map(x=>x.id);
+ const ids=[...P.candidates,...P.points,...P.merchantPoints].map(x=>x.id);
  assert.equal(new Set(ids).size,ids.length);
- assert.ok(P.candidates.some(p=>p.name==='晓彭肥肠鸡'));
+ assert.ok(P.points.some(p=>p.name==='二境餐厅'));
  for(const p of P.candidates){
   const r=restaurants.find(x=>x.id===p.id);
   assert.equal(P.candidate(r),p,p.id);
@@ -145,4 +145,72 @@ test('review and original use one POI, conflicting addresses stay distinct',()=>
  assert.equal(P.candidate(old),null);
  assert.equal(restaurants.filter(x=>x.poiId==='B0HU7KVHDE').length,1);
  assert.equal(restaurants.find(x=>x.poiId==='B015F0I6EF').addressVerifiedAt,'2026-12-22');
+});
+
+test('place links, street lookups and routing stay separate for every stored address',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ for(const r of restaurants.filter(x=>x.address)){
+   const clue=P.candidate(r),point=P.evidence(r);
+   const target=C.destination(r,clue),url=new URL(C.webUrl(target));
+   if(C.verified(r)){
+     assert.equal(url.pathname,'/navigation');
+     assert.equal(url.searchParams.get('to').split(',')[0],String(r.longitude));
+     if(point?.checkedAt)assert.ok(Math.abs(r.latitude*100-Math.round(r.latitude*100))>0.00001);
+   }else{
+     assert.equal(target.latitude,undefined);
+     assert.equal(url.pathname,clue?.lookupPoiId?'/poidetail':'/search');
+     if(clue?.lookupPoiId)assert.equal(url.searchParams.get('poiid'),clue.lookupPoiId);
+     const byAddress=new URL(C.webUrl(C.destination(r,clue,true)));
+     assert.equal(byAddress.pathname,'/search');
+     assert.ok(byAddress.searchParams.get('keyword').includes(r.address.split(/[（(]/)[0]));
+   }
+ }
+ assert.equal(new URL(C.webUrl({name:'测试',lookupPoiId:'B001C8X9BT&x=y'})).pathname,'/search');
+ for(const x of P.unlinked){
+   assert.ok(x.address&&x.reason);
+   assert.equal(new URL(C.webUrl(C.destination(x,null,true))).pathname,'/search');
+   assert.equal(new URL(C.webUrl(C.destination(x,null,!C.verified(x)))).pathname,x.poiId?'/navigation':'/search');
+ }
+});
+test('video signs disambiguate Nanning, Qingdao and Yanji without changing review identities',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const search=query=>D.filterRestaurants(restaurants,{query},null,{},P.placeName);
+ const second=search('侏罗纪 柳沙')[0];
+ assert.equal(second.id,'suipo:BV1VxUuBTETo:second');
+ assert.equal(second.poiId,'B0GD3Y1D7H');
+ const first=search('龙上水 柳沙')[0];assert.ok(C.verified(first));assert.notEqual(first.poiId,second.poiId);
+ assert.equal(search('老三李村河底 虎山路')[0].poiId,'B0IUT55D4N');
+ assert.equal(search('王排骨汤 河畔花园')[0].name,'二境餐厅');
+ assert.equal(search('临沂路387号')[0].name,'姐妹餐厅');
+ assert.equal(P.placeName({...second,address:'个人新地址'}),'');
+});
+
+test('merchant reference points keep address evidence without inventing AMap identifiers',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ for(const p of P.merchantPoints){
+  const r=restaurants.find(row=>row.id===p.id);
+  assert.equal(P.evidence(r),p);
+  assert.equal(p.merchantOnly,true);
+  assert.match(p.merchantSource,/^https:\/\/gs\.ctrip\.com\//);
+  assert.equal(r.poiId,'');
+  assert.equal(P.evidence({...r,address:'个人新地址'}),null);
+  assert.equal(new URL(C.webUrl(r)).pathname,'/navigation');
+ }
+ const x=restaurants.find(row=>row.poiId==='B0GD3Y1D7H');
+ assert.match(P.displayName(x),/侏罗纪/);
+ assert.equal(P.displayName({...x,address:'个人新地址'}),x.name);
+});
+
+test('street numbers are separate destinations, never verified branches',()=>{
+ const doors=[...P.candidates,...P.unlinked].filter(p=>p.door);
+ assert.ok(doors.length);
+ for(const p of doors){
+  assert.equal(C.verified(p),false);
+  const target=C.doorDestination(p);
+  assert.equal(new URL(C.webUrl(target)).pathname,'/navigation');
+  assert.ok(target.name.endsWith('（仅门牌）'));
+  assert.equal(target.poiId,undefined);
+  assert.equal(C.doorDestination({...p,city:'其他城市'}),null);
+  assert.equal(C.doorDestination({...p,door:{...p.door,latitude:null}}),null);
+ }
 });

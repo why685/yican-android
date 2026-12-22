@@ -45,7 +45,10 @@ final class DiningNavigation {
     private Intent intent(JSONObject restaurant, String provider) {
         Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(DiningNavigationPolicy.url(restaurant, provider, BuildConfig.TENCENT_URI_KEY)));
         switch (provider) {
-            case "amap": intent.setPackage("com.autonavi.minimap"); break;
+            case "amap":
+                // HTTPS place links let the official page open the app, with a browser fallback.
+                if (!"https".equals(intent.getData().getScheme())) intent.setPackage("com.autonavi.minimap");
+                break;
             case "baidu": intent.setPackage("com.baidu.BaiduMap"); break;
             case "tencent": intent.setPackage("com.tencent.map"); break;
             default: break;

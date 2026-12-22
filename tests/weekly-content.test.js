@@ -72,7 +72,7 @@ test('card amounts, allocations and cooking timers remain distinct from seek pos
 test('Tianjin historical prices, unknown branch and per-visit evidence survive normalization',()=>{
   const r=data.restaurants.find(x=>x.id===restaurants[0].id);
   assert.deepEqual([r.name,r.city,r.branch,r.price,r.addressVerified,r.latitude,r.longitude],
-    ['惠宾餐厅','天津市','',null,false,null,null]);
+    ['惠宾餐厅','天津市','',null,true,39.100196,117.174642]);
   const [v]=r.visits;
   assert.equal(v.totalCost,550);
   assert.deepEqual(v.reviewedDishes.map(d=>[d.name,d.price,d.sourceTimestampSeconds]),[

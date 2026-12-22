@@ -19,6 +19,12 @@ final class DiningNavigationPolicy {
     }
 
     static String url(JSONObject restaurant, String provider, String tencentKey) {
+        String lookup = restaurant.optString("lookupPoiId");
+        if (("amap".equals(provider) || "web".equals(provider)) &&
+                !DiningMapPolicy.hasVerifiedPoint(restaurant) && lookup.matches("B[0-9A-Z]{9,15}")) {
+            return "https://uri.amap.com/poidetail?poiid=" + lookup + "&src=YiCan&callnative=" +
+                    ("amap".equals(provider) ? "1" : "0");
+        }
         String name = encode(restaurant.optString("name"));
         String city = restaurant.optString("city");
         String branch = restaurant.optString("branch");

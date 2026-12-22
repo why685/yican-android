@@ -35,6 +35,18 @@ public class DiningMapPolicyTest {
         assertTrue(search.startsWith("androidamap://poi?"));
         assertFalse(search.contains("&did="));assertFalse(search.contains("&dlon="));
     }
+    @Test public void placeLookupRequiresExplicitValidatedIdAndNeverSendsRouteCoordinates() throws Exception {
+        JSONObject input = restaurant().put("addressVerified",false).put("lookupPoiId","B001C8X9BT");
+        JSONObject safe = DiningMapPolicy.restaurant(input.toString());
+        assertEquals("https://uri.amap.com/poidetail?poiid=B001C8X9BT&src=YiCan&callnative=1",
+                DiningNavigationPolicy.url(safe,"amap"));
+        assertTrue(DiningNavigationPolicy.url(safe,"web").endsWith("&callnative=0"));
+        assertFalse(safe.has("longitude"));
+        assertTrue(DiningNavigationPolicy.url(restaurant().put("lookupPoiId","B001C8X9BT"),"amap").startsWith("amapuri://route/plan/"));
+        JSONObject bad=DiningMapPolicy.restaurant(input.put("lookupPoiId","B001C8X9BT&url=https://example.org").toString());
+        assertFalse(bad.has("lookupPoiId"));
+        assertTrue(DiningNavigationPolicy.url(bad,"amap").startsWith("androidamap://poi?"));
+    }
     @Test public void injectedUrlsAndOtherFieldsAreNotForwarded() throws Exception {
         JSONObject unsafe=restaurant().put("url","intent://malicious").put("apiKey","secret");
         JSONObject safe=DiningMapPolicy.restaurant(unsafe.toString());

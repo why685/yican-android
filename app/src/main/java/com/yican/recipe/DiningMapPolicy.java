@@ -42,6 +42,8 @@ final class DiningMapPolicy {
         for (String key : new String[]{"id", "name", "branch", "address", "province", "city", "district", "poiId"}) {
             safe.put(key, text(source, key, key.equals("address") ? 500 : 120));
         }
+        String lookup = source.optString("lookupPoiId");
+        if (lookup.matches("B[0-9A-Z]{9,15}") && !hasVerifiedPoint(source)) safe.put("lookupPoiId", lookup);
         if (hasVerifiedPoint(source)) {
             safe.put("latitude", source.optDouble("latitude"));
             safe.put("longitude", source.optDouble("longitude"));
