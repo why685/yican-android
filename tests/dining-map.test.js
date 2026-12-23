@@ -235,7 +235,10 @@ test('storefront evidence resolves Pu Xian, preserves old reviews and keeps Jian
  const pu=byVideo('BV1KToHB7Est');
  assert.ok(C.verified(pu));assert.match(pu.address,/西长南街/);
  const jiangxi=byVideo('BV1uHANzsEEk');
- assert.equal(C.verified(jiangxi),false);
+ assert.equal(C.verified(jiangxi),true);
+ assert.equal(jiangxi.poiId,'B0KKCDEW3A');
+ assert.match(jiangxi.address,/十里河|武圣路52号/);
+ assert.doesNotMatch(jiangxi.address,/老君堂/);
  const mia=byVideo('BV1ZyyQzgE6S');
  assert.ok(P.evidence(mia).branchHint);
  const fish=restaurants.filter(r=>r.name==='水一方鱼馆');
@@ -271,4 +274,35 @@ test('a conflicting house number cannot route, and a building remains a building
  assert.equal(C.verified(conflict),false);
  assert.equal(C.pins([conflict]).length,0);
  assert.ok(P.building(visit('BV13t421L7rf')));
+});
+
+test('branch plaques and address checks take precedence over the first same-name result',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const byId=id=>restaurants.find(r=>r.id===id);
+ assert.equal(P.evidence(byId('suipo:BV1vbF6zREWD:biaoer')).videoSecond,134);
+ assert.notEqual(byId('suipo:BV1vbF6zREWD:biaoer').poiId,byId('suipo:BV1vbF6zREWD:original').poiId);
+ for(const [id,poi,addr] of [
+   ["suipo:BV1vbF6zREWD:biaoer", "B02E001YP5", "常德市武陵区育才路169号"],
+   ["suipo:BV1FyYSzGEtg:original", "B0FFF3J6YG", "上海市黄浦区黄陂南路376号"],
+   ["suipo:BV1Tb42177Lw:original", "B0G1Z443PC", "北京市西城区西四北大街路东张记"],
+   ["suipo:BV1Sr4y1o7gY:original", "B0FFF3AK95", "杭州市拱墅区环城北路76号创意"],
+   ["suipo:BV1D64y1K7uj:original", "B0FFIEU5Z2", "北京市朝阳区朝外街道工体南路1"],
+   ["suipo:BV16w411Y7Yh:original", "B0FFKVYNKD", "济南市历下区经十路11111号"],
+   ["suipo:BV1gh4y1T7vA:original", "B0202150S1", "扬州市邗江区长春路1号"],
+   ["suipo:BV1uP4y1M7eZ:original", "B0FFIPC3YE", "北京市朝阳区朝阳门外大街20号"],
+
+ ]){
+   const r=byId(id);
+   assert.equal(P.candidate(r),null);
+   assert.equal(P.evidence(r).poiId,poi);
+   assert.ok(r.address.includes(addr));
+   assert.equal(C.destination(r,null).poiId,poi);
+   assert.equal(P.evidence({...r,visits:[]}),null);
+ }
+ for(const id of ["suipo:BV1Hh8fzwESu:original", "suipo:BV1wW1FY4Eak:original", "suipo:BV1Bh411c7UA:original", "suipo:BV1BR4y1K7R3:original"]){
+   const r=byId(id);
+   assert.ok(P.candidate(r).lookupPoiId);
+   assert.equal(C.verified(r),false);
+   assert.equal(C.pins([r]).length,0);
+ }
 });
