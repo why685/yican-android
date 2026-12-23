@@ -1,6 +1,8 @@
 // GeoNames cities15000 + cities1000, CC BY 4.0. [lat, lng, geonameId] for city groups only.
 // Ulanqab group uses Jining District, the area covered by the review.
-window.DiningCities={"沧州市": [38.31124, 116.85334, 1816080],
+// Bayingolin uses Korla (GeoNames 1529376) for regional grouping only.
+window.DiningCities={"巴音郭楞蒙古自治州": [41.76055, 86.15231, 1529376],
+"沧州市": [38.31124, 116.85334, 1816080],
 "乌兰察布市": [41.03504, 113.10700, 2036457],
 "上海市": [31.22222, 121.45806, 1796236],
 "北京市": [39.9075, 116.39723, 1816670],

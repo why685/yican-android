@@ -143,7 +143,10 @@ test('review and original use one POI, conflicting addresses stay distinct',()=>
  const old=restaurants.find(x=>x.poiId==='B0FFJ090C0');
  assert.match(old.address,/大坪正街2号/);
  assert.equal(P.candidate(old),null);
- assert.equal(restaurants.filter(x=>x.poiId==='B0HU7KVHDE').length,1);
+ const recap=restaurants.filter(x=>x.poiId==='B0HU7KVHDE');
+ assert.equal(recap.length,2);
+ assert.deepEqual(recap.map(x=>P.evidence(x).bv).sort(),['BV1ATnpzzEa7','BV1RirSBKED9']);
+ assert.deepEqual(C.pins(recap),[recap]);
  assert.equal(restaurants.find(x=>x.poiId==='B015F0I6EF').addressVerifiedAt,'2026-12-22');
 });
 
@@ -221,11 +224,22 @@ test('unconfirmed branch and nearby landmarks never become verified destinations
  assert.ok(area.some(r=>r.name.includes('亚明市场')));
  for(const r of restaurants.filter(r=>P.candidate(r)?.reviewOnly)){
    const p=P.candidate(r);
-   assert.ok(p.reason&&p.lookupPoiId);
+   assert.ok(p.reason);
    assert.equal(C.verified(r),false);
    assert.equal(p.door,undefined);
    assert.equal(C.pins([r]).length,0);
-   assert.equal(new URL(C.webUrl(C.destination(r,p))).pathname,'/poidetail');
+   const target=new URL(C.webUrl(C.destination(r,p)));
+   if(p.addressOnly){
+     assert.equal(p.lookupPoiId,undefined);
+     assert.equal(target.pathname,'/search');
+     assert.ok(target.searchParams.get('keyword').includes(p.place));
+     const address=new URL(C.webUrl(C.destination(r,p,true)));
+     assert.equal(address.pathname,'/search');
+     assert.ok(address.searchParams.get('keyword').includes(p.address));
+   }else{
+     assert.ok(p.lookupPoiId);
+     assert.equal(target.pathname,'/poidetail');
+   }
    assert.equal(P.candidate({...r,address:'自己的门牌'}),null);
  }
 });
@@ -305,4 +319,53 @@ test('branch plaques and address checks take precedence over the first same-name
    assert.equal(C.verified(r),false);
    assert.equal(C.pins([r]).length,0);
  }
+});
+
+test('reviewed venues use the correct GCJ02 destination for the individual video record',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const find=id=>restaurants.find(r=>r.id===id);
+ for(const [id,poi,lng,lat] of [
+   ["suipo:BV1Bbjp6zEcd:original","B03E40MABX",86.259332,41.357537],
+   ["suipo:BV1qq2JYGEpn:original","B0FFIN8BRP",87.589773,43.817191],
+   ["suipo:BV1wJx4eKEPW:original","B0MUOR4P0K",87.738818,43.807229],
+   ["suipo:BV1nW42197Bd:original","B0FFH3LFCC",125.376872,43.826336],
+   ["suipo:BV1Jt421w7Ji:original","B0FFGJY7LZ",116.294006,39.907873],
+   ["suipo:BV18a4y1d7qo:original","B0FFJHBXUN",103.704337,29.582022],
+   ["suipo:BV1wb4y1W7B5:original","B000A7ZDMB",116.411656,39.900485],
+   ["suipo:BV1nG411C7Pr:original","B00170L798",106.515875,29.538567],
+   ["suipo:BV18h4y1278T:original","B0FFIK7MKD",120.17666,30.238945],
+   ["suipo:BV19x4y1o7GJ:original","B000A7ZTN6",116.47123,39.931924],
+   ["suipo:BV1RirSBKED9:wojia","B0HU7KVHDE",120.071884,30.293083],
+
+ ]){
+   const r=find(id);
+   assert.equal(C.verified(r),true,id);
+   assert.equal(P.evidence(r).poiId,poi);
+   assert.equal(C.destination(r,null).poiId,poi);
+   assert.equal(P.candidate(r),null);
+   assert.equal(r.coordinateSystem,'GCJ02');
+   const url=new URL(C.webUrl(r));
+   assert.equal(url.pathname,'/navigation');
+   assert.deepEqual(url.searchParams.get('to').split(',').slice(0,2).map(Number),[lng,lat]);
+ }
+ assert.match(find('suipo:BV1Bbjp6zEcd:original').address,/尉犁县/);
+ assert.match(find('suipo:BV1qq2JYGEpn:original').address,/明园西路66号/);
+ for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV19F411k77r:original", "suipo:BV18U4y1Y7r2:original", "suipo:BV1hi421Y7P4:original", "suipo:BV1trUAYpEDF:original", "suipo:BV1mj411Y7Wx:original"]){
+   const r=find(id);
+   assert.ok(P.candidate(r),id);
+   assert.equal(C.verified(r),false);
+   assert.equal(C.pins([r]).length,0);
+   assert.equal(new URL(C.webUrl(r)).pathname,'/search');
+ }
+});
+
+test('two Qiqihar restaurants in the same video retain different addresses and pins',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const pair=['original','second'].map(part=>restaurants.find(r=>r.id==='suipo:BV1fvSzBvEot:'+part));
+ assert.deepEqual(pair.map(r=>C.destination(r,null).poiId),['B01C40O6XY','B0FFGSCI3M']);
+ assert.match(pair[0].address,/中华西路38号/);
+ assert.match(pair[1].address,/朝阳路131号/);
+ assert.match(P.displayName(pair[1]),/付胖子/);
+ assert.equal(C.pins(pair).length,2);
+ assert.equal(P.unlinked.some(r=>r.poiId===pair[1].poiId),false);
 });
