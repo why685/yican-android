@@ -313,7 +313,7 @@ test('branch plaques and address checks take precedence over the first same-name
    assert.equal(C.destination(r,null).poiId,poi);
    assert.equal(P.evidence({...r,visits:[]}),null);
  }
- for(const id of ["suipo:BV1Hh8fzwESu:original", "suipo:BV1wW1FY4Eak:original", "suipo:BV1Bh411c7UA:original", "suipo:BV1BR4y1K7R3:original"]){
+ for(const id of ["suipo:BV1Hh8fzwESu:original", "suipo:BV1wW1FY4Eak:original", "suipo:BV1Bh411c7UA:original", "suipo:BV1VJyPYQEL6:original"]){
    const r=byId(id);
    assert.ok(P.candidate(r).lookupPoiId);
    assert.equal(C.verified(r),false);
@@ -324,6 +324,7 @@ test('branch plaques and address checks take precedence over the first same-name
 test('reviewed venues use the correct GCJ02 destination for the individual video record',()=>{
  const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
  const find=id=>restaurants.find(r=>r.id===id);
+ assert.match(find('suipo:BV1do4y1x7cy:original').address,/珍珠路22号/);
  for(const [id,poi,lng,lat] of [
    ["suipo:BV1Bbjp6zEcd:original","B03E40MABX",86.259332,41.357537],
    ["suipo:BV1qq2JYGEpn:original","B0FFIN8BRP",87.589773,43.817191],
@@ -350,7 +351,7 @@ test('reviewed venues use the correct GCJ02 destination for the individual video
  }
  assert.match(find('suipo:BV1Bbjp6zEcd:original').address,/尉犁县/);
  assert.match(find('suipo:BV1qq2JYGEpn:original').address,/明园西路66号/);
- for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV19F411k77r:original", "suipo:BV18U4y1Y7r2:original", "suipo:BV1hi421Y7P4:original", "suipo:BV1trUAYpEDF:original", "suipo:BV1mj411Y7Wx:original"]){
+ for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV1qXztYUE1i:original", "suipo:BV1PF411r7x9:original", "suipo:BV1hi421Y7P4:original", "suipo:BV1trUAYpEDF:original", "suipo:BV1mj411Y7Wx:original"]){
    const r=find(id);
    assert.ok(P.candidate(r),id);
    assert.equal(C.verified(r),false);
@@ -368,4 +369,52 @@ test('two Qiqihar restaurants in the same video retain different addresses and p
  assert.match(P.displayName(pair[1]),/付胖子/);
  assert.equal(C.pins(pair).length,2);
  assert.equal(P.unlinked.some(r=>r.poiId===pair[1].poiId),false);
+});
+
+test('branch review keeps restaurant, building and search destinations distinct',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const find=id=>restaurants.find(x=>x.id===id);
+ for(const [id,poi,lng,lat] of [
+   ["suipo:BV1JQ4y1h7PQ:original","B00178XD3J",106.58404,29.559132],
+   ["suipo:BV18v4y1c7qT:original","B000A2C7FE",116.460924,39.996731],
+   ["suipo:BV1do4y1x7cy:original","B0FFIXY69F",111.286101,30.713145],
+   ["suipo:BV14tHWetEki:original","B0K62RCV6E",116.321418,39.845004],
+   ["suipo:BV1Jm421G72m:original","B0I33MOM4K",116.47667,39.950225],
+   ["suipo:BV1Jr421c7ii:original","B0JU41BGO8",116.460623,39.933004],
+   ["suipo:BV19F411k77r:original","B020200265",119.433022,32.39715],
+   ["suipo:BV1Po4y1K7go:original","B0G2RHJ57K",106.713915,26.575193],
+   ["suipo:BV1Lh411c72s:original","B000A84D4N",116.410673,39.927481],
+   ["suipo:BV1LT41127T5:original","B00160CRL5",117.160536,39.151281],
+   ["suipo:BV1ad4y177Uz:original","B001605UH7",117.198932,39.124989],
+   ["suipo:BV18U4y1Y7r2:original","B0FFGLZEWK",116.462879,39.921089],
+   ["suipo:BV1r14y1b7MF:original","B0H1V5SLJO",116.518265,39.924497],
+   ["suipo:BV1BR4y1K7R3:original","B0H26C27DO",116.397916,39.896432],
+
+ ]){
+   const r=find(id);
+   assert.ok(r,id);
+   assert.equal(P.candidate(r),null);
+   assert.equal(P.evidence(r).poiId,poi);
+   assert.equal(C.verified(r),true);
+   assert.equal(r.coordinateSystem,'GCJ02');
+   assert.equal(P.building(r),poi==='B020200265');
+   const dest=C.destination(r,null);
+   assert.equal(dest.poiId,poi);
+   const url=new URL(C.webUrl(dest));
+   assert.equal(url.pathname,'/navigation');
+   assert.deepEqual(url.searchParams.get('to').split(',').slice(0,2).map(Number),[lng,lat]);
+   assert.equal(P.evidence({...r,visits:[]}),null);
+   assert.equal(P.evidence({...r,address:'本机地址'}),null);
+ }
+ assert.match(find('suipo:BV1JQ4y1h7PQ:original').address,/道门口9号附5号2楼/);
+ assert.equal(find('suipo:BV18v4y1c7qT:original').city,'北京市');
+ assert.match(find('suipo:BV1Lh411c72s:original').address,/大佛寺东街47号/);
+ assert.equal(C.verified(find('suipo:BV1CS411w7nq:original')),false);
+ for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1hi421Y7P4:original","suipo:BV1mj411Y7Wx:original","suipo:BV1sT411q7Jz:original","suipo:BV15S4y1A7bK:original"]){
+   const r=find(id);
+   assert.ok(r,id);
+   assert.equal(C.verified(r),false);
+   assert.equal(C.pins([r]).length,0);
+   assert.equal(new URL(C.webUrl(r)).pathname,'/search');
+ }
 });
