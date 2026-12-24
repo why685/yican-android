@@ -441,6 +441,7 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
    ["suipo:BV1vd4y1c7so:original","B0JRRCTYDY",116.459954,39.937636],
    ["suipo:BV1qVBYYoEne:original","B000A88EG4",116.454338,39.934875],
    ["suipo:BV1LxH9zDEfG:original","B017A00HXU",114.353164,34.794336],
+   ["suipo:BV1rFYBzkEwt:original","B0FFK6NWHL",121.498458,31.226455],
    ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
    ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
    ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
@@ -476,6 +477,7 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
  assert.equal(P.building(find('suipo:BV1vd4y1c7so:original')),true);
  assert.equal(P.building(find('suipo:BV1qVBYYoEne:original')),true);
  assert.equal(P.building(find('suipo:BV1LxH9zDEfG:original')),false);
+ assert.equal(P.building(find('suipo:BV1rFYBzkEwt:original')),false);
  assert.match(find('suipo:BV1Tw4116793:original').address,/东单北大街120号/);
  assert.match(find('suipo:BV1hi421Y7P4:original').address,/博硕路1138号.*125号房/);
  assert.match(find('suipo:BV1Hx421m79J:original').address,/中华小区/);
