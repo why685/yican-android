@@ -426,6 +426,8 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
    ["suipo:BV1u6421c71j:original","B000AA1AMW",116.352819,39.910901],
    ["suipo:BV1wU4y167Tn:original","B0FFJSBUZH",116.462036,39.886808],
    ["suipo:BV1e34y1s7os:original","B000A8VODP",116.408573,39.953954],
+   ["suipo:BV1i34y1p7uF:original","B0FFKYRBL8",116.460339,39.910375],
+   ["suipo:BV11v4y1C7om:original","B0FFHK25UV",116.449977,39.94062],
    ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
    ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
    ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
