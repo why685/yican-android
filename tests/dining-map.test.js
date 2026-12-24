@@ -424,6 +424,8 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
  const find=id=>restaurants.find(r=>r.id===id);
  for(const [id,poi,lng,lat] of [
    ["suipo:BV1u6421c71j:original","B000AA1AMW",116.352819,39.910901],
+   ["suipo:BV1wU4y167Tn:original","B0FFJSBUZH",116.462036,39.886808],
+   ["suipo:BV1e34y1s7os:original","B000A8VODP",116.408573,39.953954],
    ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
    ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
    ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
