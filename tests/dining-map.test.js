@@ -435,6 +435,12 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
    ["suipo:BV1eN411m7gx:original","B0FFFQ0OPR",116.46112,39.899744],
    ["suipo:BV1nA4y1Q7bc:original","B0FFH12UEF",116.417689,39.898278],
    ["suipo:BV1k3411n7do:original","B0FFG9V1R9",116.402873,39.914525],
+   ["suipo:BV1Hg2RYmEhy:ice-cream","B0LRSR400M",81.309183,43.931239],
+   ["suipo:BV1gP41137zz:original","B0HU7KWCH4",116.456159,39.930854],
+   ["suipo:BV1Xd4y1N7sH:original","B0FFJ3PAT4",116.715478,39.950714],
+   ["suipo:BV1vd4y1c7so:original","B0JRRCTYDY",116.459954,39.937636],
+   ["suipo:BV1qVBYYoEne:original","B000A88EG4",116.454338,39.934875],
+   ["suipo:BV1LxH9zDEfG:original","B017A00HXU",114.353164,34.794336],
    ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
    ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
    ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
@@ -464,6 +470,12 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
  assert.equal(P.building(find('suipo:BV1eN411m7gx:original')),false);
  assert.equal(P.building(find('suipo:BV1nA4y1Q7bc:original')),true);
  assert.equal(P.building(find('suipo:BV1k3411n7do:original')),false);
+ assert.equal(P.building(find('suipo:BV1Hg2RYmEhy:ice-cream')),false);
+ assert.equal(P.building(find('suipo:BV1gP41137zz:original')),false);
+ assert.equal(P.building(find('suipo:BV1Xd4y1N7sH:original')),false);
+ assert.equal(P.building(find('suipo:BV1vd4y1c7so:original')),true);
+ assert.equal(P.building(find('suipo:BV1qVBYYoEne:original')),true);
+ assert.equal(P.building(find('suipo:BV1LxH9zDEfG:original')),false);
  assert.match(find('suipo:BV1Tw4116793:original').address,/东单北大街120号/);
  assert.match(find('suipo:BV1hi421Y7P4:original').address,/博硕路1138号.*125号房/);
  assert.match(find('suipo:BV1Hx421m79J:original').address,/中华小区/);
