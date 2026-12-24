@@ -410,7 +410,7 @@ test('branch review keeps restaurant, building and search destinations distinct'
  assert.equal(find('suipo:BV18v4y1c7qT:original').city,'北京市');
  assert.match(find('suipo:BV1Lh411c72s:original').address,/大佛寺东街47号/);
  assert.equal(C.verified(find('suipo:BV1CS411w7nq:original')),false);
- for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1RN411n7Df:original","suipo:BV1mj411Y7Wx:original","suipo:BV1sT411q7Jz:original","suipo:BV15S4y1A7bK:original"]){
+ for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1RN411n7Df:original","suipo:BV1mj411Y7Wx:original","suipo:BV15S4y1A7bK:original"]){
    const r=find(id);
    assert.ok(r,id);
    assert.equal(C.verified(r),false);
@@ -444,6 +444,12 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
    ["suipo:BV1rFYBzkEwt:original","B0FFK6NWHL",121.498458,31.226455],
    ["suipo:BV1Bh411c7UA:original","B0LGP5LF31",123.416958,41.788983],
    ["suipo:BV1zF3ez6Erw:original","B0IATNEJ96",117.155269,39.186945],
+   ["suipo:BV12j411x7ah:original","B0I36U6YY0",116.405896,40.005523],
+   ["suipo:BV1sT411q7Jz:original","B0HUU5SQF2",112.979774,28.2532],
+   ["suipo:BV1ha4y187po:original","B0FFF4XU83",116.740714,23.640519],
+   ["suipo:BV1dj411M78f:original","B0FFFA8TEX",117.205251,39.105357],
+   ["suipo:BV1pF4m1u7T8:original","B020401LYF",117.167168,34.250803],
+   ["suipo:BV1Ri4y1U7nM:original","B000A7CC6R",116.394674,39.890833],
    ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
    ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
    ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
@@ -482,6 +488,12 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
  assert.equal(P.building(find('suipo:BV1rFYBzkEwt:original')),false);
  assert.equal(P.building(find('suipo:BV1Bh411c7UA:original')),false);
  assert.equal(P.building(find('suipo:BV1zF3ez6Erw:original')),false);
+ assert.equal(P.building(find('suipo:BV12j411x7ah:original')),false);
+ assert.equal(P.building(find('suipo:BV1sT411q7Jz:original')),false);
+ assert.equal(P.building(find('suipo:BV1ha4y187po:original')),false);
+ assert.equal(P.building(find('suipo:BV1dj411M78f:original')),false);
+ assert.equal(P.building(find('suipo:BV1pF4m1u7T8:original')),false);
+ assert.equal(P.building(find('suipo:BV1Ri4y1U7nM:original')),false);
  assert.match(find('suipo:BV1Tw4116793:original').address,/东单北大街120号/);
  assert.match(find('suipo:BV1hi421Y7P4:original').address,/博硕路1138号.*125号房/);
  assert.match(find('suipo:BV1Hx421m79J:original').address,/中华小区/);
