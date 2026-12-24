@@ -147,7 +147,7 @@ test('review and original use one POI, conflicting addresses stay distinct',()=>
  assert.equal(recap.length,2);
  assert.deepEqual(recap.map(x=>P.evidence(x).bv).sort(),['BV1ATnpzzEa7','BV1RirSBKED9']);
  assert.deepEqual(C.pins(recap),[recap]);
- assert.equal(restaurants.find(x=>x.poiId==='B015F0I6EF').addressVerifiedAt,'2026-12-22');
+ assert.equal(restaurants.find(x=>x.poiId==='B015F0I6EF').addressVerifiedAt,'2026-12-24');
 });
 
 test('place links, street lookups and routing stay separate for every stored address',()=>{
@@ -481,4 +481,43 @@ test('Jinan storefront alias is searchable without navigating to a relocated ent
  const url=new URL(C.webUrl(C.destination(r,clue)));
  assert.equal(url.pathname,'/search');
  assert.match(url.searchParams.get('keyword'),/刘小忙/);
+});
+
+test('CaicaiGO shop and adjacent garage do not share a street number',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const r=restaurants.find(x=>x.id==='suipo:BV1VW421R7yJ:original');
+ assert.equal(P.candidate(r),null);
+ assert.equal(r.poiId,'B03A30Z3ZA');
+ assert.match(P.evidence(r).reference,/B0FFG62RPS$/);
+ assert.match(r.address,/靖远路179-191号/);
+ assert.doesNotMatch(r.address,/401号/);
+ const to=new URL(C.webUrl(C.destination(r,null))).searchParams.get('to');
+ assert.deepEqual(to.split(',').slice(0,2).map(Number),[103.828557,36.067977]);
+ assert.equal(P.evidence({...r,address:'我的地址'}),null);
+ const noodles=restaurants.find(x=>x.id==='suipo:BV12z421h77w:original');
+ assert.equal(C.verified(noodles),false);
+ assert.ok(P.candidate(noodles).door);
+});
+test('A street landmark never replaces the position of a stall',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const stalls=restaurants.filter(r=>r.visits.some(v=>v.bvid==='BV1Hg2RYmEhy')&&P.candidate(r)?.areaOnly);
+ assert.equal(stalls.length,4);
+ for(const r of stalls){
+  const clue=P.candidate(r);
+  assert.equal(clue.lookupPoiId,'B0HDZC0DT7');
+  assert.equal(C.verified(r),false);
+  assert.equal(C.destination(r,clue).longitude,undefined);
+  assert.equal(new URL(C.webUrl(C.destination(r,clue))).pathname,'/poidetail');
+ }
+ assert.deepEqual(C.pins(stalls),[]);
+});
+test('Checked address details keep historic branches and building destinations distinct',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const poi=id=>restaurants.find(r=>r.poiId===id);
+ assert.ok(P.building(poi('B00154DRA8')));
+ assert.match(poi('B00154DRA8').address,/南京东路20号/);
+ assert.match(poi('B01AF124K1').address,/西安大路5722号/);
+ assert.match(P.placeName(poi('B0JBAY7KAD')),/暂停营业/);
+ for(const id of ['B0FFLKB1I3','B001555K2A','B0FFIN8BRP'])assert.match(P.placeName(poi(id)),/历史店址/);
+ assert.match(P.unlinked.find(x=>x.name==='广州酒家').address,/骏美二巷/);
 });
