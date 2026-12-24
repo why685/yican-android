@@ -351,7 +351,7 @@ test('reviewed venues use the correct GCJ02 destination for the individual video
  }
  assert.match(find('suipo:BV1Bbjp6zEcd:original').address,/尉犁县/);
  assert.match(find('suipo:BV1qq2JYGEpn:original').address,/明园西路66号/);
- for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV1qXztYUE1i:original", "suipo:BV1PF411r7x9:original", "suipo:BV1hi421Y7P4:original", "suipo:BV1trUAYpEDF:original", "suipo:BV1mj411Y7Wx:original"]){
+ for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV1qXztYUE1i:original", "suipo:BV18hbSzjEGG:original", "suipo:BV1RN411n7Df:original", "suipo:BV1trUAYpEDF:original", "suipo:BV1mj411Y7Wx:original"]){
    const r=find(id);
    assert.ok(P.candidate(r),id);
    assert.equal(C.verified(r),false);
@@ -410,11 +410,73 @@ test('branch review keeps restaurant, building and search destinations distinct'
  assert.equal(find('suipo:BV18v4y1c7qT:original').city,'北京市');
  assert.match(find('suipo:BV1Lh411c72s:original').address,/大佛寺东街47号/);
  assert.equal(C.verified(find('suipo:BV1CS411w7nq:original')),false);
- for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1hi421Y7P4:original","suipo:BV1mj411Y7Wx:original","suipo:BV1sT411q7Jz:original","suipo:BV15S4y1A7bK:original"]){
+ for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1RN411n7Df:original","suipo:BV1mj411Y7Wx:original","suipo:BV1sT411q7Jz:original","suipo:BV15S4y1A7bK:original"]){
    const r=find(id);
    assert.ok(r,id);
    assert.equal(C.verified(r),false);
    assert.equal(C.pins([r]).length,0);
    assert.equal(new URL(C.webUrl(r)).pathname,'/search');
  }
+});
+
+test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const find=id=>restaurants.find(r=>r.id===id);
+ for(const [id,poi,lng,lat] of [
+   ["suipo:BV1u6421c71j:original","B000AA1AMW",116.352819,39.910901],
+   ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
+   ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
+   ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
+   ["suipo:BV1Hx421m79J:original","B013801LEK",115.502241,38.863703],
+   ["suipo:BV1xZ421b7zJ:original","B0FFLC1HXA",104.626014,28.756449],
+   ["suipo:BV1jc411r7gF:original","B0FFHMRJDU",106.571236,29.555569],
+   ["suipo:BV1PF411r7x9:original","B0FFIVS64K",116.408555,39.916248],
+   ["suipo:BV1AX4y1S7tQ:original","B0FFGI8XYN",117.222091,39.119059],
+   ["suipo:BV1Cs4y1t7jg:original","B0FFLCC2TW",117.212134,39.115396],
+   ["suipo:BV1ka411n7Nd:original","B000A84Y6Y",116.373788,39.920467],
+   ["suipo:BV14N4y157tC:original","B0K6N70TVV",116.462782,39.893901],
+   ["suipo:BV1v8411e7S9:original","B000A9MELP",116.372787,39.93141],
+   ["suipo:BV1EB7G62EGE:lijie","B0FFHMRJDU",106.571236,29.555569],
+ ]){
+   const r=find(id);
+   assert.ok(r,id);
+   assert.equal(P.candidate(r),null);
+   assert.equal(P.evidence(r).poiId,poi);
+   const dest=C.destination(r,null);
+   assert.equal(dest.poiId,poi);
+   assert.equal(r.coordinateSystem,'GCJ02');
+   const url=new URL(C.webUrl(dest));
+   assert.equal(url.pathname,'/navigation');
+   assert.deepEqual(url.searchParams.get('to').split(',').slice(0,2).map(Number),[lng,lat]);
+ }
+ assert.match(find('suipo:BV1u6421c71j:original').address,/南礼士路58号/);
+ assert.match(find('suipo:BV1Tw4116793:original').address,/东单北大街120号/);
+ assert.match(find('suipo:BV1hi421Y7P4:original').address,/博硕路1138号.*125号房/);
+ assert.match(find('suipo:BV1Hx421m79J:original').address,/中华小区/);
+ assert.match(find('suipo:BV1xZ421b7zJ:original').address,/长江大道西段9号/);
+ assert.match(P.displayName(find('suipo:BV14N4y157tC:original')),/乐成中心SPACE3/);
+});
+
+test('Chongqing repeat visits share a pin without mixing in the first venue',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const pair=['suipo:BV1jc411r7gF:original','suipo:BV1EB7G62EGE:lijie'].map(id=>restaurants.find(r=>r.id===id));
+ assert.deepEqual(C.pins(pair),[pair]);
+ assert.ok(P.evidence(pair[1]).videoSecond>130);
+ const other=restaurants.find(r=>r.id!==pair[1].id && r.visits.some(v=>v.bvid==='BV1EB7G62EGE'));
+ assert.ok(other);
+ assert.notEqual(other.poiId,pair[1].poiId);
+ assert.equal(C.pins([...pair,other]).length,2);
+});
+
+test('Jinan storefront alias is searchable without navigating to a relocated entrance',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const r=restaurants.find(r=>r.id==='suipo:BV1RN411n7Df:original');
+ const clue=P.candidate(r);
+ assert.equal(clue.lookupPoiId,undefined);
+ assert.equal(clue.addressOnly,true);
+ assert.match(clue.place,/刘小忙/);
+ assert.equal(C.verified(r),false);
+ const url=new URL(C.webUrl(C.destination(r,clue)));
+ assert.equal(url.pathname,'/search');
+ assert.match(url.searchParams.get('keyword'),/刘小忙/);
 });
