@@ -283,8 +283,13 @@ test('storefront and street evidence select the right branch even when search or
 test('a conflicting house number cannot route, and a building remains a building',()=>{
  const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
  const visit=bv=>restaurants.find(x=>x.visits.some(v=>v.bvid===bv));
- const conflict=visit('BV1mj411Y7Wx');
- assert.match(P.candidate(conflict).reason,/242号.*244号/);
+ const resolved=visit('BV1mj411Y7Wx');
+ assert.equal(P.candidate(resolved),null);
+ assert.match(resolved.address,/242号.*244号/);
+ assert.equal(C.destination(resolved,null).poiId,'B001793TRR');
+ assert.ok(P.evidence(resolved).reference.includes('B001793TRR'));
+ const conflict=visit('BV1jXSWYbEw2');
+ assert.match(P.candidate(conflict).reason,/公园路33号.*团结路/);
  assert.equal(C.verified(conflict),false);
  assert.equal(C.pins([conflict]).length,0);
  assert.ok(P.building(visit('BV13t421L7rf')));
@@ -313,7 +318,7 @@ test('branch plaques and address checks take precedence over the first same-name
    assert.equal(C.destination(r,null).poiId,poi);
    assert.equal(P.evidence({...r,visits:[]}),null);
  }
- for(const id of ["suipo:BV1Hh8fzwESu:original", "suipo:BV1wW1FY4Eak:original", "suipo:BV1VJyPYQEL6:original"]){
+ for(const id of ["suipo:BV1wW1FY4Eak:original", "suipo:BV1VJyPYQEL6:original"]){
    const r=byId(id);
    assert.ok(P.candidate(r).lookupPoiId);
    assert.equal(C.verified(r),false);
@@ -351,7 +356,7 @@ test('reviewed venues use the correct GCJ02 destination for the individual video
  }
  assert.match(find('suipo:BV1Bbjp6zEcd:original').address,/尉犁县/);
  assert.match(find('suipo:BV1qq2JYGEpn:original').address,/明园西路66号/);
- for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV18hbSzjEGG:original", "suipo:BV1RN411n7Df:original", "suipo:BV1trUAYpEDF:original", "suipo:BV1mj411Y7Wx:original"]){
+ for(const id of ["suipo:BV1jXSWYbEw2:original", "suipo:BV18hbSzjEGG:original", "suipo:BV1RN411n7Df:original", "suipo:BV1trUAYpEDF:original"]){
    const r=find(id);
    assert.ok(P.candidate(r),id);
    assert.equal(C.verified(r),false);
@@ -410,7 +415,7 @@ test('branch review keeps restaurant, building and search destinations distinct'
  assert.equal(find('suipo:BV18v4y1c7qT:original').city,'北京市');
  assert.match(find('suipo:BV1Lh411c72s:original').address,/大佛寺东街47号/);
  assert.equal(C.verified(find('suipo:BV1CS411w7nq:original')),false);
- for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1RN411n7Df:original","suipo:BV1mj411Y7Wx:original","suipo:BV15S4y1A7bK:original"]){
+ for(const id of ["suipo:BV1jXSWYbEw2:original","suipo:BV1RN411n7Df:original","suipo:BV15S4y1A7bK:original"]){
    const r=find(id);
    assert.ok(r,id);
    assert.equal(C.verified(r),false);
@@ -450,6 +455,13 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
    ["suipo:BV1dj411M78f:original","B0FFFA8TEX",117.205251,39.105357],
    ["suipo:BV1pF4m1u7T8:original","B020401LYF",117.167168,34.250803],
    ["suipo:BV1Ri4y1U7nM:original","B000A7CC6R",116.394674,39.890833],
+   ["suipo:BV1mj411Y7Wx:original","B001793TRR",106.513585,29.597746],
+   ["suipo:BV1Hh8fzwESu:original","B01C30123E",126.625682,45.736522],
+   ["suipo:BV1vk4y1H7GE:original","B0GK2SG9EV",106.715733,26.573972],
+   ["suipo:BV15M411w7QQ:original","B0M6SZ33UA",117.160712,39.15103],
+   ["suipo:BV19bhpzSEyv:original","B0FFFAHU5P",126.601707,45.770538],
+   ["suipo:BV1GJUbYYEpK:original","B0IAGZ3TVA",116.488139,39.889764],
+   ["suipo:BV1fspMeMEW3:original","B0HRN5VKTW",116.293095,39.78063],
    ["suipo:BV1Tw4116793:original","B0KKHU8KPS",116.418198,39.910111],
    ["suipo:BV1FtTGzMEEb:original","B0IGUZVUOY",104.081092,30.666931],
    ["suipo:BV1hi421Y7P4:original","B0FFHOGT5Y",125.416964,43.824437],
@@ -494,6 +506,13 @@ test('cross-checked branches navigate to the audited GCJ-02 coordinates',()=>{
  assert.equal(P.building(find('suipo:BV1dj411M78f:original')),false);
  assert.equal(P.building(find('suipo:BV1pF4m1u7T8:original')),false);
  assert.equal(P.building(find('suipo:BV1Ri4y1U7nM:original')),false);
+ assert.equal(P.building(find('suipo:BV1mj411Y7Wx:original')),false);
+ assert.equal(P.building(find('suipo:BV1Hh8fzwESu:original')),false);
+ assert.equal(P.building(find('suipo:BV1vk4y1H7GE:original')),false);
+ assert.equal(P.building(find('suipo:BV15M411w7QQ:original')),false);
+ assert.equal(P.building(find('suipo:BV19bhpzSEyv:original')),false);
+ assert.equal(P.building(find('suipo:BV1GJUbYYEpK:original')),false);
+ assert.equal(P.building(find('suipo:BV1fspMeMEW3:original')),false);
  assert.match(find('suipo:BV1Tw4116793:original').address,/东单北大街120号/);
  assert.match(find('suipo:BV1hi421Y7P4:original').address,/博硕路1138号.*125号房/);
  assert.match(find('suipo:BV1Hx421m79J:original').address,/中华小区/);
@@ -562,4 +581,54 @@ test('Checked address details keep historic branches and building destinations d
  assert.match(P.placeName(poi('B0JBAY7KAD')),/暂停营业/);
  for(const id of ['B0FFLKB1I3','B001555K2A','B0FFIN8BRP'])assert.match(P.placeName(poi(id)),/历史店址/);
  assert.match(P.unlinked.find(x=>x.name==='广州酒家').address,/骏美二巷/);
+});
+
+test('area overlays respect identity, keep local edits and never become verified restaurants',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ assert.equal(new Set(P.areas.map(a=>a.id)).size,P.areas.length);
+ for(const a of P.areas){
+   const r=restaurants.find(x=>x.id===a.id);
+   assert.equal(P.area(r),a,a.name);
+   assert.equal(r.city,a.city);
+   assert.ok(a.reason&&a.bv);
+   assert.equal(C.verified(r),false);
+   assert.equal(C.compact(r).latitude,undefined);
+   assert.equal(P.evidence(r),null);
+   for(const edit of [{name:'新店名'},{address:'个人标注'},{branch:'个人分店'},{city:'其他城市'},{poiId:'other'},{latitude:30},{visits:[]}]){
+     const local={...r,...edit};
+     assert.equal(P.area(local),null);
+     assert.deepEqual(P.enrich(local),local);
+   }
+   const target=C.areaDestination(a);
+   if(!a.latitude){assert.equal(target,null);continue;}
+   assert.ok(a.area&&a.longitude);
+   assert.ok(C.verified(target));
+   assert.match(target.name,/大致位置/);
+   assert.equal(target.poiId,undefined);
+   assert.equal(target.visits,undefined);
+   const url=new URL(C.webUrl(target));
+   assert.equal(url.pathname,'/navigation');
+   assert.equal(url.searchParams.get('to'),[a.longitude,a.latitude,target.name].join(','));
+   assert.equal(C.areaDestination({...a,coordinateSystem:'WGS84'}),null);
+   assert.equal(C.areaDestination({...a,longitude:0}),null);
+ }
+});
+test('market references share one map circle; districts and city clues are searchable without fake coordinates',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const group=restaurants.filter(r=>P.area(r)?.area==='亚明市场');
+ const geo=r=>C.verified(r)?r:C.areaDestination(P.area(r));
+ assert.equal(group.length,6);
+ assert.equal(C.pins(group).length,0);
+ assert.deepEqual(C.pins(group,geo),[group]);
+ const names=q=>D.filterRestaurants(restaurants,{query:q},null,{},P.placeName).map(x=>x.name);
+ assert.ok(names('徐泾菜市场').some(n=>n.includes('煎包')));
+ assert.ok(names('县西巷').includes('魁盛居'));
+ assert.ok(names('飞凤峡').includes('叶家大院'));
+ const district=restaurants.find(r=>r.name==='玉米地烧烤');
+ assert.equal(P.area(district).area,'张店区');
+ assert.equal(C.pins([district],geo).length,0);
+ assert.ok(names('张店区').includes(district.name));
+ const user={...group[0],address:'我的标注',latitude:41.8,longitude:123.4,addressVerified:true,coordinateSystem:'GCJ02'};
+ assert.equal(geo(user),user);
+ assert.equal(P.area(user),null);
 });

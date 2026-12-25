@@ -1,7 +1,15 @@
 // GeoNames cities15000 + cities1000, CC BY 4.0. [lat, lng, geonameId] for city groups only.
 // Ulanqab group uses Jining District, the area covered by the review.
 // Bayingolin uses Korla (GeoNames 1529376) for regional grouping only.
-window.DiningCities={"巴音郭楞蒙古自治州": [41.76055, 86.15231, 1529376],
+// Additional group views centred on the covered areas in Luyi, Handan, Tianwaicun and Nalati (WGS84).
+// Shangrao group centred on the covered Wuyuan scenic area.
+window.DiningCities={
+"上饶市": [29.53071,117.79107],
+"周口市": [33.86207, 115.47881],
+"邯郸市": [36.62576, 114.5334],
+"泰安市": [36.20547, 117.10297],
+"伊犁哈萨克自治州": [43.32682, 84.00096],
+"巴音郭楞蒙古自治州": [41.76055, 86.15231, 1529376],
 "沧州市": [38.31124, 116.85334, 1816080],
 "乌兰察布市": [41.03504, 113.10700, 2036457],
 "上海市": [31.22222, 121.45806, 1796236],

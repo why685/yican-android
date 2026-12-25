@@ -10,11 +10,12 @@
       latitude:r.latitude,longitude:r.longitude,coordinateSystem:'GCJ02',addressVerified:true}:{})};
   }
   // One pin per coordinate. Reviews, overrides and favorites always keep their own IDs.
-  function pins(rows){
+  function pins(rows,position=r=>verified(r)?r:null){
     const groups=new Map();
     for(const r of rows){
-      if(!verified(r))continue;
-      const key=r.latitude+','+r.longitude;
+      const p=position(r);
+      if(!p)continue;
+      const key=p.latitude+','+p.longitude;
       if(!groups.has(key))groups.set(key,[]);
       groups.get(key).push(r);
     }
@@ -53,6 +54,14 @@
   }
   // POI-only references have no coordinates. AMap resolves them on the official place page.
   // Address-only routes never become restaurant markers, even after backup.
+  function areaDestination(a){
+    if(!a?.area||!a.city||a.coordinateSystem!=='GCJ02'||!Number.isFinite(a.latitude)||
+       !Number.isFinite(a.longitude)||a.latitude<=0||a.latitude>=56||a.longitude<=72||a.longitude>=136)return null;
+    // The route ends at the labelled area landmark, never at an inferred shop.
+    const address=a.city+a.area;
+    return {name:a.area+'（大致位置）',city:a.city,address,latitude:a.latitude,
+      longitude:a.longitude,coordinateSystem:'GCJ02',addressVerified:true};
+  }
   function doorDestination(clue){
     const d=clue?.door;
     if(!d?.address||!clue.city||!d.address.includes(clue.city)||
@@ -79,7 +88,7 @@
     const query=[r.city||r.province,r.name,r.branch,r.address].filter(v=>v&&!/原片|待确认|线索|未明确/.test(v)).join(' ');
     return host+'search?keyword='+enc(query||r.name)+'&view=map&src=YiCan';
   }
-  const api={authors,verified,compact,doorDestination,destination,pins,webUrl,group,byAuthor,gcj,wgs};
+  const api={authors,verified,compact,areaDestination,doorDestination,destination,pins,webUrl,group,byAuthor,gcj,wgs};
   if(typeof module!=='undefined')module.exports=api;
   else root.AtlasCore=api;
 })(globalThis);
