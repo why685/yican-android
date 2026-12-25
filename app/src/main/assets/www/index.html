@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="./styles.css" />
     <link rel="stylesheet" href="./dining.css" />
     <link rel="stylesheet" href="./weijue.css" />
+    <link rel="stylesheet" href="./leaflet/leaflet.css" />
+    <link rel="stylesheet" href="./dining-map.css" />
     <title>味决｜今天吃什么</title>
   </head>
   <body>
@@ -78,9 +80,10 @@
         </div>
       </section>
 
+      <section class="page-view wj-page am" id="view-food-map" data-view="food-map" hidden></section>
       <section class="page-view wj-page" id="view-taste" data-view="taste" hidden>
         <div class="wj-tools">
-          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-fast="saved">收藏</button>
+          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-dining-pick>帮我选一家</button>
           <button data-directory>☷ 城市目录</button>
         </div>
         <div id="dining-home" class="section-shell"></div>
@@ -106,7 +109,7 @@
         <div class="section-shell">
           <div id="mine-dashboard" class="mine-dashboard">
             <button type="button" data-mine-target="data"><span>⇅</span><strong>数据管理</strong><small>备份与恢复</small></button>
-            <button type="button" data-mine-target="update"><span>↻</span><strong>应用更新</strong><small id="update-badge">当前 <b id="current-version">1.12.4</b></small></button>
+            <button type="button" data-mine-target="update"><span>↻</span><strong>应用更新</strong><small id="update-badge">当前 <b id="current-version">1.13.0</b></small></button>
             <button type="button" data-open-ai-settings><span>✧</span><strong>AI设置</strong><small>自己的Key · 默认关闭</small></button>
             <button type="button" data-mine-target="about"><span>i</span><strong>关于味决</strong><small>离线与隐私说明</small></button>
           </div>
@@ -160,7 +163,7 @@
       <section class="page-view library-view secondary-view" id="view-update" data-view="update" hidden>
         <div class="section-shell"><div class="subhead page-subhead"><button class="text-button" data-page-back type="button">← 返回</button><h1 id="update-title">应用更新</h1><span></span></div>
           <div class="update-page-card">
-            <div class="update-page-head"><div><p class="eyebrow">当前状态</p><h2 id="update-version">味决 <span id="update-current-version">1.12.4</span></h2></div><button class="secondary-action" id="check-update" type="button">检查更新</button></div>
+            <div class="update-page-head"><div><p class="eyebrow">当前状态</p><h2 id="update-version">味决 <span id="update-current-version">1.13.0</span></h2></div><button class="secondary-action" id="check-update" type="button">检查更新</button></div>
             <p id="update-status" role="status">每天自动检查一次，也可以随时手动检查。</p>
             <p id="update-message" class="update-message"></p>
             <progress id="update-progress" max="100" value="0" hidden></progress>
@@ -238,6 +241,11 @@
     <script src="./weekly-20261215.js"></script>
     <script src="./recipes-laofangu.js"></script>
     <script src="./app.js"></script>
+    <script src="./leaflet/leaflet.js"></script>
+    <script src="./dining-cities.js"></script>
+    <script src="./dining-map-core.js"></script>
+    <script src="./dining-map.js"></script>
+    <script src="./dining-points.js"></script>
     <script src="./restaurant-ui.js"></script>
   </body>
 </html>

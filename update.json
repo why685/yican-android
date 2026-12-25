@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 23,
-  "versionName": "1.12.4",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.12.4/YiCan-1.12.4.apk",
+  "versionCode": 24,
+  "versionName": "1.13.0",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.13.0/YiCan-1.13.0.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.12.4/YiCan-1.12.4.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.12.4/YiCan-1.12.4.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.13.0/YiCan-1.13.0.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.13.0/YiCan-1.13.0.apk"
   ],
-  "sha256": "1c0ec0e4f1999409b0670ab9e6c23e74fa93315863dc653456b228bec0ebdbf0",
-  "releaseNotes": "下厨的菜系筛选改为四列底部面板，支持单选、多选、常用排序和菜品去重计数。食材、时间、城市和做法等选择面板同步优化，长列表可搜索。保留已有菜谱和个人数据。"
+  "sha256": "cdda566e10a44bb759875584d001f2ea476fbbfbbd1844d31fd2a6e27686869d",
+  "releaseNotes": "「寻味」新增美食地图，可展开查看、缩放、按城市和收藏筛选，点击标点查看餐厅与视频点评，支持跳转高德地图。567 条探店记录中，399 条有门店或建筑等定位，118 条以橙色圆圈提示大致位置。区域导航仅到周边，出发前请核对分店。保留原菜谱、收藏和个人记录。"
 }

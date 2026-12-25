@@ -1,0 +1,53 @@
+.am {--accent:#a52e22;--tint:#fdf1ec;min-width:0;color:#241b18}
+.am-preview,.am-detail{margin:10px 0;border-bottom:1px solid var(--line);padding-bottom:10px}
+.am .am-heading,.am .am-row,.am .am-card{display:flex;align-items:center;gap:7px;min-width:0}
+.am .am-heading,.am .am-card{justify-content:space-between}
+.am .am-heading strong{font-size:18px}
+.am .am-row{flex:none;overflow:auto;scrollbar-width:none;white-space:nowrap;padding:4px 0}
+.am .am-row small{margin-left:auto;color:#73655e;font-size:11px}
+.am button[data-atlas],.am .am-row>a{flex:none;font-size:13px;line-height:1.4;background:#fff;border:1px solid #eddfda;border-radius:20px;min-height:34px;padding:6px 11px;color:#583b34;text-decoration:none;box-shadow:none}
+.am button[data-atlas][aria-pressed=true],.am button[data-atlas=expand],.am button[data-atlas=savepin],.am button[data-atlas=consent]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.am .am-cities button[data-atlas]{background:var(--tint);border-color:transparent;color:var(--accent);min-height:32px}
+.am .am-authors{margin-top:3px;font-size:14px}
+.am .am-feature{display:block;text-align:left;background:#fff8f2;width:100%;padding:11px;border-radius:13px;overflow-wrap:anywhere;font-size:14px}
+.am-feature span,.am-info,.am-card small{display:block;font-size:12px;color:#77675e;line-height:1.5}
+.am .am-info{padding:5px 0;flex:none}
+.am .am-frame{position:relative;isolation:isolate;overflow:hidden;border-radius:18px;background:#f7f3ec;height:clamp(190px,32vh,355px)}
+.am-detail .am-frame{height:170px}
+.am .am-canvas,.am .am-gate{position:absolute;inset:0}
+.am .am-gate{padding:8px 14px;display:grid;align-content:safe center;justify-items:center;gap:7px;font-size:13px;line-height:1.5;background:linear-gradient(125deg,#f9eee3,#f1f5e9);overflow:auto}
+.am .am-gate b{font-size:17px}
+.am .am-gate span{max-width:440px;color:#6a5249}
+.am .leaflet-container{font:13px/1.4 sans-serif;background:#ebeae3}
+.am .leaflet-container img{max-width:none;border-radius:0}
+.am .leaflet-control-attribution,.am .leaflet-control-attribution a{font-size:10px;color:#3d4038;white-space:normal}
+.am .am-dot{display:grid;place-items:center;background:#a62c25;color:white;border-radius:50%;border:2px solid #fff;font-size:14px;font-weight:700;box-shadow:0 2px 6px #511e1840}
+.am .am-marker i{display:block;width:30px;height:30px;background:white;border:3px solid var(--accent);transform:rotate(-45deg);border-radius:50% 50% 50% 0;box-shadow:-2px 3px 5px #762a1c33}
+.am-marker i:after{content:'';position:absolute;inset:7px;background:var(--accent);border-radius:50%}
+.am .leaflet-tooltip{width:max-content;max-width:200px;white-space:normal;overflow-wrap:anywhere;color:var(--accent);border-radius:9px}
+.am-cross,.am-error{position:absolute;z-index:1001;left:50%;transform:translate(-50%,-50%)}
+.am-cross{top:50%;color:#b22;font:bold 38px/1 sans-serif;text-shadow:0 0 2px white;pointer-events:none}
+.am-error{top:23px;width:max-content;background:#fff;padding:0 10px;font-size:12px;border-radius:20px}
+.am-detail .am-row{justify-content:space-around;flex-wrap:wrap}
+.am-detail .am-row>a,.am-detail .am-row button[data-atlas],.am-card button[data-atlas]{background:#fff0eb;border:0;color:var(--accent);padding:8px 12px}
+#view-food-map{padding:env(safe-area-inset-top) var(--pad,14px) calc(8px + env(safe-area-inset-bottom));background:white}
+#view-food-map .wj-back{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none;padding:0}
+#view-food-map .wj-back h1{font-size:18px;margin:0}
+#view-food-map .am-frame{flex:1;min-height:0;height:auto;border-radius:16px}
+#view-food-map .am-tray{flex:none;max-height:27vh;overflow:auto;overscroll-behavior:contain}
+.am .am-card{border-bottom:1px solid #ede7df;padding:5px 0}
+.am .am-card button[data-dining-open]{text-align:left;flex:1;padding:3px 0;min-width:0;overflow-wrap:anywhere}
+.am-card strong{display:block;font-size:16px}
+.am-card span{color:var(--accent);font-size:12px}
+.am-pin{font-size:14px;padding:8px}
+.am-pin p{margin:3px 0}
+.am-pin button{margin-right:8px}
+@media(max-width:380px){.am button[data-atlas],.am .am-row>a{font-size:12px;padding:5px 8px}.am .am-row{gap:4px}}
+@media(max-height:500px){#view-food-map{overflow:auto}#view-food-map .am-frame{min-height:215px}#view-food-map .am-tray{max-height:150px}}
+#view-taste .wj-tools [data-dining-pick]{font-size:13px;background:var(--soft);border-radius:22px;padding:0 10px;min-height:38px;white-space:nowrap}
+
+.am-unlinked{font-size:12px;color:#775b51;overflow-wrap:anywhere}
+.am-unlinked summary{cursor:pointer;padding:8px 2px;color:var(--accent)}
+.am-unlinked .am-card>div{min-width:0}
+.am-unlinked .am-card b{font-size:14px}
+.am-detail small{overflow-wrap:anywhere}

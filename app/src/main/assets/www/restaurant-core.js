@@ -48,7 +48,7 @@
     return normalizeStore({restaurants:[...byId.values()],overrides:[...overrides.values()],personal:a.personal,drafts});
   }
   function distanceKm(a,b){if(!a||!b||a.coordinateSystem!=='GCJ02'||b.coordinateSystem!=='GCJ02'||a.latitude==null||b.latitude==null||a.longitude==null||b.longitude==null)return null;const rad=x=>x*Math.PI/180,dLat=rad(a.latitude-b.latitude),dLng=rad(a.longitude-b.longitude),h=Math.sin(dLat/2)**2+Math.cos(rad(a.latitude))*Math.cos(rad(b.latitude))*Math.sin(dLng/2)**2;return 6371*2*Math.asin(Math.sqrt(Math.min(1,h)));}
-  function filterRestaurants(items,filters={},location=null,personal={}){
+  function filterRestaurants(items,filters={},location=null,personal={},placeName=null){
     const terms=text(filters.query).toLowerCase().split(/[\s,，]+/).filter(Boolean);
     return items.filter(r=>{
       if(filters.province&&r.province!==filters.province||filters.city&&r.city!==filters.city||filters.district&&r.district!==filters.district||filters.cuisine&&r.cuisine!==filters.cuisine)return false;
@@ -56,7 +56,7 @@
       if(filters.saved&&!(personal[r.id]?.favorite||personal[r.id]?.status))return false;
       if(filters.budget&&filters.budget!=='all'&&(r.price===null||r.price>Number(filters.budget)))return false;
       const d=distanceKm(location,r);if(filters.nearby&&(d===null||d>Number(filters.radius||10)))return false;
-      const hay=[r.name,r.branch,r.address,r.province,r.city,r.district,r.cuisine,...r.dishes,...r.pros,...r.cons,...r.visits.flatMap(v=>[v.summary,...(v.reviewedDishes||[]).flatMap(d=>[d.name,d.comment])])].join(' ').toLowerCase();return terms.every(t=>hay.includes(t));
+      const hay=[r.name,r.branch,r.address,terms.length&&placeName?placeName(r):null,r.province,r.city,r.district,r.cuisine,...r.dishes,...r.pros,...r.cons,...r.visits.flatMap(v=>[v.summary,...(v.reviewedDishes||[]).flatMap(d=>[d.name,d.comment])])].join(' ').toLowerCase();return terms.every(t=>hay.includes(t));
     }).sort((a,b)=>{const da=distanceKm(location,a),db=distanceKm(location,b);return filters.nearby?(da??Infinity)-(db??Infinity):a.name.localeCompare(b.name,'zh-CN');});
   }
   function chooseRestaurants(items,filters={},location=null,personal={},random=Math.random){if(filters.sentiment&&!['all','recommended'].includes(filters.sentiment))return [];const eligible=filterRestaurants(items,{...filters,sentiment:'recommended'},location,personal);const shuffled=[...eligible];for(let i=shuffled.length-1;i>0;i--){const j=Math.max(0,Math.min(i,Math.floor(random()*(i+1))));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}return shuffled.slice(0,3);}

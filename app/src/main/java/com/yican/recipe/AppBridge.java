@@ -132,6 +132,21 @@ final class AppBridge {
     public void cancelDiningAi(String requestId) { diningAi.cancel(requestId); }
 
     @JavascriptInterface
+    public boolean hasDiningPlaces() {
+        return DiningMapController.MAPS_ENABLED && !BuildConfig.AMAP_ANDROID_KEY.trim().isEmpty();
+    }
+
+    @JavascriptInterface
+    public void shareDiningText(String value) {
+        if (value == null || value.trim().isEmpty() || value.length() > 2000) return;
+        activity.runOnUiThread(() -> {
+            Intent share = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, value);
+            try { activity.startActivity(Intent.createChooser(share, "分享店铺")); }
+            catch (android.content.ActivityNotFoundException ignored) { copyDiningAddress(value); }
+        });
+    }
+
+    @JavascriptInterface
     public void openDiningMap(String payload) { diningMap.openMap(payload); }
 
     @JavascriptInterface
