@@ -83,7 +83,7 @@
       <section class="page-view wj-page am" id="view-food-map" data-view="food-map" hidden></section>
       <section class="page-view wj-page" id="view-taste" data-view="taste" hidden>
         <div class="wj-tools">
-          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-dining-pick>帮我选一家</button>
+          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-fast="saved">收藏</button><button data-dining-pick>帮我选一家</button>
           <button data-directory>☷ 城市目录</button>
         </div>
         <div id="dining-home" class="section-shell"></div>
@@ -201,6 +201,7 @@
               <label>表情<input id="editor-emoji" maxlength="8" value="🍽️" /></label>
               <label>总用时（分钟，含腌制等待）<input id="editor-time" type="number" min="1" max="525600" value="20" required /></label>
               <label>难度<select id="editor-difficulty"><option>简单</option><option>适中</option><option>进阶</option></select></label>
+              <label>菜系（可自定义）<span class="recipe-cuisine-field"><input id="editor-cuisine" maxlength="24" placeholder="输入新菜系" autocomplete="off"/><button type="button" id="cuisine-names" aria-label="选择已有菜系">选择</button></span></label>
               <label>大类<select id="editor-category"><option value="荤">荤</option><option value="素">素</option></select></label>
               <label>原配方份数<input id="editor-base-servings" type="number" min="0.5" max="50" step="0.5" value="1" required /></label>
               <label>来源<input id="editor-source" maxlength="40" value="我的菜谱" /></label>

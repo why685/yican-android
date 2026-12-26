@@ -73,6 +73,7 @@
   };
   const regionByName=new Map(Object.entries(regions).flatMap(([region,names])=>names.map(name=>[name,region])));
   function cuisine(r){
+    if(r.cuisineEdited)return r.cuisine||'';
     if(r.cuisine)return r.cuisine;
     if(r.custom||r.override)return '';
     if(r.name.startsWith('东北')||r.name==='老式东北烧茄子')return '东北菜';
@@ -91,6 +92,7 @@
   }
   const canonicalCuisine=name=>name==='陕菜'?'陕西菜':name;
   function cuisineTags(recipe,index){
+    if(recipe.cuisineEdited)return [canonicalCuisine(recipe.cuisine)||'未确定'];
     const tags=new Set(bookEntries(recipe,index).map(x=>canonicalCuisine(x.region)));
     const own=cuisine(recipe);
     if(own)tags.add(canonicalCuisine(own));

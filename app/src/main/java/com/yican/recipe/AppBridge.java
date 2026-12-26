@@ -147,6 +147,10 @@ final class AppBridge {
     }
 
     @JavascriptInterface
+    public void previewMap(String payload,int x,int y,int width,int height,int top,int bottom){
+        diningMap.previewMap(payload,x,y,width,height,top,bottom);
+    }
+    @JavascriptInterface
     public void openDiningMap(String payload) { diningMap.openMap(payload); }
 
     @JavascriptInterface
@@ -454,6 +458,7 @@ final class AppBridge {
     }
 
     void onHostResume() {
+        diningMap.resume();
         if ("installing".equals(preferences.getString(UPDATE_STATE, ""))
                 && pendingInstallFile != null && pendingInstallFile.isFile()) {
             persistDownloadState("verified", "安装尚未完成，可再次打开系统安装界面");

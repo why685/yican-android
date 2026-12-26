@@ -52,3 +52,25 @@
 .am-unlinked .am-card>div{min-width:0}
 .am-unlinked .am-card b{font-size:14px}
 .am-detail small{overflow-wrap:anywhere}
+
+/* Restaurant overview */
+#dining-home .am-preview{margin:0;padding:0;border:0}
+.am-preview .am-cities{gap:5px;padding:5px 0 8px}
+.am-preview .am-cities button[data-atlas]{font-size:12px;padding:5px 9px}
+.am-preview .am-cities button[aria-pressed=true]{background:var(--accent);color:white}
+.am-preview .am-cities button[data-atlas=native]{margin-left:auto}
+.native-slot{height:clamp(158px,27vh,280px);display:grid;align-content:center;justify-items:center;gap:8px;background:#f8f4ef;border-radius:12px;color:#7c655b}
+.native-slot.empty-map{height:54px;font-size:13px}
+.am-preview .am-info{display:flex;align-items:center;justify-content:space-between;padding:5px 0;min-height:34px}
+.am-preview .am-info button[data-atlas]{border:0;color:var(--accent);padding:0;font-size:12px;min-height:32px}
+.wj-page .visit-row button[data-dining-open]{display:flex;align-items:center;min-width:0;gap:11px;padding:12px 0}
+.visit-row img,.visit-placeholder{width:clamp(88px,26vw,132px);aspect-ratio:1.52;flex:none;object-fit:cover;border-radius:9px;background:#f6eee7}
+.visit-placeholder{display:grid;place-items:center;color:var(--red)}
+.visit-copy{flex:1;min-width:0}
+.visit-copy strong,.visit-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.35}
+.visit-copy strong{font-size:16px}
+.visit-copy small{font-size:12px;line-height:1.5;color:#73685e}
+.visit-title{font-size:13px;color:#655f59;margin-top:3px;text-align:left}
+.visit-row .wj-book{align-self:flex-start;margin-top:8px}
+#dining-home .wj-group>h2{padding:5px 0;font-size:13px}
+#dining-home .wj-filter:not([open]) summary span{display:none}

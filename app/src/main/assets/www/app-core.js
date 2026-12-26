@@ -291,6 +291,8 @@
       name,
       emoji: clean(raw.emoji || "🍽️").slice(0, 8),
       time,
+      ...(typeof raw.cuisine==="string" && raw.cuisine.trim()?{cuisine:raw.cuisine.trim().slice(0,24)}:{}),
+      ...(raw.cuisineEdited===true?{cuisineEdited:true}:{}),
       difficulty: clean(raw.difficulty || "简单").slice(0, 12),
       flavors: flavors.length ? flavors : ["我的菜谱"],
       source: clean(raw.source || "我的菜谱").slice(0, 40),

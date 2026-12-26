@@ -23,11 +23,19 @@
   const meta=r=>[locationLabel(r),r.district,r.cuisine,r.price===null?'人均未知':`视频参考 ¥${r.price}/人`].filter(Boolean).join(' · ');
   function card(r,reason=''){
     const p=store.personal[r.id]||{};
-    return `<article class="wj-shop">
-      <button type="button" data-dining-open="${esc(r.id)}"><strong>${esc([DiningPoints.displayName(r),r.branch].filter(Boolean).join(' · '))}</strong>
-        <small>${esc(locationLabel(r))} · <span class="${esc(r.sentiment)}">${labels[r.sentiment]}</span> · ${esc(reason||r.dishes[0]||r.cuisine||'查看记录')}${p.status==='visited'?' · 去过':p.status==='want'?' · 想去':''}</small>
+    const visit=DiningAtlas.visit(r),km=DiningAtlas.km(r);
+    const distance=km==null?'':(DiningPoints.area(r)?'约 ':'')+(km<1?Math.round(km*1000)+' m':km.toFixed(1)+' km');
+    const cover=visit&&/^BV[a-zA-Z0-9]{10}$/.test(visit.bvid)&&builtinCovers.has(visit.bvid);
+    const title=visit?.title||visit?.summary||'';
+    return `<article class="wj-shop visit-row">
+      <button type="button" data-dining-open="${esc(r.id)}">
+        ${cover?'<img loading="lazy" decoding="async" src="./covers/'+visit.bvid+'.webp" alt="">':'<span class="visit-placeholder">寻味</span>'}
+        <span class="visit-copy"><strong>${esc([DiningPoints.displayName(r),r.branch].filter(Boolean).join(' · '))}</strong>
+        <small>${esc(r.city||r.province||'地区待定')} · <span class="${esc(r.sentiment)}">${labels[r.sentiment]}</span>${distance?' · '+distance:DiningPoints.locationNote(r)?' · 无法定位':''}${p.status==='visited'?' · 去过':p.status==='want'?' · 想去':''}</small>
+        <span class="visit-title">${esc(title)}</span>${reason?'<small>'+esc(reason.split(' · ')[0])+'</small>':''}</span>
       </button>${WJ.bookmark(r.id,p.favorite,true,DiningPoints.displayName(r))}</article>`;
   }
+  const builtinCovers=new Set(builtin.flatMap(r=>r.visits.map(v=>v.bvid)));
   function quick(mode){
     DiningAtlas.reset();
     clearTimeout(searchTimer);
@@ -129,7 +137,7 @@
     if(b.dataset.diningApplyAi!==undefined){persistDraft();const r=aiResults[Number(b.dataset.diningApplyAi)];if(r){editor={...editor,...Object.fromEntries(['name','branch','province','city','district','address','cuisine','sentiment'].map(k=>[k,r[k]||editor[k]||''])),price:r.price??'',dishes:(r.dishes||[]).join('\n'),pros:(r.pros||[]).join('\n'),cons:(r.cons||[]).join('\n'),evidence:r.evidence||[],place:null,addressConfirmed:false};editorPanel=0;renderEditor();persistDraft();editorMessage('已采用AI草稿；请核对店名、分店和评价，尚未保存');}}
   });
   document.addEventListener('input',e=>{if(e.target.closest('#dining-form')){if(['name','branch','province','city','district','address'].includes(e.target.name)){editor.place=null;placeRequest='';places=[];$('#dining-places')?.replaceChildren();const confirmInput=$('#dining-form').elements.addressConfirmed;if(confirmInput)confirmInput.checked=false;}if(['sourceText','sourceUrl'].includes(e.target.name)){editor.evidence=[];if(aiRequest)window.YiCanAndroid?.cancelDiningAi?.(aiRequest);aiRequest='';aiResults=[];$('#dining-ai-results')?.replaceChildren();const cancel=$('[data-dining-cancel-ai]');if(cancel)cancel.hidden=true;}clearTimeout(draftTimer);draftTimer=setTimeout(()=>{persistDraft();editorMessage('草稿已自动保存在本机');},500);}if(e.target.id==='dining-query'){clearTimeout(searchTimer);const value=e.target.value;searchTimer=setTimeout(()=>{filters.query=value;picks=[];render();},250);}});
-  document.addEventListener('change',e=>{const map={'dining-province':'province','dining-city':'city','dining-district':'district','dining-cuisine':'cuisine','dining-budget':'budget','dining-sentiment':'sentiment'};const key=map[e.target.id];if(key){filters[key]=e.target.value;if(key==='province'){filters.city='';filters.district='';filters.cuisine='';}if(key==='city'){filters.district='';filters.cuisine='';}picks=[];message='';render();}if(e.target.closest('#dining-form'))persistDraft();});
+  document.addEventListener('change',e=>{const map={'dining-province':'province','dining-city':'city','dining-district':'district','dining-cuisine':'cuisine','dining-budget':'budget','dining-sentiment':'sentiment'};const key=map[e.target.id];if(key){if(['city','province','district'].includes(key))DiningAtlas.reset();filters[key]=e.target.value;if(key==='province'){filters.city='';filters.district='';filters.cuisine='';}if(key==='city'){filters.district='';filters.cuisine='';}picks=[];message='';render();}if(e.target.closest('#dining-form'))persistDraft();});
   document.addEventListener('submit',e=>{if(e.target.id==='dining-form'){e.preventDefault();saveEditor();}});
   addEventListener('pagehide',()=>persistDraft());
   Object.assign(window.YiCanNative,{

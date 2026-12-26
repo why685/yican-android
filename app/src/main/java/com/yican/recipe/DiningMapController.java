@@ -36,6 +36,42 @@ final class DiningMapController {
         this.activity = activity; this.webView = webView;
         location = new DiningLocationController(activity, data -> send("onDiningLocation", data));
     }
+    private DiningPreview preview;
+    private String previewData="";
+    private boolean requested, stopped;
+    private int[] bounds;
+    void previewMap(String json,int x,int y,int width,int height,int top,int bottom){
+        activity.runOnUiThread(()->{
+            if(destroyed)return;
+            if(width<=0||height<=0||bottom<=top){
+                bounds=null;
+                if(preview!=null)preview.hide();
+                return;
+            }
+            if(width>webView.getWidth()+4||height>webView.getHeight()+4||top<0||bottom>height)return;
+            if(!json.isEmpty())previewData=json;
+            bounds=new int[]{x,y,width,height,top,bottom};
+            if(!configured()||previewData.isEmpty()||stopped)return;
+            if(!privacyAgreed(activity)){
+                if(!requested){
+                    requested=true;
+                    consent(this::showPreview,()->{});
+                }
+            }else showPreview();
+        });
+    }
+    private void showPreview(){
+        if(destroyed||stopped||bounds==null)return;
+        try{
+            if(preview==null){
+                initializePrivacy();
+                preview=new DiningPreview(activity,webView,
+                    id->sendRaw("onDiningMapOpen",JSONObject.quote(id)),()->openMap(previewData));
+            }
+            preview.show(bounds,previewData);
+        }catch(Exception|LinkageError ignored){if(preview!=null)preview.hide();}
+    }
+    void resume(){stopped=false;if(preview!=null){preview.resume();showPreview();}}
     void openMap(String payloadJson) {
         if (!MAPS_ENABLED) { paused(); return; }
         activity.runOnUiThread(() -> {
@@ -66,7 +102,7 @@ final class DiningMapController {
     private void paused() { try { send("onDiningMapState", new JSONObject().put("status", "paused").put("message", "地图功能已暂停")); } catch (Exception ignored) {} }
     void cancelLocation() { activity.runOnUiThread(() -> location.cancel(true)); }
     boolean onRequestPermissionsResult(int requestCode) { return location.onPermissionsResult(requestCode); }
-    void onHostStop() { location.onHostStop(); }
+    void onHostStop() { stopped=true;if(preview!=null)preview.pause();location.onHostStop(); }
     boolean handleActivityResult(int requestCode, int resultCode, Intent data) {
         if (requestCode != MAP_REQUEST) return false;
         if (resultCode == Activity.RESULT_OK && data != null) {
@@ -129,7 +165,7 @@ final class DiningMapController {
         });
     }
     void cancelPlaces() { activity.runOnUiThread(() -> { searchGeneration++; clearSearchTimeout(); }); }
-    void destroy() { destroyed = true; searchGeneration++; clearSearchTimeout(); location.destroy(); }
+    void destroy() { destroyed = true; if(preview!=null)preview.destroy();searchGeneration++; clearSearchTimeout(); location.destroy(); }
     private void clearSearchTimeout() { if (searchTimeout != null) handler.removeCallbacks(searchTimeout); searchTimeout = null; }
     private boolean configured() { return !BuildConfig.AMAP_ANDROID_KEY.trim().isEmpty(); }
     private void placeResult(String id, String status, String message, JSONArray places) {

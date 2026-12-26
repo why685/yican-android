@@ -223,3 +223,7 @@ body .pk-trigger::after,#cuisine-filter::after{content:'';width:6px;height:6px;t
 }
 @media(max-height:460px){#wj-picker{max-height:96vh}.pk-handle{display:none}.pk-head{margin:0}}
 @media(prefers-reduced-motion:no-preference){#wj-picker[open]{animation:picker-up .18s ease-out}@keyframes picker-up{from{transform:translateY(35%);opacity:0}}}
+
+.recipe-cuisine-field{position:relative;display:block;min-width:0}
+.recipe-cuisine-field #editor-cuisine{padding-right:48px;width:100%;min-width:0}
+.recipe-cuisine-field #cuisine-names{position:absolute;right:0;top:0;height:100%;padding:0 8px;min-height:0;min-width:44px;border:0;background:transparent;color:var(--red);font-size:13px}

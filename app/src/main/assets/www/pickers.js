@@ -13,7 +13,7 @@ const WJPicker=(()=>{
     box.close();
     return true;
   }
-  function open({title,options,selected=[],apply,count,pin}){
+  function open({title,options,selected=[],apply,count,pin,unit='道'}){
     if(!box||box.open)return;
     const e=escapeHtml;
     let multiple=!!count&&selected.length>1;
@@ -27,7 +27,7 @@ const WJPicker=(()=>{
       ${searchable?'<input type="search" autocomplete="off" placeholder="输入关键词查找" aria-label="查找选项">':''}
       ${pin?`<button type="button" class="pk-pin" data-pk="pin">${e(pin)}</button>`:''}
       <div class="pk-grid" style="--columns:${columns}">
-      ${options.map((x,i)=>`<button type="button" data-i="${i}" ${x.disabled?'disabled':''}>${e(x.label)}${x.count!=null?`<small>${x.count} 道</small>`:''}</button>`).join('')}
+      ${options.map((x,i)=>`<button type="button" data-i="${i}" ${x.disabled?'disabled':''}>${e(x.label)}${x.count!=null?`<small>${x.count} ${e(unit)}</small>`:''}</button>`).join('')}
       <p hidden>没有匹配的选项</p></div>
       ${count?'<div class="pk-foot"><button data-pk="reset">重置</button><button data-pk="apply" aria-live="polite"></button></div>':''}`;
     const grid=box.querySelector('.pk-grid'), buttons=[...grid.querySelectorAll('button')];

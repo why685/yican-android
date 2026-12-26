@@ -149,7 +149,7 @@ function cardHtml(recipe,size=1) {
     <h3>${escapeHtml(recipe.name)}</h3>
     ${size>1?'<span class="versions">'+size+' 种做法 · 对比</span>':''}
     ${cuisineCaption(recipe)?'<small>'+escapeHtml(cuisineCaption(recipe))+'</small>':''}
-    <small>${recipe.timeEstimated?"预计":"约"} ${Core.formatRecipeTime(recipe.time)} · ${escapeHtml(recipe.difficulty)}</small>
+    <small>${recipe.timeEstimated?"预计":"约"} ${Core.formatRecipeTime(recipe.time)} · ${escapeHtml(['特厨做饭_·隋坡','特厨隋坡'].includes(recipe.source)?'隋坡':recipe.source||'我的菜谱')}</small>
     ${WJ.bookmark(ref,favorites.includes(ref),false,recipe.name)}
   </article>`;
 }
@@ -509,12 +509,12 @@ function readStepRows(validate = false) {
 }
 
 function collectEditorSnapshot() {
-  return {editorStep:state.editorStep,id:document.querySelector("#editor-id").value,name:document.querySelector("#editor-name").value,emoji:document.querySelector("#editor-emoji").value,time:document.querySelector("#editor-time").value,difficulty:document.querySelector("#editor-difficulty").value,category:document.querySelector("#editor-category").value,baseServings:document.querySelector("#editor-base-servings").value,source:document.querySelector("#editor-source").value,video:document.querySelector("#editor-video").value,mainIngredients:document.querySelector("#editor-main-ingredients").value,flavors:document.querySelector("#editor-flavors").value,description:document.querySelector("#editor-description").value,tips:document.querySelector("#editor-tips").value,ingredients:readIngredientRows(),steps:readStepRows(false)};
+  return {editorStep:state.editorStep,id:document.querySelector("#editor-id").value,name:document.querySelector("#editor-name").value,emoji:document.querySelector("#editor-emoji").value,time:document.querySelector("#editor-time").value,cuisine:document.querySelector("#editor-cuisine").value.trim(),difficulty:document.querySelector("#editor-difficulty").value,category:document.querySelector("#editor-category").value,baseServings:document.querySelector("#editor-base-servings").value,source:document.querySelector("#editor-source").value,video:document.querySelector("#editor-video").value,mainIngredients:document.querySelector("#editor-main-ingredients").value,flavors:document.querySelector("#editor-flavors").value,description:document.querySelector("#editor-description").value,tips:document.querySelector("#editor-tips").value,ingredients:readIngredientRows(),steps:readStepRows(false)};
 }
 
 function applyEditorSnapshot(snapshot) {
   if(!snapshot||typeof snapshot!=="object")return;
-  const values={"editor-id":snapshot.id,"editor-name":snapshot.name,"editor-emoji":snapshot.emoji,"editor-time":snapshot.time,"editor-difficulty":snapshot.difficulty,"editor-category":snapshot.category,"editor-base-servings":snapshot.baseServings,"editor-source":snapshot.source,"editor-video":snapshot.video,"editor-main-ingredients":snapshot.mainIngredients,"editor-flavors":snapshot.flavors,"editor-description":snapshot.description,"editor-tips":snapshot.tips};
+  const values={"editor-id":snapshot.id,"editor-name":snapshot.name,"editor-emoji":snapshot.emoji,"editor-time":snapshot.time,"editor-cuisine":snapshot.cuisine,"editor-difficulty":snapshot.difficulty,"editor-category":snapshot.category,"editor-base-servings":snapshot.baseServings,"editor-source":snapshot.source,"editor-video":snapshot.video,"editor-main-ingredients":snapshot.mainIngredients,"editor-flavors":snapshot.flavors,"editor-description":snapshot.description,"editor-tips":snapshot.tips};
   Object.entries(values).forEach(([id,value])=>{const field=document.querySelector(`#${id}`);if(field&&value!=null)field.value=value;});
   document.querySelector("#ingredient-rows").innerHTML="";
   document.querySelector("#step-rows").innerHTML="";
@@ -553,6 +553,16 @@ function populateEditor(recipe) {
   document.querySelector("#editor-name").value = recipe?.name || "";
   document.querySelector("#editor-emoji").value = recipe?.emoji || "🍽️";
   document.querySelector("#editor-time").value = recipe?.time || 20;
+  const field=document.querySelector('#editor-cuisine');
+  field.value=recipe?WeijueCore.canonicalCuisine(WeijueCore.cuisine(recipe))||'':'';
+  field.dataset.original=field.value;
+  document.querySelector('#cuisine-names').onclick=()=>{
+    const options=WeijueCore.cuisineOptions(allRecipes(),[],{}).map(({value,label})=>({value,label}));
+    WJPicker.open({title:'选择已有菜系',options,selected:[field.value.trim()],apply([value]){
+      field.value=value||'';
+      field.dispatchEvent(new Event('input',{bubbles:true}));
+    }});
+  };
   document.querySelector("#editor-difficulty").value = recipe?.difficulty || "简单";
   document.querySelector("#editor-source").value = recipe?.source || "我的菜谱";
   document.querySelector("#editor-category").value = recipe?.category || "素";
@@ -615,7 +625,9 @@ function saveEditor() {
   const ingredients = readIngredientRows();
   const steps = readStepRows(true);
   const existing = editingRef ? findRecipe(editingRef) : null;
-  const raw = {...(existing || {}), id:idValue || Date.now(), name:document.querySelector("#editor-name").value, emoji:document.querySelector("#editor-emoji").value, time:document.querySelector("#editor-time").value, difficulty:document.querySelector("#editor-difficulty").value, category:document.querySelector("#editor-category").value, baseServings:document.querySelector("#editor-base-servings").value, mainIngredients:document.querySelector("#editor-main-ingredients").value.split(/[，,、]/), source:document.querySelector("#editor-source").value, video:document.querySelector("#editor-video").value, flavors:document.querySelector("#editor-flavors").value.split(/[，,]/), description:document.querySelector("#editor-description").value, tips:document.querySelector("#editor-tips").value.split(/\r?\n/), ingredients, steps};
+  const raw = {...(existing || {}), id:idValue || Date.now(), name:document.querySelector("#editor-name").value, emoji:document.querySelector("#editor-emoji").value, time:document.querySelector("#editor-time").value, cuisine:document.querySelector("#editor-cuisine").value.trim(),difficulty:document.querySelector("#editor-difficulty").value, category:document.querySelector("#editor-category").value, baseServings:document.querySelector("#editor-base-servings").value, mainIngredients:document.querySelector("#editor-main-ingredients").value.split(/[，,、]/), source:document.querySelector("#editor-source").value, video:document.querySelector("#editor-video").value, flavors:document.querySelector("#editor-flavors").value.split(/[，,]/), description:document.querySelector("#editor-description").value, tips:document.querySelector("#editor-tips").value.split(/\r?\n/), ingredients, steps};
+  const cuisineField=document.querySelector('#editor-cuisine');
+  raw.cuisineEdited=!!existing?.cuisineEdited||raw.cuisine!==cuisineField.dataset.original;
   if (editingRef.startsWith("builtin:")) {
     const base = builtInRecipes.find(recipe => recipe.id === Number(editingRef.split(":")[1]));
     if (!base) throw new Error("找不到要修改的内置菜谱");

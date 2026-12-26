@@ -40,7 +40,17 @@ public class MainActivity extends Activity {
 
         webView = new WebView(this);
         webView.setBackgroundColor(Color.WHITE);
-        setContentView(webView);
+        android.widget.FrameLayout frame = new android.widget.FrameLayout(this);
+        frame.addView(webView);
+        if(Build.VERSION.SDK_INT>=35){
+            frame.setOnApplyWindowInsetsListener((view,insets)->{
+                android.graphics.Insets bars=insets.getInsets(android.view.WindowInsets.Type.systemBars()
+                        |android.view.WindowInsets.Type.displayCutout()|android.view.WindowInsets.Type.ime());
+                view.setPadding(bars.left,bars.top,bars.right,bars.bottom);
+                return android.view.WindowInsets.CONSUMED;
+            });
+        }
+        setContentView(frame);
 
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
