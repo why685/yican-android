@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 27,
-  "versionName": "1.15.0",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.0/YiCan-1.15.0.apk",
+  "versionCode": 28,
+  "versionName": "1.15.1",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.1/YiCan-1.15.1.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.0/YiCan-1.15.0.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.15.0/YiCan-1.15.0.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.1/YiCan-1.15.1.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.15.1/YiCan-1.15.1.apk"
   ],
-  "sha256": "f82ba8da52f27da8dc9305abb926ba1c87cf82287648fdf0dc2e7d5617d21bf0",
-  "releaseNotes": "567 家餐厅全部启用新版详情和点菜清单，支持历史价格合计、人均估算、地图区域搜索。新增冰箱匹配、做法对比、采购清单、饮食记录及深色模式。"
+  "sha256": "a36b6167f90db43fbdfd0c817a5b19e621ad1b67e3feaad929f74dee4b28eeb9",
+  "releaseNotes": "精简寻味餐厅筛选，补充 167 份做法的菜系或分类参考。菜谱详情移除来源栏，新增看视频和搜视频入口。"
 }
