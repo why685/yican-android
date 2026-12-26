@@ -30,7 +30,32 @@ const DiningAtlas=(()=>{
       ${groups.filter(([n])=>n!==city).map(([n,a])=>button('city',n+' '+a.length,false,n)).join('')}</div>
       ${full&&mid?'<div class="am-row">'+Object.entries(C.authors).map(([id,n])=>button('author',n,mid===id,id)).join('')+'</div>':''}`;
   }
+  const native=()=>!!window.YiCanAndroid?.openDiningMap;
+  function showNative(id='',pin=false){
+    const r=id&&get(id);
+    const data=C.nativePayload(r?[r]:cityRows(),x=>DiningPoints.area(x),r?.city||city||(near?'附近':'全国'),id);
+    if(pin&&r){
+      data.pinId=id;
+      const point=geo(r),center=DiningCities[r.city];
+      if(point)data.center=[point.latitude,point.longitude];
+      else if(center)data.center=C.gcj(center[0],center[1]);
+    }else if(!data.restaurants.length){
+      if(r)return openDestination({name:r.name,city:r.city});
+      alert('当前范围没有可标注的位置，请切换城市或筛选条件');return;
+    }
+    window.YiCanAndroid.openDiningMap(JSON.stringify(data));
+  }
+  function confirmNativePin({id,latitude,longitude}){
+    const r=get(id);
+    if(!r||!Number.isFinite(latitude)||!Number.isFinite(longitude))return;
+    const address=prompt('确认「'+label(r)+'」的地址，仅保存到本机。',r.address||'')?.trim();
+    if(!address)return;
+    if(address.length>300)return alert('地址请控制在 300 字内');
+    try{DiningApp.pin({...r,latitude,longitude,coordinateSystem:'GCJ02',address,addressVerified:true,
+      addressVerifiedAt:new Date().toISOString(),poiId:'',locationSource:''});}catch{alert('未能保存，请检查本机存储空间');}
+  }
   function box(){
+    if(native())return '';
     return `<div class="am-frame"><div class="am-canvas" aria-label="探店地图"></div>
       <div class="am-error" role="status" hidden>底图暂时不可用 · ${button('retry','重试')}</div>
       ${allowed?'':`<div class="am-gate"><b>查看美食地图</b><span>在线底图由 OpenStreetMap 提供。加载时会发送 IP 和所看区域的图块请求。定位仅在点「附近」时申请。</span>${button('consent','启用在线地图')}</div>`}
@@ -41,7 +66,7 @@ const DiningAtlas=(()=>{
     update(rows,records);
     const featured=cityRows().find(r=>r.visits.length);
     return `<section class="am am-preview">
-      <div class="am-heading"><strong>美食地图</strong>${button('expand','展开地图 ↗')}</div>
+      <div class="am-heading"><strong>美食地图</strong>${native()?button('native','打开高德地图 ↗'):button('expand','展开地图 ↗')}</div>
       ${controls(false)}${box()}<div class="am-info">${e(status())}</div>
       <div class="am-row am-authors"><b>探店博主</b>${Object.entries(C.authors).map(([id,n])=>button('author',n+' · '+C.byAuthor(rows,id).length,mid===id,id)).join('')}</div>
       ${featured?'<button class="am-feature" data-dining-open="'+e(featured.id)+'"><b>'+e(label(featured))+'</b> · '+e(featured.city)+'<span>'+e((featured.visits.find(v=>v.authorMid===mid)||featured.visits[0]).title)+' ›</span></button>':''}
@@ -55,6 +80,7 @@ const DiningAtlas=(()=>{
     return (city||'全国')+' · '+a.length+' 条 · 已定位 '+n+(rough?' · 大致位置 '+rough:'');
   }
   function navLabel(r){
+    if(DiningPoints.locationNote(r))return '高德搜店';
     if(!C.verified(r)&&geo(r))return '去这一带';
     const evidence=DiningPoints.evidence(r);
     if(evidence?.merchantOnly)return '导航至门牌';
@@ -69,7 +95,7 @@ const DiningAtlas=(()=>{
     const km=distance(r),region=DiningPoints.area(r);
     return `<article class="am-card">
       <button data-dining-open="${e(r.id)}"><strong>${e(label(r))}</strong>
-      <small>${e([km!==null?(region?'约 ':'')+km.toFixed(1)+' km':'',showDate?r.visits[0]?.publishedAt?.slice(0,10):r.city,region?.area?'大致位置 · '+region.area:DiningPoints.building(r)?'建筑定位':r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
+      <small>${e([km!==null?(region?'约 ':'')+km.toFixed(1)+' km':'',showDate?r.visits[0]?.publishedAt?.slice(0,10):r.city,DiningPoints.locationNote(r)?'无法定位':region?.area?'大致位置 · '+region.area:DiningPoints.building(r)?'建筑定位':r.cuisine,r.dishes[0]].filter(Boolean).join(' · '))}</small>
       <span>查看详情 ›</span></button>${button('nav',navLabel(r),false,r.id)}</article>`;
   }
   function unlinkedRows(){
@@ -89,7 +115,7 @@ const DiningAtlas=(()=>{
   }
   function full(){
     const root=$('#view-food-map');
-    root.innerHTML=`<div class="wj-back"><button data-page-back>‹ 返回</button><h1>美食地图</h1>${button('privacy',allowed?'关闭底图':'启用底图')}</div>
+    root.innerHTML=`<div class="wj-back"><button data-page-back>‹ 返回</button><h1>美食地图</h1>${native()?button('native','打开高德地图'):button('privacy',allowed?'关闭底图':'启用底图')}</div>
       ${pinId?'':controls(true)}<div class="am-info" role="status">${e(status())}</div>
       ${box()}<div class="am-tray">${unlinkedRows()}${tray()}</div>`;
     mount(root);
@@ -101,6 +127,10 @@ const DiningAtlas=(()=>{
     return '<details><summary>店址核对依据</summary><p>'+e(p.reason)+'</p>'+clip+'</details>';
   }
   function detail(r){
+    const reason=DiningPoints.locationNote(r);
+    if(reason)return `<section class="am am-detail"><div class="am-heading"><strong>${e([r.city,DiningPoints.area(r)?.area].filter(Boolean).join(' · '))} · 无法定位</strong></div>
+      <small>${e(reason)}</small><div class="am-row">${button('searchshop','高德搜店',false,r.id)}
+      ${button('pin','标注店址',false,r.id)}${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div></section>`;
     const region=DiningPoints.area(r);
     if(region){
       const target=geo(r),where=[region.city,region.area].filter(Boolean).join(' · ');
@@ -272,8 +302,8 @@ const DiningAtlas=(()=>{
   document.addEventListener('click',ev=>{
     const b=ev.target.closest('[data-atlas]');if(!b)return;
     const {atlas:a,val:v}=b.dataset;
-    if(a==='nav'||a==='address')return navigate(get(v),a==='address');
-    if(a==='searchshop'){
+    if(a==='address'||(a==='nav'&&!DiningPoints.locationNote(get(v))))return navigate(get(v),a==='address');
+    if(a==='searchshop'||a==='nav'){
       const r=get(v);
       if(r){
         const area=DiningPoints.area(r);
@@ -294,13 +324,15 @@ const DiningAtlas=(()=>{
     }
     if(a==='share')return share(get(v));
     if(a==='near')return locate();
-    if(a==='shopmap')return shop(v);
+    if(a==='native')return showNative();
+    if(a==='shopmap')return native()?showNative(v):shop(v);
     if(a==='expand')return expand();
     if(a==='city')return chooseCity(v);
     if(a==='retry'){if(layer)layer.redraw();return;}
     if(a==='cancelpin'){goBackPage();return;}
     if(a==='savepin')return savePin();
     if(a==='pin'){
+      if(native())return showNative(v,true);
       pinId=v;notice='标注仅影响本机，原始资料不变';expand();return;
     }
     if(a==='consent'||a==='privacy'){
@@ -325,7 +357,7 @@ const DiningAtlas=(()=>{
     }
     if(view==='food-map')full();
   }
-  return {onView,preview,detail,mount,located,unmount,update,
+  return {confirmNativePin,onView,preview,detail,mount,located,unmount,update,
     matching:rows=>{const ids=new Set(cityRows().map(r=>r.id));return rows.filter(r=>ids.has(r.id));},
     reset(){mode=mid=city=selected=notice='';busy=near=false;origin=null;camera=null;},
     };

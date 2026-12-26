@@ -69,15 +69,36 @@ public class DiningMapActivity extends Activity {
         page.requestApplyInsets();
         try {
             payload = DiningMapPolicy.payload(getIntent().getStringExtra(EXTRA_PAYLOAD)); restaurants = payload.getJSONArray("restaurants");
-            summary.setText((payload.optString("city").isEmpty() ? "当前地区" : payload.optString("city")) + " · " + restaurants.length() + "个已确认位置 · 点击标点查看分店");
-            if (restaurants.length() == 0) { unavailable("暂无已确认位置，请返回列表核对分店地址。"); return; }
+            boolean pin=payload.has("pinId");
+            summary.setText(pin?"放大到街道后长按标注，返回时确认地址":(payload.optString("city").isEmpty() ? "当前地区" : payload.optString("city")) + " · " + restaurants.length() + "条 · 橙圈为大致位置 · 点击标点查看");
+            if (!pin && restaurants.length() == 0) { unavailable("暂无已确认位置，请返回列表核对分店地址。"); return; }
             if (BuildConfig.AMAP_ANDROID_KEY.isEmpty()) { unavailable("应用内地图尚未配置高德Key，可以继续使用列表和外部地图。"); return; }
             if (!DiningMapController.privacyAgreed(this)) { unavailable("尚未启用高德服务，请返回寻味页面选择是否同意。"); return; }
+            android.app.ActivityManager manager = getSystemService(android.app.ActivityManager.class);
+            if (manager == null || manager.getDeviceConfigurationInfo().reqGlEsVersion < 0x30000) {
+                unavailable("当前设备不支持高德底图需要的 OpenGL ES 3.0。请返回列表，使用餐厅的高德导航。");
+                return;
+            }
             DiningMapController.initializePrivacy(getApplicationContext());
             mapView = new MapView(this); mapView.onCreate(savedInstanceState);
             content.addView(mapView, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
             map = mapView.getMap(); map.setMyLocationEnabled(false); map.getUiSettings().setMyLocationButtonEnabled(false); map.getUiSettings().setScaleControlsEnabled(true);
-            map.setOnMapLoadedListener(() -> { mapReady = true; positionCamera(); drawClusters(); });
+            AMap active=map;
+            map.setOnMapLoadedListener(() -> {
+                if(map!=active)return;
+                mapReady = true; positionCamera(); drawClusters();
+            });
+            content.postDelayed(()->{
+                if(!isFinishing()&&!isDestroyed()&&map==active&&!mapReady)
+                    unavailable("高德底图加载超时，请检查网络后重试。");
+            },20000);
+            if(pin)map.setOnMapLongClickListener(point->{
+                if(!mapReady||map==null||map.getCameraPosition().zoom<16){
+                    summary.setText("请继续放大到街道级，再长按标注");return;
+                }
+                setResult(RESULT_OK,new Intent().putExtra("pin",payload.optString("pinId"))
+                        .putExtra("lat",point.latitude).putExtra("lng",point.longitude));finish();
+            });
             map.setOnCameraChangeListener(new AMap.OnCameraChangeListener() {
                 @Override public void onCameraChange(CameraPosition position) {}
                 @Override public void onCameraChangeFinish(CameraPosition position) { drawClusters(); }
@@ -89,7 +110,7 @@ public class DiningMapActivity extends Activity {
                 if (members.length == 1) showRestaurant(restaurants.optJSONObject(members[0]));
                 else {
                     String[] names = new String[members.length];
-                    for (int i=0;i<members.length;i++) names[i]=restaurants.optJSONObject(members[i]).optString("name");
+                    for (int i=0;i<members.length;i++) names[i]=caption(restaurants.optJSONObject(members[i]));
                     new AlertDialog.Builder(this).setTitle(members.length + "家餐厅").setItems(names, (d, which) -> showRestaurant(restaurants.optJSONObject(members[which]))).setNegativeButton("取消",null).show();
                 }
                 return true;
@@ -98,6 +119,11 @@ public class DiningMapActivity extends Activity {
     }
     private void positionCamera() {
         try {
+            if(payload.has("pinId")){
+                JSONArray center=payload.optJSONArray("center");
+                if(center!=null)map.moveCamera(CameraUpdateFactory.newLatLngZoom(new LatLng(center.getDouble(0),center.getDouble(1)),restaurants.length()>0?16:11));
+                return;
+            }
             String previous = getIntent().getStringExtra(EXTRA_CAMERA);
             if (previous != null && previous.length() < 500) {
                 JSONObject camera = new JSONObject(previous);
@@ -122,7 +148,8 @@ public class DiningMapActivity extends Activity {
             for(List<Integer> group:DiningMapPolicy.cluster(screen,dp(56))) {
                 double lat=0,lng=0;int[] indexes=new int[group.size()];
                 for(int k=0;k<group.size();k++){indexes[k]=group.get(k);JSONObject r=restaurants.getJSONObject(group.get(k));lat+=r.getDouble("latitude");lng+=r.getDouble("longitude");}
-                Marker marker=map.addMarker(new MarkerOptions().position(new LatLng(lat/group.size(),lng/group.size())).icon(icon(group.size())).anchor(.5f,.5f));
+                boolean rough=group.size()==1&&restaurants.getJSONObject(indexes[0]).optBoolean("approximate");
+                Marker marker=map.addMarker(new MarkerOptions().position(new LatLng(lat/group.size(),lng/group.size())).icon(icon(rough?0:group.size())).anchor(.5f,.5f));
                 marker.setObject(indexes);markers.add(marker);
             }
         } catch(Exception ignored) { /* A gesture can invalidate a projection before the next camera callback. */ }
@@ -130,16 +157,17 @@ public class DiningMapActivity extends Activity {
     private BitmapDescriptor icon(int count) {
         if(icons.containsKey(count))return icons.get(count);
         int size=dp(count>1?44:28);Bitmap bitmap=Bitmap.createBitmap(size,size,Bitmap.Config.ARGB_8888);Canvas canvas=new Canvas(bitmap);Paint paint=new Paint(Paint.ANTI_ALIAS_FLAG);
-        paint.setColor(Color.rgb(165,65,43));canvas.drawCircle(size/2f,size/2f,size/2f,paint);
+        paint.setColor(count==0?Color.rgb(207,112,14):Color.rgb(165,65,43));canvas.drawCircle(size/2f,size/2f,size/2f,paint);
         paint.setColor(Color.rgb(255,250,245));
         if(count>1){paint.setTextAlign(Paint.Align.CENTER);paint.setTextSize(dp(15));paint.setFakeBoldText(true);canvas.drawText(String.valueOf(count),size/2f,size/2f-(paint.ascent()+paint.descent())/2,paint);}else canvas.drawCircle(size/2f,size/2f,dp(5),paint);
         BitmapDescriptor result=BitmapDescriptorFactory.fromBitmap(bitmap);icons.put(count,result);return result;
     }
+    private String caption(JSONObject r){return r.optString("name")+(r.optBoolean("approximate")?" · 大致位置":"");}
     private void showRestaurant(JSONObject restaurant) {
         if(restaurant==null)return;
-        new AlertDialog.Builder(this).setTitle(restaurant.optString("name")).setMessage(restaurant.optString("address"))
+        new AlertDialog.Builder(this).setTitle(caption(restaurant)).setMessage(restaurant.optString("address"))
                 .setPositiveButton("查看详情",(dialog,which)->finishMap(restaurant.optString("id")))
-                .setNeutralButton("打开高德",(dialog,which)->new DiningNavigation(this).open(restaurant,"amap"))
+                .setNeutralButton(restaurant.optBoolean("approximate")?"高德去这一带":"打开高德",(dialog,which)->new DiningNavigation(this).open(restaurant,"amap"))
                 .setNegativeButton("返回地图",null).show();
     }
     private void unavailable(String message) {
@@ -148,7 +176,8 @@ public class DiningMapActivity extends Activity {
         if (mapView != null) { try { mapView.onDestroy(); } catch (RuntimeException | LinkageError ignored) {} mapView = null; }
         content.removeAllViews();LinearLayout fallback=new LinearLayout(this);fallback.setOrientation(LinearLayout.VERTICAL);fallback.setPadding(dp(24),dp(30),dp(24),dp(20));
         TextView text=new TextView(this);text.setText(message);text.setTextSize(16);text.setTextColor(Color.rgb(80,61,47));fallback.addView(text);
-        if(restaurants.length()>0){Button button=new Button(this);button.setText("在高德地图中查看");button.setOnClickListener(v->new DiningNavigation(this).open(restaurants.optJSONObject(0),"amap"));fallback.addView(button);}
+        Button retry=new Button(this);retry.setText("重新加载");retry.setOnClickListener(v->recreate());fallback.addView(retry);
+        if(restaurants.length()==1){Button button=new Button(this);button.setText("在高德地图中查看");button.setOnClickListener(v->new DiningNavigation(this).open(restaurants.optJSONObject(0),"amap"));fallback.addView(button);}
         content.addView(fallback);
     }
     private void finishMap(String restaurantId) {

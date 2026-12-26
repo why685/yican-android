@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 24,
-  "versionName": "1.13.0",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.13.0/YiCan-1.13.0.apk",
+  "versionCode": 25,
+  "versionName": "1.13.1",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.13.1/YiCan-1.13.1.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.13.0/YiCan-1.13.0.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.13.0/YiCan-1.13.0.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.13.1/YiCan-1.13.1.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.13.1/YiCan-1.13.1.apk"
   ],
-  "sha256": "cdda566e10a44bb759875584d001f2ea476fbbfbbd1844d31fd2a6e27686869d",
-  "releaseNotes": "「寻味」新增美食地图，可展开查看、缩放、按城市和收藏筛选，点击标点查看餐厅与视频点评，支持跳转高德地图。567 条探店记录中，399 条有门店或建筑等定位，118 条以橙色圆圈提示大致位置。区域导航仅到周边，出发前请核对分店。保留原菜谱、收藏和个人记录。"
+  "sha256": "13741669d1a3e2a14a05f41f9838590fef702db7d0e4f3a9236b6b57278267f2",
+  "releaseNotes": "寻味改用高德原生地图。在寻味筛选城市、博主或收藏后点「打开高德地图」，即可在应用内查看。支持聚合、查看点评、跳转导航和长按标注。橙圈是大致位置，请核对分店。已复核剩余 42 条记录，保留城市并说明无法定位的原因，不标注猜测坐标。"
 }

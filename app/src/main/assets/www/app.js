@@ -868,8 +868,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.13.0";
-    els.updateCurrentVersion.textContent = info.versionName || "1.13.0";
+    els.currentVersion.textContent = info.versionName || "1.13.1";
+    els.updateCurrentVersion.textContent = info.versionName || "1.13.1";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}

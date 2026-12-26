@@ -10,7 +10,7 @@ import java.util.Set;
 /** Coordinate validation shared by markers, location and generated navigation links. */
 final class DiningMapPolicy {
     static final int MAX_PAYLOAD_CHARS = 192_000;
-    static final int MAX_PLACES = 200;
+    static final int MAX_PLACES = 800;
     private DiningMapPolicy() {}
 
     static String text(JSONObject value, String key, int limit) {
@@ -57,7 +57,7 @@ final class DiningMapPolicy {
         if (json == null || json.length() > MAX_PAYLOAD_CHARS) throw new IllegalArgumentException("地图资料过大");
         JSONObject source = new JSONObject(json), safe = new JSONObject();
         JSONArray input = source.optJSONArray("restaurants"), output = new JSONArray();
-        if (input == null || input.length() > MAX_PLACES) throw new IllegalArgumentException("地图最多展示200个地点，请缩小地区范围");
+        if (input == null || input.length() > MAX_PLACES) throw new IllegalArgumentException("地图最多展示800个地点，请缩小地区范围");
         Set<String> ids = new HashSet<>();
         for (int i = 0; i < input.length(); i++) {
             JSONObject entry = input.optJSONObject(i);
@@ -65,7 +65,14 @@ final class DiningMapPolicy {
             JSONObject item = restaurant(entry.toString());
             String id = item.optString("id");
             if (id.isEmpty() || !ids.add(id)) continue;
+            item.put("approximate", entry.optBoolean("approximate",false));
             output.put(item);
+        }
+        if(!source.optString("pinId").isEmpty()){
+            safe.put("pinId",text(source,"pinId",120));
+            JSONArray center=source.optJSONArray("center");
+            if(center!=null && isCoordinate(center.optDouble(0),center.optDouble(1)))
+                safe.put("center",new JSONArray().put(center.getDouble(0)).put(center.getDouble(1)));
         }
         safe.put("restaurants", output);
         safe.put("city", text(source, "city", 80));

@@ -134,6 +134,7 @@
   addEventListener('pagehide',()=>persistDraft());
   Object.assign(window.YiCanNative,{
     onDiningMapOpen(id){open(id);},
+    onDiningMapPin(data){DiningAtlas.confirmNativePin(data);},
     onDiningLocation(result){DiningAtlas.located(result);},
     onDiningPlaces(data){
       if(!placeRequest||data?.requestId!==placeRequest||state.view!=='dining-editor')return;

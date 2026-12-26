@@ -640,3 +640,32 @@ test('market references share one map circle; districts and city clues are searc
  assert.equal(geo(user),user);
  assert.equal(P.area(user),null);
 });
+
+test('native AMap passes GCJ02 directly and keeps distinct reviews and rough locations',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const payload=C.nativePayload(restaurants,r=>P.area(r));
+ const rows=payload.restaurants;
+ assert.equal(rows.length,517);
+ assert.equal(rows.filter(r=>r.approximate).length,118);
+ assert.ok(JSON.stringify(payload).length<192000);
+ for(const p of rows){
+  const r=restaurants.find(x=>x.id===p.id),target=p.approximate?P.area(r):r;
+  assert.equal(p.latitude,target.latitude);
+  assert.equal(p.longitude,target.longitude);
+  assert.equal(p.coordinateSystem,'GCJ02');
+  assert.ok(p.address && p.name && !p.visits);
+ }
+});
+
+test('reviewed city-only rows keep their city and reason without creating map points',()=>{
+ const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
+ const unplaced=restaurants.filter(r=>r.city&&!C.verified(r)&&!P.area(r)?.latitude);
+ assert.equal(unplaced.length,42);
+ assert.equal(restaurants.filter(P.locationNote).length,42);
+ assert.equal(C.nativePayload(unplaced,r=>P.area(r)).restaurants.length,0);
+ for(const r of unplaced){
+  assert.ok(P.locationNote(r));
+  assert.equal(P.locationNote({...r,visits:[]}), '');
+  assert.equal(P.locationNote({...r,address:'本机标注',addressVerified:true}), '');
+ }
+});

@@ -651,7 +651,57 @@
   function displayName(r){
     return evidence(r)?.displayName||r.name;
   }
-  const api={areas,area,points,merchantPoints,candidates,unlinked,placeName,displayName,enrich,building,evidence,candidate};
+  const unresolved=new Map([
+    ["suipo:BV1Ncxb6xExU:original",{"id":"suipo:BV1Ncxb6xExU:original","bv":"BV1Ncxb6xExU","reason":"长沙国金、坡子街和四方坪等地均有同名店，片中菜品及价格不能区分门店。"}],
+    ["suipo:BV1RWWrznEM4:original",{"id":"suipo:BV1RWWrznEM4:original","bv":"BV1RWWrznEM4","reason":"广州宜安广场和合景国际金融广场均有利苑，未找到对应商场标识。"}],
+    ["suipo:BV1m1UUY7E2j:original",{"id":"suipo:BV1m1UUY7E2j:original","bv":"BV1m1UUY7E2j","reason":"片中是北京方中山，弹幕提及的紫荆山总店在郑州，不能作为此次位置。"}],
+    ["suipo:BV12S421d72T:original",{"id":"suipo:BV12S421d72T:original","bv":"BV12S421d72T","reason":"视频为外卖测评，未见可关联订单的出餐门店。"}],
+    ["suipo:BV1GV4y1M76d:original",{"id":"suipo:BV1GV4y1M76d:original","bv":"BV1GV4y1M76d","reason":"团结湖的弹幕是价格比较，老店已迁址，不能据此标注拍摄位置。"}],
+    ["suipo:BV1PM411X7Ld:original",{"id":"suipo:BV1PM411X7Ld:original","bv":"BV1PM411X7Ld","reason":"深圳八合里有多家门店，节目未给出可区分的分店名或商圈。"}],
+    ["suipo:BV1Lu4m1A74L:original",{"id":"suipo:BV1Lu4m1A74L:original","bv":"BV1Lu4m1A74L","reason":"灰瓦门头不足以分辨徐州各店，评论只提总店，未说明拍摄于总店。"}],
+    ["suipo:BV1Mj411t75s:roast-meat",{"id":"suipo:BV1Mj411t75s:roast-meat","bv":"BV1Mj411t75s","reason":"片中可识别港式烧腊，未见店名，不能借用同片另一家餐厅的位置。"}],
+    ["suipo:BV1Mj411t75s:gaga",{"id":"suipo:BV1Mj411t75s:gaga","bv":"BV1Mj411t75s","reason":"片中可辨"}],
+    ["suipo:BV1YT4y1s7Sh:original",{"id":"suipo:BV1YT4y1s7Sh:original","bv":"BV1YT4y1s7Sh","reason":"蓝底招牌及油泼面价格不足以确认北京具体面馆。"}],
+    ["suipo:BV1dA4y1R7fX:nearby-takeaway",{"id":"suipo:BV1dA4y1R7fX:nearby-takeaway","bv":"BV1dA4y1R7fX","reason":"未具名外卖只提住宅附近，未提供商家地址。"}],
+    ["suipo:BV1dA4y1R7fX:lobster-takeaway",{"id":"suipo:BV1dA4y1R7fX:lobster-takeaway","bv":"BV1dA4y1R7fX","reason":"龙虾麻婆豆腐及标价无法唯一对应出餐商家。"}],
+    ["suipo:BV19M411o7LB:original",{"id":"suipo:BV19M411o7LB:original","bv":"BV19M411o7LB","reason":"片中为乐山路边无名摊，弹幕所说桥下分店没有可核实的具体桥名。"}],
+    ["suipo:BV1514y1m7p7:original",{"id":"suipo:BV1514y1m7p7:original","bv":"BV1514y1m7p7","reason":"多家那家小馆均有传统门脸，海外开分店和门口鹦鹉的描述未能对应北京具体店。"}],
+    ["suipo:BV1Qk4y1K7gH:original",{"id":"suipo:BV1Qk4y1K7gH:original","bv":"BV1Qk4y1K7gH","reason":"贵阳多家树厨均有相似招牌，榜单和菜品不能确认分店。"}],
+    ["suipo:BV1L34y1b7dC:original",{"id":"suipo:BV1L34y1b7dC:original","bv":"BV1L34y1b7dC","reason":"视频账单和菜品未能对应具体大鸭梨门店。"}],
+    ["suipo:BV14V4y1Q7Cy:original",{"id":"suipo:BV14V4y1Q7Cy:original","bv":"BV14V4y1Q7Cy","reason":"弹幕提到沈阳总店作价格比较，未说明北京拍摄地。"}],
+    ["suipo:BV1k3411P7Xn:original",{"id":"suipo:BV1k3411P7Xn:original","bv":"BV1k3411P7Xn","reason":"同期北京有多家肆月河豚，招牌菜和包间布置不足以区分商场。"}],
+    ["suipo:BV1FT411D7an:original",{"id":"suipo:BV1FT411D7an:original","bv":"BV1FT411D7an","reason":"朝阳门和翠微路均有惠丰堂，片头木门未见可辨认的街道标志。"}],
+    ["suipo:BV17v4y137VB:original",{"id":"suipo:BV17v4y137VB:original","bv":"BV17v4y137VB","reason":"海底捞外卖未显示配送门店，评论中的总店采购信息并非本次订单地址。"}],
+    ["suipo:BV1AY4y1k7NG:original",{"id":"suipo:BV1AY4y1k7NG:original","bv":"BV1AY4y1k7NG","reason":"同庆楼外卖缺少分店凭据，金宝汇和大钟寺均不能排除。"}],
+    ["suipo:BV1NW4y1k7wM:original",{"id":"suipo:BV1NW4y1k7wM:original","bv":"BV1NW4y1k7wM","reason":"鸡肉堡外带盲测只确认品牌，未见取餐门店或订单地址。"}],
+    ["suipo:BV1NW4y1k7wM:wallace",{"id":"suipo:BV1NW4y1k7wM:wallace","bv":"BV1NW4y1k7wM","reason":"鸡肉堡外带盲测只确认品牌，未见取餐门店或订单地址。"}],
+    ["suipo:BV1NW4y1k7wM:burgerking",{"id":"suipo:BV1NW4y1k7wM:burgerking","bv":"BV1NW4y1k7wM","reason":"鸡肉堡外带盲测只确认品牌，未见取餐门店或订单地址。"}],
+    ["suipo:BV1NW4y1k7wM:kfc",{"id":"suipo:BV1NW4y1k7wM:kfc","bv":"BV1NW4y1k7wM","reason":"鸡肉堡外带盲测只确认品牌，未见取餐门店或订单地址。"}],
+    ["suipo:BV1NW4y1k7wM:shakeshack",{"id":"suipo:BV1NW4y1k7wM:shakeshack","bv":"BV1NW4y1k7wM","reason":"鸡肉堡外带盲测只确认品牌，未见取餐门店或订单地址。"}],
+    ["suipo:BV1jS4y1i78s:original",{"id":"suipo:BV1jS4y1i78s:original","bv":"BV1jS4y1i78s","reason":"低价东北菜外卖未展示店名，网友提到的餐厅无法对应本组订单。"}],
+    ["suipo:BV1jS4y1i78s:higher-price",{"id":"suipo:BV1jS4y1i78s:higher-price","bv":"BV1jS4y1i78s","reason":"高价东北菜外卖未展示店名，弹幕猜测没有订单或门头佐证。"}],
+    ["suipo:BV1jR4y1f7ij:original",{"id":"suipo:BV1jR4y1f7ij:original","bv":"BV1jR4y1f7ij","reason":"炸鸡购买对比未给出取餐地址，不能假设各品牌在同一商圈。"}],
+    ["suipo:BV1jR4y1f7ij:kfc",{"id":"suipo:BV1jR4y1f7ij:kfc","bv":"BV1jR4y1f7ij","reason":"炸鸡购买对比未给出取餐地址，不能假设各品牌在同一商圈。"}],
+    ["suipo:BV1jR4y1f7ij:yongshun",{"id":"suipo:BV1jR4y1f7ij:yongshun","bv":"BV1jR4y1f7ij","reason":"弹幕提到通州总店是个人购买偏好，无法证明视频样品来自该店。"}],
+    ["suipo:BV1jR4y1f7ij:mcdonalds",{"id":"suipo:BV1jR4y1f7ij:mcdonalds","bv":"BV1jR4y1f7ij","reason":"炸鸡购买对比未给出取餐地址，不能假设各品牌在同一商圈。"}],
+    ["suipo:BV1sg411q78k:original",{"id":"suipo:BV1sg411q78k:original","bv":"BV1sg411q78k","reason":"顺峰山庄招牌未注明门店，白家庄为观众个人经历，无法确定片中商圈。"}],
+    ["suipo:BV1S14y147x6:original",{"id":"suipo:BV1S14y147x6:original","bv":"BV1S14y147x6","reason":"广义街和前门均有致美楼，八大楼主题未指明分店。"}],
+    ["suipo:BV1FD4y1x77u:original",{"id":"suipo:BV1FD4y1x77u:original","bv":"BV1FD4y1x77u","reason":"外卖样品未具名，家常菜组合无法确认供应商或配送地址。"}],
+    ["suipo:BV1nN4y1K7CE:original",{"id":"suipo:BV1nN4y1K7CE:original","bv":"BV1nN4y1K7CE","reason":"片中俏江南餐具为品牌标识，未见可区分分店的楼宇或街道信息。"}],
+    ["suipo:BV1ve411K77N:original",{"id":"suipo:BV1ve411K77N:original","bv":"BV1ve411K77N","reason":"秀儿旗下有多家门店，烤鸭定价和总店说法不足以指向具体餐厅。"}],
+    ["suipo:BV1Ze4y1d78e:original",{"id":"suipo:BV1Ze4y1d78e:original","bv":"BV1Ze4y1d78e","reason":"凉山驻京办主题不能区分北锣鼓巷与工体一带的同名店，也不能用办事机构地址代替餐厅。"}],
+    ["suipo:BV1pV4y1u76h:unnamed-delivery",{"id":"suipo:BV1pV4y1u76h:unnamed-delivery","bv":"BV1pV4y1u76h","reason":"未具名外卖组合未见分店凭据，不能用单个菜名匹配店址。"}],
+    ["suipo:BV14U4y1k7xU:original",{"id":"suipo:BV14U4y1k7xU:original","bv":"BV14U4y1k7xU","reason":"评论只提商场餐饮，未提供商场名称或周边地标。"}],
+    ["suipo:BV1o34y1x7Jc:original",{"id":"suipo:BV1o34y1x7Jc:original","bv":"BV1o34y1x7Jc","reason":"金宝街与德胜门均有厉家菜，菜单和服务费不能确定分店，候选地址仅供搜索。"}],
+    ["suipo:BV1va411W7ai:original",{"id":"suipo:BV1va411W7ai:original","bv":"BV1va411W7ai","reason":"同品牌多家店供应套餐，服务费比例不足以确认万豪店。"}]
+  ]);
+  function locationNote(r){
+    const entry=unresolved.get(r?.id);
+    if(!entry||r.addressVerified||r.latitude!=null||r.longitude!=null||r.poiId||
+       (r.address&&r.address!==clues.get(r.id)?.address)||!r.visits?.some(v=>v.bvid===entry.bv))return '';
+    return entry.reason;
+  }
+  const api={locationNote,areas,area,points,merchantPoints,candidates,unlinked,placeName,displayName,enrich,building,evidence,candidate};
   if(typeof module!=='undefined')module.exports=api;
   else root.DiningPoints=api;
 })(globalThis);

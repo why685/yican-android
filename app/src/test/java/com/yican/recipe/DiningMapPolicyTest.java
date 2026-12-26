@@ -7,6 +7,17 @@ import java.util.List;
 import static org.junit.Assert.*;
 
 public class DiningMapPolicyTest {
+    @Test public void nationwidePayloadRetainsAreasAndPinRequests() throws Exception {
+        JSONArray rows=new JSONArray();
+        for(int i=0;i<517;i++)rows.put(restaurant().put("id","r"+i).put("approximate",i>=399));
+        JSONObject data=DiningMapPolicy.payload(new JSONObject().put("restaurants",rows).toString());
+        assertEquals(517,data.getJSONArray("restaurants").length());
+        assertTrue(data.getJSONArray("restaurants").getJSONObject(516).getBoolean("approximate"));
+        assertFalse(data.getJSONArray("restaurants").getJSONObject(398).getBoolean("approximate"));
+        JSONObject pin=DiningMapPolicy.payload(new JSONObject().put("restaurants",new JSONArray()).put("pinId","r").put("center",new JSONArray("[39,116]")).toString());
+        assertEquals("r",pin.getString("pinId"));
+        assertEquals(116,pin.getJSONArray("center").getInt(1));
+    }
     private JSONObject restaurant() throws Exception {
         return new JSONObject().put("id","store:1").put("name","示例饭店（甲分店）")
                 .put("city","北京").put("address","示例街1号").put("addressVerified",true)

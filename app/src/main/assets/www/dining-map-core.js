@@ -88,7 +88,18 @@
     const query=[r.city||r.province,r.name,r.branch,r.address].filter(v=>v&&!/原片|待确认|线索|未明确/.test(v)).join(' ');
     return host+'search?keyword='+enc(query||r.name)+'&view=map&src=YiCan';
   }
-  const api={authors,verified,compact,areaDestination,doorDestination,destination,pins,webUrl,group,byAuthor,gcj,wgs};
+  function nativePayload(rows,areaFor,city='',selectedId=''){
+    const restaurants=[];
+    for(const r of rows){
+      const rough=!verified(r),p=rough?areaDestination(areaFor(r)):r;
+      if(!p)continue;
+      restaurants.push({id:r.id,name:[r.name,r.branch].filter(Boolean).join(' · ').slice(0,120),
+        address:p.address,latitude:p.latitude,longitude:p.longitude,coordinateSystem:'GCJ02',
+        addressVerified:true,approximate:rough});
+    }
+    return {city,selectedId,restaurants};
+  }
+  const api={nativePayload,authors,verified,compact,areaDestination,doorDestination,destination,pins,webUrl,group,byAuthor,gcj,wgs};
   if(typeof module!=='undefined')module.exports=api;
   else root.AtlasCore=api;
 })(globalThis);

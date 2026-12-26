@@ -42,7 +42,7 @@ final class DiningMapController {
             if (destroyed) return;
             try {
                 JSONObject payload = DiningMapPolicy.payload(payloadJson);
-                if (payload.getJSONArray("restaurants").length() == 0) { message("暂无已确认地图位置，请先核对具体分店地址"); return; }
+                if (!payload.has("pinId") && payload.getJSONArray("restaurants").length() == 0) { message("暂无已确认地图位置，请先核对具体分店地址"); return; }
                 if (!configured()) { message("应用内地图尚未配置高德Key，仍可使用列表和外部地图"); return; }
                 consent(() -> {
                     Intent intent = new Intent(activity, DiningMapActivity.class);
@@ -70,6 +70,11 @@ final class DiningMapController {
     boolean handleActivityResult(int requestCode, int resultCode, Intent data) {
         if (requestCode != MAP_REQUEST) return false;
         if (resultCode == Activity.RESULT_OK && data != null) {
+            String pin = data.getStringExtra("pin");
+            if(pin!=null && pin.length()<120)try{
+                double lat=data.getDoubleExtra("lat",0),lng=data.getDoubleExtra("lng",0);
+                if(DiningMapPolicy.isCoordinate(lat,lng))send("onDiningMapPin",new JSONObject().put("id",pin).put("latitude",lat).put("longitude",lng));
+            }catch(Exception ignored){}
             String camera = data.getStringExtra(DiningMapActivity.EXTRA_CAMERA);
             if (camera != null && camera.length() < 500) { lastCamera = camera; lastMapSignature = openedSignature; }
             String id = data.getStringExtra(DiningMapActivity.EXTRA_RESTAURANT_ID);

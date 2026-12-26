@@ -6,7 +6,7 @@
 .am .am-row{flex:none;overflow:auto;scrollbar-width:none;white-space:nowrap;padding:4px 0}
 .am .am-row small{margin-left:auto;color:#73655e;font-size:11px}
 .am button[data-atlas],.am .am-row>a{flex:none;font-size:13px;line-height:1.4;background:#fff;border:1px solid #eddfda;border-radius:20px;min-height:34px;padding:6px 11px;color:#583b34;text-decoration:none;box-shadow:none}
-.am button[data-atlas][aria-pressed=true],.am button[data-atlas=expand],.am button[data-atlas=savepin],.am button[data-atlas=consent]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.am button[data-atlas][aria-pressed=true],.am button[data-atlas=native],.am button[data-atlas=expand],.am button[data-atlas=savepin],.am button[data-atlas=consent]{background:var(--accent);color:#fff;border-color:var(--accent)}
 .am .am-cities button[data-atlas]{background:var(--tint);border-color:transparent;color:var(--accent);min-height:32px}
 .am .am-authors{margin-top:3px;font-size:14px}
 .am .am-feature{display:block;text-align:left;background:#fff8f2;width:100%;padding:11px;border-radius:13px;overflow-wrap:anywhere;font-size:14px}
@@ -34,7 +34,7 @@
 #view-food-map .wj-back{display:flex;align-items:center;justify-content:space-between;gap:6px;flex:none;padding:0}
 #view-food-map .wj-back h1{font-size:18px;margin:0}
 #view-food-map .am-frame{flex:1;min-height:0;height:auto;border-radius:16px}
-#view-food-map .am-tray{flex:none;max-height:27vh;overflow:auto;overscroll-behavior:contain}
+#view-food-map .am-tray{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
 .am .am-card{border-bottom:1px solid #ede7df;padding:5px 0}
 .am .am-card button[data-dining-open]{text-align:left;flex:1;padding:3px 0;min-width:0;overflow-wrap:anywhere}
 .am-card strong{display:block;font-size:16px}
@@ -43,6 +43,7 @@
 .am-pin p{margin:3px 0}
 .am-pin button{margin-right:8px}
 @media(max-width:380px){.am button[data-atlas],.am .am-row>a{font-size:12px;padding:5px 8px}.am .am-row{gap:4px}}
+#view-food-map .am-frame + .am-tray{flex:none;max-height:27vh}
 @media(max-height:500px){#view-food-map{overflow:auto}#view-food-map .am-frame{min-height:215px}#view-food-map .am-tray{max-height:150px}}
 #view-taste .wj-tools [data-dining-pick]{font-size:13px;background:var(--soft);border-radius:22px;padding:0 10px;min-height:38px;white-space:nowrap}
 
