@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 28,
-  "versionName": "1.15.1",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.1/YiCan-1.15.1.apk",
+  "versionCode": 29,
+  "versionName": "1.15.2",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.2/YiCan-1.15.2.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.1/YiCan-1.15.1.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.15.1/YiCan-1.15.1.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.2/YiCan-1.15.2.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.15.2/YiCan-1.15.2.apk"
   ],
-  "sha256": "a36b6167f90db43fbdfd0c817a5b19e621ad1b67e3feaad929f74dee4b28eeb9",
-  "releaseNotes": "精简寻味餐厅筛选，补充 167 份做法的菜系或分类参考。菜谱详情移除来源栏，新增看视频和搜视频入口。"
+  "sha256": "5c780fad74908ffbdc879c5495d9a14ccbf8d8b358027a6170ea8a9fb1287965",
+  "releaseNotes": "新增老饭骨 16 份、村驴 3 份做法和隋坡廊坊老来顺探店，保留上版的餐厅分类、菜系补录和菜谱视频跳转。"
 }

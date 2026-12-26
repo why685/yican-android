@@ -7,6 +7,27 @@ const {loadBuiltins, validate} = require('../tools/check-weekly-content.cjs');
 const ledger = require('../docs/weekly-20261215.json');
 const data = loadBuiltins();
 const {recipes,restaurants} = data.batch;
+test('Dec 27 continuation preserves historical and incremental sources, prices and variants',()=>{
+  const entries=require('../docs/weekly-20261227.json').entries;
+  assert.equal(entries.length,22);
+  assert.equal(entries.filter(x=>x.history).length,12);
+  assert.equal(entries.filter(x=>x.status==='reviewed').length,20);
+  assert.deepEqual(entries.filter(x=>x.status!=='reviewed').map(x=>x.status),['excluded','excluded']);
+  const {recipes,restaurants}=data.nextBatch;
+  assert.equal(recipes.filter(x=>x.source==='村驴').length,3);
+  assert.equal(recipes.filter(x=>x.source==='老饭骨').length,16);
+  assert.equal(model.dishes(recipes).find(g=>g.some(x=>x.name==='乾隆白菜')).length,2);
+  const lamb=recipes.find(x=>x.name==='烧羊肉');
+  assert.equal(lamb.ingredients[0].amount,'3公斤');
+  assert.equal(lamb.ingredients.find(x=>x.name==='盐').amount,'105克');
+  assert.equal(recipes.find(x=>x.name==='唐山煨肘子').steps.some(x=>x[1].includes('20分钟')),true);
+  assert.equal(restaurants.length,1);
+  const r=data.restaurants.find(x=>x.id===restaurants[0].id);
+  assert.equal(r.name,'老来顺');
+  assert.equal(r.visits[0].totalCost,347);
+  assert.deepEqual(r.visits[0].reviewedDishes.map(x=>x.price??null),[null,80,90,null,80,25]);
+  assert.equal(r.addressVerified,false);
+});
 const byName = name => recipes.find(x=>x.name===name);
 
 test('weekly sources resolve to the actual built-in lists and preserve frozen counts',()=>{
@@ -14,9 +35,9 @@ test('weekly sources resolve to the actual built-in lists and preserve frozen co
   assert.equal(ledger.entries.length,21);
   assert.equal(recipes.length,14);
   assert.equal(restaurants.length,1);
-  assert.equal(data.recipes.length,513+recipes.length+require('../docs/laofangu-review.json').length);
-  assert.equal(data.restaurants.length,566+restaurants.length);
-  assert.equal(data.restaurants.flatMap(x=>x.visits).flatMap(x=>x.reviewedDishes).length,2734+6);
+  assert.equal(data.recipes.length,513+recipes.length+19+require('../docs/laofangu-review.json').length);
+  assert.equal(data.restaurants.length,566+restaurants.length+1);
+  assert.equal(data.restaurants.flatMap(x=>x.visits).flatMap(x=>x.reviewedDishes).length,2734+6+6);
   assert.equal(new Set(data.recipes.map(core.recipeRef)).size,data.recipes.length);
   for (const e of ledger.entries) {
     const rows=data.recipes.filter(x=>x.video===e.url);

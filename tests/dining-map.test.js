@@ -660,8 +660,10 @@ test('native AMap passes GCJ02 directly and keeps distinct reviews and rough loc
 test('reviewed city-only rows keep their city and reason without creating map points',()=>{
  const {restaurants}=require('../tools/check-weekly-content.cjs').loadBuiltins();
  const unplaced=restaurants.filter(r=>r.city&&!C.verified(r)&&!P.area(r)?.latitude);
- assert.equal(unplaced.length,42);
- assert.equal(restaurants.filter(P.locationNote).length,42);
+ assert.equal(unplaced.filter(r=>r.id!=='suipo:BV1XGmmzxEFX:original').length,42);
+ assert.equal(unplaced.length,43);
+ assert.match(P.locationNote(unplaced.find(r=>r.id==='suipo:BV1XGmmzxEFX:original')),/廊坊/);
+ assert.equal(restaurants.filter(P.locationNote).length,43);
  assert.equal(C.nativePayload(unplaced,r=>P.area(r)).restaurants.length,0);
  for(const r of unplaced){
   assert.ok(P.locationNote(r));

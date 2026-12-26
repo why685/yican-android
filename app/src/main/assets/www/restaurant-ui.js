@@ -4,7 +4,8 @@
   const labels={recommended:'推荐',mixed:'褒贬不一',not_recommended:'不推荐',unknown:'未明确'};
   const builtin=[
     ...(window.SUIPO_RESTAURANTS || []),
-    ...(window.WEEKLY_20261215?.restaurants || [])
+    ...(window.WEEKLY_20261215?.restaurants || []),
+    ...(window.WEEKLY_20261227?.restaurants || [])
   ].map(DiningPoints.enrich).map(D.normalizeRestaurant).filter(Boolean);
   let store;try{store=D.normalizeStore(JSON.parse(localStorage.getItem(D.STORAGE_KEY)||'{}'));}catch(_){store=D.normalizeStore();}
   let filters={province:'',city:'',district:'',cuisine:'',query:'',budget:'all',sentiment:'all',nearby:false,saved:false};

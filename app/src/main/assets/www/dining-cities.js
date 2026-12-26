@@ -4,6 +4,7 @@
 // Additional group views centred on the covered areas in Luyi, Handan, Tianwaicun and Nalati (WGS84).
 // Shangrao group centred on the covered Wuyuan scenic area.
 window.DiningCities={
+"廊坊市": [39.52079,116.71471,1804540],
 "上饶市": [29.53071,117.79107],
 "周口市": [33.86207, 115.47881],
 "邯郸市": [36.62576, 114.5334],

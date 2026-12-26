@@ -20,7 +20,8 @@ const builtInRecipes = [
   ...detailedRecipes,
   ...(window.CUNLV_RECIPES || []),
   ...(window.LAOFANGU_RECIPES || []),
-  ...(window.WEEKLY_20261215?.recipes || [])
+  ...(window.WEEKLY_20261215?.recipes || []),
+  ...(window.WEEKLY_20261227?.recipes || [])
 ];
 
 for (const recipe of builtInRecipes) Object.assign(recipe, Core.classifyRecipe(recipe));
@@ -876,8 +877,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.15.1";
-    els.updateCurrentVersion.textContent = info.versionName || "1.15.1";
+    els.currentVersion.textContent = info.versionName || "1.15.2";
+    els.updateCurrentVersion.textContent = info.versionName || "1.15.2";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}

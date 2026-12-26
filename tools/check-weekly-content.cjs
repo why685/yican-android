@@ -7,6 +7,7 @@ const crypto = require('node:crypto');
 const {reviewErrors, stableId, validEvidence} = require('./cunlv/review-policy.cjs');
 const {validateSourceIdentity} = require('./dining-coverage-policy.cjs');
 const ledger = require('../docs/weekly-20261215.json');
+const nextLedger = require('../docs/weekly-20261227.json');
 const www = path.join(__dirname, '../app/src/main/assets/www');
 const read = name => fs.readFileSync(path.join(www, name), 'utf8');
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -25,10 +26,16 @@ function loadBuiltins() {
     if (file === 'restaurant-ui.js') code = code.split('let store;')[0] + '\nwindow.loadedDining=builtin;})();';
     vm.runInContext(code, ctx, {filename:file, timeout:5000});
   }
-  return JSON.parse(JSON.stringify({recipes:ctx.loadedRecipes, restaurants:ctx.loadedDining, batch:ctx.WEEKLY_20261215}));
+  return JSON.parse(JSON.stringify({recipes:ctx.loadedRecipes, restaurants:ctx.loadedDining, batch:ctx.WEEKLY_20261215,nextBatch:ctx.WEEKLY_20261227}));
 }
 
-function validate({recipes, restaurants, batch}) {
+function validate(data) {
+  validateBatch(data,ledger);
+  validateBatch({...data,batch:data.nextBatch},nextLedger);
+  const entries=[...ledger.entries,...nextLedger.entries];
+  assert.equal(new Set(entries.map(x=>x.bvid)).size,entries.length);
+}
+function validateBatch({recipes, restaurants, batch},ledger) {
   assert.equal(new Set(recipes.map(r=>r.id)).size, recipes.length, '菜谱 ID 冲突');
   assert.equal(new Set(restaurants.map(r=>r.id)).size, restaurants.length, '餐厅 ID 冲突');
   const byBV = new Map(ledger.entries.map(e=>[e.bvid,e]));
@@ -115,13 +122,13 @@ function validate({recipes, restaurants, batch}) {
   assert.equal(records.size,0,'来源清单有未加载条目');
 }
 
-function verifyLocal(qa) {
-  const run = path.join(qa,'weekly/runs',ledger.run);
+function verifyLocal(qa, ledger, extra) {
+  const run = extra || path.join(qa,'weekly/runs',ledger.run);
   const json = file => JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''));
   const queue = json(path.join(run,'queue.json'));
-  assert.deepEqual(json(path.join(run,'sources.json')),ledger.sources);
+  assert.deepEqual(json(path.join(run,'sources.json')),extra ? ledger.scan : ledger.sources);
   assert.deepEqual(queue.map(x=>x.bvid),ledger.entries.map(x=>x.bvid));
-  const root = fs.realpathSync(path.join(qa,'dining'));
+  const root = fs.realpathSync(extra || path.join(qa,'dining'));
   for (const [i,e] of ledger.entries.entries()) {
     const q = queue[i];
     for (const key of ['authorMid','uploaderMid','authorName','url','publishedAt']) assert.equal(q[key],e[key],e.bvid);
@@ -156,9 +163,11 @@ function verifyLocal(qa) {
 if (require.main===module) {
   const data=loadBuiltins();
   validate(data);
-  verifyLocal(process.argv[2] || 'E:/一餐/quality-assurance');
-  console.log(JSON.stringify({sources:ledger.entries.length, evidence:ledger.entries.length*files.length,
-    recipes:data.recipes.length, restaurants:data.restaurants.length, weeklyRecipes:data.batch.recipes.length,
-    weeklyRestaurants:data.batch.restaurants.length}));
+  const qa=process.argv[2] || 'E:/一餐/quality-assurance';
+  verifyLocal(qa,ledger);
+  verifyLocal(qa,nextLedger,process.argv[3] || 'E:/Codex/2026-12-27/味决补录');
+  console.log(JSON.stringify({sources:ledger.entries.length+nextLedger.entries.length, evidence:(ledger.entries.length+nextLedger.entries.length)*files.length,
+    recipes:data.recipes.length, restaurants:data.restaurants.length, weeklyRecipes:data.batch.recipes.length+data.nextBatch.recipes.length,
+    weeklyRestaurants:data.batch.restaurants.length+data.nextBatch.restaurants.length}));
 }
 module.exports={loadBuiltins,validate};

@@ -1,0 +1,1567 @@
+{
+  "schemaVersion": 1,
+  "run": "20261227",
+  "scan": [
+    {
+      "source": "特厨隋坡",
+      "mid": 3546888255048212,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2026-12-20T11:30:00+08:00",
+      "seen": 3
+    },
+    {
+      "source": "特厨隋卞",
+      "mid": 1462401621,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2025-05-22T23:05:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "特厨做饭_",
+      "mid": 3493079591946694,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2025-10-19T17:30:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "老饭骨",
+      "mid": 419872064,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2026-12-26T18:00:00+08:00",
+      "seen": 10
+    },
+    {
+      "source": "村驴",
+      "mid": 417298480,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2026-12-24T09:30:00+08:00",
+      "seen": 7
+    }
+  ],
+  "sources": [
+    {
+      "source": "特厨隋坡",
+      "mid": 3546888255048212,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2026-12-20T11:30:00+08:00",
+      "seen": 2
+    },
+    {
+      "source": "特厨隋卞",
+      "mid": 1462401621,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2025-05-22T23:05:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "特厨做饭_",
+      "mid": 3493079591946694,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2025-10-19T17:30:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "老饭骨",
+      "mid": 419872064,
+      "since": "2026-11-12T18:00:00+08:00",
+      "latest": "2026-12-26T18:00:00+08:00",
+      "seen": 17
+    },
+    {
+      "source": "村驴",
+      "mid": 417298480,
+      "since": "2026-12-07T15:48:51+08:00",
+      "latest": "2026-12-24T09:30:00+08:00",
+      "seen": 3
+    }
+  ],
+  "entries": [
+    {
+      "bvid": "BV1EpUpziEmp",
+      "authorMid": 3546888255048212,
+      "authorName": "特厨隋坡",
+      "uploaderMid": 3546888255048212,
+      "publishedAt": "2026-12-20T11:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1EpUpziEmp/",
+      "title": "隋坡做菜？！终于要重新跟你们做菜了",
+      "cid": 44602361744,
+      "duration": 47,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1EpUpziEmp/source.json",
+          "sha256": "621bf5ba3945fb6a245c0dd76ca80eca8b74050d457c470a6e218ca9511cc0bc"
+        },
+        {
+          "path": "evidence/BV1EpUpziEmp/original-view-api.json",
+          "sha256": "6b8a6f05a35ab06b9c0f45cb8ea62be04de36cd28b55345b28286490eeffbd5f"
+        },
+        {
+          "path": "evidence/BV1EpUpziEmp/transcript-small.json",
+          "sha256": "1c54b444d6924c0c40e2d2df872b4833c748f81aea4afc1026b4a751c0780fae"
+        },
+        {
+          "path": "evidence/BV1EpUpziEmp/review-video.mp4",
+          "sha256": "76204db8eaa865d6c79c54e8c77538fc9db88b394f83b9bd1d5a34eb12e3636d"
+        },
+        {
+          "path": "evidence/BV1EpUpziEmp/audio.m4a",
+          "sha256": "b633d0b693fd9183bf4ae9e430ce508885e8268a1d0a782aa7b25bb2bc72d92d"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "隋坡出镜",
+      "times": [
+        2,
+        15,
+        26,
+        39
+      ],
+      "reason": "隋坡预告恢复更新和羊肉系列，未演示完整做法。"
+    },
+    {
+      "bvid": "BV1XGmmzxEFX",
+      "authorMid": 3546888255048212,
+      "authorName": "特厨隋坡",
+      "uploaderMid": 3546888255048212,
+      "publishedAt": "2026-12-17T11:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1XGmmzxEFX/",
+      "title": "特厨探店|吃着特别踏实的饭是啥样？！",
+      "cid": 44490883245,
+      "duration": 197,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1XGmmzxEFX/source.json",
+          "sha256": "174aa2fc9cd4bf4949ab516fe07bc997abc422ce6447d5562d14dd721457b417"
+        },
+        {
+          "path": "evidence/BV1XGmmzxEFX/original-view-api.json",
+          "sha256": "b211581d9849ccf41959c4e9ca9e73df049bbf38bff49f2e446e22e504284c90"
+        },
+        {
+          "path": "evidence/BV1XGmmzxEFX/transcript-small.json",
+          "sha256": "6a15a78ea6ed96bdc9d9afad39123841d350d4a7b49d74362ba9a4afeae28341"
+        },
+        {
+          "path": "evidence/BV1XGmmzxEFX/review-video.mp4",
+          "sha256": "9329b5d60bf83759d018ddb8b5ff6f62f424cc52ba68ccec467f91326923ce90"
+        },
+        {
+          "path": "evidence/BV1XGmmzxEFX/audio.m4a",
+          "sha256": "aee5460ff7c3d93fcf4ab8cd8b547fc973b3aa3ea70703a3de3ad1ad7dd1d855"
+        }
+      ],
+      "items": [
+        {
+          "id": "suipo:BV1XGmmzxEFX:original",
+          "name": "老来顺",
+          "kind": "restaurant",
+          "status": "reviewed-included",
+          "sha256": "4f51cacc8cace24a20a815c53d4e4c2014f4365c3aa4ca9fc6beaf3656d63161"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "隋坡出镜",
+      "times": [
+        8,
+        9,
+        17,
+        29,
+        59,
+        98,
+        103,
+        127,
+        156,
+        187
+      ],
+      "reason": "核对门头、四道砂锅标价、泡饼及花生米片段和整桌账单，分店地址待确认。"
+    },
+    {
+      "bvid": "BV13UULziE67",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-19T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV13UULziE67/",
+      "title": "养一团能传家的老面肥？非遗小包子！",
+      "cid": 44581650630,
+      "duration": 727,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV13UULziE67/source.json",
+          "sha256": "44c9ba22b199b21f7c7b86b6b582c3f004fe75c4ca6574791c07fbc582f9bbf6"
+        },
+        {
+          "path": "evidence/BV13UULziE67/original-view-api.json",
+          "sha256": "3862d513660effbc2eb63e41ea4c9b98dbd84503ddb69db214bfc4d6152f5e72"
+        },
+        {
+          "path": "evidence/BV13UULziE67/transcript-small.json",
+          "sha256": "ceef0de37ca3b6bf210b628f577569b1846e2a87ec3701c5ef022b2b5b37a088"
+        },
+        {
+          "path": "evidence/BV13UULziE67/review-video.mp4",
+          "sha256": "fd33fac1cd6682557498db0e0a580e7bc08d262f3596e7c648a6e08f0379b443"
+        },
+        {
+          "path": "evidence/BV13UULziE67/audio.m4a",
+          "sha256": "0a2adc7bbf30d3fbc3f8c7b07e2a66d9d1b05ee9684445fd0808773ef53930a1"
+        }
+      ],
+      "items": [
+        {
+          "id": 10265185918,
+          "name": "老面鲜肉小包子",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "86c8816362bd9ebcca95108e434e5077d9838cbff4951c2808bef3811d8394f1",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "6aa2ec4196f8bd10df9a7370bd507fec6cfb4e2823892d5628b99a23e998d6d6"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        68,
+        117,
+        190,
+        261,
+        389,
+        475,
+        535,
+        563
+      ],
+      "reason": "老面鲜肉小包子。将老面续养、试碱和肉馅打水分开讲，小面剂包等重的鲜肉馅。 面和馅的用量分别示范。起面时间随温度变化，另计头面培养时间。有霉斑或异常气味应弃用。"
+    },
+    {
+      "bvid": "BV1agmozUEJ3",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-17T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1agmozUEJ3/",
+      "title": "用最常见的咖喱做最下饭的牛肉盖饭~咖喱牛肉盖饭",
+      "cid": 44526472261,
+      "duration": 301,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1agmozUEJ3/source.json",
+          "sha256": "a743ca5b1fd10b1e98f87e37f6c84acec25515ce16609ba397df50a5c8acf7d3"
+        },
+        {
+          "path": "evidence/BV1agmozUEJ3/original-view-api.json",
+          "sha256": "315ecb4e05d0cf5c8802f9297c27da053c273fec9ac77105b8ed9dc8a8b34976"
+        },
+        {
+          "path": "evidence/BV1agmozUEJ3/transcript-small.json",
+          "sha256": "9e84dba805256da1d7b785a6f135336594dcb4a00bf022b1235098a2c39b29fd"
+        },
+        {
+          "path": "evidence/BV1agmozUEJ3/review-video.mp4",
+          "sha256": "18ed7acce9d515a30c8dbc2cff79c301e368840a4d8489f51de08bd0d0e883e1"
+        },
+        {
+          "path": "evidence/BV1agmozUEJ3/audio.m4a",
+          "sha256": "4512f4bba207db9949b312d316d3b1f94a84db4b4bd41de999a36077ea89e177"
+        }
+      ],
+      "items": [
+        {
+          "id": 9141310261,
+          "name": "咖喱牛肉盖饭",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "2ba94ce3395e24ce98aabd6351ec8af040b1e92dda5104101d98b12c4b3362e1",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "a51ea39a520a97845b2652af13f0e6d1c3d2076094ba9ff50ab322731e1f78ac"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        23,
+        35,
+        69,
+        149,
+        178,
+        197,
+        225
+      ],
+      "reason": "咖喱牛肉盖饭。把蔬菜香料煮出的牛肉原汤用来化咖喱，配上表面煎炸定型的土豆。 土豆先过油不易煮散，咖喱自带稠度，不必另外勾芡。"
+    },
+    {
+      "bvid": "BV1vKUhzJEaa",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-21T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1vKUhzJEaa/",
+      "title": "年夜饭餐桌怎么能没有这道锅气十足的下饭神菜辣椒海参小炒肉！！",
+      "cid": 44543183716,
+      "duration": 164,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1vKUhzJEaa/source.json",
+          "sha256": "7c9b04ee9c6727e437a8e90b7fbafbd978661c9690c5fab86de84f913b2b8b92"
+        },
+        {
+          "path": "evidence/BV1vKUhzJEaa/original-view-api.json",
+          "sha256": "618f3949d225e98e58dd54fdd87512998f70fda1f5201cab3a153675957341a4"
+        },
+        {
+          "path": "evidence/BV1vKUhzJEaa/transcript-small.json",
+          "sha256": "12bbcc66db168d04ac01ea7115bfc6ab3588c92e1d7136dfe4f7b7d98527de2e"
+        },
+        {
+          "path": "evidence/BV1vKUhzJEaa/review-video.mp4",
+          "sha256": "93758346cd2117b0258e568f75c2d6bc1993c4777785592b2fe4837c55fa5058"
+        },
+        {
+          "path": "evidence/BV1vKUhzJEaa/audio.m4a",
+          "sha256": "0a116e53268a60894733d9934b671fd6e14d0bf67696e68a4da162c2e2d12299"
+        }
+      ],
+      "items": [
+        {
+          "id": 4111109070,
+          "name": "辣椒海参小炒肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "dcd26dbe69938e15db0817a2aa042b7c4aa3da2ef9e349b516b97eed1077831d",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "d99508c4f77642b82f77e919ff90f5330194f37e8d8e791c3edeb8fd0b06082a"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        13,
+        14,
+        30,
+        52,
+        61,
+        62,
+        79,
+        107,
+        121,
+        134
+      ],
+      "reason": "辣椒海参小炒肉。先煸出辣椒的虎皮，再借五花肉的油香炒海参，最后滑入薄肉片。 海参吸油，油太少容易干。螺丝椒煸过头会发苦。"
+    },
+    {
+      "bvid": "BV1aKmRzCEvF",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-18T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1aKmRzCEvF/",
+      "title": "我的人生菜谱，酸菜鱼保姆级教程！！",
+      "cid": 44521423820,
+      "duration": 431,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1aKmRzCEvF/source.json",
+          "sha256": "9d954b4302304a147dd0f4d9cffebc27185e05b49c99516b63b11b71f65b4ccc"
+        },
+        {
+          "path": "evidence/BV1aKmRzCEvF/original-view-api.json",
+          "sha256": "b3b60ebc030b197f181a4b7cdcac4622515cfaf52eeff2a7d68ede2bd8310ba1"
+        },
+        {
+          "path": "evidence/BV1aKmRzCEvF/transcript-small.json",
+          "sha256": "09289d9816a0b674027e22c4467390a8180871ee06bcafe92816617d07e4d43c"
+        },
+        {
+          "path": "evidence/BV1aKmRzCEvF/review-video.mp4",
+          "sha256": "846442674f217cb9ce0f037f64e14fb1272fac2f3e8b0b77c42ba3b386a3b3be"
+        },
+        {
+          "path": "evidence/BV1aKmRzCEvF/audio.m4a",
+          "sha256": "6509be5977a8d2255c0b337d684848aa15d473e72b4c76b4b49a5b2d63321687"
+        }
+      ],
+      "items": [
+        {
+          "id": 5874059418,
+          "name": "酸菜鱼",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "e25ae7c052c4bf89d9508f752fdbfe57b79d17291728b4e5a961c2d0603d7e19",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "879c21ed85337c48c216bb059d69df9a821f921f507c14d94e8a7560dcb3efa7"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        18,
+        59,
+        122,
+        152,
+        187,
+        191,
+        223,
+        252,
+        254,
+        298,
+        301,
+        324,
+        330,
+        345,
+        365,
+        381
+      ],
+      "reason": "酸菜鱼。黑鱼头骨与鱼片分批煮，酸菜和泡姜炒香作底，出锅用热油激出椒香。 视频调味偏重，可先减量再尝汤。白醋可用米醋替代。鱼片不要和头骨一起久煮。"
+    },
+    {
+      "bvid": "BV1qakkzzEmC",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-03T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1qakkzzEmC/",
+      "title": "庆祝中餐申遗成功，用一道《锦绣山河》，让世界见识到中餐的厉害！",
+      "cid": 44127358016,
+      "duration": 411,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1qakkzzEmC/source.json",
+          "sha256": "c9133d2e2397be3cad16206f9bfed13dcd0f3354ad0ecedc3c85cdf565573953"
+        },
+        {
+          "path": "evidence/BV1qakkzzEmC/original-view-api.json",
+          "sha256": "b2ddc5f9b4ade5247cd7641f82cf9c15e260af13c6e886485306141ab95a8993"
+        },
+        {
+          "path": "evidence/BV1qakkzzEmC/transcript-small.json",
+          "sha256": "e6a7bec35478d351e794a54ce01cbcce255701e52d88ba05de5a550185a1fbb3"
+        },
+        {
+          "path": "evidence/BV1qakkzzEmC/review-video.mp4",
+          "sha256": "0ab9a42f82405b8f9918ae093516ddb1209ce2810274cf9b8f8128d31a1b463e"
+        },
+        {
+          "path": "evidence/BV1qakkzzEmC/audio.m4a",
+          "sha256": "2d9273c948b252b0a1b2ad0d6d1f0df32c7ebe8142de30c4bc13faa7485194e0"
+        }
+      ],
+      "items": [],
+      "status": "excluded",
+      "participants": "老饭骨与雕刻师展示冷拼",
+      "times": [
+        65,
+        130,
+        210,
+        287,
+        354,
+        362
+      ],
+      "reason": "《锦绣山河》展示多日雕刻和冷拼构图，未演示成品各部件完整做法，无法作为独立配方。"
+    },
+    {
+      "bvid": "BV1H91azxETj",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-01T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1H91azxETj/",
+      "title": "半小时搞定牛肉拌饭，做法简单，吃肉过瘾，太满足了~",
+      "cid": 44069093460,
+      "duration": 298,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1H91azxETj/source.json",
+          "sha256": "6ece5daeb959a6870cb7060a74f7426de4fc9c823fa5b7113f3d12fe6ad3f387"
+        },
+        {
+          "path": "evidence/BV1H91azxETj/original-view-api.json",
+          "sha256": "6ed176dfc5b73500aaf64c8c34a88db13756be714abe3e2a912150a3913df714"
+        },
+        {
+          "path": "evidence/BV1H91azxETj/transcript-small.json",
+          "sha256": "a8d4949ab755111f081df63d176f171f80749c9fcbc236a258e548db69388511"
+        },
+        {
+          "path": "evidence/BV1H91azxETj/review-video.mp4",
+          "sha256": "aba2d474c34d2cbd24aca206e2f711a0c472714dcd10dadee356820ad1e224b1"
+        },
+        {
+          "path": "evidence/BV1H91azxETj/audio.m4a",
+          "sha256": "e7fe8ceb99f5ecab9cbb3ed6f9a02acec0980973a377ece157fc7bb8aa5c34ad"
+        }
+      ],
+      "items": [
+        {
+          "id": 9862975542,
+          "name": "马爷牛肉拌饭",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "e315fb38c0f80d5a7bcdf65c435c2cf1cfc67ca0acc950c8a6ee3d3360e4e323",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "743c7bb452c19f6f14f8107a417eb17597d16e9ffb8b5c6da58e11fbec9f0c22"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        20,
+        45,
+        67,
+        129,
+        161,
+        169,
+        206
+      ],
+      "reason": "马爷牛肉拌饭。土豆压融在牛肉汤里，拌进番茄焖饭，一碗里有肉香也有酸味。 土豆先炖到化开，番茄留到焖饭时放。预计时间未计泡米。"
+    },
+    {
+      "bvid": "BV18G1MzKET3",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-28T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV18G1MzKET3/",
+      "title": "老饭骨中餐大厨 + 俄罗斯女甜品师，双厨同框 + 甜品高光",
+      "cid": 43990517768,
+      "duration": 593,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV18G1MzKET3/source.json",
+          "sha256": "0c82731b89349b054f142bb964b49ffa50f2b444056829bdc8ec18062c24ab81"
+        },
+        {
+          "path": "evidence/BV18G1MzKET3/original-view-api.json",
+          "sha256": "8596b871a856139f37a1a18084a756b84c10bf6e4b9edf72bb7d07259913d9c6"
+        },
+        {
+          "path": "evidence/BV18G1MzKET3/transcript-small.json",
+          "sha256": "9b60e020493079b132b2813ef52b18069354537e31840d0245b3fe2b8c9f6d3c"
+        },
+        {
+          "path": "evidence/BV18G1MzKET3/review-video.mp4",
+          "sha256": "e5c1b7313742a4e746c429e03ada1536571940cdcaf9e0ae3693b516cf623808"
+        },
+        {
+          "path": "evidence/BV18G1MzKET3/audio.m4a",
+          "sha256": "5a2fd044385da1cf1df15ae2c323e6f186faf2583db1461807bb7876d6fa3a12"
+        }
+      ],
+      "items": [
+        {
+          "id": 9768521198,
+          "name": "波罗的海面包配巧克力黑慕斯",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "e12dd775947dc036c6578a1089e751056eac1770faea7f6b517c99115c5e9466",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "36bc6543a0ab5a698f5dfeac0e9858d9b83e534a61ac45f23e59b3d7e2fcaa18"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨与俄罗斯甜品师共同示范",
+      "times": [
+        48,
+        85,
+        127,
+        155,
+        227,
+        279,
+        380,
+        458
+      ],
+      "reason": "波罗的海面包配巧克力黑慕斯。白巧克力用黑麦曲调色，搭配酥脆的面包碎、黑加仑和酸奶酱。 不同质地分开放，吃时再拌，面包碎能保留脆感。原片未给出整份慕斯的克数。"
+    },
+    {
+      "bvid": "BV1Aa1WzBEfN",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-27T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1Aa1WzBEfN/",
+      "title": "改装版乾隆白菜，这可是真的一口上头啊~",
+      "cid": 43963910688,
+      "duration": 136,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1Aa1WzBEfN/source.json",
+          "sha256": "68d4e654e48e4b9c8ea793c32dd3f8e012a7d740eb565e3467e5bf9e041a6470"
+        },
+        {
+          "path": "evidence/BV1Aa1WzBEfN/original-view-api.json",
+          "sha256": "2706a479c88fe4979b75c79efad05f378897f22068c400ebb264dbd75d88ba4f"
+        },
+        {
+          "path": "evidence/BV1Aa1WzBEfN/transcript-small.json",
+          "sha256": "5c0594cc6bc1991fed45f28735f5d2a2d8e0587a31d140f3f58572d4d453b76a"
+        },
+        {
+          "path": "evidence/BV1Aa1WzBEfN/review-video.mp4",
+          "sha256": "f3d3ee07dcfcad598285ea0d0596f3f65b9dde82b6f0636c11456ba42f4f8677"
+        },
+        {
+          "path": "evidence/BV1Aa1WzBEfN/audio.m4a",
+          "sha256": "2bd862392f2de5d24948ba4c131566f101ff9ca1b46c0e221b062a96a31585d3"
+        }
+      ],
+      "items": [
+        {
+          "id": 10009324242,
+          "name": "乾隆白菜（青芥版）",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "091157dc5435e382af71d45b355146e00fb7c101b8ee90d6c0201992877b1d54",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "3e6eeea0f5d4cac98ce412bc6dd9c68d922f9b940fac49103e31eb9379cc81d0"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        11,
+        32,
+        47,
+        76
+      ],
+      "reason": "乾隆白菜（青芥版）。在原版麻酱汁中拌入少量青芥末，给甜香的白菜叶添一点冲劲。 这一期用的是调好的原版酱汁。先甜、再有芝麻香，最后才是芥末的冲味。"
+    },
+    {
+      "bvid": "BV1hqyUzEEFs",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-26T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1hqyUzEEFs/",
+      "title": "全世界没人敢做！万紫千红焖鸭~",
+      "cid": 43937892854,
+      "duration": 439,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1hqyUzEEFs/source.json",
+          "sha256": "72e47c5006b9b6b59d0c8500b8f454833137bcb966ed6a7ce6a58495d9de4179"
+        },
+        {
+          "path": "evidence/BV1hqyUzEEFs/original-view-api.json",
+          "sha256": "4bde213869f1c77b721cc03eaae377f363ace5b7c02f2fb1fce8c62ce01cc2b8"
+        },
+        {
+          "path": "evidence/BV1hqyUzEEFs/transcript-small.json",
+          "sha256": "45585eb436c8a94b812e75f5c4ba9241fb08dbda3c1054650ec99bef80187783"
+        },
+        {
+          "path": "evidence/BV1hqyUzEEFs/review-video.mp4",
+          "sha256": "3e806c16eaa4681c972ca7880f3f4d18d7652dd9036edd78afdd34343768a728"
+        },
+        {
+          "path": "evidence/BV1hqyUzEEFs/audio.m4a",
+          "sha256": "1afbadc0fdce81bc549e44dc99323293c8ab34c6d158ee213db3dc815e0d9c02"
+        }
+      ],
+      "items": [
+        {
+          "id": 11099153510,
+          "name": "万紫千红焖鸭",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "f9451769e65bf511252f4b5c38b9480ead5b371e59b0b5ecaf0efb64e57a89f9",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "3dfdd4f15028a4090ce58aa4084d2659ad35fc4cd303c70c7ace2c63a82ab6f8"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        43,
+        74,
+        127,
+        149,
+        218,
+        259,
+        289
+      ],
+      "reason": "万紫千红焖鸭。番茄分两次下锅，先用汁水焖熟鸭块，再留几瓣完整的番茄。 第一批番茄焖出汁，第二批留形。视频使用调好的复合酱，未公开单独配方。"
+    },
+    {
+      "bvid": "BV1HV1FzYEFm",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-24T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1HV1FzYEFm/",
+      "title": "天底下最简单的盐水牛腱子，老师傅私家做法，小孙子抢着吃~",
+      "cid": 43881858203,
+      "duration": 291,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1HV1FzYEFm/source.json",
+          "sha256": "12b9632c38730323fb7c6bbb7b40c463e1c5de42f6672164d2499569e1c4f362"
+        },
+        {
+          "path": "evidence/BV1HV1FzYEFm/original-view-api.json",
+          "sha256": "e88d5a25e4e461d7ad0aa547ff0ee773230a6589361b21c3a199306db809b501"
+        },
+        {
+          "path": "evidence/BV1HV1FzYEFm/transcript-small.json",
+          "sha256": "95dcb8dba096107fa0d5c37424237d92a6d0a668a8b678dc3bd727a5c2524293"
+        },
+        {
+          "path": "evidence/BV1HV1FzYEFm/review-video.mp4",
+          "sha256": "39e707ba9d558a4cc39346dac7b042215f5d9785c49d39db6a587b48030f8c8c"
+        },
+        {
+          "path": "evidence/BV1HV1FzYEFm/audio.m4a",
+          "sha256": "f5396082dcbfb3e8b876806bdcd26738d87caf62b8809b806a08937625c5b54f"
+        }
+      ],
+      "items": [
+        {
+          "id": 12278165547,
+          "name": "盐水牛腱子",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "c42a3f7a6796ee69b0cace00370ea15b7452567f6c9d2a74e809cfa044d1dbef",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "af28a1f54fcb32fcaafae201b090a6e6db165508f6224f67dc81afdbf5f04405"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        38,
+        70,
+        92,
+        109,
+        145,
+        236
+      ],
+      "reason": "盐水牛腱子。蔬菜和无花果干给清汤添甜味，切片的牛腱可另配酸香蘸汁。 原汤偏咸，兑水煮面能用上汤和胡萝卜。预计时间另计浸泡和放凉。"
+    },
+    {
+      "bvid": "BV13yyazBEJx",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-21T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV13yyazBEJx/",
+      "title": "过瘾呐!杜伯伯学徒时候的回锅肉，肉片和脸一样大!",
+      "cid": 43788210073,
+      "duration": 283,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV13yyazBEJx/source.json",
+          "sha256": "a1c23c7cde103024d394c1275850759fcf04bcb6e3802dbb533e44f9fe41ee12"
+        },
+        {
+          "path": "evidence/BV13yyazBEJx/original-view-api.json",
+          "sha256": "fc0ed7554a0c44ba2e4586dacaa4e696c5ffa3c89ded2304ec8b443c5274ea50"
+        },
+        {
+          "path": "evidence/BV13yyazBEJx/transcript-small.json",
+          "sha256": "7c82ae3c0d132cfdd1c7af8df66a83d0450022a67b0aba431883d200343e388d"
+        },
+        {
+          "path": "evidence/BV13yyazBEJx/review-video.mp4",
+          "sha256": "49b440d1af18d586ce6b36afcc74c734087fda1dfee6757ee78c951451365662"
+        },
+        {
+          "path": "evidence/BV13yyazBEJx/audio.m4a",
+          "sha256": "9882dbbb759663d32c78fc4d645e145b5837b0d6f9299975d22697d7f8ce8310"
+        }
+      ],
+      "items": [
+        {
+          "id": 8399528344,
+          "name": "回锅肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "7774f1fb2685eee9caad4859b1fdbc02e597ea11dab6c4c9f10c8f3fe8d919a7",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "969fb6a89d262a6d6a9eb656113fcac3c60c6f351cd7199bc859251804070335"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        46,
+        62,
+        96,
+        136,
+        168,
+        197
+      ],
+      "reason": "回锅肉。大肉片切约四毫米厚，煸出油脂后炒豆豉、豆瓣和青蒜。 酱油只用来增香。豆豉切碎，味道更容易均匀附着在大肉片上。"
+    },
+    {
+      "bvid": "BV1uTsb6tEbz",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-19T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1uTsb6tEbz/",
+      "title": "不搁酱油、不搁葱姜蒜，敢这么做的烧羊肉，吃的就是这口纯粹！",
+      "cid": 43734141840,
+      "duration": 375,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1uTsb6tEbz/source.json",
+          "sha256": "9aa305bb5a4ef6bd2e83be4993fe7782398ab9d2176cdaa8ea6137bf5c141632"
+        },
+        {
+          "path": "evidence/BV1uTsb6tEbz/original-view-api.json",
+          "sha256": "257008678fec366f1e68df4ed03153539bca1705f3be3a9485584d330a1f189f"
+        },
+        {
+          "path": "evidence/BV1uTsb6tEbz/transcript-small.json",
+          "sha256": "55948f6e3082bf84dde3528fe634325a1ab07d13959b4db1063a3b5409bfcf2d"
+        },
+        {
+          "path": "evidence/BV1uTsb6tEbz/review-video.mp4",
+          "sha256": "70525b614d226b907c98ee2075d2f763688fef1ea2d126c845d99607af1d7265"
+        },
+        {
+          "path": "evidence/BV1uTsb6tEbz/audio.m4a",
+          "sha256": "2950069610bccfca4ff74144f3f1c25524431a3822f91a02650399d927db27f5"
+        }
+      ],
+      "items": [
+        {
+          "id": 10732765770,
+          "name": "烧羊肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "5e2850af7c5717a9921b4094ed7efd41597a182df2705e8d29dc635d40d0fc23",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "c7f41b6418a5418e3232c64e304f9d43a7d365134646eaa84d95193b788b0110"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        12,
+        34,
+        45,
+        88,
+        135,
+        139,
+        180,
+        191,
+        234
+      ],
+      "reason": "烧羊肉。用黄酱水和老汤小火卤羊肉，晾干后再过油，不加葱姜蒜和酱油。 先酱再过油。盐是整锅卤汤的用量，家里做应先尝老汤再调，原片不用葱姜蒜和酱油。"
+    },
+    {
+      "bvid": "BV1i1s26sEm9",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-18T18:05:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1i1s26sEm9/",
+      "title": "原版！正宗！乾隆白菜~",
+      "cid": 43709827344,
+      "duration": 251,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1i1s26sEm9/source.json",
+          "sha256": "5d0d368a9ff12d5de976dde8e9ce196a9a9e97568500bbfef35410f2301b03b4"
+        },
+        {
+          "path": "evidence/BV1i1s26sEm9/original-view-api.json",
+          "sha256": "4e6860791cbda347844fd8cb414760c691b4841645c1e706b71c9214443926ec"
+        },
+        {
+          "path": "evidence/BV1i1s26sEm9/transcript-small.json",
+          "sha256": "f6fe666127a9a1d80bd38773193e21ead13d25d60c8b5d17948ade0f2bc77331"
+        },
+        {
+          "path": "evidence/BV1i1s26sEm9/review-video.mp4",
+          "sha256": "20fe00566fab66f7f12ff158ba6626eb1ab880714bb6972b3e1b032d65852d82"
+        },
+        {
+          "path": "evidence/BV1i1s26sEm9/audio.m4a",
+          "sha256": "acad649a6794c9ba876858fdb9767a9b8e3924aae5796155e2300a682c140a56"
+        }
+      ],
+      "items": [
+        {
+          "id": 11382139126,
+          "name": "乾隆白菜",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "d33462f4f7c36a23ce2e2abd4ca5b6c721b0c0dbf3103eabca9597532d7d3f8a",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "9c069328b017a51958d759a606183e89fd0c052e38580d28dc59bcff05dba768"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        45,
+        60,
+        74,
+        86,
+        91,
+        99,
+        159,
+        168
+      ],
+      "reason": "乾隆白菜。纯芝麻酱、绵白糖和香醋按十比二比三调拌，薄薄挂在脆嫩的白菜叶上。 不提前拿盐杀水，也不要用力揉搓，叶子才脆且不容易出汤。"
+    },
+    {
+      "bvid": "BV1nwsz6rES4",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-17T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1nwsz6rES4/",
+      "title": "滋啦冒油的炙子烤肉，这口焦香，懂的都懂！",
+      "cid": 43680599741,
+      "duration": 431,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1nwsz6rES4/source.json",
+          "sha256": "747a6cfa80b88e00ae29e647ca5a1a390964d30722e2d05e2bc2bb91b90b1953"
+        },
+        {
+          "path": "evidence/BV1nwsz6rES4/original-view-api.json",
+          "sha256": "592ef6dc4c5c9ac834578b3695581887ce5a9b7f410c57879aa8d0e74c78bb89"
+        },
+        {
+          "path": "evidence/BV1nwsz6rES4/transcript-small.json",
+          "sha256": "2a39cc9e2181f3d905f7ab10f5e09e289ecfc97c6e925edb815a8d960b8a3687"
+        },
+        {
+          "path": "evidence/BV1nwsz6rES4/review-video.mp4",
+          "sha256": "d0b1cafee63c65c891db7feedc0969222690b1a741db383dcc6440baa5be06a2"
+        },
+        {
+          "path": "evidence/BV1nwsz6rES4/audio.m4a",
+          "sha256": "b8f96fc4cba39403ee87db4340d26f26de2a3911b6456440a29fd9c554a7861c"
+        }
+      ],
+      "items": [
+        {
+          "id": 8964785663,
+          "name": "炙子烤肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "97a88a146122ebce4f6e00a1e128ce09dbb9dcb1409081150d246786555a9afd",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "aaa047c2b67a1dfbc0c6b2fba25e1eba0799263238e878d6d99e466ddc925b0f"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        54,
+        106,
+        193,
+        301,
+        324
+      ],
+      "reason": "炙子烤肉。薄切羊后腿用花椒水和姜汁腌好，与大葱同烤，最后添香菜。 各项调料按一斤肉配比。小锅分批烤，肉汁积多了就不容易出焦边。"
+    },
+    {
+      "bvid": "BV1FBsG6AEGA",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-14T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1FBsG6AEGA/",
+      "title": "唐山人的下饭开关，就藏在这锅海杂鱼里~",
+      "cid": 43592322893,
+      "duration": 485,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1FBsG6AEGA/source.json",
+          "sha256": "6452e698e53cc1199394c30f89134b7f72ebba1057c0eea1ec18770b66ab4cb9"
+        },
+        {
+          "path": "evidence/BV1FBsG6AEGA/original-view-api.json",
+          "sha256": "0f9d37447a84bb419a9ce53f4d6169d95a6f29bc2e50fec73d8b0ed411c4e313"
+        },
+        {
+          "path": "evidence/BV1FBsG6AEGA/transcript-small.json",
+          "sha256": "cd3b11bde66bb827cf9554e7a66d1bc3ddbe9c405fe9a5454839e0426e7e22cf"
+        },
+        {
+          "path": "evidence/BV1FBsG6AEGA/review-video.mp4",
+          "sha256": "4ee30b15447c3bcd2aed6bdee8907a5effe3bd5404460e7be98e634ddcec5d1d"
+        },
+        {
+          "path": "evidence/BV1FBsG6AEGA/audio.m4a",
+          "sha256": "5cc6a3f35f71ec01f5e68e291ef7a397f97885bc644ff66e26ece9a6609b9659"
+        }
+      ],
+      "items": [
+        {
+          "id": 10491056917,
+          "name": "唐山海杂鱼",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "6fffb0ac148ff11166d9328e17088680e4f79f940558b1d539c1f465eab7dd48",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "01938d828e2f4d01ec1979aac55046c1d92f5c0d5fe76b1f22358ca406ef51d9"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        103,
+        128,
+        217,
+        241,
+        267,
+        320
+      ],
+      "reason": "唐山海杂鱼。几种海鱼焯水后同炖，少量虾油托出鲜味，留些浓汤拌饭。 海鱼依当天鲜货搭配。虾油和酱油都有咸味，收汁后再看是否需要补味。"
+    },
+    {
+      "bvid": "BV1GpWd6uEVA",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-11-12T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1GpWd6uEVA/",
+      "title": "小白做馅儿保姆级入门教程~懒龙",
+      "cid": 43540024515,
+      "duration": 680,
+      "history": true,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1GpWd6uEVA/source.json",
+          "sha256": "9bed819e76a30e1be390481cd794d2aa9118aa95de849fa8325e78b6cf253668"
+        },
+        {
+          "path": "evidence/BV1GpWd6uEVA/original-view-api.json",
+          "sha256": "ad9fe3177ee3bb66628101d549e2fd2b1910f183848fca9aa8b4e9a449f19a85"
+        },
+        {
+          "path": "evidence/BV1GpWd6uEVA/transcript-small.json",
+          "sha256": "5580ce3682130b6a2fb9e18e6e43588a7a87fb6c1f7bde32bd6e9089ea6f6354"
+        },
+        {
+          "path": "evidence/BV1GpWd6uEVA/review-video.mp4",
+          "sha256": "22203129ba9f0b278ccf5f1e02bf4f262343b5108398d13ebe91e6427f064663"
+        },
+        {
+          "path": "evidence/BV1GpWd6uEVA/audio.m4a",
+          "sha256": "f78ac507bc60a210ce385777daaaf7ef185a853b94b5434be365ac30e72a416d"
+        }
+      ],
+      "items": [
+        {
+          "id": 8569040412,
+          "name": "懒龙",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "7c68f32b1f8c307458d94756b65a8b0d805f65679a166b47c3bfa23174dd1a25",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "8d2a88fdeb41c46f6b1eb14b163db5eeca5e8eb678e1d01d76909151217b3212"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        22,
+        94,
+        164,
+        220,
+        329,
+        339,
+        364,
+        387,
+        533,
+        545
+      ],
+      "reason": "懒龙。把韭菜、肉馅和调过味的粉条卷入发面，蒸熟后切成一圈圈的肉卷。 和面水与打馅水分开称。先拿少量肉馅做熟试味，方便再调整剩余的馅。"
+    },
+    {
+      "bvid": "BV1g7SjzzEeF",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-26T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1g7SjzzEeF/",
+      "title": "比鱼香肉丝还过瘾，成本5块!鱼香鸡蛋~",
+      "cid": 44788812252,
+      "duration": 261,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1g7SjzzEeF/source.json",
+          "sha256": "5f925d858b793200139cc77214394c41c54dd95b5a3a791f2f3ac46e2a609a78"
+        },
+        {
+          "path": "evidence/BV1g7SjzzEeF/original-view-api.json",
+          "sha256": "aa489f11581ac4af570c54296b9a169d8f42d91b05fd0fa8692d959043ad82b7"
+        },
+        {
+          "path": "evidence/BV1g7SjzzEeF/transcript-small.json",
+          "sha256": "4997bc10c8acac01a2a1ed76e7ad0c171aefa45ea5042264eb77365604bd2362"
+        },
+        {
+          "path": "evidence/BV1g7SjzzEeF/review-video.mp4",
+          "sha256": "2936ff1a6fb88d27d8bda0b3177a0591405e8bd06d796cfe25c692b8df80b349"
+        },
+        {
+          "path": "evidence/BV1g7SjzzEeF/audio.m4a",
+          "sha256": "80c5935152b9d724a2bc268e14bb42a957850304de51b5ca154a73eb1c868032"
+        }
+      ],
+      "items": [
+        {
+          "id": 11174354962,
+          "name": "鱼香鸡蛋",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "c02ceb176739080d53af476c4ea575fe1f35a4750a4b1e55504d0aa7b0670992",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "2ca3bb1c19629f7f1c5d22f5d590a7d92d1c4343cf98d2e395b6558a28fd60c4"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        13,
+        35,
+        59,
+        102,
+        114,
+        154,
+        194
+      ],
+      "reason": "鱼香鸡蛋。鸡蛋炒到松软先盛出，再炒泡椒豆瓣，浇上糖醋等量的鱼香汁。 蛋先单独炒熟，最后浇汁才蓬松。糖醋用同一把勺量。"
+    },
+    {
+      "bvid": "BV1DdSxzeE6F",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-24T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1DdSxzeE6F/",
+      "title": "绝对的绝，一个大菜，唐山煨肘子~",
+      "cid": 44733499146,
+      "duration": 438,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1DdSxzeE6F/source.json",
+          "sha256": "bf07078a6b4783a282b652adb6a98804e44b4e904981c42d171ae399b94b3848"
+        },
+        {
+          "path": "evidence/BV1DdSxzeE6F/original-view-api.json",
+          "sha256": "3489a4ce7b72a7be8907712174d85d7bf6501d60dd3a41cf776fcc8a2922231b"
+        },
+        {
+          "path": "evidence/BV1DdSxzeE6F/transcript-small.json",
+          "sha256": "b5f2cf89dc62b1ab17ce5b3bb939b5adafe77b05920b3386916a267f74c4e553"
+        },
+        {
+          "path": "evidence/BV1DdSxzeE6F/review-video.mp4",
+          "sha256": "55f4d019d4dd314cf378a3f79a60808c5dbd62231a142a8d1bb25510dd81e687"
+        },
+        {
+          "path": "evidence/BV1DdSxzeE6F/audio.m4a",
+          "sha256": "c59b32af3e5c95a8ff4d7007127e91f7602a8f5a6912cbb8b3066c2130afa406"
+        }
+      ],
+      "items": [
+        {
+          "id": 8789319552,
+          "name": "唐山煨肘子",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "839f97f7422c7a6cb37122dca2144ae04a453512aab6ab5293671e76fb841c1e",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "7680a9f59302bc724c565b7f533b760e5948f081ca54852ae6421b6410ee6dba"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        23,
+        42,
+        98,
+        119,
+        155,
+        211,
+        243,
+        253,
+        286
+      ],
+      "reason": "唐山煨肘子。猪肘先煮后炸，煨出底味再上屉蒸，最后把原汤收亮淋在肘皮上。 炸前表面一定要干。煨、蒸、收汁分开进行，肉软而皮完整。"
+    },
+    {
+      "bvid": "BV1c5UrzREYs",
+      "authorMid": 419872064,
+      "authorName": "老饭骨",
+      "uploaderMid": 419872064,
+      "publishedAt": "2026-12-22T18:00:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1c5UrzREYs/",
+      "title": "来唐山，大哥给你安排八带鱼红烧肉，这口谁顶得住~",
+      "cid": 44661410187,
+      "duration": 367,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1c5UrzREYs/source.json",
+          "sha256": "3b93f50a58ba2d78d14eb8d899871d4ea1f573f10d6713c98fa83268657b158d"
+        },
+        {
+          "path": "evidence/BV1c5UrzREYs/original-view-api.json",
+          "sha256": "d6bedaa8ebb11a794eaf697811f4fdc7be7b8fa46696392e2d610d434a730f6c"
+        },
+        {
+          "path": "evidence/BV1c5UrzREYs/transcript-small.json",
+          "sha256": "2461eeb7ee5da69401977efd1b57333e2472694e525b0dada3617e3095ac558d"
+        },
+        {
+          "path": "evidence/BV1c5UrzREYs/review-video.mp4",
+          "sha256": "7af4b060813717d35c1aaf9962eb822d6fe4fef0ee9f47b848b59f93e0a97443"
+        },
+        {
+          "path": "evidence/BV1c5UrzREYs/audio.m4a",
+          "sha256": "fbacf5bf1804223bdbe58f1ac9d4d149cde8dd12cecced56e8efeaf680ec4038"
+        }
+      ],
+      "items": [
+        {
+          "id": 10571603294,
+          "name": "八带鱼红烧肉",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "e4f10bd05c6c56a4f975907e22f36b9e30362fcec30ceae9e4ae780a791f83e6",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "84c2f2724a07209c56fc387fb39e39fde85b4ed0ccff345467e182bef0a60668"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "老饭骨出镜示范",
+      "times": [
+        15,
+        24,
+        73,
+        93,
+        138,
+        208,
+        267
+      ],
+      "reason": "八带鱼红烧肉。五花肉先炒香、压软，再同八带鱼合压，最后大火收浓汤汁。 两种原料熟得快慢不同。先压肉，后放八带，香料从简。"
+    },
+    {
+      "bvid": "BV1Y1USzvEz1",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-24T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1Y1USzvEz1/",
+      "title": "不加一滴水的酥锅，罐头般的口感保姆级教程来袭！！",
+      "cid": 44689786802,
+      "duration": 375,
+      "history": false,
+      "reviewedAt": "2026-12-27",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1Y1USzvEz1/source.json",
+          "sha256": "0f940a3b30718068d410dcbefeb3339fa624fb825beca6994c9f36ddaf5f00fc"
+        },
+        {
+          "path": "evidence/BV1Y1USzvEz1/original-view-api.json",
+          "sha256": "c5cd9d93706beb65bcb84d67e4697f8ec853f11888aa21264aa8dceade01df3a"
+        },
+        {
+          "path": "evidence/BV1Y1USzvEz1/transcript-small.json",
+          "sha256": "f46d18c3fd8e81da43bd1216ecf369bd2860b7eb0b913b4782e7e3f63f23c599"
+        },
+        {
+          "path": "evidence/BV1Y1USzvEz1/review-video.mp4",
+          "sha256": "65a6be00cd41355b385ed144e238a632ca73ff57a2880bb457ae4794e83b7124"
+        },
+        {
+          "path": "evidence/BV1Y1USzvEz1/audio.m4a",
+          "sha256": "b9a8e3426f8fec2eb99e5419db239c9888e64a6cf9177935dd72766952472a44"
+        }
+      ],
+      "items": [
+        {
+          "id": 2883875708,
+          "name": "酥锅",
+          "kind": "recipe",
+          "status": "reviewed-included",
+          "sha256": "e1a9f626705eed59060ae8f0714237c98d321a27e8c4912e51a695cd3759982d",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "e61f5c815b5c25ce62e8fb89ac3f98b0899297e8b1677a074f45f3c5b17f4c18"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        14,
+        46,
+        57,
+        59,
+        84,
+        85,
+        119,
+        128,
+        151,
+        191,
+        222,
+        248,
+        254,
+        281,
+        300
+      ],
+      "reason": "酥锅。用大白菜围住海带、肉、鲅鱼、藕和豆腐，靠菜汁和糖醋调味汁慢炖。 示范锅约3小时40分钟。水分主要靠白菜，缩小配方时注意锅的大小与蒸发量。酱油咸度不同，可酌减。"
+    }
+  ]
+}

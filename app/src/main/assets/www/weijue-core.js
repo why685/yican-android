@@ -4,7 +4,7 @@
   const allowed=(parts,avoid)=>!avoid.some(term=>parts.some(value=>normalize(value).includes(normalize(term))));
   function course(recipe){
     const name=recipe.name.replace(/[（(【].*$/,'').trim();
-    if(/(?:酸梅汤|绿豆沙|冰淇淋|糕|腊八蒜|三不沾|菜蟒|粽子?|包|花卷|凉皮|拉条子|锅巴|蒸饺|馍|炒牛河|玉米汁|香蕉|薯片|馒头片|驴打滚|辣片|菜团子|油条|酱咸菜|咸菜)$/.test(name))return -1;
+    if(/(?:懒龙|慕斯|酸梅汤|绿豆沙|冰淇淋|糕|腊八蒜|三不沾|菜蟒|粽子?|包|花卷|凉皮|拉条子|锅巴|蒸饺|馍|炒牛河|玉米汁|香蕉|薯片|馒头片|驴打滚|辣片|菜团子|油条|酱咸菜|咸菜)$/.test(name))return -1;
     if(/(?:汤|羹|汤煲|汤品)$/.test(name)&&!/^(?:高汤|清汤|浓汤|糖水)$/.test(name))return 2;
     if(/(?:酱|酱汁|蘸料|高汤|汤底|卤水|油|粉料|面团|饭|面|粥|饼|馒头|包子|饺子|米粉|面条|面包|蛋糕|馄饨|汤圆|饮品|奶茶)$/.test(name))return -1;
     if(/(?:肉段|鸡架|牛腩|鸭舌|羊蝎子|叉烧肉|筋头巴脑|生蚝|花甲粉丝煲)$/.test(name))return 0;
@@ -56,7 +56,7 @@
 
   // Only explicit aliases: matching ingredients or partial names do not imply the same dish.
   const aliases=new Map(Object.entries({
-    '干贝海鲜葱油拌面':'葱油拌面','不腻红烧肉':'红烧肉','西红柿炒鸡蛋':'番茄炒蛋','番茄炒鸡蛋':'番茄炒蛋',
+    '乾隆白菜（青芥版）':'乾隆白菜','干贝海鲜葱油拌面':'葱油拌面','不腻红烧肉':'红烧肉','西红柿炒鸡蛋':'番茄炒蛋','番茄炒鸡蛋':'番茄炒蛋',
     '北方版鱼香肉丝':'鱼香肉丝','青蒜回锅肉':'回锅肉','东北地三鲜':'地三鲜',
     '新疆大盘鸡':'大盘鸡','大盘鸡（不炒糖色）':'大盘鸡','东北老式溜肉段':'东北溜肉段'
   }));

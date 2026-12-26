@@ -45,7 +45,13 @@ test('补录按做法匹配，异写仅用于筛选，个人修改不受影响',
   assert.equal(model.bookEntries(variant,index).length,0);
   assert.deepEqual(model.cuisineTags({...variant,cuisineEdited:true,cuisine:'家乡菜'},index),['家乡菜']);
   assert.deepEqual(model.cuisineTags({...variant,custom:true},index),['未确定']);
-  assert.ok(model.dishes(data.recipes.filter(r=>model.matchesTags(r,['未确定'],index))).length<=250);
+  const additions=new Set(data.nextBatch.recipes.map(r=>r.id));
+  const unknown=data.recipes.filter(r=>model.matchesTags(r,['未确定'],index));
+  assert.ok(model.dishes(unknown.filter(r=>!additions.has(r.id))).length<=250);
+  assert.deepEqual(unknown.filter(r=>additions.has(r.id)).map(r=>r.name),[
+    '老面鲜肉小包子','咖喱牛肉盖饭','马爷牛肉拌饭','波罗的海面包配巧克力黑慕斯',
+    '万紫千红焖鸭','盐水牛腱子','懒龙','鱼香鸡蛋'
+  ]);
 });
 test('视频使用当前版本链接，无地址及不安全协议不生成入口',()=>{
   const r=data.recipes.find(x=>x.name==='黄金虾饼');

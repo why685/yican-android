@@ -29,7 +29,7 @@ test('selected author stays first after filtering and merging',()=>{
 });
 
 test('verified Laofangu recipes have distinct sources and legacy references survive',()=>{
-  const records=[...require('../docs/laofangu-review.json'),...require('../docs/weekly-20261215.json').entries.filter(x=>x.authorMid===419872064 && x.status==='reviewed')];
+  const records=[...require('../docs/laofangu-review.json'),...[...require('../docs/weekly-20261215.json').entries,...require('../docs/weekly-20261227.json').entries].filter(x=>x.authorMid===419872064 && x.status==='reviewed')];
   const chef=recipes.filter(x=>x.source==='老饭骨');
   assert.equal(chef.length,records.length);
   for(const item of records){
