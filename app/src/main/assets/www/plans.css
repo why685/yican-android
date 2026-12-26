@@ -100,3 +100,6 @@ body.slide-back .wj-page.active>.section-shell{animation-name:retreat}
  .shop-page .tasting .place button{background:var(--cream)!important;color:var(--red)!important}
  body .trip-actions button{background:none!important}
 }
+
+.pk-grid.shop-categories b{grid-column:1/-1;text-align:left;color:var(--muted);font-size:13px;padding:6px 0 0}
+.pk-grid.shop-categories button{min-height:44px;padding:6px 2px;font-size:14px}

@@ -5,7 +5,7 @@ const WJPicker=(()=>{
     'category-filter':'选择荤素','ingredient-filter':'主要食材','time-filter':'烹饪时间',
     'editor-category':'菜谱分类','editor-difficulty':'烹饪难度','dining-visit-status':'到店状态',
     'dining-province':'选择省份','dining-city':'选择城市','dining-district':'选择区县',
-    'dining-cuisine':'餐厅菜系','dining-budget':'人均预算','dining-sentiment':'博主评价'
+    'dining-cuisine':'餐厅分类','dining-budget':'人均预算','dining-sentiment':'博主评价'
   };
   const titleOf=s=>labels[s.id]||s.getAttribute('aria-label')||(s.dataset.dishField?'菜品评价':'整体评价');
   function close(){
@@ -13,14 +13,14 @@ const WJPicker=(()=>{
     box.close();
     return true;
   }
-  function open({title,options,selected=[],apply,count,pin,unit='道'}){
+  function open({dining=false,title,options,selected=[],apply,count,pin,unit='道'}){
     if(!box||box.open)return;
     const e=escapeHtml;
     let multiple=!!count&&selected.length>1;
     const draft=new Set(selected);
-    const searchable=!count&&options.length>16;
+    const searchable=!dining&&!count&&options.length>16;
     const longest=options.reduce((n,x)=>Math.max(n,x.label.length),1);
-    const columns=count?4:Math.min(Math.max(options.length,1),longest>10?1:longest>5?2:longest>3?3:4);
+    const columns=dining||count?4:Math.min(Math.max(options.length,1),longest>10?1:longest>5?2:longest>3?3:4);
     box.innerHTML=`<div class="pk-handle"></div>
       <div class="pk-head"><button type="button" data-pk="cancel">取消</button><h2 id="pk-title">${e(title)}</h2>
       ${count?'<button type="button" data-pk="mode"></button>':'<span></span>'}</div>
@@ -31,6 +31,13 @@ const WJPicker=(()=>{
       <p hidden>没有匹配的选项</p></div>
       ${count?'<div class="pk-foot"><button data-pk="reset">重置</button><button data-pk="apply" aria-live="polite"></button></div>':''}`;
     const grid=box.querySelector('.pk-grid'), buttons=[...grid.querySelectorAll('button')];
+    if(dining){
+      grid.classList.add('shop-categories');
+      const firstType=options.findIndex(x=>x.value&&!window.YiCanDining.regionNames.includes(x.value));
+      buttons[0].textContent='全部';
+      if(firstType!==1&&options.length>1)buttons[0].insertAdjacentHTML('beforebegin','<b>地方菜系</b>');
+      if(firstType>0)buttons[firstType===1?0:firstType].insertAdjacentHTML('beforebegin','<b>餐饮类型</b>');
+    }
     const mode=box.querySelector('[data-pk=mode]'),foot=box.querySelector('.pk-foot');
     const search=box.querySelector('input');
     function refresh(){
@@ -101,7 +108,7 @@ const WJPicker=(()=>{
       trigger.className='pk-trigger'+(select.matches('.version-picker')?' pk-version':'');
       trigger.setAttribute('aria-haspopup','dialog');
       trigger.onclick=()=>open({
-        title:titleOf(select),selected:[select.value],
+        dining:select.id==='dining-cuisine',title:titleOf(select),selected:[select.value],
         options:[...select.options].map(x=>({value:x.value,label:x.label,disabled:x.disabled})),
         apply([v]){
           if(select.value===v||!select.isConnected)return;

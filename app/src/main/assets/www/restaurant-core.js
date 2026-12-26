@@ -48,15 +48,47 @@
     return normalizeStore({restaurants:[...byId.values()],overrides:[...overrides.values()],personal:a.personal,drafts});
   }
   function distanceKm(a,b){if(!a||!b||a.coordinateSystem!=='GCJ02'||b.coordinateSystem!=='GCJ02'||a.latitude==null||b.latitude==null||a.longitude==null||b.longitude==null)return null;const rad=x=>x*Math.PI/180,dLat=rad(a.latitude-b.latitude),dLng=rad(a.longitude-b.longitude),h=Math.sin(dLat/2)**2+Math.cos(rad(a.latitude))*Math.cos(rad(b.latitude))*Math.sin(dLng/2)**2;return 6371*2*Math.asin(Math.sqrt(Math.min(1,h)));}
+  // Only group for browsing. Keep the original labels for search and editing.
+  const regional=[
+    ['京津菜',/北京|京菜|京味|京鲁|天津|津菜|津鲁|谭家|宫廷/],
+    ['川渝菜',/川菜|川味|四川|重庆|宜宾|自贡|盐帮/],
+    ['粤菜',/粤|广式|顺德|港式|潮汕|潮州/],
+    ['江浙沪',/江浙|江南|上海|本帮|苏帮|淮扬|无锡|徐州|高邮|杭州|杭帮|宁波|台州|浙江|温州|衢州/],
+    ['鲁菜',/鲁菜|山东|青岛|胶东|崂山|博山|淄博/],
+    ['湘鄂菜',/湘|湖南|常德|湖北|鄂菜/],
+    ['东北菜',/东北|辽菜|延吉/],
+    ['西北菜',/西北|兰州|宁夏|陕西|陕菜|滩羊|新疆/],
+    ['云贵菜',/云贵|云南|贵州|滇菜|黔菜|傣味/],
+    ['晋豫菜',/山西|晋菜|河南|豫菜|洛阳/],
+    ['闽赣徽',/福建|闽菜|江西|赣|安徽|徽菜|徽州/]
+  ];
+  const styles=[
+    ['家常菜',/家常|农家|乡村菜|土菜/],['火锅',/火锅|涮肉|涮鸡|串串|麻辣烫/],
+    ['烧烤',/烧烤|烤肉|烤串/],['河海鲜',/海鲜|河鲜|鱼鲜|河豚|虾|蟹|生腌/],
+    ['面点',/面食|面点|拉面|凉面|炒面|黄面|酱面|泼面|削面|包子|饺|饼|烧麦|点心|早茶/],
+    ['小吃',/小吃|早餐|夜宵|宵夜|肠粉|凉皮|米线/],['快餐',/快餐|汉堡|炸鸡|盖饭|盒饭|外卖/],
+    ['清真',/清真|回民/],['自助',/自助/],['甜饮',/甜品|饮品|冰淇淋|烘焙|糕点/],
+    ['异国菜',/西餐|西式|法餐|美式|韩国|韩式|日本|朝鲜菜|非洲|巴西|异国菜/]
+  ];
+  const regionNames=regional.map(([label])=>label);
+  const groups=regional.concat(styles);
+  function cuisineTags(value){
+    const labels=groups.filter(([label,re])=>value===label||re.test(value||'')).map(([label])=>label);
+    return labels.length?labels:['其他'];
+  }
+  function cuisineOptions(items){
+    const available=new Set(items.flatMap(r=>cuisineTags(r.cuisine)));
+    return [...groups.map(([label])=>label),'其他'].filter(label=>available.has(label));
+  }
   function filterRestaurants(items,filters={},location=null,personal={},placeName=null){
     const terms=text(filters.query).toLowerCase().split(/[\s,，]+/).filter(Boolean);
     return items.filter(r=>{
-      if(filters.province&&r.province!==filters.province||filters.city&&r.city!==filters.city||filters.district&&r.district!==filters.district||filters.cuisine&&r.cuisine!==filters.cuisine)return false;
+      if(filters.province&&r.province!==filters.province||filters.city&&r.city!==filters.city||filters.district&&r.district!==filters.district||filters.cuisine&&r.cuisine!==filters.cuisine&&!cuisineTags(r.cuisine).includes(filters.cuisine))return false;
       if(filters.sentiment&&filters.sentiment!=='all'&&r.sentiment!==filters.sentiment)return false;
       if(filters.saved&&!(personal[r.id]?.favorite||personal[r.id]?.status))return false;
       if(filters.budget&&filters.budget!=='all'&&(r.price===null||r.price>Number(filters.budget)))return false;
       const d=distanceKm(location,r);if(filters.nearby&&(d===null||d>Number(filters.radius||10)))return false;
-      const hay=[r.name,r.branch,r.address,terms.length&&placeName?placeName(r):null,r.province,r.city,r.district,r.cuisine,...r.dishes,...r.pros,...r.cons,...r.visits.flatMap(v=>[v.summary,...(v.reviewedDishes||[]).flatMap(d=>[d.name,d.comment])])].join(' ').toLowerCase();return terms.every(t=>hay.includes(t));
+      const hay=[r.name,r.branch,r.address,terms.length&&placeName?placeName(r):null,r.province,r.city,r.district,r.cuisine,...cuisineTags(r.cuisine),...r.dishes,...r.pros,...r.cons,...r.visits.flatMap(v=>[v.summary,...(v.reviewedDishes||[]).flatMap(d=>[d.name,d.comment])])].join(' ').toLowerCase();return terms.every(t=>hay.includes(t));
     }).sort((a,b)=>{const da=distanceKm(location,a),db=distanceKm(location,b);return filters.nearby?(da??Infinity)-(db??Infinity):a.name.localeCompare(b.name,'zh-CN');});
   }
   function chooseRestaurants(items,filters={},location=null,personal={},random=Math.random){if(filters.sentiment&&!['all','recommended'].includes(filters.sentiment))return [];const eligible=filterRestaurants(items,{...filters,sentiment:'recommended'},location,personal);const shuffled=[...eligible];for(let i=shuffled.length-1;i>0;i--){const j=Math.max(0,Math.min(i,Math.floor(random()*(i+1))));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}return shuffled.slice(0,3);}
@@ -84,5 +116,5 @@
     };
     return items.map(r=>({r,key:score(r)})).sort((a,b)=>a.key-b.key).map(x=>x.r);
   }
-  return {caption,orderVisits,STORAGE_KEY,DRAFT_KEY,sentiments,sourceUrl,normalizeReviewedDishes,normalizeRestaurant,normalizeStore,normalizeDraft,records,mergeStores,identity,distanceKm,filterRestaurants,chooseRestaurants,collectEvidence};
+  return {regionNames,cuisineTags,cuisineOptions,caption,orderVisits,STORAGE_KEY,DRAFT_KEY,sentiments,sourceUrl,normalizeReviewedDishes,normalizeRestaurant,normalizeStore,normalizeDraft,records,mergeStores,identity,distanceKm,filterRestaurants,chooseRestaurants,collectEvidence};
 });
