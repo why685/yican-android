@@ -26,3 +26,41 @@
 - 菜系从底部展开，每行四项。按本机已确认的选择频次、当前结果数排序，「未确定」放在最后。计数随搜索、收藏、食材、荤素和用时变化，按菜品卡片去重。
 - 单选点击即生效，多选时命中任意一个即可。点击「查看 N 道菜」提交，重置只清除临时菜系选择。取消、点遮罩或系统返回均放弃本次更改。频次保存在本机 yican_cuisine_usage_v1，不影响收藏或备份。
 - 荤素、时间、食材、常住城市、寻味筛选、做法切换和编辑表单沿用单选逻辑。短列表按内容高度展开，超过 16 项的普通选项可在抽屉内搜索。
+
+## 下厨菜系补录与视频入口
+
+只对原来未确定的内置做法补录。按做法 ID 和菜名双重匹配。个人菜谱、本机修改和主动清空的菜系优先，不改原始配方或备份。菜系表示做法风格，不断言发源地。菜系筛选仍按卡片去重。
+
+- 对照博主标题、口味标签、原料和烹饪方式标注风格。例如村驴的地锅鸡采用该视频所标的东北菜，不能把其他版本的地锅鸡一概归到东北菜。
+- [中餐菜谱补完计划](https://laocp.tech/) 原有同名索引保持独立。下表是另行核对的异写和相关菜式，用于扩展筛选，不算作同名原书收录，也不宣称博主配方属于原书菜系。参考项不代表清真认证。
+- 菜名旁的「看视频」优先打开对应版本。只有搜索地址时显示「搜视频」，没有链接时隐藏。删除旧版来源面板，档案和编辑字段不变。
+
+| 内置菜名 | 对照菜名 | 分类参考 |
+|---|---|---|
+|腐乳红烧肉|腐乳烧肉|[淮扬菜《淮扬菜谱》](https://laocp.tech/?recipe=691b9fd61e6585b94deb2374)|
+|咸蛋黄茄子|盐蛋黄烧茄子|[湘菜《湖南》](https://laocp.tech/?recipe=68643ae6e8b35ae7c741ba0f)|
+|隋式酱牛肉|酱牛肉|[北京菜《中国名菜·燕京风味》](https://laocp.tech/?recipe=6afb97d31b4df5f6a6c73734)|
+|红烧带鱼|红烧带鱼段|[北京菜《大众菜谱（1966）》](https://laocp.tech/?recipe=68622830e8b35ae7c740cd9d)|
+|番茄炖牛腩|茄汁牛腩|[鄂菜《湖北》](https://laocp.tech/?recipe=6865401ee8b35ae7c742201d)|
+|土豆炖牛肉|土豆烧牛肉|[东北菜《中国名菜·松辽风味》](https://laocp.tech/?recipe=6af7579404cfbf495707c4fb)|
+|三不沾|三不粘|[鲁菜《北京名菜名点之二》](https://laocp.tech/?recipe=691f9fabaf92d0c5b0ccf592)、[北京菜《北京风味》](https://laocp.tech/?recipe=6a4ab86454e19ec0f59c9828)|
+|酸辣鸡蛋汤|酸辣蛋花汤|[川菜《大众川菜》](https://laocp.tech/?recipe=691d3adeaf92d0c5b0cc66fa)|
+|冬瓜薏米老鸭汤|冬瓜薏米煲鸭子|[粤菜《中国名菜·岭南风味》](https://laocp.tech/?recipe=6afe1180f65fdfd605bb8449)|
+|板栗扒白菜|栗子扒白菜|[天津菜《天津风味》](https://laocp.tech/?recipe=6a4a62d5422285cda50852d3)|
+|水晶皮冻|水晶冻|[东北菜《吉林菜谱 上册》](https://laocp.tech/?recipe=6afbd083b07010b23236ed80)|
+|豆角丝炒肉|豆角炒肉丝|[天津菜《天津菜谱 第一册》](https://laocp.tech/?recipe=691f352caf92d0c5b0cce272)|
+|醋溜白菜片|醋溜白菜|[东北菜《辽宁风味》](https://laocp.tech/?recipe=6a4ab15854e19ec0f59c8cb5)、[天津菜《天津菜谱 第一册》](https://laocp.tech/?recipe=691f3527af92d0c5b0cce1c0)|
+|拉丝脆皮大肠|脆皮大肠|[粤菜《北京饭店名菜谱》](https://laocp.tech/?recipe=6ad41175fdfa835f48514afa)|
+|发面千层饼|千层饼|[山西菜《山西食谱》](https://laocp.tech/?recipe=6aea95ceddef832de0053865)、[豫菜《开封食谱》](https://laocp.tech/?recipe=6ad3f2968dce14752948b765)|
+|北方版鱼香肉丝|鱼香肉丝|[川菜《培梅食谱》](https://laocp.tech/?recipe=6afe131fc9db52a500ac6829)|
+|可乐三杯鸡|三杯鸡|[赣菜《中国名菜 赣江风味》](https://laocp.tech/?recipe=6aec2d9562efca78f59650a7)|
+|脆皮糖油饼|糖油饼|[淮扬菜《扬州菜点》](https://laocp.tech/?recipe=6af6ea3485f28f98ba83dd77)|
+|糖醋排骨（不炒糖色）|糖醋排骨|[上海菜《中国名菜·淞沪风味》](https://laocp.tech/?recipe=6af093f1cfabf22ede88e7cd)、[浙菜《大众菜谱 (修订本)》](https://laocp.tech/?recipe=68627e45e8b35ae7c740eb28)|
+|炸油条|油条|[山西菜《山西食谱》](https://laocp.tech/?recipe=6aea95ceddef832de0053950)、[北京菜《大众菜谱 (修订本)》](https://laocp.tech/?recipe=68627e4be8b35ae7c740ec5f)|
+|牛肉水煎包|水煎包|[豫菜《开封食谱》](https://laocp.tech/?recipe=6ad3f2968dce14752948b56c)|
+|花生酱黄焖鸡|黄焖鸡|[鲁菜《山东》](https://laocp.tech/?recipe=68656b9fe8b35ae7c7423966)|
+|蒸花卷|花卷|[山西菜《山西食谱》](https://laocp.tech/?recipe=6aea95ceddef832de0053939)|
+|绉纱馄饨|皱纱馄饨|[湘菜《湖南风味》](https://laocp.tech/?recipe=6ad54bd4cca5cd5328320bc2)|
+|老式豆腐脑|豆腐脑|[北京菜《北京名菜名点之一》](https://laocp.tech/?recipe=6863c8b2e8b35ae7c7417b22)、[鲁菜《山东风味》](https://laocp.tech/?recipe=6920c565af92d0c5b0cd4089)|
+|不腻红烧肉|红烧肉|[淮扬菜《大众菜谱 (修订本)》](https://laocp.tech/?recipe=691fbaa2af92d0c5b0cd0618)、[苏菜《大众菜谱（1966）》](https://laocp.tech/?recipe=6862282ee8b35ae7c740cd34)|
+|猪蹄冻|猪脚冻|[粤菜《潮州菜谱》](https://laocp.tech/?recipe=691eb8cfaf92d0c5b0ccbef0)|

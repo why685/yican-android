@@ -103,3 +103,11 @@ body.slide-back .wj-page.active>.section-shell{animation-name:retreat}
 
 .pk-grid.shop-categories b{grid-column:1/-1;text-align:left;color:var(--muted);font-size:13px;padding:6px 0 0}
 .pk-grid.shop-categories button{min-height:44px;padding:6px 2px;font-size:14px}
+
+#view-recipe .dialog-hero.compact{flex-direction:row}
+#view-recipe .dialog-hero.compact>div{flex:1;min-width:0}
+@media(prefers-color-scheme:dark){
+#view-recipe .dialog-hero.compact :is(.version-picker,.pk-version){color:var(--ink)!important;background:var(--soft)!important;border-color:var(--line)!important;color-scheme:dark}
+}
+#view-recipe .recipe-watch{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:4px;min-height:44px;margin-left:8px;padding:0 14px;text-decoration:none;color:var(--red-dark);background:var(--soft);border:1px solid var(--line);border-radius:24px;font-weight:650;font-size:14px}
+#view-recipe .recipe-watch:active{transform:scale(.97)}

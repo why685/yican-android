@@ -33,3 +33,28 @@ test('missing queries block regeneration, missing cuisine and unrelated hits are
   const rows=[['a'.repeat(24),'','热菜','书','菜'],['b'.repeat(24),'川菜','热菜','书','其他菜']];
   assert.equal(Object.keys(build(['菜'],{菜:rows},['川菜'])).length,0);
 });
+
+test('补录按做法匹配，异写仅用于筛选，个人修改不受影响',()=>{
+  const r=data.recipes.find(x=>x.name==='老奶洋芋');
+  assert.equal(model.cuisine(r),'滇菜');
+  for(const changed of [{custom:true},{override:true},{id:0},{name:'土豆泥'},{cuisineEdited:true,cuisine:''}]){
+    assert.deepEqual(model.cuisineTags({...r,...changed},index),['未确定']);
+  }
+  const variant=data.recipes.find(x=>x.name==='三不沾');
+  assert.deepEqual(model.cuisineTags(variant,index),['鲁菜','北京菜']);
+  assert.equal(model.bookEntries(variant,index).length,0);
+  assert.deepEqual(model.cuisineTags({...variant,cuisineEdited:true,cuisine:'家乡菜'},index),['家乡菜']);
+  assert.deepEqual(model.cuisineTags({...variant,custom:true},index),['未确定']);
+  assert.ok(model.dishes(data.recipes.filter(r=>model.matchesTags(r,['未确定'],index))).length<=250);
+});
+test('视频使用当前版本链接，无地址及不安全协议不生成入口',()=>{
+  const r=data.recipes.find(x=>x.name==='黄金虾饼');
+  assert.equal(model.recipeVideo(r),'https://www.bilibili.com/video/BV1NT421r7EK/');
+  assert.equal(model.recipeVideo({...r,video:''}),'');
+  assert.equal(model.recipeVideo({...r,video:'javascript:void(0)'}),'');
+  const videos=data.recipes.map(model.recipeVideo).filter(x=>x.includes('/video/'));
+  assert.ok(videos.length>=498);
+  videos.forEach(url=>assert.match(url,/^https:\/\/www\.bilibili\.com\/video\/BV[a-zA-Z0-9]{10}\/$/));
+  const versions=data.recipes.filter(x=>x.name==='辣椒炒肉');
+  assert.equal(new Set(versions.map(model.recipeVideo)).size,2);
+});

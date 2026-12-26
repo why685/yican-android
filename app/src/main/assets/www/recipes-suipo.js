@@ -303,7 +303,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%B9%BF%E6%AE%BF%E9%B1%BC%E4%B8%B8",
+    "video": "https://www.bilibili.com/video/BV1Y24y1A74M/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -770,7 +770,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E6%8B%86%E7%83%A9%E9%B1%BC%E5%A4%B4",
+    "video": "https://www.bilibili.com/video/BV1sM411u7Vu/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -946,7 +946,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%BB%84%E9%87%91%E7%82%92%E9%A5%AD",
+    "video": "https://www.bilibili.com/video/BV1os4y1G7UH/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -1029,7 +1029,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E6%9D%BE%E9%BC%A0%E9%B3%9C%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1ZL411Z7SE/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -1350,7 +1350,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E4%B9%9D%E8%BD%AC%E5%A4%A7%E8%82%A0",
+    "video": "https://www.bilibili.com/video/BV1iR4y187Qx/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -1465,7 +1465,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%AE%AB%E5%BB%B7%E5%8D%81%E6%96%B9%E8%82%89",
+    "video": "https://www.bilibili.com/video/BV1LK411C7DE/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -2186,7 +2186,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E8%8A%9D%E5%A3%AB%E8%8F%A0%E8%90%9D%E5%92%95%E4%BD%AC%E8%82%89",
+    "video": "https://www.bilibili.com/video/BV1cN411k7dN/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -2336,7 +2336,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%92%B8%E8%9B%8B%E9%BB%84%E8%8C%84%E5%AD%90",
+    "video": "https://www.bilibili.com/video/BV1Bh411P7x3/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -2790,7 +2790,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%B0%8F%E7%99%BD%E8%8F%9C%E7%83%A7%E8%B1%86%E8%85%90",
+    "video": "https://www.bilibili.com/video/BV1tN411z7en/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -2928,7 +2928,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%9B%AA%E8%8F%9C%E8%92%B8%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1rN411B7uR/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -3088,7 +3088,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E8%91%B1%E7%88%86%E7%BE%8A%E8%82%89",
+    "video": "https://www.bilibili.com/video/BV1B8411B7tt/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -3831,7 +3831,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%BA%A2%E7%83%A7%E5%B8%A6%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1iN4y1r7Vj/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -3927,7 +3927,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%A5%B6%E6%B1%A4%E9%B2%AB%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1gh4y1q7bx/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -4232,7 +4232,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%B1%BC%E9%A6%99%E5%9C%9F%E8%B1%86%E6%B3%A5",
+    "video": "https://www.bilibili.com/video/BV1MN411u7n7/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -4567,7 +4567,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%A4%A7%E8%99%BE%E7%82%92%E7%99%BD%E8%8F%9C",
+    "video": "https://www.bilibili.com/video/BV1pb4y1u7y4/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -5379,7 +5379,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%BA%A2%E7%83%A7%E9%B2%A4%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1h5411v7nT/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -5577,7 +5577,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%99%BD%E5%8D%A4%E8%82%98%E5%AD%90",
+    "video": "https://www.bilibili.com/video/BV1Te411J7uz/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -5710,7 +5710,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E6%A8%B1%E6%A1%83%E8%82%89",
+    "video": "https://www.bilibili.com/video/BV1tZ4y1E7Tv/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -5860,7 +5860,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E8%BE%A3%E5%8D%A4%E5%91%B3",
+    "video": "https://www.bilibili.com/video/BV1jC4y1e7TK/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -6429,7 +6429,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%BE%99%E8%85%BE%E7%9B%9B%E4%B8%96%E9%BA%92%E9%BA%9F%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1vt421p7Fz/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -6823,7 +6823,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%B9%B2%E9%94%85%E5%9C%9F%E8%B1%86%E7%89%87",
+    "video": "https://www.bilibili.com/video/BV1nj421d7CU/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -7542,7 +7542,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E4%B8%89%E4%B8%8D%E6%B2%BE",
+    "video": "https://www.bilibili.com/video/BV1KJ4m1W7ZU/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -8255,7 +8255,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81%E7%B2%BD%E5%AD%90",
+    "video": "https://www.bilibili.com/video/BV1hw4m1S7mL/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -8594,7 +8594,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%BB%BF%E8%B1%86%E6%B2%99",
+    "video": "https://www.bilibili.com/video/BV1cs421M7UC/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -9322,7 +9322,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%85%B8%E7%94%9C%E8%8D%B7%E5%8C%85%E8%9B%8B",
+    "video": "https://www.bilibili.com/video/BV17E421P7j3/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -9397,7 +9397,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%82%B8%E9%85%A5%E8%82%89",
+    "video": "https://www.bilibili.com/video/BV1Jm42137Hc/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -9563,7 +9563,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%85%B8%E8%BE%A3%E8%85%8C%E9%BB%84%E7%93%9C",
+    "video": "https://www.bilibili.com/video/BV1Zf421q7Cy/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -9636,7 +9636,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%86%AC%E7%93%9C%E8%96%8F%E7%B1%B3%E8%80%81%E9%B8%AD%E6%B1%A4",
+    "video": "https://www.bilibili.com/video/BV1TZ421K7p7/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -9951,7 +9951,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%B8%A6%E9%B1%BC",
+    "video": "https://www.bilibili.com/video/BV1xi421a7Rp/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -10389,7 +10389,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E8%92%9C%E8%93%89%E7%B2%89%E4%B8%9D%E8%99%BE",
+    "video": "https://www.bilibili.com/video/BV1N2421f77r/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -10717,7 +10717,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E5%B0%96%E6%A4%92%E5%B9%B2%E8%B1%86%E8%85%90",
+    "video": "https://www.bilibili.com/video/BV1GctTeeEAV/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -10800,7 +10800,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%B3%96%E9%86%8B%E6%8E%92%E9%AA%A8",
+    "video": "https://www.bilibili.com/video/BV1zZtZe4ERt/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -11080,7 +11080,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%82%96%E9%B8%A1%E6%B1%A4",
+    "video": "https://www.bilibili.com/video/BV1S1xLemEra/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -11553,7 +11553,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%B1%BC%E9%A6%99%E8%82%89%E4%B8%9D",
+    "video": "https://www.bilibili.com/video/BV1qTypYkEjp/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -11682,7 +11682,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E7%BA%A2%E6%9E%A3%E8%82%89%E4%B8%B8%E6%B1%A4",
+    "video": "https://www.bilibili.com/video/BV1QVyrYnEzN/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -11795,7 +11795,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E6%BA%8F%E5%BF%83%E8%8C%B6%E5%8F%B6%E8%9B%8B",
+    "video": "https://www.bilibili.com/video/BV1hnSdY6E1x/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -11870,7 +11870,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%9D%92%E6%A4%92%E7%82%92%E8%82%89%E4%B8%9D",
+    "video": "https://www.bilibili.com/video/BV1JxDbYjErw/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -12034,7 +12034,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%86%8B%E6%BA%9C%E7%99%BD%E8%8F%9C",
+    "video": "https://www.bilibili.com/video/BV1dCmUYREH2/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
@@ -12567,7 +12567,7 @@ window.SUIPO_RECIPES = [
       "精确用量"
     ],
     "source": "特厨做饭_·隋坡",
-    "video": "https://search.bilibili.com/all?keyword=%E7%89%B9%E5%8E%A8%E5%81%9A%E9%A5%AD_%20%E9%9A%8B%E5%9D%A1%20%E9%94%85%E5%8C%85%E8%82%89",
+    "video": "https://www.bilibili.com/video/BV1Q4qPYhEdE/",
     "description": "按“特厨做饭_”中隋坡的教学视频与末尾菜谱卡整理，保留精确用量、视频时间点和操作提示。",
     "ingredients": [
       {
