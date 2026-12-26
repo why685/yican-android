@@ -120,13 +120,8 @@ body.secondary-page #view-restaurant.sample-shop>.section-shell{display:flex;fle
 .tasting small{font-size:12px;color:#887567}
 .tasting .place small{display:inline-block;margin:5px 0;color:#925332;font-weight:600}
 .tasting .place p{font-size:13px;color:#655f58;margin:2px 0 0}
-.tasting .film a{display:flex;align-items:center;gap:12px;color:#33251e;background:#fbf4ea;padding:9px;border-radius:12px;text-decoration:none}
-.tasting .film strong{display:block;font-size:14px;line-height:1.4}
-.tasting .still{position:relative;flex:none;width:34%}
-.still img{width:100%;aspect-ratio:1.4;object-fit:cover;border-radius:9px;display:block}
-.still i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;background:#371c12a8;border-radius:50%;font:14px/30px sans-serif;text-align:center;width:30px}
 .tasting-head,.tasting h3{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
-.tasting-head{padding:18px 0 10px}
+.tasting-head{padding-bottom:10px}
 .tasting article{padding:12px 0;border-top:1px solid #f1ece5}
 .tasting h3{font-size:16px}
 .tasting em{font:700 19px/1.4 system-ui;color:#b43e23;white-space:nowrap}
@@ -143,7 +138,7 @@ body.secondary-page #view-restaurant.sample-shop>.section-shell{display:flex;fle
 #view-restaurant.sample-shop .page-subhead .text-button{justify-self:start;padding:0;background:transparent;border:0;color:var(--red-dark);margin:0;min-height:44px}
 .tasting .place [data-note-toggle]{border:none;background:#faf4ec;border-radius:14px;padding:6px 10px}
 .tasting .shop-extra:not([hidden]){margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.shop-extra label,.shop-extra small{grid-column:1/-1}
+.shop-extra p,.shop-extra label,.shop-extra small{grid-column:1/-1}
 .sample-links:empty{display:none}
 .editor-actions #editor-save{white-space:nowrap}
 .editor-view .editor-actions:has(#editor-save:not([hidden])) #editor-next{background:#f6efe9;color:#913827}

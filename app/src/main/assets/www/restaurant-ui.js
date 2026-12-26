@@ -88,8 +88,8 @@
       <section class="place"><button data-note-toggle>更多 ›</button>
         <h2>${esc([DiningPoints.displayName(r),r.branch].filter(Boolean).join(' · '))}</h2>
         <small>${esc([r.city,r.cuisine,km==null?'':km.toFixed(1)+' km'].filter(Boolean).join(' · '))}</small>
-        <p>${esc(r.address||locationLabel(r))}</p>
         <div class="shop-extra" hidden>
+          <p>${esc(r.address||locationLabel(r))}</p>
           <button data-dining-copy>复制地址</button><button data-dining-edit>修改</button>
           <label>到店记录<select id="dining-visit-status"><option value="">尚未标记</option><option value="want"${p.status==='want'?' selected':''}>想去</option><option value="visited"${p.status==='visited'?' selected':''}>去过</option></select></label>
           <label>个人备注<textarea id="dining-note" maxlength="3000">${esc(p.note||'')}</textarea></label>
@@ -98,9 +98,7 @@
           <small role="status" id="dining-detail-status"></small>
         </div>
       </section>
-      ${r.visits.map(visit=>`<section class="film">
-        <a href="${esc(videoHref(visit))}"><div class="still"><img src="./covers/${esc(visit.bvid)}.webp" alt="观看探店视频"><i>▶</i></div>
-        <span><small>${esc(AtlasCore.authors[visit.authorMid]||'隋坡')} · B站</small><strong>${esc(visit.title)}</strong></span></a>
+      ${r.visits.map(visit=>`<section>
         <div class="tasting-head"><b>逐菜点评</b><small>${sourceDate(visit.publishedAt)} · 视频参考价</small></div>
         ${visit.reviewedDishes.map(d=>`<article><h3><span>${esc(d.name)}</span><em>${Number.isFinite(d.price)?'¥'+d.price:'价格未提及'}</em></h3><p>${esc(d.comment)}</p></article>`).join('')}
       </section>`).join('')}
