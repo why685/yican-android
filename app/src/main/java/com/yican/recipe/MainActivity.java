@@ -35,12 +35,16 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         Window window = getWindow();
-        window.setStatusBarColor(Color.WHITE);
-        window.setNavigationBarColor(Color.WHITE);
+        boolean dark=(getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+                ==android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        int background=dark?0xff191917:Color.WHITE;
+        window.setStatusBarColor(background);
+        window.setNavigationBarColor(background);
 
         webView = new WebView(this);
-        webView.setBackgroundColor(Color.WHITE);
+        webView.setBackgroundColor(background);
         android.widget.FrameLayout frame = new android.widget.FrameLayout(this);
+        frame.setBackgroundColor(background);
         frame.addView(webView);
         if(Build.VERSION.SDK_INT>=35){
             frame.setOnApplyWindowInsetsListener((view,insets)->{

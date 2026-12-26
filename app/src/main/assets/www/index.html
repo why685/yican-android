@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="./weijue.css" />
     <link rel="stylesheet" href="./leaflet/leaflet.css" />
     <link rel="stylesheet" href="./dining-map.css" />
+    <link rel="stylesheet" href="./plans.css" />
     <title>味决｜今天吃什么</title>
   </head>
   <body>
@@ -23,9 +24,9 @@
     <main>
       <section class="page-view wj-page" data-view="home" id="view-home">
         <div class="section-shell">
-          <h1>今天吃什么</h1><h2>两菜一汤</h2>
+          <h1>今天吃什么</h1><div class="line"><h2>两菜一汤</h2><button data-buy>采购清单</button><button data-ate>今天吃了</button></div>
           <div id="wj-meal" aria-live="polite"></div>
-          <div class="wj-between"><h2>本地好店</h2><button id="wj-city" data-cities></button></div>
+          <div class="wj-between"><h2>本地好店</h2><button data-next-spot>换一家</button><button id="wj-city" data-cities></button></div>
           <div id="wj-spot" aria-live="polite"></div>
         </div>
       </section>
@@ -37,7 +38,7 @@
       <section class="page-view wj-page" id="view-discover" data-view="discover" hidden>
         <div class="wj-tools">
           <button data-fast="all">全部</button><button data-fast="short">30 分钟内</button><button data-fast="saved">收藏</button>
-          <button type="button" id="cuisine-filter" aria-haspopup="dialog">菜系</button><button data-directory>☷ 食材</button>
+          <button type="button" id="cuisine-filter" aria-haspopup="dialog">菜系</button><button data-fridge>冰箱</button><button data-directory>食材</button>
         </div>
         <div class="section-shell">
           <details class="wj-filter"><summary>筛选与搜索 <span id="result-count"></span></summary>
@@ -83,8 +84,7 @@
       <section class="page-view wj-page am" id="view-food-map" data-view="food-map" hidden></section>
       <section class="page-view wj-page" id="view-taste" data-view="taste" hidden>
         <div class="wj-tools">
-          <button data-fast="all">全部</button><button data-fast="recommended">推荐</button><button data-fast="saved">收藏</button><button data-dining-pick>帮我选一家</button>
-          <button data-directory>☷ 城市目录</button>
+          <button data-atlas="pickcity">全国 ▾</button><button data-atlas="near">附近</button><button data-fast="saved">收藏</button><button data-filter-open>筛选</button><button data-directory>目录</button>
         </div>
         <div id="dining-home" class="section-shell"></div>
       </section>
@@ -241,6 +241,7 @@
     <script src="./recipes-cunlv.js"></script>
     <script src="./weekly-20261215.js"></script>
     <script src="./recipes-laofangu.js"></script>
+    <script src="./plans.js"></script>
     <script src="./app.js"></script>
     <script src="./leaflet/leaflet.js"></script>
     <script src="./dining-cities.js"></script>

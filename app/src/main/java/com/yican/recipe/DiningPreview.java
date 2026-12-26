@@ -26,7 +26,7 @@ final class DiningPreview {
     private boolean loaded,closed;
     private int dp(int n){return Math.round(n*host.getResources().getDisplayMetrics().density);}
 
-    DiningPreview(Activity activity,WebView web,Open open){
+    DiningPreview(Activity activity,WebView web,Open open,java.util.function.Consumer<JSONArray> region){
         ActivityManager am=activity.getSystemService(ActivityManager.class);
         if(am==null||am.getDeviceConfigurationInfo().reqGlEsVersion<0x30000)throw new IllegalStateException();
         host=web;
@@ -37,10 +37,20 @@ final class DiningPreview {
         map.getUiSettings().setAllGesturesEnabled(true);
         map.getUiSettings().setRotateGesturesEnabled(false);
         map.getUiSettings().setTiltGesturesEnabled(false);
+        map.setOnMapTouchListener(event->{
+            if(event.getActionMasked()==MotionEvent.ACTION_DOWN)interacting=true;
+        });
         map.setOnMapLoadedListener(()->{if(!closed){loaded=true;fit();}});
         map.setOnCameraChangeListener(new AMap.OnCameraChangeListener(){
             public void onCameraChange(CameraPosition p){}
-            public void onCameraChangeFinish(CameraPosition p){draw();}
+            public void onCameraChangeFinish(CameraPosition p){
+                draw();
+                if(interacting&&!closed&&view.isShown()){
+                    interacting=false;
+                    LatLngBounds b=map.getProjection().getVisibleRegion().latLngBounds;
+                    region.accept(new JSONArray(java.util.Arrays.asList(b.southwest.latitude,b.southwest.longitude,b.northeast.latitude,b.northeast.longitude)));
+                }
+            }
         });
         map.setOnMarkerClickListener(m->{
             if(m.getObject() instanceof String)open.restaurant((String)m.getObject());
@@ -52,9 +62,19 @@ final class DiningPreview {
         view.onResume();
         view.postDelayed(()->{if(!loaded&&!closed)hide();},20000);
     }
+    private boolean interacting;
+    private LatLng origin;
+    void focus(double lat,double lng,boolean here){
+        if(closed||!view.isShown()||!(lat>=-90&&lat<=90&&lng>=-180&&lng<=180))return;
+        interacting=false;
+        LatLng target=new LatLng(lat,lng);
+        if(here)origin=target;
+        map.animateCamera(CameraUpdateFactory.newLatLngZoom(target,here?14f:16f));
+    }
     void show(int[] b,String data)throws Exception{
         boolean changed=!signature.equals(data);
         if(changed){
+            interacting=false;origin=null;
             rows=DiningMapPolicy.payload(data).getJSONArray("restaurants");
             signature=data;
         }
@@ -89,6 +109,7 @@ final class DiningPreview {
         if(closed||!loaded)return;
         try{
             map.clear();
+            if(origin!=null)map.addCircle(new CircleOptions().center(origin).radius(55).strokeColor(Color.WHITE).strokeWidth(3).fillColor(0xcc2786d8));
             double[][] xy=new double[rows.length()][2];
             for(int i=0;i<rows.length();i++){
                 Point p=map.getProjection().toScreenLocation(point(i));

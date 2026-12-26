@@ -37,11 +37,13 @@ const WJ=(function WJUI(){
     const shops=DiningApp.all();
     if(!city)city=shops.find(r=>r.city&&r.sentiment==='recommended')?.city||'';
     if(!onlySpot){
-      meal=model.meal(allRecipes(),Core.recipeRef,avoid,meal,refresh);
+      meal=Plans.refresh(allRecipes(),avoid,meal,refresh);
       drawMeal();
     }
     $('#wj-city').innerHTML=pin+e(city||'选城市')+' ⌄';
-    spot=model.localSpot(shops,city,avoid,spot,refresh);
+    const eaten=Plans.recentNames();
+    const next=model.localSpot(shops.filter(r=>!eaten.has(r.name)),city,avoid,spot,refresh);
+    spot=next&&(!refresh||spot?.key!==next.key)?next:model.localSpot(shops,city,avoid,spot,refresh);
     const card=$('#wj-spot');
     if(!spot){card.innerHTML='<button data-cities>当前条件下还没有推荐，换个城市 ›</button>';return;}
     const {shop:r,visit,dish}=spot;
@@ -53,6 +55,7 @@ const WJ=(function WJUI(){
       <button class="wj-review" data-highlight="${r.visits.flatMap(v=>v.reviewedDishes||[]).indexOf(dish)}" data-dining-open="${e(r.id)}"><strong>${e(dish.name)}</strong><p>${e(dish.comment)}</p></button>`;
   }
   function drawMeal(){
+    $('[data-ate]').textContent='今天吃了';
     $('#wj-meal').innerHTML=meal.map((row,i)=>{
       const role=`<span>${['主菜','配菜','汤羹'][i]}</span>`;
       if(!row)return `<div>${role}<small>暂无符合条件的菜谱</small></div>`;
@@ -60,6 +63,7 @@ const WJ=(function WJUI(){
       return `<div class="${locked?'locked':''}">${role}
         <button data-course="${i}" aria-label="${e(r.name)}，${locked?'已锁定':'长按锁定'}">${e(r.name)}</button>
         ${locked?`<button data-unlock="${i}" aria-label="解除锁定">${lock}已锁定</button>`:`<small>${r.timeEstimated?'预计':'约'} ${Core.formatRecipeTime(r.time)}</small>`}
+        ${locked?'':'<button class="swap" data-swap="'+i+'" aria-label="换一道">'+svg('M20 8A9 9 0 1 0 20 16M20 3V9H14')+'</button>'}
         ${bookmark(ref,favorites.includes(ref),false,r.name)}</div>`;
     }).join('');
   }
@@ -111,7 +115,7 @@ const WJ=(function WJUI(){
     const row=(attr,title,count='')=>`<button class="wj-row" ${attr}>${title}<small>${e(count)}　›</small></button>`;
     $('#wj-mine').innerHTML=`<h2>我的食集</h2>`+
       [['favorites','收藏',favorites.length+DiningApp.all().filter(r=>DiningApp.personal(r.id).favorite).length],['recent','最近浏览',recent.length],['personal','自建菜谱',customRecipes.length],['inbox','收集箱',inbox.length]].map(([id,title,n])=>row(`data-shelf="${id}"`,title,n)).join('')+
-      '<h2>探店</h2>'+row('data-go="want"','想去的店')+row('data-go="visited"','去过的店')+
+      row('data-log','饮食记录')+row('data-fridge','冰箱食材')+'<h2>探店</h2>'+row('data-go="want"','想去的店')+row('data-go="visited"','去过的店')+
       row('data-cities','常住城市',baseCity||'未设置')+row('data-go="avoid"','不吃的食材',avoid.length||'未设置')+row('data-go="settings"','设置');
   }
   function refreshView(view){
@@ -178,8 +182,12 @@ const WJ=(function WJUI(){
     if(!b)return;
     const d=b.dataset;
     if(d.highlight!=null)requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      document.querySelectorAll('#dining-detail .wj-block')[+d.highlight]?.scrollIntoView({block:'start'});
+      document.querySelectorAll('#dining-detail .wj-block, #dining-detail .dish-line')[+d.highlight]?.scrollIntoView({block:'start'});
     }));
+    if('swap' in d){meal=Plans.refresh(allRecipes(),avoid,meal,true,+d.swap);drawMeal();}
+    if('buy' in d)Plans.groceries(meal);
+    if('ate' in d)Plans.mark(meal.filter(Boolean).map(x=>({id:x.key,name:x.recipe.name})),b);
+    if('nextSpot' in d)home(true,true);
     if(d.course!=null)openRecipe(meal[d.course].key);
     if(d.unlock!=null){meal[d.unlock].locked=false;drawMeal();}
     if(d.shelf){state.libraryTab=d.shelf;state.viewScroll.library=0;navigateTo('library');}
@@ -224,5 +232,5 @@ const WJ=(function WJUI(){
       el.scrollIntoView({block:'start'});
     }
   });
-  return {init,refreshView,fast,bookmark,grouped,reading,closeSheet,roll:()=>home(true)};
+  return {sheet,init,refreshView,fast,bookmark,grouped,reading,closeSheet,roll:()=>home(true)};
 })();

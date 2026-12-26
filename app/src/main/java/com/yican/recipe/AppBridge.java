@@ -147,6 +147,10 @@ final class AppBridge {
     }
 
     @JavascriptInterface
+    public void focusPreview(double lat,double lng,boolean here){diningMap.focusPreview(lat,lng,here);}
+    @JavascriptInterface
+    public void feedback(){activity.runOnUiThread(()->activity.getWindow().getDecorView().performHapticFeedback(android.view.HapticFeedbackConstants.VIRTUAL_KEY));}
+    @JavascriptInterface
     public void previewMap(String payload,int x,int y,int width,int height,int top,int bottom){
         diningMap.previewMap(payload,x,y,width,height,top,bottom);
     }

@@ -40,6 +40,9 @@ final class DiningMapController {
     private String previewData="";
     private boolean requested, stopped;
     private int[] bounds;
+    void focusPreview(double lat,double lng,boolean here){
+        activity.runOnUiThread(()->{if(!destroyed&&preview!=null)preview.focus(lat,lng,here);});
+    }
     void previewMap(String json,int x,int y,int width,int height,int top,int bottom){
         activity.runOnUiThread(()->{
             if(destroyed)return;
@@ -66,7 +69,7 @@ final class DiningMapController {
             if(preview==null){
                 initializePrivacy();
                 preview=new DiningPreview(activity,webView,
-                    id->sendRaw("onDiningMapOpen",JSONObject.quote(id)));
+                    id->sendRaw("onDiningMapOpen",JSONObject.quote(id)),box->sendRaw("onDiningBounds",box.toString()));
             }
             preview.show(bounds,previewData);
         }catch(Exception|LinkageError ignored){if(preview!=null)preview.hide();}

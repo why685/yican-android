@@ -1,0 +1,105 @@
+body{--cream:#fbf2e9;--terra:#a14028;--bg:#fff;--panel:#faf8f4}
+.line,.order-tools,#stock,.chips,#map-tray{display:flex;align-items:center;gap:8px;justify-content:space-between;min-width:0}
+.wj-page .line button,.wj-page .order-tools button,.wj-page [data-next-spot],#wj-sheet .plan button,.wj-page .matrix button,.detail-panel button.amt{font:600 13px/1.4 system-ui;color:var(--terra);background:var(--cream);border-radius:15px;min-height:34px;padding:6px 10px;border:0}
+#view-home .line h2{margin-right:auto}
+#view-home [data-next-spot]{margin-left:auto;margin-right:6px}
+#wj-meal>div{gap:5px}
+#wj-meal .swap{width:32px;color:var(--terra)}
+#wj-meal .swap svg{width:17px}
+.wj-page .wj-tools{overflow-x:auto;scrollbar-width:none}
+.wj-page .wj-tools button{white-space:nowrap;flex-shrink:0}
+#view-taste .wj-tools button,#view-discover .wj-tools button{font-size:13px;padding:0 9px;min-height:38px;background:var(--soft);border-radius:19px}
+#view-taste .wj-tools button:first-child{max-width:8em;text-overflow:ellipsis;overflow:hidden}
+#view-taste .wj-tools button[aria-pressed=true],#view-discover .wj-tools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#dining-home details.wj-filter:not([open]){display:none}
+#dining-home details.wj-filter[open]{position:fixed;inset:auto 0 0;z-index:9999;max-width:580px;margin:auto;padding:8px 18px calc(26px + env(safe-area-inset-bottom));background:var(--bg);border-radius:24px 24px 0 0;box-shadow:0 0 0 100vmax #180a064a;max-height:76vh;overflow:auto}
+#dining-home .wj-filter summary{font-size:16px;font-weight:bold;color:var(--terra);padding:12px 0}
+#dining-home .wj-filter .am-row{display:flex;gap:6px;margin:8px 0}
+#dining-home .wj-filter button{background:var(--soft);border-radius:12px;padding:4px 10px;color:var(--terra)}
+#dining-home .wj-filter [aria-pressed=true],#dining-home .wj-filter [data-fast][aria-pressed=true]{background:var(--terra);color:white}
+body:has(#dining-home .wj-filter[open]) .bottom-nav{visibility:hidden}
+#map-tray:not(:empty){background:var(--cream);border-radius:12px;margin-top:8px;padding:4px}
+#map-tray button{padding:4px 8px;font-size:18px}
+#map-tray [data-dining-open]{font-size:15px;flex:1;font-weight:bold;text-align:left}
+#map-tray small,.plan small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+#dining-home .am-info{flex-wrap:wrap;gap:4px}
+#dining-home button[data-atlas=region]{background:var(--terra);color:white}
+.sample-links:not([hidden]){padding:7px 0;align-items:center}
+.sample-links:not([hidden]):before{content:'试点';color:var(--muted);font-size:11px;flex:none}
+.sample-links button{font-size:12px!important;padding:5px!important}
+.order-tools{padding:7px 0 0}
+.wj-page .order-tools [data-menu],#wj-sheet .plan #apply,#wj-sheet .plan [aria-pressed=true]{background:var(--terra);color:white}
+.tasting .order-tools+section{margin-top:6px}
+.dish-line input,.plan input[type=checkbox]{accent-color:var(--terra);width:17px;height:17px;vertical-align:middle}
+.tasting .dish-line label{display:flex;align-items:center;gap:7px;font-size:16px;margin:0}
+.tasting .dish-line .line{min-height:28px}
+.dish-line .seek{font-size:13px;color:var(--terra);padding:4px 0;text-decoration:none}
+.tasting .dish-line.recommended small{color:#257456}
+.tasting .dish-line.not_recommended small{color:#b13f2e}
+.tasting .dish-line.mixed small{color:#986318}
+.dish-line .line small:before{content:'●';font-size:9px;margin-right:5px}
+.tasting .dish-line p{margin-top:0}
+#view-restaurant .tasting .dish-line{padding:9px 0}
+.plan{font-size:14px;padding-bottom:18px}
+.plan .line{width:100%;padding:10px 0;border-bottom:1px solid var(--line);margin:0;overflow-wrap:anywhere}
+.plan .line b{max-width:55%}
+.plan .line small{text-align:right;max-width:66%}
+.plan #bill{display:block;font-size:17px;margin-top:12px;color:var(--terra)}
+.plan details,.plan .chips{margin:12px 0;flex-wrap:wrap;justify-content:start}
+.plan input:not([type=checkbox]){width:100%;min-width:0;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+#stock button{flex:none}
+#wj-sheet .plan #ready button{margin:8px 0;text-align:left}
+.plan .fixed-edit{position:sticky;top:49px;background:var(--bg);padding-bottom:5px;z-index:1}
+.plan .edit-row{touch-action:pan-y}
+.plan .grip{touch-action:none}
+.plan .dragging{position:relative;background:var(--cream);z-index:3;border-radius:10px;box-shadow:0 6px 15px #38251922}
+.plan button:disabled{opacity:.45}
+.detail-panel .matrix>div{overflow:auto;max-height:46vh}
+.matrix table{border-collapse:separate;border-spacing:0;font-size:13px}
+.matrix td,.matrix th{min-width:114px;max-width:180px;vertical-align:top;padding:8px;overflow-wrap:anywhere;border-bottom:1px solid var(--line);text-align:left}
+.matrix tr>*:first-child{min-width:68px;position:sticky;left:0;background:var(--panel);color:var(--terra)}
+.matrix th{position:sticky;top:0;background:var(--soft);z-index:1}
+.matrix th:first-child{z-index:2}
+.matrix th button{display:block;margin-top:6px}
+.detail-panel button.amt{max-width:58%;height:auto;text-align:right;overflow-wrap:anywhere;align-self:flex-start}
+body .bottom-nav{height:45px;bottom:calc(14px + env(safe-area-inset-bottom))}
+@media(prefers-reduced-motion:no-preference){
+ .wj-book[aria-pressed=true] svg{animation:bookmark .24s ease-out}
+ .wj-page.active>.section-shell{animation:arrive .2s ease-out}
+ @keyframes bookmark{50%{transform:scale(1.22)}}
+ @keyframes arrive{from{opacity:.6;translate:9px 0}}
+}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark}
+ body{--bg:#191917;--ink:#f7eee6;--muted:#c3b8af;--soft:#2c2b28;--line:#48413a;--paper:var(--bg);--surface:#252421;--cream:#422c23;--panel:#211f1c;--terra:#ffa686;--red:#ff9773;--red-dark:#ffa481;background:var(--bg);color:var(--ink)}
+ body :is(.wj-top,.wj-page.active,#wj-sheet,#wj-sheet .wj-between,.section-shell,.taste-actions,.tasting section,.visit-sort,.recipe-page,.dialog-body,.editor-form,.editor-actions,.page-subhead,.wj-reading,.bottom-nav,.bottom-nav button,.trip-dialog,.dining-review,.dining-detail-head,.pk-grid,dialog){background-color:var(--bg)!important;color:var(--ink)!important;border-color:var(--line)!important}
+ body :is(.visit-copy small,.visit-title,.tasting p,.tasting small,.tasting .line small,.am-info,.wj-group h2,.detail-panel p,.ingredient-list,.wj-shop strong,.wj-food h3,.wj-food small,.editor-form label,.tasting h2,.tasting h3){color:var(--ink)!important}
+ body :is(.wj-food,.taste-actions>*,.am button,.sample-links button,.wj-tools button,.wj-row,input,textarea,select,.wj-review,.detail-panel li,.step-heading,.pk-grid button){background:var(--soft)!important;color:var(--ink)!important;border-color:var(--line)!important}
+ body :is(.visit-sort button[aria-pressed=true],.tasting em,.wj-book[aria-pressed=true],.bottom-nav button.active){color:var(--red)!important}
+ body :is(.order-tools [data-menu],.plan [aria-pressed=true],.plan #apply,.wj-tools button[aria-pressed=true]){background:#9e3f2b!important;color:white!important}
+ body .tasting .dish-line.recommended small{color:#87d6b7!important}
+ body .tasting .dish-line.not_recommended small{color:#ff9c80!important}
+}
+
+#dining-home button[data-atlas=region]{padding:0 11px}
+body:has(dialog[open]) .native-slot,body:has(.wj-filter[open]) #dining-home .native-slot{visibility:hidden}
+body.slide-back .wj-page.active>.section-shell{animation-name:retreat}
+@keyframes retreat{from{opacity:.6;translate:-9px 0}}
+@media(prefers-color-scheme:dark){
+ body #wj-spot,body #wj-meal,body .tasting .place button,body .trip-actions button,body .wj-filter .am-row,body #map-tray,body #wj-sheet .plan input{background:var(--soft)!important;color:var(--ink)!important}
+ body #wj-meal span,body #wj-spot small,body .tasting .dish-line a,body .wj-top button,body #wj-city,body .wj-group small{color:var(--ink)!important}
+ body .sample-shop .taste-actions button,body .sample-shop .taste-actions a{color:var(--ink)!important;background:var(--soft)!important}
+}
+
+#view-taste.active>.section-shell,#view-restaurant.active>.section-shell{animation:none}
+#dining-home:has(.wj-filter[open]) .native-slot>*,body:has(dialog[open]) .native-slot>*{opacity:0}
+#dining-home:has(.wj-filter[open]) .native-slot,body:has(dialog[open]) .native-slot{background:var(--soft)}
+#view-taste .wj-group>h2{top:44px}
+@media(prefers-color-scheme:dark){
+ .wj-group>h2,#view-recipe .dialog-hero.compact,#view-recipe .serving-control,#view-recipe .detail-tabs,body .editor-progress,#wj-picker header,#view-restaurant .wj-reading,.matrix th{background:var(--bg)!important;color:var(--ink)!important;border-color:var(--line)!important}
+ .wj-review p,.serving-control strong,.serving-control small,#view-recipe .dialog-hero.compact :is(h2,p),#view-recipe .steps strong,.variant-comparison article p,body .wj-filter summary,body .ingredient-description,body .wj-row small,body .am-info button,body .wj-page .version-picker{color:var(--ink)!important}
+ #wj-spot .wj-review,.tasting .dish-line,.wj-shop,.visit-sort{border-color:var(--line)!important}
+ body .bottom-nav button[aria-current=page],body .detail-tabs button.active,body .serving-presets button.active{background:#a8422b!important;color:white!important}
+ .sample-shop .tasting .place button{background:var(--cream)!important;color:var(--red)!important}
+ body .trip-actions button{background:none!important}
+}
