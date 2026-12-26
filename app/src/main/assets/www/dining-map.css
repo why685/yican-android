@@ -74,3 +74,26 @@
 .visit-row .wj-book{align-self:flex-start;margin-top:8px}
 #dining-home .wj-group>h2{padding:5px 0;font-size:13px}
 #dining-home .wj-filter:not([open]) summary span{display:none}
+/* Leave one compact toolbar while reading, restore the map at the top. */
+body:has(#view-taste.active .reading-shops){--top:env(safe-area-inset-top,0px)}
+body:has(#view-taste.active .reading-shops) .wj-top{overflow:hidden;visibility:hidden}
+#dining-home{overflow-anchor:none}
+#dining-home .wj-group{scroll-margin-top:46px}
+.visit-sort{position:sticky;top:0;background:white;z-index:3;display:flex;border-bottom:1px solid var(--line)}
+.wj-page .visit-sort button{flex:1;font-size:13px;padding:0;min-height:44px;color:var(--muted);border-radius:0;border-bottom:2px solid transparent}
+.wj-page .visit-sort button[aria-pressed=true]{color:var(--red-dark);font-weight:700;border-color:currentColor}
+.visit-media{position:relative;flex:none}
+.visit-media a,.visit-media img{display:block}
+.visit-media a:after{content:"▶";position:absolute;left:5px;bottom:5px;background:#0009;color:white;font-size:10px;line-height:20px;width:20px;text-align:center;border-radius:50%}
+.wj-page .visit-media .trip-tag{position:absolute;right:0;top:0;border-radius:0 9px 0 9px;background:#803624;color:white;padding:3px 6px;font-size:11px;min-height:22px}
+.trip-actions{display:grid;justify-items:center}
+.visit-row .trip-actions button{margin:0;width:42px;height:42px;color:var(--muted)}
+.trip-dialog{border:0;border-radius:20px;color:var(--ink);width:min(82vw,320px);padding:18px}
+.trip-dialog::backdrop{background:#20130655}
+.trip-dialog form{display:grid;gap:6px;text-align:center}
+.trip-dialog button{min-height:46px;background:var(--soft);border:0;border-radius:12px;color:inherit}
+.trip-dialog button[aria-pressed=true]{background:#f9ebe5;color:var(--red-dark)}
+
+.visit-row .trip-actions [data-trip]{padding:0;font-size:22px;line-height:1;white-space:nowrap}
+.trip-km{white-space:nowrap}
+.visit-row .trip-actions .wj-book[aria-pressed=true]{color:var(--red-dark)}

@@ -26,17 +26,28 @@
     const visit=DiningAtlas.visit(r),km=DiningAtlas.km(r);
     const distance=km==null?'':(DiningPoints.area(r)?'约 ':'')+(km<1?Math.round(km*1000)+' m':km.toFixed(1)+' km');
     const cover=visit&&/^BV[a-zA-Z0-9]{10}$/.test(visit.bvid)&&builtinCovers.has(visit.bvid);
-    const title=visit?.title||visit?.summary||'';
+    const title=D.caption(visit?.title||visit?.summary);
     return `<article class="wj-shop visit-row">
+      <div class="visit-media">
+        ${cover?'<a aria-label="播放探店视频" href="'+esc(videoHref(visit))+'"><img loading="lazy" decoding="async" src="./covers/'+visit.bvid+'.webp" alt=""></a>':'<span class="visit-placeholder">寻味</span>'}
+        ${p.status==='visited'||p.status==='want'?'<button class="trip-tag" data-trip="'+esc(r.id)+'">'+(p.status==='visited'?'✓ 去过':'♡ 想去')+'</button>':''}
+      </div>
       <button type="button" data-dining-open="${esc(r.id)}">
-        ${cover?'<img loading="lazy" decoding="async" src="./covers/'+visit.bvid+'.webp" alt="">':'<span class="visit-placeholder">寻味</span>'}
         <span class="visit-copy"><strong>${esc([DiningPoints.displayName(r),r.branch].filter(Boolean).join(' · '))}</strong>
-        <small>${esc(r.city||r.province||'地区待定')} · <span class="${esc(r.sentiment)}">${labels[r.sentiment]}</span>${distance?' · '+distance:DiningPoints.locationNote(r)?' · 无法定位':''}${p.status==='visited'?' · 去过':p.status==='want'?' · 想去':''}</small>
+        <small>${esc(r.city||r.province||'地区待定')} · <span class="${esc(r.sentiment)}">${labels[r.sentiment]}</span>${distance?' · <span class="trip-km">'+distance+'</span>':DiningPoints.locationNote(r)?' · 无法定位':''}</small>
         <span class="visit-title">${esc(title)}</span>${reason?'<small>'+esc(reason.split(' · ')[0])+'</small>':''}</span>
-      </button>${WJ.bookmark(r.id,p.favorite,true,DiningPoints.displayName(r))}</article>`;
+      </button><div class="trip-actions">${WJ.bookmark(r.id,p.favorite,true,DiningPoints.displayName(r))}
+        <button data-trip="${esc(r.id)}" aria-label="设置到店状态">⋯</button></div></article>`;
   }
   const builtinCovers=new Set(builtin.flatMap(r=>r.visits.map(v=>v.bvid)));
+  let order='city';
+  const orders={city:'按城市',distance:'距离最近',recent:'最新探店',best:'推荐优先'};
+  function sortBar(active){
+    return '<div class="visit-sort">'+Object.entries(orders).map(([key,label])=>
+      '<button data-order="'+key+'" aria-pressed="'+(active===key)+'">'+label+'</button>').join('')+'</div>';
+  }
   function quick(mode){
+    order='city';
     DiningAtlas.reset();
     clearTimeout(searchTimer);
     filters={province:'',city:'',district:'',cuisine:'',query:'',budget:'all',sentiment:mode==='recommended'?'recommended':'all',saved:mode==='saved'};
@@ -50,10 +61,17 @@
     DiningAtlas.unmount();
     const filtered=D.filterRestaurants(rs,filters,location,store.personal,DiningPoints.placeName).filter(r=>!filters.saved||store.personal[r.id]?.favorite);
     const preview=DiningAtlas.preview(filtered,store.personal);
-    const result=DiningAtlas.matching(filtered);
+    const active=order==='distance'&&!DiningAtlas.hasLocation()?'city':order;
+    const grouped=active==='city'&&!DiningAtlas.isNear();
+    const result=D.orderVisits(DiningAtlas.matching(filtered),grouped?active:active==='city'?'distance':active,DiningAtlas.km,DiningAtlas.visit);
+    const directory=document.querySelector('#view-taste [data-directory]');
+    directory.textContent=grouped?'☷ 城市目录':'↑ 地图';
+    directory.dataset.mapTop=grouped?'0':'1';
     WJ.fast('taste',filters.saved?'saved':filters.sentiment==='recommended'?'recommended':'all');
     const expanded=root.querySelector('details')?.open;
-    root.innerHTML=`<details class="wj-filter" ${expanded?'open':''}><summary>筛选与搜索 <span>${result.length} 家店</span></summary><div class="dining-tools"><input id="dining-query" type="search" placeholder="店名、测评菜品或关键词" aria-label="搜索餐厅" value="${esc(filters.query)}"><div class="dining-region">${select('dining-province',unique(rs,'province'),filters.province,'全国省份')}${select('dining-city',unique(inProvince,'city'),filters.city,'全部城市')}${select('dining-district',unique(inCity,'district'),filters.district,'全部区县')}</div><div class="dining-filters">${select('dining-cuisine',unique(inCity,'cuisine'),filters.cuisine,'全部菜系')}<select id="dining-budget" aria-label="人均预算">${[['all','不限人均'],['50','人均≤50元'],['100','人均≤100元'],['200','人均≤200元'],['500','人均≤500元']].map(([v,l])=>`<option value="${v}"${filters.budget===v?' selected':''}>${l}</option>`).join('')}</select><select id="dining-sentiment" aria-label="博主评价">${[['all','所有点评'],['recommended','推荐'],['mixed','褒贬不一'],['not_recommended','不推荐'],['unknown','未明确']].map(([v,l])=>`<option value="${v}"${filters.sentiment===v?' selected':''}>${l}</option>`).join('')}</select></div></div><div class="wj-between"><button type="button" data-dining-new>＋ 收集探店</button><button data-dining-reset>清除筛选</button></div></details><p class="dining-status" id="dining-status" role="status">${esc(message)}</p>${picks.length?`<section class="dining-picks"><h2>这次选这家</h2>${picks.map((r,i)=>card(r,`${i===0?'本次推荐':'备选'} · 符合当前地区、预算和推荐条件`)).join('')}<button type="button" data-dining-close-picks>收起</button></section>`:''}${preview}<div>${WJ.grouped(result,r=>r.city||r.province,r=>card(r))||`<div class="empty-state"><h2>这里还没有合适的餐厅</h2><p>${rs.length?'可以调整地区、预算，或切到“所有点评”查看全部记录。':'可以分享探店文案或截图，保存你的第一家餐厅。'}</p><button type="button" data-dining-reset>重置筛选</button><button type="button" data-dining-new>收集一家</button></div>`}</div>`;
+    root.innerHTML=`<details class="wj-filter" ${expanded?'open':''}><summary>筛选与搜索 <span>${result.length} 家店</span></summary><div class="dining-tools"><input id="dining-query" type="search" placeholder="店名、测评菜品或关键词" aria-label="搜索餐厅" value="${esc(filters.query)}"><div class="dining-region">${select('dining-province',unique(rs,'province'),filters.province,'全国省份')}${select('dining-city',unique(inProvince,'city'),filters.city,'全部城市')}${select('dining-district',unique(inCity,'district'),filters.district,'全部区县')}</div><div class="dining-filters">${select('dining-cuisine',unique(inCity,'cuisine'),filters.cuisine,'全部菜系')}<select id="dining-budget" aria-label="人均预算">${[['all','不限人均'],['50','人均≤50元'],['100','人均≤100元'],['200','人均≤200元'],['500','人均≤500元']].map(([v,l])=>`<option value="${v}"${filters.budget===v?' selected':''}>${l}</option>`).join('')}</select><select id="dining-sentiment" aria-label="博主评价">${[['all','所有点评'],['recommended','推荐'],['mixed','褒贬不一'],['not_recommended','不推荐'],['unknown','未明确']].map(([v,l])=>`<option value="${v}"${filters.sentiment===v?' selected':''}>${l}</option>`).join('')}</select></div></div><div class="wj-between"><button type="button" data-dining-new>＋ 收集探店</button><button data-dining-reset>清除筛选</button></div></details><p class="dining-status" id="dining-status" role="status">${esc(message)}</p>${picks.length?`<section class="dining-picks"><h2>这次选这家</h2>${picks.map((r,i)=>card(r,`${i===0?'本次推荐':'备选'} · 符合当前地区、预算和推荐条件`)).join('')}<button type="button" data-dining-close-picks>收起</button></section>`:''}${preview}${sortBar(grouped?active:active==='city'?'distance':active)}<div>${(grouped?WJ.grouped(result,r=>r.city||r.province,r=>card(r)):result.map(r=>card(r)).join(''))||`<div class="empty-state"><h2>这里还没有合适的餐厅</h2><p>${rs.length?'可以调整地区、预算，或切到“所有点评”查看全部记录。':'可以分享探店文案或截图，保存你的第一家餐厅。'}</p><button type="button" data-dining-reset>重置筛选</button><button type="button" data-dining-new>收集一家</button></div>`}</div>`;
+    root.onscroll=()=>root.classList.toggle('reading-shops',root.scrollTop>96);
+    root.onscroll();
     DiningAtlas.mount(root);
     if(focused==='dining-query'){const el=$('#dining-query');el.focus();try{el.setSelectionRange(selection,selection);}catch(_){}}
   }
@@ -100,6 +118,31 @@
   function showStatus(text){message=text;render();}
   document.addEventListener('click',event=>{
     const b=event.target.closest('button');if(!b)return;
+    if(b.dataset.order){
+      order=b.dataset.order;
+      if(order==='city'&&DiningAtlas.isNear())DiningAtlas.leaveNearby();
+      if(order==='distance'&&!DiningAtlas.hasLocation()){$('#dining-home').scrollTop=0;DiningAtlas.requestDistance();return;}
+      else render();
+      const root=$('#dining-home'),bar=root.querySelector('.visit-sort');
+      if(bar&&root.scrollTop>0){root.scrollTop=0;root.scrollTop=bar.getBoundingClientRect().top-root.getBoundingClientRect().top;}
+      return;
+    }
+    if(b.dataset.trip){
+      const ref=b.dataset.trip,previous=store.personal[ref]||{};
+      const dialog=document.createElement('dialog');
+      dialog.className='trip-dialog';
+      dialog.innerHTML='<form method="dialog"><strong>到店状态</strong>'+[['want','♡ 想去'],['visited','✓ 去过'],['','清除状态']].map(([key,name])=>
+        '<button value="'+key+'" aria-pressed="'+(previous.status===key)+'">'+name+'</button>').join('')+'<button value="cancel">取消</button></form>';
+      document.body.append(dialog);
+      dialog.returnValue='cancel';
+      dialog.onclose=()=>{
+        dialog.remove();window.dispatchEvent(new Event("resize"));
+        if(!['want','visited',''].includes(dialog.returnValue))return;
+        store.personal[ref]={...previous,status:dialog.returnValue};
+        saveStore();renderAll();
+      };
+      dialog.showModal();window.dispatchEvent(new Event("resize"));return;
+    }
     if(b.hasAttribute('data-dining-new'))openEditor();
     if(b.hasAttribute('data-poi-search')){
       editor=readEditor();
@@ -124,7 +167,7 @@
     if(b.hasAttribute('data-dining-save-note')){store.personal[activeId]={...(store.personal[activeId]||{}),status:$('#dining-visit-status').value,note:$('#dining-note').value};saveStore();$('#dining-detail-status').textContent='个人记录已保存在本机';}
     if(b.hasAttribute('data-dining-delete')&&confirm('删除这家个人餐厅及其收藏和个人记录？')){store.restaurants=store.restaurants.filter(r=>r.id!==activeId);delete store.personal[activeId];saveStore();goBackPage();render();}
     if(b.hasAttribute('data-dining-restore')&&confirm('恢复内置餐厅信息？个人备注和收藏将保留。')){store.overrides=store.overrides.filter(r=>r.id!==activeId);saveStore();renderDetail();}
-    if(b.hasAttribute('data-dining-reset')){DiningAtlas.reset();clearTimeout(searchTimer);filters={province:'',city:'',district:'',cuisine:'',query:'',budget:'all',sentiment:'all',nearby:false,saved:false};picks=[];message='';render();}
+    if(b.hasAttribute('data-dining-reset')){order='city';DiningAtlas.reset();clearTimeout(searchTimer);filters={province:'',city:'',district:'',cuisine:'',query:'',budget:'all',sentiment:'all',nearby:false,saved:false};picks=[];message='';render();}
     if(b.hasAttribute('data-dining-pick')){picks=D.chooseRestaurants(DiningAtlas.matching(all()),filters,location,store.personal);showStatus(picks.length?'从当前条件内挑选，没有扩大范围':'没有符合当前条件的推荐店，请自行调整筛选');}
     if(b.hasAttribute('data-dining-close-picks')){picks=[];render();}
     if(b.hasAttribute('data-open-ai-settings')){persistDraft();if(window.YiCanAndroid?.openAiSettings)window.YiCanAndroid.openAiSettings();else{if(state.view==='dining-editor')editorMessage('AI设置只在Android版提供；网页版不会保存或请求Key');else setGlobalStatus('AI设置只在Android版提供');}}

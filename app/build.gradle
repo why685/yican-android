@@ -35,8 +35,8 @@ android {
         targetSdk 35
         // AMap ships only ARM binaries. Avoid selecting an OCR-only x86 ABI.
         ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
-        versionCode 25
-        versionName '1.13.1'
+        versionCode 26
+        versionName '1.14.0'
         buildConfigField 'String', 'AMAP_ANDROID_KEY', '"' + amapAndroidKey + '"'
         buildConfigField 'String', 'TENCENT_URI_KEY', '"' + tencentUriKey + '"'
         manifestPlaceholders = [amapAndroidKey: amapAndroidKey]

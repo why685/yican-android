@@ -69,5 +69,20 @@
     try{const result=await transcriptSource.fetchTranscript(url);if(!usable(result?.text)||Array.from(result.text).length>30000)return {status:'needs_material',sourceUrl:url,text:text(provided,30000),origin:'provided'};return {status:'ready',sourceUrl:url,text:text(result.text,30000),origin:'transcript',language:text(result.language,30)};}
     catch(_){return {status:'unavailable',sourceUrl:url,text:text(provided,30000),origin:'provided'};}
   }
-  return {STORAGE_KEY,DRAFT_KEY,sentiments,sourceUrl,normalizeReviewedDishes,normalizeRestaurant,normalizeStore,normalizeDraft,records,mergeStores,identity,distanceKm,filterRestaurants,chooseRestaurants,collectEvidence};
+  function caption(value){
+    const title=String(value||'').trim();
+    return title.replace(/^【?特厨探店】?\s*[|｜:：—-]?\s*/,'')||title;
+  }
+  function orderVisits(items,mode,km,visit){
+    const score=r=>{
+      if(mode==='distance')return km(r)??Infinity;
+      if(mode==='recent'){
+        const date=Date.parse(visit(r)?.publishedAt);
+        return Number.isFinite(date)?-date:Infinity;
+      }
+      return mode==='best'&&r.sentiment==='recommended'?-1:0;
+    };
+    return items.map(r=>({r,key:score(r)})).sort((a,b)=>a.key-b.key).map(x=>x.r);
+  }
+  return {caption,orderVisits,STORAGE_KEY,DRAFT_KEY,sentiments,sourceUrl,normalizeReviewedDishes,normalizeRestaurant,normalizeStore,normalizeDraft,records,mergeStores,identity,distanceKm,filterRestaurants,chooseRestaurants,collectEvidence};
 });

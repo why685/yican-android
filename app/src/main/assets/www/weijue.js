@@ -210,6 +210,7 @@ const WJ=(function WJUI(){
       const open=!targets().some(el=>el.open);
       targets().forEach(el=>el.open=open);
     }
+    if(d.mapTop==='1'){$('#dining-home').scrollTo({top:0,behavior:'smooth'});return;}
     if('directory' in d){
       const rows=targets();
       sheet(({taste:'城市目录',discover:'食材目录'})[state.view]||'目录',

@@ -399,7 +399,9 @@ const DiningAtlas=(()=>{
     }
     if(view==='food-map')full();
   }
-  return {km:distance,visit:r=>r.visits.find(v=>v.authorMid===mid)||r.visits[0],confirmNativePin,onView,preview,detail,mount,located,unmount,update,
+  return {km:distance,hasLocation:()=>!!origin,isNear:()=>near,leaveNearby:()=>{near=false;notice="";},requestDistance:()=>locate(true),
+    visit:r=>r.visits.filter(v=>!mid||mid==='blog'||v.authorMid===mid)
+      .reduce((latest,v)=>!latest||(Date.parse(v.publishedAt)||0)>(Date.parse(latest.publishedAt)||0)?v:latest,null)||r.visits[0],confirmNativePin,onView,preview,detail,mount,located,unmount,update,
     matching:rows=>{const ids=new Set(cityRows().map(r=>r.id));return rows.filter(r=>ids.has(r.id));},
     reset(){mode=mid=city=selected=notice='';busy=near=false;camera=null;},
     };

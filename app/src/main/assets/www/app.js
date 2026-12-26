@@ -880,8 +880,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.13.1";
-    els.updateCurrentVersion.textContent = info.versionName || "1.13.1";
+    els.currentVersion.textContent = info.versionName || "1.14.0";
+    els.updateCurrentVersion.textContent = info.versionName || "1.14.0";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}
@@ -963,7 +963,7 @@ window.recipeApp = {
   openRecipe,
   importRecipes(data){return importFromText(typeof data==="string"?data:JSON.stringify(data));},
   collect(data){if(['taste','restaurant','dining-editor'].includes(state.view)&&window.DiningApp)window.DiningApp.openEditor(null,data||{});else openCollect(data||null);return "handled";},
-  handleBack(){if(WJ.closeSheet())return "handled";if(state.navStack.length>1){goBackPage();return "handled";}if(state.view!=="home"){navigateRoot("home");return "handled";}return "none";}
+  handleBack(){const trip=document.querySelector('.trip-dialog[open]');if(trip){trip.close('cancel');return "handled";}if(WJ.closeSheet())return "handled";if(state.navStack.length>1){goBackPage();return "handled";}if(state.view!=="home"){navigateRoot("home");return "handled";}return "none";}
 };
 
 sanitizeAndPersist();
