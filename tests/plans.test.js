@@ -41,3 +41,28 @@ test('single swap and recent meals preserve other courses and locks',()=>{
  assert.equal(P.exportData().history.length,1);
  assert.notEqual(P.refresh(recipes,[],changed,false)[0].recipe.name,record.name);
 });
+test('every restaurant and visit has individually selectable dishes and independent price evidence',()=>{
+ const all=require('../tools/check-weekly-content.cjs').loadBuiltins().restaurants;
+ const D=require(dir+'restaurant-core.js');
+ for(const raw of all){
+  const r=D.normalizeRestaurant(raw);
+  const ids=new Set();
+  for(const [i,v] of P.withDishes(r).entries()){
+   const html=P.dishRows(v,i);
+   assert.ok(v.reviewedDishes.length>0);
+   assert.ok(v.url);
+   v.reviewedDishes.forEach((dish,j)=>{
+     const id=i+'-'+j;
+     assert.ok(html.includes('data-pick="'+id+'"'));
+     assert.ok(!ids.has(id));ids.add(id);
+     assert.ok(html.includes(dish.name));
+     assert.ok(html.includes(Number.isFinite(dish.price)?'¥'+Number(dish.price.toFixed(2)):'未标价'));
+   });
+  }
+ }
+});
+test('local records with no video use plain dish names and unknown prices',()=>{
+ const v=P.withDishes({visits:[],dishes:['家常面']})[0];
+ assert.match(P.dishRows(v,0),/家常面.*未标价/);
+ assert.doesNotMatch(P.dishRows(v,0),/href/);
+});

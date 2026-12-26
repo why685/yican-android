@@ -48,6 +48,11 @@ const Plans=(()=>{
     sheet('饮食记录',prefs.history.map((h,i)=>`<div class="line"><span>${e(h.name)}<small>${e(h.date)} · ${h.id.startsWith('shop:')?'外食':'下厨'} · 共 ${prefs.history.filter(x=>x.id===h.id).length} 次</small></span><button data-remove-log="${i}">移除</button></div>`).join('')||'在首页或餐厅详情点击「今天吃了」即可记录');
     document.querySelectorAll('[data-remove-log]').forEach(b=>b.onclick=()=>{if(confirm('移除这条记录？')){prefs.history.splice(+b.dataset.removeLog,1);save();history();}});
   }
+  function withDishes(r){
+    const visits=r.visits.length?r.visits:[{url:'',reviewedDishes:[]}];
+    if(visits.some(v=>v.reviewedDishes?.length))return visits;
+    return visits.map((v,i)=>i?v:{...v,reviewedDishes:r.dishes.map(name=>({name,comment:'',sentiment:'unknown'}))});
+  }
   function dishRows(visit,vi){
     return (visit.reviewedDishes||[]).map((d,i)=>{
       const s=d.sourceTimestampSeconds;
@@ -72,6 +77,7 @@ const Plans=(()=>{
     });
     const picks=()=>rows.filter(x=>x.input.checked).map(x=>x.d);
     const button=root.querySelector('[data-menu]');
+    if(!rows.length)button.closest('.order-tools').hidden=true;
     function update(){
       const list=picks();
       stored.selected=rows.filter(x=>x.input.checked).map(x=>x.id);
@@ -258,6 +264,6 @@ const Plans=(()=>{
     if('fridge' in d)fridge();
     if(d.action==='favorite'||d.diningFavorite)window.YiCanAndroid?.feedback?.();
   });
-  return {restore,exportData:()=>prefs,order,dishRows,merge,missing,total,preferred,compare,groceries,refresh,mark,recentNames};
+  return {withDishes,restore,exportData:()=>prefs,order,dishRows,merge,missing,total,preferred,compare,groceries,refresh,mark,recentNames};
 })();
 if(typeof module!=='undefined')module.exports=Plans;

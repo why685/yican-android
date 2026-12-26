@@ -24,9 +24,6 @@ body:has(#dining-home .wj-filter[open]) .bottom-nav{visibility:hidden}
 #map-tray small,.plan small{display:block;font-size:12px;color:var(--muted);font-weight:400}
 #dining-home .am-info{flex-wrap:wrap;gap:4px}
 #dining-home button[data-atlas=region]{background:var(--terra);color:white}
-.sample-links:not([hidden]){padding:7px 0;align-items:center}
-.sample-links:not([hidden]):before{content:'试点';color:var(--muted);font-size:11px;flex:none}
-.sample-links button{font-size:12px!important;padding:5px!important}
 .order-tools{padding:7px 0 0}
 .wj-page .order-tools [data-menu],#wj-sheet .plan #apply,#wj-sheet .plan [aria-pressed=true]{background:var(--terra);color:white}
 .tasting .order-tools+section{margin-top:6px}
@@ -88,7 +85,7 @@ body.slide-back .wj-page.active>.section-shell{animation-name:retreat}
 @media(prefers-color-scheme:dark){
  body #wj-spot,body #wj-meal,body .tasting .place button,body .trip-actions button,body .wj-filter .am-row,body #map-tray,body #wj-sheet .plan input{background:var(--soft)!important;color:var(--ink)!important}
  body #wj-meal span,body #wj-spot small,body .tasting .dish-line a,body .wj-top button,body #wj-city,body .wj-group small{color:var(--ink)!important}
- body .sample-shop .taste-actions button,body .sample-shop .taste-actions a{color:var(--ink)!important;background:var(--soft)!important}
+ body .shop-page .taste-actions button,body .shop-page .taste-actions a{color:var(--ink)!important;background:var(--soft)!important}
 }
 
 #view-taste.active>.section-shell,#view-restaurant.active>.section-shell{animation:none}
@@ -100,6 +97,6 @@ body.slide-back .wj-page.active>.section-shell{animation-name:retreat}
  .wj-review p,.serving-control strong,.serving-control small,#view-recipe .dialog-hero.compact :is(h2,p),#view-recipe .steps strong,.variant-comparison article p,body .wj-filter summary,body .ingredient-description,body .wj-row small,body .am-info button,body .wj-page .version-picker{color:var(--ink)!important}
  #wj-spot .wj-review,.tasting .dish-line,.wj-shop,.visit-sort{border-color:var(--line)!important}
  body .bottom-nav button[aria-current=page],body .detail-tabs button.active,body .serving-presets button.active{background:#a8422b!important;color:white!important}
- .sample-shop .tasting .place button{background:var(--cream)!important;color:var(--red)!important}
+ .shop-page .tasting .place button{background:var(--cream)!important;color:var(--red)!important}
  body .trip-actions button{background:none!important}
 }

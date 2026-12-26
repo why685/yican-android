@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 26,
-  "versionName": "1.14.0",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.14.0/YiCan-1.14.0.apk",
+  "versionCode": 27,
+  "versionName": "1.15.0",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.0/YiCan-1.15.0.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.14.0/YiCan-1.14.0.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.14.0/YiCan-1.14.0.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.0/YiCan-1.15.0.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.15.0/YiCan-1.15.0.apk"
   ],
-  "sha256": "99a58019df350f81838b1d75c0c96534fbd024c592cadbcfa941c68575194967",
-  "releaseNotes": "寻味首页内嵌高德地图，支持距离、时间和推荐排序。点封面看视频，点店名看详情，可标记想去或去过。下厨展示博主，支持自定义菜系。"
+  "sha256": "f82ba8da52f27da8dc9305abb926ba1c87cf82287648fdf0dc2e7d5617d21bf0",
+  "releaseNotes": "567 家餐厅全部启用新版详情和点菜清单，支持历史价格合计、人均估算、地图区域搜索。新增冰箱匹配、做法对比、采购清单、饮食记录及深色模式。"
 }
