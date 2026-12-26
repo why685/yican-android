@@ -68,17 +68,17 @@ const DiningAtlas=(()=>{
     const inline=window.YiCanAndroid?.previewMap;
     return `<section class="am am-preview">
       <div class="am-row am-cities">${button('near',busy?'定位中':'附近',near)}${button('pickcity',city||'全国 ▾',!near,'')}${authors}
-      ${native()?button('native','全屏 ↗'):button('expand','全屏 ↗')}</div>
-      ${inline?'<div class="native-slot"><span>高德地图</span><small>首次使用需同意高德服务</small>'+button('native','查看地图')+'</div>':box()}
+      </div>
+      ${inline?'<div class="native-slot"><span>高德地图</span><small>首次使用需同意高德服务</small>' +button('retryMap','重新加载')+'</div>':box()}
       <div class="am-info" role="status">${e(notice||(!cityRows().length?'暂无匹配餐厅':near?'附近 10 公里 · '+cityRows().length+' 家':(city||'全国')+' · '+cityRows().length+' 家'))}
       ${!origin&&!busy?button('distance','显示距离'):''}</div>
       </section>`;
   }
   let track=null;
-  function attachPreview(root){
+  function attachPreview(root,shop){
     const slot=root.querySelector('.native-slot'),bridge=window.YiCanAndroid;
     if(!slot||!bridge?.previewMap)return;
-    const rows=cityRows(),payload=C.nativePayload(rows,x=>DiningPoints.area(x),city||'全国');
+    const rows=shop?[shop]:cityRows(),payload=C.nativePayload(rows,x=>DiningPoints.area(x),shop?.city||city||'全国');
     if(!payload.restaurants.length){
       slot.textContent='当前范围暂无可标注的餐厅';slot.classList.add('empty-map');return;
     }
@@ -90,7 +90,7 @@ const DiningAtlas=(()=>{
       const nav=document.querySelector('.bottom-nav')?.getBoundingClientRect();
       const top=Math.max(0,b.top-a.top),bottom=Math.min(a.height,b.bottom-a.top,innerHeight-a.top,nav?.height?nav.top-a.top-10:Infinity);
       const x=a.left+a.width/2,y=a.top+(top+bottom)/2;
-      const visible=state.view==='taste'&&slot.isConnected&&bottom>top+8&&slot.contains(document.elementFromPoint(x,y))&&!document.querySelector('dialog[open]');
+      const visible=state.view===(shop?'restaurant':'taste')&&slot.isConnected&&bottom>top+8&&slot.contains(document.elementFromPoint(x,y))&&!document.querySelector('dialog[open]');
       const bounds=visible?[a.left,a.top,a.width,a.height,top,bottom].map(v=>Math.round(v*devicePixelRatio)):[0,0,0,0,0,0];
       const key=bounds.join();
       if(last===key)return;
@@ -113,16 +113,16 @@ const DiningAtlas=(()=>{
     return (city||'全国')+' · '+a.length+' 条 · 已定位 '+n+(rough?' · 大致位置 '+rough:'');
   }
   function navLabel(r){
-    if(DiningPoints.locationNote(r))return '高德搜店';
+    if(DiningPoints.locationNote(r))return '搜店';
     if(!C.verified(r)&&geo(r))return '去这一带';
     const evidence=DiningPoints.evidence(r);
     if(evidence?.merchantOnly)return '导航至门牌';
     if(evidence?.branchHint)return '参考点路线';
-    if(C.verified(r))return DiningPoints.building(r)?'导航至建筑':'高德导航';
+    if(C.verified(r))return DiningPoints.building(r)?'导航至建筑':'导航';
     const clue=DiningPoints.candidate(r);
-    if(clue?.areaOnly)return '高德查地标';
+    if(clue?.areaOnly)return '查地标';
     if(clue?.door)return '导航至门牌';
-    return clue?.lookupPending?'核对门店':clue?.lookupPoiId?'高德门店':'高德搜店';
+    return clue?.lookupPending?'核对门店':clue?.lookupPoiId?'地图门店':'搜店';
   }
   function row(r,showDate=false){
     const km=distance(r),region=DiningPoints.area(r);
@@ -137,7 +137,7 @@ const DiningAtlas=(()=>{
     if(!items.length)return '';
     return '<details class="am-unlinked"><summary>独立地址线索 · '+items.length+'</summary><small>尚未匹配视频，不计入探店和推荐。</small>'+
       items.map(p=>'<article class="am-card"><div><b>'+e(p.name)+'</b><small>'+e(p.address)+'</small><small>'+e(p.reason)+'</small></div>'+
-        button('unlinked',C.verified(p)?'高德导航':p.door?'导航至'+(p.door.address.match(/\d+号$/)?.[0]||'门牌'):'高德查地址',false,p.row)+'</article>').join('')+'</details>';
+        button('unlinked',C.verified(p)?'导航':p.door?'导航至'+(p.door.address.match(/\d+号$/)?.[0]||'门牌'):'查地址',false,p.row)+'</article>').join('')+'</details>';
   }
   function tray(){
     const a=cityRows().sort((x,y)=>near?0:Number(!!geo(y))-Number(!!geo(x))),r=a.find(x=>x.id===selected);
@@ -148,7 +148,7 @@ const DiningAtlas=(()=>{
   }
   function full(){
     const root=$('#view-food-map');
-    root.innerHTML=`<div class="wj-back"><button data-page-back>‹ 返回</button><h1>美食地图</h1>${native()?button('native','打开高德地图'):button('privacy',allowed?'关闭底图':'启用底图')}</div>
+    root.innerHTML=`<div class="wj-back"><button data-page-back>‹ 返回</button><h1>美食地图</h1>${native()?button('native','打开地图'):button('privacy',allowed?'关闭底图':'启用底图')}</div>
       ${pinId?'':controls(true)}<div class="am-info" role="status">${e(status())}</div>
       ${box()}<div class="am-tray">${unlinkedRows()}${tray()}</div>`;
     mount(root);
@@ -162,28 +162,28 @@ const DiningAtlas=(()=>{
   function detail(r){
     const reason=DiningPoints.locationNote(r);
     if(reason)return `<section class="am am-detail"><div class="am-heading"><strong>${e([r.city,DiningPoints.area(r)?.area].filter(Boolean).join(' · '))} · 无法定位</strong></div>
-      <small>${e(reason)}</small><div class="am-row">${button('searchshop','高德搜店',false,r.id)}
+      <small>${e(reason)}</small><div class="am-row">${button('searchshop','搜店',false,r.id)}
       ${button('pin','标注店址',false,r.id)}${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div></section>`;
     const region=DiningPoints.area(r);
     if(region){
       const target=geo(r),where=[region.city,region.area].filter(Boolean).join(' · ');
       return `<section class="am am-detail"><div class="am-heading"><strong>${target?'大致位置':region.area?'区级线索':'城市线索'}</strong>${button('shopmap','查看地图',false,r.id)}</div>
         <small>${e(where)}${target?(allowed?' · 橙圈为附近区域':' · 入口请现场确认'):''}</small>
-        ${box()}<div class="am-row">${target?button('nav','高德去这一带',false,r.id):''}
-        ${button('searchshop','高德搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
+        ${box()}<div class="am-row">${target?button('nav','去这一带',false,r.id):''}
+        ${button('searchshop','搜店',false,r.id)}${button('pin','标注店址',false,r.id)}
         ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div>${evidence(r)}</section>`;
     }
     const clue=DiningPoints.candidate(r);
     const point=DiningPoints.evidence(r);
-    const location=clue?.areaOnly?'仅为附近地标，摊位位置未知':clue?.reviewOnly?'高德候选 · 尚未核准该分店':clue?.door?'仅导航至门牌，店铺未核准':clue?.lookupPending?'高德候选 · 地址描述有出入，请先核对':clue?.lookupPoiId?'高德门店 · 打开后点路线':clue?'参考地址 · 分店待核对':'';
+    const location=clue?.areaOnly?'仅为附近地标，摊位位置未知':clue?.reviewOnly?'候选位置 · 尚未核准该分店':clue?.door?'仅导航至门牌，店铺未核准':clue?.lookupPending?'候选位置 · 地址描述有出入，请先核对':clue?.lookupPoiId?'地图门店 · 打开后点路线':clue?'参考地址 · 分店待核对':'';
     const matchedName=clue?.areaOnly?'':(clue||point)?.place;
     const displayName=matchedName&&matchedName!==r.name?'<b>'+e(matchedName)+'</b><br>':'';
-    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(point?.branchHint?'推定分店 · 请核对':point?.merchantOnly?'门牌参考位置':DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+(clue?.areaOnly?' · 地标线索':clue?.lookupPending?' · 候选门店':clue?.lookupPoiId?' · 已关联高德':' · 店址待确认')}</strong>${button('shopmap','查看地图',false,r.id)}</div>
-      ${C.verified(r)?'<small>'+displayName+e(r.address)+(point?.merchantOnly?' · 门牌参考点，请在高德核对入口':DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':
+    return `<section class="am am-detail"><div class="am-heading"><strong>${C.verified(r)?(point?.branchHint?'推定分店 · 请核对':point?.merchantOnly?'门牌参考位置':DiningPoints.building(r)?'建筑或园区位置':'分店位置'):e(r.city||'地区待确认')+(clue?.areaOnly?' · 地标线索':clue?.lookupPending?' · 候选门店':clue?.lookupPoiId?' · 已关联地图':' · 店址待确认')}</strong>${button('shopmap','查看地图',false,r.id)}</div>
+      ${C.verified(r)?'<small>'+displayName+e(r.address)+(point?.merchantOnly?' · 门牌参考点，请在地图核对入口':DiningPoints.building(r)?' · 到达后请确认餐厅入口':'')+'</small>':
         r.address?'<small>'+displayName+e(r.address)+'<br>'+e(location||'仅供按地址查询')+'</small>':''}
       ${box()}<div class="am-row">${button('nav',navLabel(r),false,r.id)}
-      ${point?.lookupPoiId?button('place','高德门店',false,r.id):''}
-      ${r.address&&!C.verified(r)&&!clue?.areaOnly?button('address','高德查地址',false,r.id):''}${button('pin','标注店址',false,r.id)}
+      ${point?.lookupPoiId?button('place','地图门店',false,r.id):''}
+      ${r.address&&!C.verified(r)&&!clue?.areaOnly?button('address','查地址',false,r.id):''}${button('pin','标注店址',false,r.id)}
       ${r.visits[0]?.url?'<a target="_blank" rel="noopener" href="'+e(r.visits[0].url)+'">看视频</a>':''}${button('share','分享',false,r.id)}</div>${evidence(r)}</section>`;
   }
   function unmount(){
@@ -226,6 +226,7 @@ const DiningAtlas=(()=>{
     if(origin&&!pinId)L.circleMarker(C.wgs(origin),{radius:6,color:'#fff',weight:2,fillColor:'#16865b',fillOpacity:1}).addTo(markerGroup);
   }
   function mount(root,detailId=''){
+    if(detailId&&root?.querySelector('.native-slot')&&native()){attachPreview(root,get(detailId));return;}
     if(root?.id==='dining-home'&&native()){attachPreview(root);return;}
     const canvas=root?.querySelector('.am-canvas');
     if(!canvas||!allowed||!root.isConnected||root.closest('[hidden]'))return;
@@ -359,6 +360,7 @@ const DiningAtlas=(()=>{
       return;
     }
     if(a==='share')return share(get(v));
+    if(a==='retryMap')return refresh();
     if(a==='distance')return locate(true);
     if(a==='near')return locate();
     if(a==='native')return showNative();

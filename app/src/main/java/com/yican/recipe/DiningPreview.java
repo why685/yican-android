@@ -26,15 +26,17 @@ final class DiningPreview {
     private boolean loaded,closed;
     private int dp(int n){return Math.round(n*host.getResources().getDisplayMetrics().density);}
 
-    DiningPreview(Activity activity,WebView web,Open open,Runnable expand){
+    DiningPreview(Activity activity,WebView web,Open open){
         ActivityManager am=activity.getSystemService(ActivityManager.class);
         if(am==null||am.getDeviceConfigurationInfo().reqGlEsVersion<0x30000)throw new IllegalStateException();
         host=web;
         view=new TextureMapView(activity);
         view.onCreate(null);
         map=view.getMap();
-        map.getUiSettings().setZoomControlsEnabled(false);
-        map.getUiSettings().setAllGesturesEnabled(false);
+        map.getUiSettings().setZoomControlsEnabled(true);
+        map.getUiSettings().setAllGesturesEnabled(true);
+        map.getUiSettings().setRotateGesturesEnabled(false);
+        map.getUiSettings().setTiltGesturesEnabled(false);
         map.setOnMapLoadedListener(()->{if(!closed){loaded=true;fit();}});
         map.setOnCameraChangeListener(new AMap.OnCameraChangeListener(){
             public void onCameraChange(CameraPosition p){}
@@ -42,10 +44,10 @@ final class DiningPreview {
         });
         map.setOnMarkerClickListener(m->{
             if(m.getObject() instanceof String)open.restaurant((String)m.getObject());
-            else expand.run();
+            else map.animateCamera(CameraUpdateFactory.newLatLngZoom(m.getPosition(),Math.min(map.getMaxZoomLevel(),map.getCameraPosition().zoom+2f)));
             return true;
         });
-        map.setOnMapClickListener(p->expand.run());
+
         activity.addContentView(view,new FrameLayout.LayoutParams(1,1));
         view.onResume();
         view.postDelayed(()->{if(!loaded&&!closed)hide();},20000);
@@ -78,7 +80,7 @@ final class DiningPreview {
             LatLngBounds.Builder builder=LatLngBounds.builder();
             for(int i=0;i<rows.length();i++)builder.include(point(i));
             LatLngBounds box=builder.build();
-            if(box.northeast.equals(box.southwest))map.moveCamera(CameraUpdateFactory.newLatLngZoom(point(0),14));
+            if(box.northeast.equals(box.southwest))map.moveCamera(CameraUpdateFactory.newLatLngZoom(point(0),16));
             else map.moveCamera(CameraUpdateFactory.newLatLngBounds(box,dp(24)));
             draw();
         }catch(Exception e){hide();}

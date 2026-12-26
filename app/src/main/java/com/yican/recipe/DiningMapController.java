@@ -66,7 +66,7 @@ final class DiningMapController {
             if(preview==null){
                 initializePrivacy();
                 preview=new DiningPreview(activity,webView,
-                    id->sendRaw("onDiningMapOpen",JSONObject.quote(id)),()->openMap(previewData));
+                    id->sendRaw("onDiningMapOpen",JSONObject.quote(id)));
             }
             preview.show(bounds,previewData);
         }catch(Exception|LinkageError ignored){if(preview!=null)preview.hide();}

@@ -157,6 +157,15 @@ public class MainActivity extends Activity {
 
     private void openExternal(Uri uri) {
         if (uri == null || !("https".equalsIgnoreCase(uri.getScheme()) || "http".equalsIgnoreCase(uri.getScheme()))) return;
+        if ("https".equalsIgnoreCase(uri.getScheme()) && "www.bilibili.com".equalsIgnoreCase(uri.getHost())
+                && uri.getPath()!=null && uri.getPath().matches("/video/BV[a-zA-Z0-9]{10}/?")) {
+            try {
+                startActivity(new Intent(Intent.ACTION_VIEW,uri).setPackage("tv.danmaku.bili"));
+                return;
+            } catch (ActivityNotFoundException | SecurityException ignored) {
+                // No compatible app. Continue with the original HTTPS link.
+            }
+        }
         try {
             startActivity(new Intent(Intent.ACTION_VIEW, uri));
         } catch (ActivityNotFoundException ignored) {

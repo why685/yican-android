@@ -97,3 +97,53 @@ body:has(#view-taste.active .reading-shops) .wj-top{overflow:hidden;visibility:h
 .visit-row .trip-actions [data-trip]{padding:0;font-size:22px;line-height:1;white-space:nowrap}
 .trip-km{white-space:nowrap}
 .visit-row .trip-actions .wj-book[aria-pressed=true]{color:var(--red-dark)}
+*{-webkit-tap-highlight-color:transparent}
+:where(button,a,[role=button]):focus:not(:focus-visible){outline:none}
+:where(button,a,[role=button]):focus-visible{outline:2px solid #aa5239;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){
+  :where(button,a,[role=button]){transition:transform .14s ease,background-color .14s ease}
+  :where(button,a,[role=button]):active:not(:disabled){transform:scale(.972);background-color:#b54b3112}
+}
+.sample-links{display:flex;gap:6px;overflow:auto;padding:3px 0}
+.wj-page .sample-links button{flex:1;white-space:nowrap;background:#f9f2ea;color:#883b25;font-size:13px;padding:8px;border-radius:12px}
+body.secondary-page #view-restaurant.sample-shop>.section-shell{display:flex;flex-direction:column;overflow:hidden;background:#faf8f4;padding:0 12px max(9px,env(safe-area-inset-bottom))}
+.sample-shop .page-subhead{flex:none;min-height:48px;margin:0;padding:6px 2px}
+.sample-shop .page-subhead h1{font-size:18px}
+.sample-shop #dining-detail{gap:0}
+.tasting{flex:1;scrollbar-width:none;padding-bottom:12px}
+.tasting section,.sample-shop .taste-actions{background:white;border:1px solid #eee9e2;border-radius:17px;box-shadow:0 3px 12px #562d0c06}
+.tasting section{padding:14px;margin-top:10px}
+.tasting .native-slot{height:clamp(132px,22vh,235px)}
+.tasting h2,.tasting h3,.tasting p{margin:0;letter-spacing:0;line-height:1.45}
+.tasting h2{font-size:21px}
+.tasting .place button{float:right;font-size:13px;color:#a3422b;padding:6px}
+.tasting small{font-size:12px;color:#887567}
+.tasting .place small{display:inline-block;margin:5px 0;color:#925332;font-weight:600}
+.tasting .place p{font-size:13px;color:#655f58;margin:2px 0 0}
+.tasting .film a{display:flex;align-items:center;gap:12px;color:#33251e;background:#fbf4ea;padding:9px;border-radius:12px;text-decoration:none}
+.tasting .film strong{display:block;font-size:14px;line-height:1.4}
+.tasting .still{position:relative;flex:none;width:34%}
+.still img{width:100%;aspect-ratio:1.4;object-fit:cover;border-radius:9px;display:block}
+.still i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;background:#371c12a8;border-radius:50%;font:14px/30px sans-serif;text-align:center;width:30px}
+.tasting-head,.tasting h3{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+.tasting-head{padding:18px 0 10px}
+.tasting article{padding:12px 0;border-top:1px solid #f1ece5}
+.tasting h3{font-size:16px}
+.tasting em{font:700 19px/1.4 system-ui;color:#b43e23;white-space:nowrap}
+.tasting article p{font-size:14px;color:#5a534e;line-height:1.7;margin:5px 0 0}
+.sample-shop .taste-actions{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:7px;flex:none}
+.sample-shop .taste-actions>*{display:grid;justify-items:center;align-content:center;gap:3px;color:#493e36;font-size:13px;font-weight:600;height:57px;background:#f8f5f1;border-radius:11px;text-decoration:none}
+.sample-shop .taste-actions svg{color:#347363;width:21px;height:21px}
+.sample-shop .taste-actions :nth-child(2) svg{color:#ac3926}
+.sample-shop .taste-actions [aria-pressed=true] svg{fill:currentColor}
+.sample-shop .taste-actions a svg{color:#b56b29}
+.sample-shop .taste-actions :last-child svg{color:#645650}
+
+#view-restaurant.sample-shop .page-subhead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:0;padding:0 4px;height:50px}
+#view-restaurant.sample-shop .page-subhead .text-button{justify-self:start;padding:0;background:transparent;border:0;color:var(--red-dark);margin:0;min-height:44px}
+.tasting .place [data-note-toggle]{border:none;background:#faf4ec;border-radius:14px;padding:6px 10px}
+.tasting .shop-extra:not([hidden]){margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.shop-extra label,.shop-extra small{grid-column:1/-1}
+.sample-links:empty{display:none}
+.editor-actions #editor-save{white-space:nowrap}
+.editor-view .editor-actions:has(#editor-save:not([hidden])) #editor-next{background:#f6efe9;color:#913827}

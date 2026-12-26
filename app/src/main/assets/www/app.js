@@ -672,7 +672,7 @@ function setEditorStep(index) {
   document.querySelectorAll("[data-editor-step]").forEach((item,i)=>item.classList.toggle("active",i===state.editorStep));
   document.querySelector("#editor-prev").hidden=state.editorStep===0;
   document.querySelector("#editor-next").hidden=state.editorStep===2;
-  document.querySelector("#editor-save").hidden=state.editorStep!==2;
+  document.querySelector("#editor-save").hidden=state.editorStep!==2&&!document.querySelector("#editor-id").value;
 }
 
 function advanceEditor(direction) {
@@ -941,6 +941,10 @@ document.querySelector("#resume-draft").addEventListener("click",resumeEditorDra
 document.querySelector("#discard-draft").addEventListener("click",discardEditorDraft);
 els.editorForm.addEventListener("input",markEditorDirty);
 els.editorForm.addEventListener("change",markEditorDirty);
+els.editorForm.addEventListener("invalid",event=>{
+  const panel=event.target.closest("[data-editor-panel]");
+  if(panel&&event.target===els.editorForm.querySelector(":invalid"))setEditorStep(Number(panel.dataset.editorPanel));
+},true);
 els.editorForm.addEventListener("submit",event=>{event.preventDefault();try{saveEditor();}catch(error){els.editorStatus.textContent=error.message||"无法保存菜谱";els.editorStatus.className="import-status error";}});
 document.querySelector("#clear-recent").addEventListener("click",()=>{if(!recent.length||!window.confirm("确定清空最近浏览吗？"))return;recent=[];sanitizeAndPersist();renderLibrary();});
 document.querySelector("#collect-save").addEventListener("click",()=>saveCollection(false));
