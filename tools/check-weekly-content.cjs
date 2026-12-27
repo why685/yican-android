@@ -12,8 +12,14 @@ const www = path.join(__dirname, '../app/src/main/assets/www');
 const read = name => fs.readFileSync(path.join(www, name), 'utf8');
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
 const files = ['source.json','original-view-api.json','transcript-small.json','review-video.mp4','audio.m4a'];
-const accounts = new Map([[3546888255048212,'特厨隋坡'],[1462401621,'特厨隋卞'],
+const historicalAccounts = new Map([[3546888255048212,'特厨隋坡'],[1462401621,'特厨隋卞'],
   [3493079591946694,'特厨做饭_'],[419872064,'老饭骨'],[417298480,'村驴']]);
+
+// The two archived batches predate the new cooking channel.
+function accountsFor(batchLedger) {
+  if (['20261215-154851','20261227'].includes(batchLedger.run)) return new Map(historicalAccounts);
+  return new Map([...historicalAccounts,[686309549,'手艺人-隋坡']]);
+}
 
 // Exercise both production built-in lists without starting the UI or native services.
 function loadBuiltins() {
@@ -38,6 +44,7 @@ function validate(data) {
 function validateBatch({recipes, restaurants, batch},ledger) {
   assert.equal(new Set(recipes.map(r=>r.id)).size, recipes.length, '菜谱 ID 冲突');
   assert.equal(new Set(restaurants.map(r=>r.id)).size, restaurants.length, '餐厅 ID 冲突');
+  const accounts = accountsFor(ledger);
   const byBV = new Map(ledger.entries.map(e=>[e.bvid,e]));
   assert.equal(byBV.size, ledger.entries.length);
   assert.deepEqual(new Set(ledger.sources.map(s=>s.mid)), new Set(accounts.keys()));
@@ -170,4 +177,4 @@ if (require.main===module) {
     recipes:data.recipes.length, restaurants:data.restaurants.length, weeklyRecipes:data.batch.recipes.length+data.nextBatch.recipes.length,
     weeklyRestaurants:data.batch.restaurants.length+data.nextBatch.restaurants.length}));
 }
-module.exports={loadBuiltins,validate};
+module.exports={loadBuiltins,validate,accountsFor};

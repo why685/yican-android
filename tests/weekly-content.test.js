@@ -6,6 +6,17 @@ const model = require('../app/src/main/assets/www/weijue-core.js');
 const {loadBuiltins, validate} = require('../tools/check-weekly-content.cjs');
 const ledger = require('../docs/weekly-20261215.json');
 const data = loadBuiltins();
+test('future weekly batches include the exact cooking channel without changing historical sources',()=>{
+  const {accountsFor}=require('../tools/check-weekly-content.cjs');
+  const current=accountsFor({run:'20261228-090000'});
+  assert.equal(current.size,6);
+  assert.equal(current.get(686309549),'手艺人-隋坡');
+  assert.equal(current.has(321274468),false);
+  for(const frozen of [ledger,require('../docs/weekly-20261227.json')]){
+    assert.equal(accountsFor(frozen).size,5);
+    assert.equal(accountsFor(frozen).has(686309549),false);
+  }
+});
 const {recipes,restaurants} = data.batch;
 test('Dec 27 continuation preserves historical and incremental sources, prices and variants',()=>{
   const entries=require('../docs/weekly-20261227.json').entries;
