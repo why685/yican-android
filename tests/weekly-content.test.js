@@ -46,7 +46,7 @@ test('weekly sources resolve to the actual built-in lists and preserve frozen co
   assert.equal(ledger.entries.length,21);
   assert.equal(recipes.length,14);
   assert.equal(restaurants.length,1);
-  assert.equal(data.recipes.length,513+recipes.length+19+require('../docs/laofangu-review.json').length);
+  assert.equal(data.recipes.length,513+recipes.length+19+6+require('../docs/laofangu-review.json').length);
   assert.equal(data.restaurants.length,566+restaurants.length+1);
   assert.equal(data.restaurants.flatMap(x=>x.visits).flatMap(x=>x.reviewedDishes).length,2734+6+6);
   assert.equal(new Set(data.recipes.map(core.recipeRef)).size,data.recipes.length);
@@ -135,4 +135,28 @@ test('weekly and legacy favorites, history, overrides, steps and visit evidence 
   }
   assert.ok(restored.dining.personal[shop.id].favorite);
   assert.deepEqual(restored.dining.overrides[0].visits[0].reviewedDishes,shop.visits[0].reviewedDishes);
+});
+
+test('annual selection keeps the appendix separate and points at existing visits',()=>{
+  const [top,previous]=data.freshBatch.annual;
+  assert.deepEqual([top.items.length,top.extras.length,previous.items.length,previous.extras.length],[10,0,11,10]);
+  assert.equal(top.bvid,'BV1eT2EzVEDT');
+  assert.equal(previous.bvid,'BV1RirSBKED9');
+  assert.ok(previous.extras.every(x=>x.at===369 && !x.reason));
+  const names=book=>book.items.concat(book.extras).map(x=>data.restaurants.find(r=>r.id===x.id).name);
+  assert.deepEqual(names(top),['老常德土锅土灶','口未餐家常菜','老兵私房菜','惠宾餐厅','荫营矿铜火锅（视频称呼）','如院','姐妹餐厅','蒲鲜菜馆','毛毛饭店','小六子饺面店']);
+  assert.ok(previous.items.every(x=>x.id.endsWith(':original')));
+  assert.deepEqual(names(previous).slice(11),['喜鼎','粤·向群饭店','老三篇','平平898','驼子饭店','卖鱼佬砂锅粥','食庐餐厅','食贵','好再来饭店','丘大恒仔酒家']);
+  const changed=structuredClone(data);
+  changed.freshBatch.annual[1].extras.pop();
+  assert.throws(()=>validate(changed));
+});
+test('five lamb variants have separate identities, recipe timings and one original video',()=>{
+  const recipes=data.freshBatch.recipes;
+  const lamb=recipes.filter(r=>r.source==='手艺人-隋坡');
+  assert.equal(lamb.length,5);
+  assert.equal(new Set(lamb.map(core.recipeRef)).size,5);
+  assert.ok(lamb.every(x=>x.video.endsWith('/BV1MPUpzSEiU/')));
+  assert.deepEqual(lamb.map(x=>x.steps.map(s=>s[2]).filter(Boolean)),[[1500,2400],[1500],[],[],[600]]);
+  assert.equal(recipes.find(x=>x.source==='村驴').name,'荷塘小炒');
 });

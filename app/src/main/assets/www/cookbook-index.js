@@ -1732,5 +1732,30 @@ window.WJ_COOKBOOK = {
       "category": "猪肉类",
       "dish": "红烧肉"
     }
+  ],
+  "米粉羊肉": [
+    {
+      "region": "天津菜",
+      "id": "691f352eaf92d0c5b0cce2d6",
+      "title": "天津菜谱 第一册",
+      "category": "牛羊肉",
+      "dish": "米粉羊肉"
+    }
+  ],
+  "红焖羊肉": [
+    {
+      "region": "山西菜",
+      "id": "6aea95ceddef832de00538b7",
+      "title": "山西食谱",
+      "category": "清真菜肴",
+      "dish": "红焖羊肉"
+    },
+    {
+      "region": "陕西菜",
+      "id": "68651002e8b35ae7c742074b",
+      "title": "陕西",
+      "category": "肉菜类",
+      "dish": "红焖羊肉"
+    }
   ]
 };

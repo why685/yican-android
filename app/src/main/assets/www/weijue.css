@@ -227,3 +227,22 @@ body .pk-trigger::after,#cuisine-filter::after{content:'';width:6px;height:6px;t
 .recipe-cuisine-field{position:relative;display:block;min-width:0}
 .recipe-cuisine-field #editor-cuisine{padding-right:48px;width:100%;min-width:0}
 .recipe-cuisine-field #cuisine-names{position:absolute;right:0;top:0;height:100%;padding:0 8px;min-height:0;min-width:44px;border:0;background:transparent;color:var(--red);font-size:13px}
+
+/* 隋坡年度榜 */
+#dining-home .annual-entry,.year-heading,#annual-years,.year-shop button{display:flex;align-items:center;gap:12px}
+#dining-home .annual-entry,.year-heading{justify-content:space-between;background:var(--soft);padding:14px 16px;border-radius:16px;width:100%;text-align:left}
+#dining-home .annual-entry{margin:8px 0;color:var(--red-dark);min-height:48px}
+#annual-years{padding:4px var(--pad) 12px;gap:6px}
+#annual-years button{background:var(--soft);border-radius:24px;min-height:44px;padding:0 22px;color:var(--ink);font-size:15px}
+#annual-years [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#view-annual h2{font-size:17px;line-height:1.4;margin:0 0 4px}
+#view-annual small,.annual-entry span{color:var(--muted);font-size:13px}
+#view-annual a{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:62px;font-size:14px;font-weight:600;color:var(--red-dark);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+#view-annual .year-extra{margin:24px 0 4px}
+.year-shop{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:16px 0;border-bottom:1px solid var(--line)}
+#annual-list .year-shop button{padding:0;background:none;text-align:left;min-width:0;color:inherit;line-height:1.4}
+.year-shop img{width:72px;height:54px;border-radius:10px;object-fit:cover;flex-shrink:0}
+.year-shop strong{font-size:16px;display:block;overflow-wrap:anywhere}
+.year-shop p{grid-column:1/-1;margin:0;font-size:15px;line-height:1.65;color:var(--muted)}
+#annual-list :is(a,button):active,.annual-entry:active{opacity:.68}
+

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 29,
-  "versionName": "1.15.2",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.2/YiCan-1.15.2.apk",
+  "versionCode": 30,
+  "versionName": "1.15.3",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.3/YiCan-1.15.3.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.2/YiCan-1.15.2.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.15.2/YiCan-1.15.2.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.3/YiCan-1.15.3.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.15.3/YiCan-1.15.3.apk"
   ],
-  "sha256": "5c780fad74908ffbdc879c5495d9a14ccbf8d8b358027a6170ea8a9fb1287965",
-  "releaseNotes": "新增老饭骨 16 份、村驴 3 份做法和隋坡廊坊老来顺探店，保留上版的餐厅分类、菜系补录和菜谱视频跳转。"
+  "sha256": "4a675618637adb1dcb697f9cb34ddf15dd608811f14ae1fb5078fbd2a9ad8645",
+  "releaseNotes": "寻味新增隋坡年度榜，2026 年 10 家、2025 年 21 家，点时间可以回看。下厨新增手艺人-隋坡的五种羊肉做法和村驴的荷塘小炒。"
 }

@@ -8,6 +8,7 @@ const {reviewErrors, stableId, validEvidence} = require('./cunlv/review-policy.c
 const {validateSourceIdentity} = require('./dining-coverage-policy.cjs');
 const ledger = require('../docs/weekly-20261215.json');
 const nextLedger = require('../docs/weekly-20261227.json');
+const freshLedger = require('../docs/weekly-20261228.json');
 const www = path.join(__dirname, '../app/src/main/assets/www');
 const read = name => fs.readFileSync(path.join(www, name), 'utf8');
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -32,13 +33,14 @@ function loadBuiltins() {
     if (file === 'restaurant-ui.js') code = code.split('let store;')[0] + '\nwindow.loadedDining=builtin;})();';
     vm.runInContext(code, ctx, {filename:file, timeout:5000});
   }
-  return JSON.parse(JSON.stringify({recipes:ctx.loadedRecipes, restaurants:ctx.loadedDining, batch:ctx.WEEKLY_20261215,nextBatch:ctx.WEEKLY_20261227}));
+  return JSON.parse(JSON.stringify({recipes:ctx.loadedRecipes, restaurants:ctx.loadedDining, batch:ctx.WEEKLY_20261215,nextBatch:ctx.WEEKLY_20261227,freshBatch:ctx.WEEKLY_20261228}));
 }
 
 function validate(data) {
   validateBatch(data,ledger);
   validateBatch({...data,batch:data.nextBatch},nextLedger);
-  const entries=[...ledger.entries,...nextLedger.entries];
+  validateBatch({...data,batch:data.freshBatch},freshLedger);
+  const entries=[...ledger.entries,...nextLedger.entries,...freshLedger.entries];
   assert.equal(new Set(entries.map(x=>x.bvid)).size,entries.length);
 }
 function validateBatch({recipes, restaurants, batch},ledger) {
@@ -67,6 +69,7 @@ function validateBatch({recipes, restaurants, batch},ledger) {
     for (const r of restaurants) {
       for (const v of r.visits) if (v.bvid===e.bvid) loaded.push(r.id);
     }
+    for(const book of batch.annual||[]) if(book.bvid===e.bvid)loaded.push(book.id);
     assert.deepEqual(loaded.sort(),e.items.map(x=>x.id).sort(),e.bvid);
     assert.ok(e.times.length && e.times.every(t=>Number.isInteger(t) && t>=0 && t<e.duration));
     assert.deepEqual(e.evidence.map(x=>x.path), files.map(f=>'evidence/'+e.bvid+'/'+f));
@@ -100,6 +103,25 @@ function validateBatch({recipes, restaurants, batch},ledger) {
     for (const [title,detail,timer,t] of r.steps) {
       assert.ok(title && detail.length>3 && Number.isInteger(t) && t>=0 && t<e.duration);
       assert.ok(timer===null || (Number.isInteger(timer) && timer>0 && timer<=14400));
+    }
+  }
+  if(ledger.archive){
+    const shops=new Set(restaurants.map(r=>r.id));
+    assert.deepEqual(batch.annual.map(b=>b.year),[2026,2025]);
+    for(const book of batch.annual){
+      if(book.bvid===ledger.archive.bvid){
+        assert.equal(digest(JSON.stringify(book)),ledger.archive.sha256);
+      }else{
+        const {e}=take(book,'annual');
+        assert.equal(e.bvid,book.bvid);
+        assert.equal(e.duration,book.duration);
+        assert.equal(e.publishedAt,book.publishedAt);
+        assert.deepEqual(e.times,book.items.map(x=>x.at));
+      }
+      const rows=book.items.concat(book.extras);
+      assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
+      assert.ok(rows.every(r=>shops.has(r.id)&&Number.isInteger(r.at)&&r.at>=0&&r.at<book.duration));
+      assert.ok(book.items.every((r,i)=>r.reason&&(!i||r.at>book.items[i-1].at)));
     }
   }
   for (const r of batch.restaurants) {
@@ -172,9 +194,11 @@ if (require.main===module) {
   validate(data);
   const qa=process.argv[2] || 'E:/一餐/quality-assurance';
   verifyLocal(qa,ledger);
-  verifyLocal(qa,nextLedger,process.argv[3] || 'E:/Codex/2026-12-27/味决补录');
-  console.log(JSON.stringify({sources:ledger.entries.length+nextLedger.entries.length, evidence:(ledger.entries.length+nextLedger.entries.length)*files.length,
-    recipes:data.recipes.length, restaurants:data.restaurants.length, weeklyRecipes:data.batch.recipes.length+data.nextBatch.recipes.length,
+  const archiveRoot=process.env.WEIJUE_ARCHIVE_ROOT || path.join(path.parse(qa).root,'Codex');
+  verifyLocal(qa,nextLedger,process.argv[3] || path.join(archiveRoot,'2026-12-27/味决补录'));
+  verifyLocal(qa,freshLedger,process.argv[4] || path.join(archiveRoot,'2026-12-28/味决年度榜'));
+  console.log(JSON.stringify({annualShops:data.freshBatch.annual.map(b=>b.items.length+b.extras.length),sources:ledger.entries.length+nextLedger.entries.length+freshLedger.entries.length, evidence:(ledger.entries.length+nextLedger.entries.length+freshLedger.entries.length)*files.length,
+    recipes:data.recipes.length, restaurants:data.restaurants.length, weeklyRecipes:data.freshBatch.recipes.length+data.batch.recipes.length+data.nextBatch.recipes.length,
     weeklyRestaurants:data.batch.restaurants.length+data.nextBatch.restaurants.length}));
 }
 module.exports={loadBuiltins,validate,accountsFor};

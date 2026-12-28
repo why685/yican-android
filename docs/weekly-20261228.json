@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "run": "20261228",
+  "scan": [
+    {
+      "source": "特厨隋坡",
+      "mid": 3546888255048212,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2026-12-28T11:30:00+08:00",
+      "seen": 2
+    },
+    {
+      "source": "特厨隋卞",
+      "mid": 1462401621,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2025-05-22T23:05:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "特厨做饭_",
+      "mid": 3493079591946694,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2025-10-19T17:30:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "老饭骨",
+      "mid": 419872064,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2026-12-26T18:00:00+08:00",
+      "seen": 4
+    },
+    {
+      "source": "村驴",
+      "mid": 417298480,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2026-12-27T09:30:00+08:00",
+      "seen": 3
+    },
+    {
+      "source": "手艺人-隋坡",
+      "mid": 686309549,
+      "since": "2026-12-04T00:00:00+08:00",
+      "latest": "2026-12-20T16:50:00+08:00",
+      "seen": 1
+    }
+  ],
+  "sources": [
+    {
+      "source": "特厨隋坡",
+      "mid": 3546888255048212,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2026-12-28T11:30:00+08:00",
+      "seen": 1
+    },
+    {
+      "source": "特厨隋卞",
+      "mid": 1462401621,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2025-05-22T23:05:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "特厨做饭_",
+      "mid": 3493079591946694,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2025-10-19T17:30:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "老饭骨",
+      "mid": 419872064,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2026-12-26T18:00:00+08:00",
+      "seen": 0
+    },
+    {
+      "source": "村驴",
+      "mid": 417298480,
+      "since": "2026-12-19T03:46:14.005136+08:00",
+      "latest": "2026-12-27T09:30:00+08:00",
+      "seen": 1
+    },
+    {
+      "source": "手艺人-隋坡",
+      "mid": 686309549,
+      "since": "2026-12-04T00:00:00+08:00",
+      "latest": "2026-12-20T16:50:00+08:00",
+      "seen": 1
+    }
+  ],
+  "entries": [
+    {
+      "bvid": "BV1MPUpzSEiU",
+      "authorMid": 686309549,
+      "authorName": "手艺人-隋坡",
+      "uploaderMid": 686309549,
+      "publishedAt": "2026-12-20T16:50:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1MPUpzSEiU/",
+      "title": "隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！",
+      "cid": 44604983590,
+      "duration": 521,
+      "history": false,
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1MPUpzSEiU/source.json",
+          "sha256": "854571186b9a518f898be32fc3fe57a247cd22513103f8b21ab175be70f3acb6"
+        },
+        {
+          "path": "evidence/BV1MPUpzSEiU/original-view-api.json",
+          "sha256": "dd3a666783b86f93c0e8d0e4755e1f54b1c803b1576e1df7e3f83005c6aa658f"
+        },
+        {
+          "path": "evidence/BV1MPUpzSEiU/transcript-small.json",
+          "sha256": "0d210f7aae183b2ca3e2c7aab338c0dd5bc73e96c332c4ce8bab63f66763fb45"
+        },
+        {
+          "path": "evidence/BV1MPUpzSEiU/review-video.mp4",
+          "sha256": "46e5f4b310ea767f3c0eaf3173bfc27755993559a0b099eaf8abdd79a82da49f"
+        },
+        {
+          "path": "evidence/BV1MPUpzSEiU/audio.m4a",
+          "sha256": "113df8aee528b882427d3eae30cc2ca42b8aaf19da82631bcc51d9e3469e8cf9"
+        }
+      ],
+      "items": [
+        {
+          "id": 14283713282,
+          "name": "米粉羊肉",
+          "kind": "recipe",
+          "variant": "mifen",
+          "status": "reviewed-included",
+          "sha256": "819a096e0ce758e788d6e18b625c5bc3a75fd45f7c478e43f0439152cfd4ad55",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "fb570f0b0f5cc2064920e646f7a9dacbf358b319c7577fb3b8be19f7ed2ac928"
+        },
+        {
+          "id": 16932271353,
+          "name": "醋椒羊肉",
+          "kind": "recipe",
+          "variant": "cujiao",
+          "status": "reviewed-included",
+          "sha256": "4d0ca774f41f50ac3ba526cdf576302136e240f217c877f1d6f5f026845201b3",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "87b4b1c2e65d287a0149eea3096deca63b347abd5361be1cd83e8ce8971fd7b2"
+        },
+        {
+          "id": 15378346438,
+          "name": "葱爆羊肉",
+          "kind": "recipe",
+          "variant": "congbao",
+          "status": "reviewed-included",
+          "sha256": "f2b896f275b32707c673f9b295d98385eeb9fbcab2be6da57a1b2cf85fec1d75",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "5cab50cd637e48bc1f2bd42c0ebdffa05c6e98ee7793a47d3ed8b47bced56bb3"
+        },
+        {
+          "id": 16589445305,
+          "name": "拍蒜尖椒羊肉丝",
+          "kind": "recipe",
+          "variant": "jianjiao",
+          "status": "reviewed-included",
+          "sha256": "9ae6eddd526f55919ea874586f00c34783f20231a61132c639b7b14ba1f3aadd",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "faa21dce0e26cec96c52c6643bcbe3bd71fb24143e4313060914d0f5cd1c5e91"
+        },
+        {
+          "id": 16560438859,
+          "name": "红焖羊肉",
+          "kind": "recipe",
+          "variant": "hongmen",
+          "status": "reviewed-included",
+          "sha256": "44da20b372228e70192fc63977ac95b23ae97a99af3d2b48de24084c7428f544",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "2d6599ce62e4ea99a1dc2a91fce0015f52229466a6e3364cc26c3d2bfec5afa1"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "隋坡出镜",
+      "times": [
+        28,
+        63,
+        68,
+        84,
+        108,
+        134,
+        136,
+        147,
+        156,
+        163,
+        170,
+        182,
+        197,
+        200,
+        211,
+        230,
+        235,
+        244,
+        253,
+        265,
+        289,
+        297,
+        312,
+        320,
+        332,
+        345,
+        375,
+        395,
+        408,
+        429,
+        446,
+        460,
+        481,
+        512,
+        514,
+        516,
+        517,
+        518
+      ],
+      "reason": "米粉羊肉、醋椒羊肉、葱爆羊肉、拍蒜尖椒羊肉丝、红焖羊肉。已核对原片食材、调料分量、操作及时间点。"
+    },
+    {
+      "bvid": "BV1eT2EzVEDT",
+      "authorMid": 3546888255048212,
+      "authorName": "特厨隋坡",
+      "uploaderMid": 3546888255048212,
+      "publishedAt": "2026-12-28T11:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1eT2EzVEDT/",
+      "title": "隋坡的年度top10？！",
+      "cid": 44832785806,
+      "duration": 321,
+      "history": false,
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1eT2EzVEDT/source.json",
+          "sha256": "d179dee3e26fa7ae38b36cefa32ffa917cc33e0a9bb125c53af2aab439d73f68"
+        },
+        {
+          "path": "evidence/BV1eT2EzVEDT/original-view-api.json",
+          "sha256": "8fc338b8c40c08ecb4ea3dd88bc6cb87d87802668906077512769e4e47eb7076"
+        },
+        {
+          "path": "evidence/BV1eT2EzVEDT/transcript-small.json",
+          "sha256": "ddfb1348e454aabb1b7f60269a7439aaadbfcc8ed92926d30f21eb6ba6075aa7"
+        },
+        {
+          "path": "evidence/BV1eT2EzVEDT/review-video.mp4",
+          "sha256": "0f3322d70b79fa44a0c9cc5d7a3769570e7ab1690088042f9ceaebe63fef5afb"
+        },
+        {
+          "path": "evidence/BV1eT2EzVEDT/audio.m4a",
+          "sha256": "bf129ff2204a162fecb026cf5033a5be3a0921f4fc1c39ed22b3b5079140b491"
+        }
+      ],
+      "items": [
+        {
+          "id": "annual:2026",
+          "name": "年度烟火味 TOP 10",
+          "kind": "annual",
+          "status": "reviewed-included",
+          "sha256": "79e108f79b6af421bd5836bc0036d96bcf521f0be30f482c67c935d5cd3fd02a"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "隋坡出镜",
+      "times": [
+        45,
+        74,
+        87,
+        103,
+        129,
+        156,
+        184,
+        215,
+        231,
+        258
+      ],
+      "reason": "年度盘点，逐段匹配十家已收录餐厅，保留出场顺序，不增加门店。"
+    },
+    {
+      "bvid": "BV1iAUhzHERK",
+      "authorMid": 417298480,
+      "authorName": "村驴",
+      "uploaderMid": 417298480,
+      "publishedAt": "2026-12-27T09:30:00+08:00",
+      "url": "https://www.bilibili.com/video/BV1iAUhzHERK/",
+      "title": "年夜菜的餐桌如何把素菜做出惊艳四座的味道！！",
+      "cid": 44544034425,
+      "duration": 219,
+      "history": false,
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex",
+      "evidence": [
+        {
+          "path": "evidence/BV1iAUhzHERK/source.json",
+          "sha256": "f23c85dd388a2a1e0822830574caf1009ffd4343895ba1e43941a76f294af6af"
+        },
+        {
+          "path": "evidence/BV1iAUhzHERK/original-view-api.json",
+          "sha256": "064d2ee9ae39d953fdbfafc595215d28aebb4b0907d206fed54e816b8350c4f6"
+        },
+        {
+          "path": "evidence/BV1iAUhzHERK/transcript-small.json",
+          "sha256": "026b332bfcc1eba1b94df7462ffbebae4e4a7e87cab54d7abc5b0e147118ad90"
+        },
+        {
+          "path": "evidence/BV1iAUhzHERK/review-video.mp4",
+          "sha256": "d7f3d547335a5d1b656461805bfaa517d1f8478d7707fda039240bb15ce89d38"
+        },
+        {
+          "path": "evidence/BV1iAUhzHERK/audio.m4a",
+          "sha256": "82a1c1eee7039f50e1d516bc3e2a8c040e727dd61844ee56dcd7c27104affd49"
+        }
+      ],
+      "items": [
+        {
+          "id": 2593864646,
+          "name": "荷塘小炒",
+          "kind": "recipe",
+          "variant": "hetang",
+          "status": "reviewed-included",
+          "sha256": "fe0f86523fe78d7be4c56c6dff092dcde2b35c490bda8e9fd0b64bcc4711eaa3",
+          "checks": {
+            "ingredients": true,
+            "amounts": true,
+            "allocation": true,
+            "instructions": true,
+            "heat": true,
+            "durations": true,
+            "videoTimestamps": true,
+            "tips": true,
+            "promotionRemoved": true
+          },
+          "contentSha256": "6495e41ac0d9db1762012697f5dbdb9b9917602c68b1fae61a133379481caf91"
+        }
+      ],
+      "status": "reviewed",
+      "participants": "村驴出镜示范",
+      "times": [
+        10,
+        34,
+        35,
+        36,
+        75,
+        76,
+        90,
+        104,
+        107,
+        120,
+        124,
+        138,
+        143,
+        157,
+        169,
+        180
+      ],
+      "reason": "荷塘小炒。已核对原片食材、调料分量、操作及时间点。"
+    }
+  ],
+  "archive": {
+    "bvid": "BV1RirSBKED9",
+    "reviewedAt": "2026-12-28",
+    "sha256": "7a542a2c84bef35c2fab2bdf06b070a066a69e7641fdf722d5318dea0c484fea",
+    "note": "正片11家，06:09片尾另列10家，按城市与原探店视频关联。"
+  }
+}

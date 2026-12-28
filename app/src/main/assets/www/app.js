@@ -21,7 +21,8 @@ const builtInRecipes = [
   ...(window.CUNLV_RECIPES || []),
   ...(window.LAOFANGU_RECIPES || []),
   ...(window.WEEKLY_20261215?.recipes || []),
-  ...(window.WEEKLY_20261227?.recipes || [])
+  ...(window.WEEKLY_20261227?.recipes || []),
+  ...(window.WEEKLY_20261228?.recipes || [])
 ];
 
 for (const recipe of builtInRecipes) Object.assign(recipe, Core.classifyRecipe(recipe));
@@ -33,7 +34,7 @@ let favorites = Core.parseStoredArray(localStorage, Core.FAVORITES_STORAGE_KEY);
 let recent = Core.parseStoredArray(localStorage, Core.RECENT_STORAGE_KEY);
 let inbox = Core.parseStoredArray(localStorage, Core.INBOX_STORAGE_KEY).map(Core.normalizeInboxItem).filter(Boolean).slice(0,200);
 const ROOT_VIEWS = ["discover","home","taste"];
-const VALID_VIEWS = [...ROOT_VIEWS,"search","library","mine","settings","avoid","want","visited","savedshops","data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor","food-map"];
+const VALID_VIEWS = [...ROOT_VIEWS,"search","library","mine","settings","avoid","want","visited","savedshops","data","import","collect","help","about","update","recipe","editor","cooking","restaurant","dining-editor","food-map","annual"];
 const state = {cuisines:[],view:"home", fast:"all", returnView:"home", libraryTab:"favorites", query:"", time:"all", category:"all", ingredient:"all", activeRecipe:null, activeInboxId:null, pendingCollection:null, appVersion:"unknown", updatePoll:null, searchTimer:null, resizeTimer:null, navStack:["home"], viewScroll:{}, ignorePopCount:0, editorStep:0, editorReturnView:"library", editorDraftKey:"", editorDraftTimer:null, editorDraftPaused:false, editorDirty:false, detailPanel:"steps", targetServings:1,  cooking:{ref:null,index:0,completed:new Set(),remaining:0,running:false,deadline:0,tick:null}};
 
 const els = {
@@ -877,8 +878,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.15.2";
-    els.updateCurrentVersion.textContent = info.versionName || "1.15.2";
+    els.currentVersion.textContent = info.versionName || "1.15.3";
+    els.updateCurrentVersion.textContent = info.versionName || "1.15.3";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}
