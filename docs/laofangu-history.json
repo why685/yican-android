@@ -240,5 +240,584 @@
         ]
       }
     ]
+  },
+  {
+    "schemaVersion": 1,
+    "run": "history-2026-12-31-BV19z411q76F",
+    "scan": [
+      {
+        "mid": 419872064,
+        "source": "老饭骨",
+        "since": "2020-05-18T18:54:16+08:00",
+        "latest": "2020-05-27T19:36:47+08:00",
+        "seen": 8
+      }
+    ],
+    "sources": [
+      {
+        "mid": 419872064,
+        "source": "老饭骨",
+        "since": "2020-05-18T18:54:16+08:00",
+        "latest": "2020-05-27T19:36:47+08:00",
+        "seen": 8
+      }
+    ],
+    "entries": [
+      {
+        "bvid": "BV19z411q76F",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "传统老菜葱烧划水，肉质鲜嫩味道鲜，吃到嘴里都是满满的幸福！",
+        "publishedAt": "2020-05-18T18:54:16+08:00",
+        "url": "https://www.bilibili.com/video/BV19z411q76F/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 192506606,
+        "duration": 503,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "葱烧划水 · 草鱼尾段。草鱼尾先炸定形，葱段煸黄再与香菇、肉片一同烧，收浓汤汁浇鱼。",
+        "evidence": [
+          {
+            "path": "evidence/BV19z411q76F/source.json",
+            "sha256": "094daac658b4f67ca26bc17a15fd930521f08d7629b00cb6be0a8a7ecca3325e"
+          },
+          {
+            "path": "evidence/BV19z411q76F/original-view-api.json",
+            "sha256": "4f3479571a0cc5b51d8adcc9994b8371208d45cc8e49f95284b512c8cb475893"
+          },
+          {
+            "path": "evidence/BV19z411q76F/transcript-small.json",
+            "sha256": "b6fc1d8c13aa90a9f28e3e9e35aea6dc137a23b78410847de3e55e092a563332"
+          },
+          {
+            "path": "evidence/BV19z411q76F/review-video.mp4",
+            "sha256": "19bd0b152c4a372435b26e7de11f740235d8b59d93ebe07ed186f8facbae8415"
+          },
+          {
+            "path": "evidence/BV19z411q76F/audio.m4a",
+            "sha256": "19aad28f50c97f7c0380264a9809a20b27fdb588dbc5c25b1500fd2896340949"
+          }
+        ],
+        "times": [
+          32,
+          145,
+          169,
+          214,
+          279,
+          295,
+          349,
+          429
+        ],
+        "items": [
+          {
+            "id": 11684535010,
+            "name": "葱烧划水",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "23a44814299bc9d5e6746fe5994e36b5bfe1b149598b44abd48d8dea30d8d853",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "4eddf0985661b1709f5a4d97b7fdf27f1f434a79c5262081299a433ab5b9eefc"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1h54y1D7Bp",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "家庭小炒盐煎肉下饭不费油，干香酥嫩味道鲜美，隔壁小孩都馋哭了",
+        "publishedAt": "2020-05-18T20:49:18+08:00",
+        "url": "https://www.bilibili.com/video/BV1h54y1D7Bp/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 192511491,
+        "duration": 255,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "盐煎肉 · 后臀尖青蒜。后臀尖切片生煸，豆瓣、甜面酱和豆豉依次入锅，最后用青蒜提香。",
+        "evidence": [
+          {
+            "path": "evidence/BV1h54y1D7Bp/source.json",
+            "sha256": "e25f53124f95f8d5dd7c43c0ba162b2eb09daa39b7a6992f2f1994e6c102dc24"
+          },
+          {
+            "path": "evidence/BV1h54y1D7Bp/original-view-api.json",
+            "sha256": "2f378c92042ad20ab93f15c9ce7393332da50c63cacc4a4d1cd4992b09205f3f"
+          },
+          {
+            "path": "evidence/BV1h54y1D7Bp/transcript-small.json",
+            "sha256": "52c36d1fd998a411ae7d4107ff21d2bc886ab2a5b9adfa154a292bed913aac74"
+          },
+          {
+            "path": "evidence/BV1h54y1D7Bp/review-video.mp4",
+            "sha256": "f660c32065d72650a16bcddf5863c5f2009a77edade52eced9c5332d0ac52561"
+          },
+          {
+            "path": "evidence/BV1h54y1D7Bp/audio.m4a",
+            "sha256": "3e889ef03c2c283776910c768bb24dc07699964e6f162cb2cff7c955f47faff3"
+          }
+        ],
+        "times": [
+          8,
+          35,
+          86,
+          118,
+          130,
+          152
+        ],
+        "items": [
+          {
+            "id": 10786655373,
+            "name": "盐煎肉",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "735b0f36ab26c234e0fb47290f299a36222db61ed47874196d6ca8e5eb1cc4fb",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "f06ac2d04095a7a5f5ba695e2f39d6bbcaee24522f64f8755a41f77f41e0b2d0"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1vC4y1H78V",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "怪味凉面几个味儿？下班回家洗手吃面，吸溜儿一口太香了吧！",
+        "publishedAt": "2020-05-20T19:49:32+08:00",
+        "url": "https://www.bilibili.com/video/BV1vC4y1H78V/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 193193666,
+        "duration": 362,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "怪味凉面 · 芝麻酱红油。芝麻酱用生抽分次澥开，拌进葱姜蒜末，配黄瓜丝和现泼的辣椒油。",
+        "evidence": [
+          {
+            "path": "evidence/BV1vC4y1H78V/source.json",
+            "sha256": "52b8ca79ee89bf4e032ae2bc4452964f2ed3782d82285d3418e21cdd93122378"
+          },
+          {
+            "path": "evidence/BV1vC4y1H78V/original-view-api.json",
+            "sha256": "093d7385d7a830602e7258e911b445c4e333577b37388d24a63d91642da38b0b"
+          },
+          {
+            "path": "evidence/BV1vC4y1H78V/transcript-small.json",
+            "sha256": "75950c4ad877db262cc9ef2318684933ffccbc7d05916dd2336c5a8e36b8d0c6"
+          },
+          {
+            "path": "evidence/BV1vC4y1H78V/review-video.mp4",
+            "sha256": "596e45da265131896d2e8821d976005ac8596eec23926d26b2f0cac00cfeeab8"
+          },
+          {
+            "path": "evidence/BV1vC4y1H78V/audio.m4a",
+            "sha256": "d7193aec3f6357569db330c8428d831b982db496e4bf07b4493fda565091e916"
+          }
+        ],
+        "times": [
+          6,
+          70,
+          125,
+          175,
+          215,
+          257,
+          275
+        ],
+        "items": [
+          {
+            "id": 9312511450,
+            "name": "怪味凉面",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "221c8cd05529678437942d19d8c68df38646377e8ea2c55624457d209037dedf",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "78623a7f22bb388cbe8db0842b1858b7222d7c2429d6dbd75304f9a7ff9bf28c"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1dz4y1X7G4",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "大爷二伯重回小厨房，开门大菜清炖狮子头，温馨如初太激动了。",
+        "publishedAt": "2020-05-22T20:23:04+08:00",
+        "url": "https://www.bilibili.com/video/BV1dz4y1X7G4/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 193942156,
+        "duration": 723,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "清炖狮子头 · 荸荠细切粗斩。肥瘦肉细切粗斩，加荸荠添口感，砂锅慢炖至能用勺子分开。",
+        "evidence": [
+          {
+            "path": "evidence/BV1dz4y1X7G4/source.json",
+            "sha256": "b5710fc591490cdb73dd50a5e7847034fb6be1bf9bf8b5841b95c25c9f9583ec"
+          },
+          {
+            "path": "evidence/BV1dz4y1X7G4/original-view-api.json",
+            "sha256": "f1c2921dc59ad6484b22e7b1acaff1cbdc65118a9bba38b2a9ac5bde07721a7c"
+          },
+          {
+            "path": "evidence/BV1dz4y1X7G4/transcript-small.json",
+            "sha256": "8d7b88f339bc078f5c6937c2e70c96f6a1b7036d317b67d550914ff189cee66e"
+          },
+          {
+            "path": "evidence/BV1dz4y1X7G4/review-video.mp4",
+            "sha256": "7598606f9cdb61bea54e3c74a3e667d8f4fd5c0c077cddf15b9718845da11e01"
+          },
+          {
+            "path": "evidence/BV1dz4y1X7G4/audio.m4a",
+            "sha256": "5f0dd93c1be3ee22069114fe6cb9c67cdd2fe7e6882a505a440d6da7724086e1"
+          }
+        ],
+        "times": [
+          35,
+          124,
+          152,
+          226,
+          274,
+          300,
+          370,
+          450,
+          515
+        ],
+        "items": [
+          {
+            "id": 11540678578,
+            "name": "清炖狮子头",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "2fb9de512f672276f8a84bd8dabdc4613508d8d2851c5cd5868885dda56629d5",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "568f3619fa1f9e395466144c44471db4f1fce4bf522a13a6bb3d8191efd246ba"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1wt4y1y7nY",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "吃了这么多年的鸡蛋，怎么才能炒出鲜嫩的鸡蛋？老饭骨为您揭秘！",
+        "publishedAt": "2020-05-24T21:22:15+08:00",
+        "url": "https://www.bilibili.com/video/BV1wt4y1y7nY/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "excluded",
+        "cid": 194753375,
+        "duration": 76,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨问答",
+        "reason": "炒蛋保嫩问答，解释加水、香油和少量淀粉的效果，未演示完整炒制过程。",
+        "evidence": [
+          {
+            "path": "evidence/BV1wt4y1y7nY/source.json",
+            "sha256": "80435fcacadc782cf2d2aeff0f53a00d404019dd2c7ae31256a8a28a85ddee36"
+          },
+          {
+            "path": "evidence/BV1wt4y1y7nY/original-view-api.json",
+            "sha256": "afa1b8d847f88abd37c235c9a5568833e0663ba2ef115aaa604937168b8e6354"
+          },
+          {
+            "path": "evidence/BV1wt4y1y7nY/transcript-small.json",
+            "sha256": "2c8bc8781c9d5e813f15a6a005538b23e34175bcb9c016caa986c91c36a73906"
+          },
+          {
+            "path": "evidence/BV1wt4y1y7nY/review-video.mp4",
+            "sha256": "11954f2c596105e2ed0fb45c42fe7d43b07bded60da2a40cfafe4d1f4b1ae155"
+          },
+          {
+            "path": "evidence/BV1wt4y1y7nY/audio.m4a",
+            "sha256": "369aa4955e16cad356c5a626e00c983f939fea848ebc048b19c5ce4a93dea74f"
+          }
+        ],
+        "times": [
+          7,
+          21,
+          37,
+          63
+        ],
+        "items": []
+      },
+      {
+        "bvid": "BV1Vk4y1r775",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "菜花的巅峰干锅菜花，口感饱满回味无穷，让你口水直流的家常菜！",
+        "publishedAt": "2020-05-25T20:04:42+08:00",
+        "url": "https://www.bilibili.com/video/BV1Vk4y1r775/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 195063372,
+        "duration": 247,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "干锅菜花 · 五花肉青蒜。菜花先撒底盐，酱油和蒸鱼豉油等量调汁，出锅前再下青蒜。",
+        "evidence": [
+          {
+            "path": "evidence/BV1Vk4y1r775/source.json",
+            "sha256": "034cb1a52b05c7705f8e8657e2cb44fadc7fe24b2cfe5bd0dc0b277a056cffc3"
+          },
+          {
+            "path": "evidence/BV1Vk4y1r775/original-view-api.json",
+            "sha256": "c22963e294b6b4e4ff79972e4f06d05dfa29698e8a628c8ec93d8af263fc2b82"
+          },
+          {
+            "path": "evidence/BV1Vk4y1r775/transcript-small.json",
+            "sha256": "f4b6dce5353a60d71eef1275892bd04e648fadcd93c95bdb0cf6c05d57b1ce80"
+          },
+          {
+            "path": "evidence/BV1Vk4y1r775/review-video.mp4",
+            "sha256": "24731be2c61bd4490c878d2f8789df6a4496a257c2ff26f21416d14f04c4e945"
+          },
+          {
+            "path": "evidence/BV1Vk4y1r775/audio.m4a",
+            "sha256": "99c9f8ee5e8f395911f38e5c0f71d50853494ae6311537e95bdd22f85aaaf9cb"
+          }
+        ],
+        "times": [
+          5,
+          31,
+          95,
+          112,
+          128,
+          156
+        ],
+        "items": [
+          {
+            "id": 11194984162,
+            "name": "干锅菜花",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "359244db53ccd46e47b5dfa57da9ce0fad09e86198f067381f68289fa8987f3d",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "6d1d82955e9d605e9913dc1321be39c5e3137f00fb7d65c69249da2baa66bacf"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1Ba4y1e7WE",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "大妈专属炸酱面，大爷料理四十年，满满的都是幸福的回忆！",
+        "publishedAt": "2020-05-26T20:19:29+08:00",
+        "url": "https://www.bilibili.com/video/BV1Ba4y1e7WE/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 195428772,
+        "duration": 297,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "炸酱面 · 北京黄酱慢炸。肥瘦分开煸，葱花前后放两次，小火慢炸黄酱，配多种菜码。",
+        "evidence": [
+          {
+            "path": "evidence/BV1Ba4y1e7WE/source.json",
+            "sha256": "3a584d54ecf57a624ec836eb7dcc6d4158e41df1244b3db3bbb1147964409918"
+          },
+          {
+            "path": "evidence/BV1Ba4y1e7WE/original-view-api.json",
+            "sha256": "d1776e636122fe61907cea0a7fc3709d0cf1e54cb472fed79e4fa49bb226cc11"
+          },
+          {
+            "path": "evidence/BV1Ba4y1e7WE/transcript-small.json",
+            "sha256": "a6ea5d94f83d96ca2d2fd55e4e8cd7097c830aaacdbbd3e04818490a9a84e70d"
+          },
+          {
+            "path": "evidence/BV1Ba4y1e7WE/review-video.mp4",
+            "sha256": "9e95d37e88dc7b4f7a46f5d65b176461a4ce5e4ad537effe60fc2f34c855e504"
+          },
+          {
+            "path": "evidence/BV1Ba4y1e7WE/audio.m4a",
+            "sha256": "7214d4c41da1970b42c1ba2341f61852269d4a5c02aad314927a925d15b3e92e"
+          }
+        ],
+        "times": [
+          49,
+          77,
+          87,
+          123,
+          152,
+          202,
+          226,
+          264
+        ],
+        "items": [
+          {
+            "id": 8481662734,
+            "name": "炸酱面",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "b177f4cee13b70cfde80d254858634bcab56b1f1f73fef500a51e641ff874e68",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "6f53aca813a6cddab0c1348a4fef69bc992608d16d29b5c6061f387c3cd1672c"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1Vz4y197BQ",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "二伯的椒盐猪排，外焦里嫩飘香四溢，大口吃肉就是爽！",
+        "publishedAt": "2020-05-27T19:36:47+08:00",
+        "url": "https://www.bilibili.com/video/BV1Vz4y197BQ/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 195728081,
+        "duration": 243,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "椒盐猪排 · 蛋黄薄浆复炸。猪通脊断筋拍松，只用蛋黄和淀粉挂薄浆，复炸后趁热兜入椒盐小料。",
+        "evidence": [
+          {
+            "path": "evidence/BV1Vz4y197BQ/source.json",
+            "sha256": "1c5000267ee999babe274be84274f0eab8a5e91619e35faaee04fe86e841fc62"
+          },
+          {
+            "path": "evidence/BV1Vz4y197BQ/original-view-api.json",
+            "sha256": "1b58067b02f91d6ec08ed84dbf9e109c129ea54065f36d23afcdb12c35af6e56"
+          },
+          {
+            "path": "evidence/BV1Vz4y197BQ/transcript-small.json",
+            "sha256": "c7ca894bd025bb056ee268c4ddfa733db9aa16b44c9eda6bc7b99def938d6c82"
+          },
+          {
+            "path": "evidence/BV1Vz4y197BQ/review-video.mp4",
+            "sha256": "b80b7fe91ed49a8b0ec1291c93581bf36b8f17768e9c0b4e876ac267e103140e"
+          },
+          {
+            "path": "evidence/BV1Vz4y197BQ/audio.m4a",
+            "sha256": "e2cb12d5c9ad3887fbced1afa3a2b96c5062bac3a8ef698e49b057bca6327400"
+          }
+        ],
+        "times": [
+          7,
+          29,
+          67,
+          134,
+          155,
+          188,
+          206
+        ],
+        "items": [
+          {
+            "id": 10953661523,
+            "name": "椒盐猪排",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "22180f0132c196a41509ad8b81c9dc8156b6292dcaa3740b2a1eacba73bd20b8",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "a6751f645eea3cd54217f4942d85c9396c42e26d98bb1a27dd6c8a13cff569cd"
+          }
+        ]
+      }
+    ]
   }
 ]
