@@ -1,0 +1,244 @@
+[
+  {
+    "schemaVersion": 1,
+    "run": "history-2026-12-31",
+    "scan": [
+      {
+        "mid": 419872064,
+        "source": "老饭骨",
+        "since": "2020-06-10T19:42:33+08:00",
+        "latest": "2024-08-06T18:49:56+08:00",
+        "seen": 3
+      }
+    ],
+    "sources": [
+      {
+        "mid": 419872064,
+        "source": "老饭骨",
+        "since": "2020-06-10T19:42:33+08:00",
+        "latest": "2024-08-06T18:49:56+08:00",
+        "seen": 3
+      }
+    ],
+    "entries": [
+      {
+        "bvid": "BV1kQ4y1P7sT",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "茄子汆儿面家常做法，大爷又出绝招啦，这面吃着真带劲！",
+        "publishedAt": "2020-06-10T19:42:33+08:00",
+        "url": "https://www.bilibili.com/video/BV1kQ4y1P7sT/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 200627381,
+        "duration": 327,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "茄子汆儿面 · 醋蒜五花肉。茄丁和五花肉分别煸香，出锅后拌醋蒜，面条趁热吃。",
+        "evidence": [
+          {
+            "path": "evidence/BV1kQ4y1P7sT/source.json",
+            "sha256": "1eab54f36a15dffbda8dcd4d6e0a9887a62ccb16702231b8986e23ee6f097fed"
+          },
+          {
+            "path": "evidence/BV1kQ4y1P7sT/original-view-api.json",
+            "sha256": "bb13b072bd22c404212fcfa0b25a6f391fba76a4d2ac09648167bacde0054fcf"
+          },
+          {
+            "path": "evidence/BV1kQ4y1P7sT/transcript-small.json",
+            "sha256": "5bb4c4a4da60c3c794515d45b0721d2dcd973b01012b5b7d660066fdb5469792"
+          },
+          {
+            "path": "evidence/BV1kQ4y1P7sT/review-video.mp4",
+            "sha256": "0f05ddedebcaab4ec0638c1965c62c7157a80a9554f0426c85660804a9243ed9"
+          },
+          {
+            "path": "evidence/BV1kQ4y1P7sT/audio.m4a",
+            "sha256": "0719807576151853fe86306e6062335c077110a2ea57f82704673c2c2861e5c3"
+          }
+        ],
+        "times": [
+          11,
+          34,
+          46,
+          83,
+          113,
+          143,
+          197,
+          224
+        ],
+        "items": [
+          {
+            "id": 10441708455,
+            "name": "茄子汆儿面",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "a53aa712b783a6191265193af6e2bb166684c547926f1b623f9e0654fedfbe9c",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "5757f60bad829df1090059ac92d921d14ce1ddf5652e087a55f99636c7d537cc"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1p1421t7Ur",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "料要先炒香，面条得手擀，满满一大碗，幸福感爆满~丨茄汆面",
+        "publishedAt": "2024-08-06T18:49:56+08:00",
+        "url": "https://www.bilibili.com/video/BV1p1421t7Ur/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 1640325847,
+        "duration": 630,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "茄子汆儿面 · 香菇土豆手擀面。面粉加蛋和成硬面，配五花肉、香菇和土豆做成的茄子汆。",
+        "evidence": [
+          {
+            "path": "evidence/BV1p1421t7Ur/source.json",
+            "sha256": "64981e0cd0d12f19c75a2983338e9db820ada55ee8005c4509c7d9bd7baaec38"
+          },
+          {
+            "path": "evidence/BV1p1421t7Ur/original-view-api.json",
+            "sha256": "93f68e85a490def6f87537f4bf5e426a6b5d721488e977412c894043dbcb0467"
+          },
+          {
+            "path": "evidence/BV1p1421t7Ur/transcript-small.json",
+            "sha256": "b2f6c57fcbd8d1d44e7bcc0b39e75a097fcfac7761d7256fb51561b36690e8bb"
+          },
+          {
+            "path": "evidence/BV1p1421t7Ur/review-video.mp4",
+            "sha256": "74e1d2a74d35921cd47906dbf2a840499b4ae6f53b381246fc12a46f1f572315"
+          },
+          {
+            "path": "evidence/BV1p1421t7Ur/audio.m4a",
+            "sha256": "40774ebe332d7129f88a447effc6fda7f5abc3ceedccd31b40077bcd7c0db8fa"
+          }
+        ],
+        "times": [
+          20,
+          108,
+          248,
+          295,
+          337,
+          375,
+          462,
+          484
+        ],
+        "items": [
+          {
+            "id": 10472079039,
+            "name": "茄子汆儿面",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "9cb33c406e4f58eb9afb2ded1ab629f8011d0b381ee1c4f62a81cb061f7fa2b6",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "34cd09cd30efaab5b5551ca40727d0d7829af0ccde52a1f9a4178880c5d14634"
+          }
+        ]
+      },
+      {
+        "bvid": "BV1EE421F7ht",
+        "authorMid": 419872064,
+        "authorName": "老饭骨",
+        "uploaderMid": 419872064,
+        "title": "夏天怎么能不来碗茄子拌面？裹满汤汁再来根黄瓜，满满儿时回忆~",
+        "publishedAt": "2024-05-23T18:00:00+08:00",
+        "url": "https://www.bilibili.com/video/BV1EE421F7ht/",
+        "sourceMids": [
+          419872064
+        ],
+        "history": true,
+        "status": "reviewed",
+        "cid": 1555523795,
+        "duration": 392,
+        "reviewedAt": "2026-12-31",
+        "reviewer": "Codex",
+        "participants": "老饭骨出镜示范",
+        "reason": "茄子汆儿面 · 黄豆炖茄子拌面。大块茄子与熟黄豆一起炖，收汁后用花椒油和香油激香葱丝。",
+        "evidence": [
+          {
+            "path": "evidence/BV1EE421F7ht/source.json",
+            "sha256": "17de8fa4bc26f61ed3d24be2a4284ced187f8058f415299b34e2ead97a77fb6b"
+          },
+          {
+            "path": "evidence/BV1EE421F7ht/original-view-api.json",
+            "sha256": "b7afae5aab2a0688d6688a595cc33285a34e7de73f3b2c2f89bb6461f1ffb12d"
+          },
+          {
+            "path": "evidence/BV1EE421F7ht/transcript-small.json",
+            "sha256": "ff50f0532adfac5190817eb8447017efbb95c95354ba6faaece0676f9c29ce3f"
+          },
+          {
+            "path": "evidence/BV1EE421F7ht/review-video.mp4",
+            "sha256": "cbd42915b7331409603e537b0b9deb142552c24ef11f67ee21e6b1255af7cd50"
+          },
+          {
+            "path": "evidence/BV1EE421F7ht/audio.m4a",
+            "sha256": "4389b53560d397b6c5ea0ea7eb1621c2f9c2dbbfdfc2b1d87ff2208740b15c19"
+          }
+        ],
+        "times": [
+          37,
+          69,
+          119,
+          165,
+          205,
+          243,
+          279
+        ],
+        "items": [
+          {
+            "id": 11161744349,
+            "name": "茄子汆儿面",
+            "kind": "recipe",
+            "status": "reviewed-included",
+            "sha256": "b3d5b4605300c39ebb67d3335692b9d1e95c606aaac6b69d3c1291f20c6e3359",
+            "checks": {
+              "ingredients": true,
+              "amounts": true,
+              "allocation": true,
+              "instructions": true,
+              "heat": true,
+              "durations": true,
+              "videoTimestamps": true,
+              "tips": true,
+              "promotionRemoved": true
+            },
+            "contentSha256": "6a45c1a7e0ec59311b8c5c73d516d100355e976d0f4bfc56d5871fe613c7f840"
+          }
+        ]
+      }
+    ]
+  }
+]

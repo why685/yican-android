@@ -46,7 +46,7 @@ test('weekly sources resolve to the actual built-in lists and preserve frozen co
   assert.equal(ledger.entries.length,21);
   assert.equal(recipes.length,14);
   assert.equal(restaurants.length,1);
-  assert.equal(data.recipes.length,513+recipes.length+19+6+require('../docs/laofangu-review.json').length);
+  assert.equal(data.recipes.length,513+recipes.length+19+6+data.historyRecipes.length+require('../docs/laofangu-review.json').length);
   assert.equal(data.restaurants.length,566+restaurants.length+1);
   assert.equal(data.restaurants.flatMap(x=>x.visits).flatMap(x=>x.reviewedDishes).length,2734+6+6);
   assert.equal(new Set(data.recipes.map(core.recipeRef)).size,data.recipes.length);

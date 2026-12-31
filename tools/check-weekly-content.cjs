@@ -9,6 +9,7 @@ const {validateSourceIdentity} = require('./dining-coverage-policy.cjs');
 const ledger = require('../docs/weekly-20261215.json');
 const nextLedger = require('../docs/weekly-20261227.json');
 const freshLedger = require('../docs/weekly-20261228.json');
+const historyLedger = require('../docs/laofangu-history.json');
 const www = path.join(__dirname, '../app/src/main/assets/www');
 const read = name => fs.readFileSync(path.join(www, name), 'utf8');
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -18,6 +19,7 @@ const historicalAccounts = new Map([[3546888255048212,'特厨隋坡'],[146240162
 
 // The two archived batches predate the new cooking channel.
 function accountsFor(batchLedger) {
+  if(batchLedger.run.startsWith('history-'))return new Map([[419872064,'老饭骨']]);
   if (['20261215-154851','20261227'].includes(batchLedger.run)) return new Map(historicalAccounts);
   return new Map([...historicalAccounts,[686309549,'手艺人-隋坡']]);
 }
@@ -33,7 +35,7 @@ function loadBuiltins() {
     if (file === 'restaurant-ui.js') code = code.split('let store;')[0] + '\nwindow.loadedDining=builtin;})();';
     vm.runInContext(code, ctx, {filename:file, timeout:5000});
   }
-  return JSON.parse(JSON.stringify({recipes:ctx.loadedRecipes, restaurants:ctx.loadedDining, batch:ctx.WEEKLY_20261215,nextBatch:ctx.WEEKLY_20261227,freshBatch:ctx.WEEKLY_20261228}));
+  return JSON.parse(JSON.stringify({recipes:ctx.loadedRecipes, restaurants:ctx.loadedDining, batch:ctx.WEEKLY_20261215,nextBatch:ctx.WEEKLY_20261227,freshBatch:ctx.WEEKLY_20261228,historyRecipes:ctx.LAO_HISTORY}));
 }
 
 function validate(data) {
@@ -41,6 +43,14 @@ function validate(data) {
   validateBatch({...data,batch:data.nextBatch},nextLedger);
   validateBatch({...data,batch:data.freshBatch},freshLedger);
   const entries=[...ledger.entries,...nextLedger.entries,...freshLedger.entries];
+  const archived=historyLedger.flatMap(l=>l.entries);
+  const ids=new Set(archived.flatMap(e=>e.items.map(item=>item.id)));
+  assert.equal(ids.size,data.historyRecipes.length);
+  for(const batch of historyLedger){
+    const wanted=new Set(batch.entries.flatMap(e=>e.items.map(item=>item.id)));
+    validateBatch({...data,batch:{recipes:data.historyRecipes.filter(r=>wanted.has(r.id)),restaurants:[]}},batch);
+  }
+  entries.push(...archived);
   assert.equal(new Set(entries.map(x=>x.bvid)).size,entries.length);
 }
 function validateBatch({recipes, restaurants, batch},ledger) {
@@ -197,8 +207,9 @@ if (require.main===module) {
   const archiveRoot=process.env.WEIJUE_ARCHIVE_ROOT || path.join(path.parse(qa).root,'Codex');
   verifyLocal(qa,nextLedger,process.argv[3] || path.join(archiveRoot,'2026-12-27/味决补录'));
   verifyLocal(qa,freshLedger,process.argv[4] || path.join(archiveRoot,'2026-12-28/味决年度榜'));
-  console.log(JSON.stringify({annualShops:data.freshBatch.annual.map(b=>b.items.length+b.extras.length),sources:ledger.entries.length+nextLedger.entries.length+freshLedger.entries.length, evidence:(ledger.entries.length+nextLedger.entries.length+freshLedger.entries.length)*files.length,
+  if(process.argv[5])verifyLocal(qa,historyLedger.at(-1),process.argv[5]);
+  console.log(JSON.stringify({historyCount:data.historyRecipes.length,annualShops:data.freshBatch.annual.map(b=>b.items.length+b.extras.length),sources:ledger.entries.length+nextLedger.entries.length+freshLedger.entries.length, evidence:(ledger.entries.length+nextLedger.entries.length+freshLedger.entries.length)*files.length,
     recipes:data.recipes.length, restaurants:data.restaurants.length, weeklyRecipes:data.freshBatch.recipes.length+data.batch.recipes.length+data.nextBatch.recipes.length,
     weeklyRestaurants:data.batch.restaurants.length+data.nextBatch.restaurants.length}));
 }
-module.exports={loadBuiltins,validate,accountsFor};
+module.exports={loadBuiltins,validate,accountsFor,verifyLocal};

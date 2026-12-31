@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionCode": 30,
-  "versionName": "1.15.3",
-  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.3/YiCan-1.15.3.apk",
+  "versionCode": 31,
+  "versionName": "1.15.4",
+  "apkUrl": "https://github.com/why685/yican-android/releases/download/v1.15.4/YiCan-1.15.4.apk",
   "apkUrls": [
-    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.3/YiCan-1.15.3.apk",
-    "https://github.com/why685/yican-android/releases/download/v1.15.3/YiCan-1.15.3.apk"
+    "https://gh-proxy.org/https://github.com/why685/yican-android/releases/download/v1.15.4/YiCan-1.15.4.apk",
+    "https://github.com/why685/yican-android/releases/download/v1.15.4/YiCan-1.15.4.apk"
   ],
-  "sha256": "4a675618637adb1dcb697f9cb34ddf15dd608811f14ae1fb5078fbd2a9ad8645",
-  "releaseNotes": "寻味新增隋坡年度榜，2026 年 10 家、2025 年 21 家，点时间可以回看。下厨新增手艺人-隋坡的五种羊肉做法和村驴的荷塘小炒。"
+  "sha256": "ff2ba6271c89b828a98c9553ef0f0da466d6ad9dcd6795d9f398989b6dd509d3",
+  "releaseNotes": "老饭骨历史补录第一批。茄子汆儿面新增醋蒜五花肉、香菇土豆手擀面、黄豆炖茄子拌面三种做法，可在同一张卡中切换、对比和看原片。"
 }

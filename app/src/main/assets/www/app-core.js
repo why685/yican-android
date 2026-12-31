@@ -361,7 +361,7 @@
     if (!terms.length) return list.map(recipe => ({recipe, score:0, matches:[]}));
     return list.map(recipe => {
       const fields = [
-        {label:"菜名", weight:100, values:[recipe.name]},
+        {label:"菜名", weight:100, values:[recipe.name,recipe.variantName,...(recipe.searchNames||[])]},
         {label:"食材", weight:70, values:(recipe.ingredients || []).flatMap(item => [item?.name, item?.amount, item?.note])},
         {label:"口味", weight:55, values:recipe.flavors || []},
         {label:"做法", weight:40, values:(recipe.steps || []).flatMap(step => Array.isArray(step) ? [step[0], step[1]] : [step?.title, step?.description, step?.content])},

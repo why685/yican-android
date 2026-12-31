@@ -20,6 +20,7 @@ const builtInRecipes = [
   ...detailedRecipes,
   ...(window.CUNLV_RECIPES || []),
   ...(window.LAOFANGU_RECIPES || []),
+  ...(window.LAO_HISTORY || []),
   ...(window.WEEKLY_20261215?.recipes || []),
   ...(window.WEEKLY_20261227?.recipes || []),
   ...(window.WEEKLY_20261228?.recipes || [])
@@ -408,7 +409,7 @@ function renderRecipePage(recipe) {
   const seekableVideo = /bilibili\.com\/video\//i.test(sourceUrl);
   if(state.detailPanel==="tips"&&!recipe.tips?.length)state.detailPanel="steps";
   const versions=allRecipes().filter(x=>WeijueCore.dishKey(x)===WeijueCore.dishKey(recipe));
-  const label=(r,i)=>[r.source,WeijueCore.cuisine(r),r.name!==recipe.name?r.name:'',versions.filter(x=>x.source===r.source).length>1?'版本 '+(i+1):''].filter(Boolean).join(' · ');
+  const label=(r,i)=>[r.source,WeijueCore.cuisine(r),r.name!==recipe.name?r.name:'',versions.filter(x=>x.source===r.source).length>1?(r.variantName||builtInRecipes.find(b=>!r.custom&&b.id===r.id)?.variantName||'版本 '+(i+1)):''].filter(Boolean).join(' · ');
   const multiple=versions.length>1;
   if(!multiple && state.detailPanel==='compare')state.detailPanel='steps';
   const picker=multiple?`<select class="version-picker" aria-label="切换做法">${versions.map((r,i)=>`<option value="${escapeHtml(Core.recipeRef(r))}" ${Core.recipeRef(r)===ref?'selected':''}>${escapeHtml(label(r,i))}</option>`).join('')}</select>`:escapeHtml([recipe.source,WeijueCore.cuisine(recipe)].filter(Boolean).join(' · '));
@@ -878,8 +879,8 @@ function initializeAppInfo() {
   if (!window.YiCanAndroid?.getAppInfo) return;
   try {
     const info = JSON.parse(window.YiCanAndroid.getAppInfo());
-    els.currentVersion.textContent = info.versionName || "1.15.3";
-    els.updateCurrentVersion.textContent = info.versionName || "1.15.3";
+    els.currentVersion.textContent = info.versionName || "1.15.4";
+    els.updateCurrentVersion.textContent = info.versionName || "1.15.4";
     state.appVersion = info.versionName || "unknown";
     pollUpdateState();
   } catch (_) {}

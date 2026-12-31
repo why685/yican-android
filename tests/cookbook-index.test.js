@@ -47,7 +47,7 @@ test('补录按做法匹配，异写仅用于筛选，个人修改不受影响',
   assert.deepEqual(model.cuisineTags({...variant,custom:true},index),['未确定']);
   const additions=new Set([...data.nextBatch.recipes,...data.freshBatch.recipes].map(r=>r.id));
   const unknown=data.recipes.filter(r=>model.matchesTags(r,['未确定'],index));
-  assert.ok(model.dishes(unknown.filter(r=>!additions.has(r.id))).length<=250);
+  assert.ok(model.dishes(unknown.filter(r=>!additions.has(r.id)&&!data.historyRecipes.some(x=>x.id===r.id))).length<=250);
   assert.deepEqual(unknown.filter(r=>additions.has(r.id)).map(r=>r.name),[
     '老面鲜肉小包子','咖喱牛肉盖饭','马爷牛肉拌饭','波罗的海面包配巧克力黑慕斯',
     '万紫千红焖鸭','盐水牛腱子','懒龙','鱼香鸡蛋','醋椒羊肉','拍蒜尖椒羊肉丝','荷塘小炒'
